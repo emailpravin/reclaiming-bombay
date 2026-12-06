@@ -1,0 +1,14 @@
+{
+  "order": [
+    "1640 reconstruction",
+    "1850 reconstruction",
+    "circa 2010 photograph"
+  ],
+  "labels_embedded": false,
+  "labelled_derivative": "mount-mary-1640-1850-modern-labelled-stacked.jpg",
+  "divider_lines": false,
+  "historical_camera": "ground-level Mount Mary summit; 102\u00b0 true; 62\u00b0 horizontal FOV",
+  "modern_camera": "Balmoral Hall eleventh floor; crop and field registered provisionally from the user-owned photograph",
+  "alignment_note": "The modern photograph is a camera-calibration comparison, not an identical camera position.",
+  "modern_rights": "Copyright retained by project creator and photographer; publication permission granted for this project."
+}

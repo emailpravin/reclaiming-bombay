@@ -164,9 +164,25 @@ def main() -> int:
                FROM feature_external_id GROUP BY source_dataset, external_id
                HAVING COUNT(*) > 1"""
         ).fetchall()
+        # Match the snapshot builder's temporal and priority selection. A
+        # feature may have an absent state in one era and a present state in
+        # another, so testing every historical absent row produces false
+        # failures once multiple dated contributions exist.
         absent_features = {
             row[0] for row in database.execute(
-                "SELECT feature_id FROM feature_state WHERE status LIKE 'absent%'"
+                """
+                WITH ranked AS (
+                  SELECT feature_id, status, ROW_NUMBER() OVER (
+                    PARTITION BY feature_id
+                    ORDER BY model_priority DESC, state_id DESC
+                  ) AS rank_number
+                  FROM feature_state
+                  WHERE (valid_from IS NULL OR valid_from <= 1640)
+                    AND (valid_to IS NULL OR valid_to >= 1640)
+                )
+                SELECT feature_id FROM ranked
+                WHERE rank_number = 1 AND status LIKE 'absent%'
+                """
             )
         }
 

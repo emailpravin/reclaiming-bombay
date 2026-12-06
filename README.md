@@ -34,11 +34,15 @@ help structure a contribution, but a person must review historical decisions.
 ## Current status
 
 The first detailed pilot covers Bombay, Salsette and selected Bandra–Mahim and
-south Bombay features around 1640. The architecture can support other dates,
-but each period needs dated evidence. This is a reconstruction, not a survey.
+south Bombay features around 1640. A second dated contribution reconstructs the
+same Mount Mary view around 1850, after the Mahim Causeway opened but before the
+railway reached Bandra. Each period needs its own dated evidence. These are
+reconstructions, not surveys.
 
 The first reproducible example is
 **[Mount Mary toward Mahim and Trombay, c. 1640](examples/mount-mary-mahim-1640/)**.
+The matching later example is
+**[the same view around 1850](examples/mount-mary-mahim-1850/)**.
 
 This is an independent, non-commercial personal project, not a company or
 organisation. See [notices and attribution](NOTICE.md) for the

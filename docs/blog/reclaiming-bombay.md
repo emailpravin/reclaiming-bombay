@@ -134,7 +134,7 @@ A 2010 photograph from Balmoral Hall helped us correct the Mount Mary view. Our
 distance and height for Trombay were reasonable, but our first camera was too
 wide. It made the hill look much smaller than it should.
 
-![The photographer's modern Mount Mary view above the calibrated historical reconstruction](../../data/evidence/source_photographs/mount-mary-balmoral-c2010-stacked.png)
+![The modern Mount Mary photograph used for camera calibration](../assets/reclaiming-bombay/mount-mary-modern-c2010-full.jpg)
 
 The photograph was used to calibrate the camera and terrain only. Its modern
 buildings, reclaimed shoreline and vegetation were not copied into 1640.
@@ -173,12 +173,23 @@ The project uses plain confidence labels:
 We also record uncertainty in date and location. Three books repeating the same
 old statement do not count as three independent sources.
 
-## Looking east from Mount Mary in 1640
+## One view, three moments
+
+The clearest way to explain the project is to hold the viewpoint steady and
+change the year.
+
+The two reconstructions below use the same historical camera: a person standing
+at ground level near the summit of Mount Mary, facing 102 degrees true, with a
+62-degree horizontal field of view. The modern photograph was taken from the
+eleventh floor of Balmoral Hall nearby, so it is a calibration and comparison,
+not an identical camera position.
+
+### Looking east from Mount Mary in 1640
 
 The view below is the current best estimate from the summit of Mount Mary,
 looking east-southeast.
 
-![A calibrated reconstruction of the view from Mount Mary around 1640](../assets/reclaiming-bombay/mount-mary-1640-calibrated.png)
+![A labelled calibrated reconstruction of the view from Mount Mary around 1640](../assets/reclaiming-bombay/mount-mary-1640-calibrated-labelled.jpg)
 
 The terrain comes from the elevation model. The long hill in the centre is
 Trombay, about ten kilometres away. Its size was checked against the modern
@@ -195,6 +206,58 @@ The landscape is still an estimate. The exact shape of every field, house and
 tree is not known. The point is not to hide that uncertainty. The point is to
 make the estimate traceable and open to improvement.
 
+### The same view around 1850
+
+![A labelled calibrated reconstruction of the same view from Mount Mary around 1850](../assets/reclaiming-bombay/mount-mary-1850-calibrated-labelled.jpg)
+
+The physical terrain has not changed much, but the human landscape has.
+
+The Lady Jamsetji Causeway was begun in February 1843 and opened in April 1845.
+The official Gazetteer gives its length as 3,558 feet—about 1.08 kilometres.
+A contemporary description called it a “stupendous mound” across an arm of the
+sea. In the reconstruction it is therefore a low, substantial earth-and-stone
+embankment, not a modern bridge and not broad reclaimed urban land.
+
+A new road from the Bandra end of the causeway toward Mount Mary was being built
+between 1848 and 1852. The railway had not yet reached Bandra, so the scene does
+not contain a station, railway embankment or the later commuter villas.
+
+The settlement is much denser than in 1640. But the numbers need care.
+
+The 1826 census counted 17,713 people and 4,904 houses in a Mahim district that
+also included Worli. The 1864 census counted 19,459 people and 2,540 inhabited
+houses in Mahim. These boundaries are not identical, so the model does not
+pretend that either number is an exact 1850 count. It uses them to bracket a
+populous, compact Mahim settlement across the water.
+
+For Bandra, the first firm local total used here is later: 14,996 people in
+1881. The Gazetteer also says that the railway caused a large increase in
+population during the prosperity of 1860–64. The current 1850 model therefore
+uses a deliberately broad and low-confidence estimate of roughly 8,000–12,000
+people for Bandra, with hundreds of compounds visible in the east and central
+part of this frame. The roofs form village clusters among palm gardens, rice
+fields and orchards; they do not form a continuous suburb.
+
+There is also unusually useful visual evidence. Major Robert Pouget drew *The
+Church and River at Mahim, Bombay*, lithographed by George Edward Madeley and
+published around 1850. It shows exposed tidal bank, shallow water, local boats,
+coconut palms and discontinuous plastered and tiled buildings. The project uses
+that print for period material and settlement texture. It does not copy the
+print's composition, because its exact camera position has not yet been
+established.
+
+### The modern view, around 2010
+
+![The labelled modern photograph from Balmoral Hall](../assets/reclaiming-bombay/mount-mary-modern-c2010-aligned-labelled.jpg)
+
+The durable Trombay ridge remains the main calibration anchor. Almost
+everything in front of it has changed: building height and density, reclaimed
+ground, roads, the shoreline and the amount of open tidal landscape.
+
+The comparison is not meant to claim that every 1640 or 1850 roof is known.
+It shows something more useful: which parts are measured, which are documented,
+which are inferred, and where another source could improve the picture.
+
 ## The map beneath the view
 
 The same evidence can produce maps as well as pictures.
@@ -205,23 +268,23 @@ The map separates high ground, cultivated lowland, palm groves, mangroves,
 tidal flats, beaches, rocky shores and open water. A camera can be placed at any
 supported point and turned in any direction.
 
-## The next view: when the causeway arrived
+## What changed between the two reconstructions?
 
-The next useful comparison is the same landscape in the 1840s, when the Mahim
-Causeway connected Bandra and Bombay.
+- a dangerous ferry crossing became the Mahim Causeway;
+- Bandra and Mahim became denser, while remaining low and largely agrarian;
+- the old Santa Ana Jesuit complex visible in the 1640 model had been destroyed;
+- Mount Mary's 1640 chapel had been replaced by its modest 1761 church;
+- Mahim Fort appears as the later fort, not only an earlier fortified trace;
+- the road from the causeway to Mount Mary was new or still being completed;
+- railways, stations and later suburban institutions remain absent.
 
-That reconstruction will require its own evidence: the causeway's alignment
-and construction stages, culverts and tidal flow, the coastline of the period,
-Mahim Fort, nearby settlements, fields, salt works and road traffic.
-
-Putting the 1640, causeway-era and modern views beside each other would show
-that Bombay did not change in one step. Water became road, villages became
-suburbs, and each generation inherited a different landscape.
+Bombay did not change in one step. Water became road, villages became suburbs,
+and each generation inherited a different landscape.
 
 ## An open resource
 
-Reclaiming Bombay is being prepared as an open GitHub project. The aim is for
-people to use it in two ways.
+Reclaiming Bombay is an open GitHub project. The aim is for people to use it in
+two ways.
 
 The repository will contain the schemas, source registers, claims, reviewed
 interpretations, build tools, camera rules and selected example views. Large
@@ -273,7 +336,9 @@ includes separate source registers for the
 [initial Bombay pilot](../../contributions/initial-bombay-1640-pilot/sources.csv),
 [Bandra research](../../contributions/bandra-1640-1700-deep-research/sources.csv)
 and
-[Back Bay and Malabar Hill research](../../contributions/marine-drive-back-bay-1640-1700/sources.csv).
+[Back Bay and Malabar Hill research](../../contributions/marine-drive-back-bay-1640-1700/sources.csv),
+as well as the dated
+[Mahim Causeway-era contribution](../../contributions/mahim-causeway-era-c1850/sources.csv).
 The accompanying claim and model-decision files show what the project took from
 each source and where it made an inference.
 

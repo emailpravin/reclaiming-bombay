@@ -777,7 +777,9 @@ def target_records(
             rec = {
                 "target_type": kind,
                 "target_id": target_id,
-                "legacy_target_id": row.get("legacy_target_id") or (row.landmark_id if kind == "landmark" else row.settlement_id),
+                "legacy_target_id": row.get("legacy_target_id") or (
+                    row.get("landmark_id", target_id) if kind == "landmark" else row.get("settlement_id", target_id)
+                ),
                 "name": target_name,
                 "target_landmass_component_id": None,
                 "target_landmass_assignment": None,
@@ -848,12 +850,12 @@ def target_records(
                     rec["terrain_visibility"],
                 )
                 rec["coordinate_provenance"] = {
-                    "basis": row.coordinate_basis,
-                    "source_uri": row.coordinate_source_uri,
-                    "retrieved_on": row.coordinate_retrieved_on,
-                    "uncertainty_m": float(row.coordinate_uncertainty_m),
-                    "verification_status": row.coordinate_verification_status,
-                    "notes": row.coordinate_notes,
+                    "basis": optional_text(row.get("coordinate_basis"), "registered historical-site proxy"),
+                    "source_uri": optional_text(row.get("coordinate_source_uri"), "canonical contribution geometry"),
+                    "retrieved_on": optional_text(row.get("coordinate_retrieved_on"), "not supplied"),
+                    "uncertainty_m": float(row.get("coordinate_uncertainty_m", 100.0)),
+                    "verification_status": optional_text(row.get("coordinate_verification_status"), "registered with stated uncertainty"),
+                    "notes": optional_text(row.get("coordinate_notes"), "No additional coordinate note supplied."),
                 }
             if kind == "settlement_zone":
                 # Compound counts are optional evidence, not a required geometry
@@ -901,6 +903,41 @@ def terrain_anchor_records(vp: dict, terrain_anchors: gpd.GeoDataFrame) -> list[
     return output
 
 
+def linear_feature_records(vp: dict, linear_features: gpd.GeoDataFrame) -> list[dict]:
+    """Project dated routes/waterways into the horizontal camera frame."""
+    output = []
+    for _, row in linear_features.iterrows():
+        if row.geometry.is_empty:
+            coords = []
+        else:
+            sample_count = max(2, int(math.ceil(row.geometry.length / 50.0)) + 1)
+            coords = [
+                row.geometry.interpolate(distance, normalized=True).coords[0]
+                for distance in np.linspace(0.0, 1.0, sample_count)
+            ]
+        samples = []
+        for coord in coords:
+            bearing, distance = bearing_distance(vp["origin"], Point(coord))
+            samples.append((angular_offset(bearing, vp["bearing"]), distance, bearing))
+        in_frame = [sample for sample in samples if abs(sample[0]) <= vp["fov"] / 2.0]
+        if not in_frame:
+            continue
+        output.append({
+            "feature_id": row.get("feature_id"),
+            "render_category": optional_text(row.get("render_category"), "linear context"),
+            "name": optional_text(row.get("name"), str(row.get("feature_id", "dated linear feature"))),
+            "screen_offset_min_deg": round(min(x[0] for x in in_frame), 3),
+            "screen_offset_max_deg": round(max(x[0] for x in in_frame), 3),
+            "distance_min_m": round(min(x[1] for x in in_frame), 1),
+            "distance_max_m": round(max(x[1] for x in in_frame), 1),
+            "description": optional_text(row.get("visual_description"), "Dated linear landscape feature."),
+            "negative_constraints": optional_text(row.get("negative_constraints"), "Do not modernize or widen."),
+            "evidence_ids": optional_text(row.get("evidence_ids")),
+        })
+    output.sort(key=lambda item: (item["screen_offset_min_deg"], item["distance_min_m"]))
+    return output
+
+
 def build_contract(
     vp: dict,
     ds: rasterio.DatasetReader,
@@ -915,6 +952,7 @@ def build_contract(
     landmass_metadata: dict[int, dict],
     landmarks: gpd.GeoDataFrame,
     settlements: gpd.GeoDataFrame,
+    linear_features: gpd.GeoDataFrame,
     terrain_anchors: gpd.GeoDataFrame,
     cover_profiles: dict[str, dict],
     shoreline,
@@ -997,6 +1035,7 @@ def build_contract(
         dem_uncertainty_m, angular_tolerance_deg,
     )
     anchors = terrain_anchor_records(vp, terrain_anchors)
+    dated_linear_features = linear_feature_records(vp, linear_features)
     order_constraints = []
     for left, right in zip(targets, targets[1:]):
         if right["offset_from_centre_deg"] - left["offset_from_centre_deg"] >= 0.2:
@@ -1015,8 +1054,9 @@ def build_contract(
             "surface_sequence_first_15km": ray["surface_sequence_first_15km"],
             "water_contract": ray["water_contract"],
         }
+    snapshot_year = int(vp.get("snapshot_year", 1640))
     must_exclude = [
-        "No modern buildings, roads, railways, bridges, causeways, seawalls, reclamation or landfill.",
+        f"No buildings, routes, railways, bridges, causeways, seawalls, reclamation or landfill unless the dated {snapshot_year} snapshot explicitly includes them.",
         "No structure or architectural phase whose supplied validity interval begins after the snapshot year.",
         "No church, chapel, mosque, shrine, fort, tower, bastion, monumental gate or other landmark-like structure unless it appears as target_type=landmark in camera_space_targets_left_to_right.",
         "Do not duplicate a named landmark: each target may have at most one architectural depiction at its calculated screen position.",
@@ -1036,7 +1076,7 @@ def build_contract(
     encountered_landmass_codes = sorted(int(code) for code in np.unique(landmass_matrix) if int(code) > 0)
     contract = {
         "schema_version": "2.1-camera-space-topology",
-        "snapshot_year": int(vp.get("snapshot_year", 1640)),
+        "snapshot_year": snapshot_year,
         "purpose": "mandatory pre-render geography contract; never substitute a north-up map as the composition reference",
         "viewpoint": {
             "viewpoint_id": vp["id"],
@@ -1074,6 +1114,7 @@ def build_contract(
             "classification_method": "target low/best/high height envelope compared with the maximum intervening terrain angle under symmetric DEM uncertainty",
         },
         "camera_space_targets_left_to_right": targets,
+        "dated_linear_features": dated_linear_features,
         "terrain_anchors_left_to_right": anchors,
         "relative_order_constraints": order_constraints,
         "features_just_outside_frame": near_outside,
@@ -1093,6 +1134,7 @@ def build_contract(
                 "terrain-visible, marginal and occluded targets retain those statuses",
                 "apparent landmark scale follows calculated angular height and width",
                 "every in-frame landmark remains in the inventory; terrain-visible tiny landmarks remain as tiny accents or traces rather than being omitted or enlarged",
+                "dated routes and waterways retain their calculated screen span and historical material character",
                 "distant terrain follows the calculated skyline rather than picturesque invention",
             ],
             "must_exclude": must_exclude,
@@ -1223,7 +1265,7 @@ def write_visual_prompt(contract: dict, path: Path) -> None:
     lines = [
         f"# {vp['viewpoint_id']} controlled visual-generation prompt",
         "",
-        f"Reconstruct Bombay in 1640 from {vp['name']}, facing {vp['bearing_true_deg']:.1f}° true "
+        f"Reconstruct Bombay in {contract['snapshot_year']} from {vp['name']}, facing {vp['bearing_true_deg']:.1f}° true "
         f"with a {vp['horizontal_fov_deg']:.1f}° horizontal field of view. Negative offsets are image-left; "
         "positive offsets are image-right. Follow the camera-space terrain, shoreline and water rays exactly.",
         f"Use `{contract['geometry_control']['unlabelled_file']}` as the normative flat-colour geometry control. Preserve its projected shoreline, "
@@ -1269,6 +1311,17 @@ def write_visual_prompt(contract: dict, path: Path) -> None:
             )
     else:
         lines.append("- No supplied terrain-reference point lies inside this frame; follow the calculated skyline.")
+    lines.extend(["", "### Dated routes and linear works", ""])
+    if contract.get("dated_linear_features"):
+        for feature in contract["dated_linear_features"]:
+            lines.append(
+                f"- **{feature['name']}**: spans offsets {feature['screen_offset_min_deg']:+.2f}° to "
+                f"{feature['screen_offset_max_deg']:+.2f}°, at roughly {feature['distance_min_m']/1000:.2f}–"
+                f"{feature['distance_max_m']/1000:.2f} km. {feature['description']} Constraint: "
+                f"{feature['negative_constraints']}"
+            )
+    else:
+        lines.append("- No dated route, causeway, canal or other linear work is registered inside this frame.")
     lines.extend([
         "",
         "## Closed landmark inventory with mandatory visual-scale budgets",
@@ -1597,6 +1650,7 @@ def main() -> None:
         historical_areas = gpd.read_file(STAGE1_GPKG, layer="historical_areas_1640")
         landmarks = gpd.read_file(STAGE2_GPKG, layer="landmarks_stage2")
         settlements = gpd.read_file(STAGE2_GPKG, layer="settlement_zones_stage2")
+        linear_features = gpd.GeoDataFrame({"geometry": []}, geometry="geometry", crs=CRS)
         terrain_anchors = gpd.read_file(STAGE1_GPKG, layer="terrain_validation_points")
         saved = gpd.read_file(STAGE2_GPKG, layer="benchmark_viewpoints")
     else:
@@ -1607,6 +1661,7 @@ def main() -> None:
         historical_areas = gpd.read_file(snapshot, layer="historical_areas_1640")
         landmarks = gpd.read_file(snapshot, layer="render_landmarks")
         settlements = gpd.read_file(snapshot, layer="render_settlements")
+        linear_features = gpd.read_file(snapshot, layer="render_linear_features")
         terrain_anchors = gpd.read_file(snapshot, layer="terrain_validation_points")
         saved = gpd.read_file(snapshot, layer="benchmark_viewpoints")
 
@@ -1663,7 +1718,7 @@ def main() -> None:
             contract, projection = build_contract(
                 vp, ds, terrain, surface_grid, cover_grid, landmass_grid, landmass_components, surface_labels, cover_labels,
                 landmass_labels, landmass_metadata,
-                landmarks, settlements, terrain_anchors, cover_profile_lookup, shoreline,
+                landmarks, settlements, linear_features, terrain_anchors, cover_profile_lookup, shoreline,
                 historical_areas, args.dem_uncertainty_m, args.angular_tolerance_deg,
             )
             contract["data_source"] = data_source

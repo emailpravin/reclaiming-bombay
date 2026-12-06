@@ -821,11 +821,10 @@ def build_snapshot(model: Path, output: Path, year: int) -> dict[str, Any]:
     temp_output = output.with_name(output.stem + ".tmp.gpkg")
     temp_output.unlink(missing_ok=True)
 
-    # Preserve the validated environmental layers exactly as the compatibility
-    # base while feature identity and temporal selection migrate to the catalog.
-    for layer in BASE_SNAPSHOT_LAYERS:
-        frame = read_layer(STAGE1, layer)
-        frame.to_file(temp_output, layer=layer, driver="GPKG", engine="pyogrio")
+    # Start from the validated environmental base. Dated, evidence-backed
+    # infrastructure may then override surface/cover through generic state
+    # attributes; the builder never names a particular road or place.
+    environmental_frames = {layer: read_layer(STAGE1, layer) for layer in BASE_SNAPSHOT_LAYERS}
 
     with sqlite3.connect(model) as database:
         state_rows = database.execute(
@@ -872,6 +871,80 @@ def build_snapshot(model: Path, output: Path, year: int) -> dict[str, Any]:
         selected_geometry[kind] = selected
         output_layers[target_layer] = len(selected)
 
+    # Generic temporal environmental overrides. A line or polygon state can
+    # declare surface_override_class and a buffer in metres. This supports
+    # causeways, canals, embankments, roads and later reclamations without
+    # hard-coding any geography in the application.
+    surface = environmental_frames["surface_1640"].copy()
+    landcover = environmental_frames["landcover_1640"].copy()
+    override_records = []
+    for kind in ("line", "polygon"):
+        for _, geometry_row in selected_geometry[kind].iterrows():
+            attrs = state_by_feature.get(geometry_row.feature_id, {}).get("attributes", {})
+            override_class = attrs.get("surface_override_class")
+            if not override_class:
+                continue
+            buffer_m = float(attrs.get("surface_override_buffer_m", 0.0))
+            geom = geometry_row.geometry.buffer(buffer_m) if kind == "line" else geometry_row.geometry
+            if geom.is_empty:
+                continue
+            surface["geometry"] = surface.geometry.difference(geom)
+            surface = surface.loc[~surface.geometry.is_empty].copy()
+            template = {column: None for column in surface.columns if column != "geometry"}
+            template.update({
+                "surface_id": f"OVERRIDE-{year}-{len(override_records)+1:03d}",
+                "surface_class": override_class,
+                "shore_type": attrs.get("surface_override_shore_type", "constructed"),
+                "tide_relation": attrs.get("surface_override_tide_relation", "above_high_water"),
+                "substrate": attrs.get("surface_override_substrate", "earth and stone construction"),
+                "valid_from": attrs.get("valid_from", year),
+                "valid_to": attrs.get("valid_to"),
+                "source_id": attrs.get("evidence_ids"),
+                "evidence_class": state_by_feature[geometry_row.feature_id].get("evidence_class", "plausible"),
+                "confidence": attrs.get("confidence", "medium"),
+                "notes": attrs.get("visual_description", "Dated environmental override from canonical feature state."),
+                "model_class": 90,
+                "geometry": geom,
+            })
+            override_records.append(template)
+
+            cover_class = attrs.get("landcover_override_class")
+            if cover_class:
+                landcover["geometry"] = landcover.geometry.difference(geom)
+                landcover = landcover.loc[~landcover.geometry.is_empty].copy()
+                cover = {column: None for column in landcover.columns if column != "geometry"}
+                cover.update({
+                    "cover_id": f"COVER-OVERRIDE-{year}-{len(override_records):03d}",
+                    "primary_class": cover_class,
+                    "secondary_class": attrs.get("landcover_override_secondary_class", "constructed_route"),
+                    "soil_or_substrate": attrs.get("surface_override_substrate", "earth and stone construction"),
+                    "canopy_mean_m": 0.0,
+                    "canopy_max_m": 0.0,
+                    "vegetation_density": "none",
+                    "porosity": "open",
+                    "seasonality": "none",
+                    "valid_from": attrs.get("valid_from", year),
+                    "valid_to": attrs.get("valid_to"),
+                    "source_id": attrs.get("evidence_ids"),
+                    "evidence_class": state_by_feature[geometry_row.feature_id].get("evidence_class", "plausible"),
+                    "confidence": attrs.get("confidence", "medium"),
+                    "visual_notes": attrs.get("visual_description", "Constructed route."),
+                    "geometry": geom,
+                })
+                landcover = gpd.GeoDataFrame(
+                    pd.concat([landcover, gpd.GeoDataFrame([cover], geometry="geometry", crs=landcover.crs)], ignore_index=True),
+                    geometry="geometry", crs=landcover.crs,
+                )
+    if override_records:
+        surface = gpd.GeoDataFrame(
+            pd.concat([surface, gpd.GeoDataFrame(override_records, geometry="geometry", crs=surface.crs)], ignore_index=True),
+            geometry="geometry", crs=surface.crs,
+        )
+    environmental_frames["surface_1640"] = surface
+    environmental_frames["landcover_1640"] = landcover
+    for layer, frame in environmental_frames.items():
+        frame.to_file(temp_output, layer=layer, driver="GPKG", engine="pyogrio")
+
     # Render adapters are derived views over the canonical state and geometry.
     # They preserve the established camera compiler's typed columns while the
     # authoritative records remain normalized in the catalogue.
@@ -890,22 +963,49 @@ def build_snapshot(model: Path, output: Path, year: int) -> dict[str, Any]:
         attributes["snapshot_year"] = year
         attributes["geometry"] = geometry_row.geometry
         render_landmark_rows.append(attributes)
-    render_landmarks = gpd.GeoDataFrame(render_landmark_rows, geometry="geometry", crs=CRS)
+    render_landmarks = gpd.GeoDataFrame(
+        render_landmark_rows if render_landmark_rows else {"geometry": []},
+        geometry="geometry", crs=CRS,
+    )
     render_landmarks.to_file(temp_output, layer="render_landmarks", driver="GPKG", engine="pyogrio")
     output_layers["render_landmarks"] = len(render_landmarks)
 
     render_settlement_rows = []
     polygons = selected_geometry["polygon"]
-    for _, geometry_row in polygons.loc[polygons.source_dataset == "stage2_settlements"].iterrows():
+    for _, geometry_row in polygons.iterrows():
         attributes = dict(state_by_feature[geometry_row.feature_id]["attributes"])
+        if (
+            geometry_row.source_dataset != "stage2_settlements"
+            and attributes.get("render_category") != "settlement_context"
+        ):
+            continue
         attributes["feature_id"] = geometry_row.feature_id
         attributes["legacy_target_id"] = attributes.get("settlement_id")
         attributes["snapshot_year"] = year
         attributes["geometry"] = geometry_row.geometry
         render_settlement_rows.append(attributes)
-    render_settlements = gpd.GeoDataFrame(render_settlement_rows, geometry="geometry", crs=CRS)
+    render_settlements = gpd.GeoDataFrame(
+        render_settlement_rows if render_settlement_rows else {"geometry": []},
+        geometry="geometry", crs=CRS,
+    )
     render_settlements.to_file(temp_output, layer="render_settlements", driver="GPKG", engine="pyogrio")
     output_layers["render_settlements"] = len(render_settlements)
+
+    render_linear_rows = []
+    for _, geometry_row in selected_geometry["line"].iterrows():
+        attributes = dict(state_by_feature[geometry_row.feature_id]["attributes"])
+        if attributes.get("render_category") not in {"route_context", "waterway_context", "linear_context"}:
+            continue
+        attributes["feature_id"] = geometry_row.feature_id
+        attributes["snapshot_year"] = year
+        attributes["geometry"] = geometry_row.geometry
+        render_linear_rows.append(attributes)
+    render_linear = gpd.GeoDataFrame(
+        render_linear_rows if render_linear_rows else {"geometry": []},
+        geometry="geometry", crs=CRS,
+    )
+    render_linear.to_file(temp_output, layer="render_linear_features", driver="GPKG", engine="pyogrio")
+    output_layers["render_linear_features"] = len(render_linear)
 
     benchmark_viewpoints = read_layer(BENCHMARK_VIEWPOINTS, "benchmark_viewpoints")
     benchmark_viewpoints.to_file(temp_output, layer="benchmark_viewpoints", driver="GPKG", engine="pyogrio")

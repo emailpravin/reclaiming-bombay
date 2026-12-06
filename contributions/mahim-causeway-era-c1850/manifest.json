@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "contribution_id": "mahim-causeway-era-c1850",
+  "title": "Mount Mary, Bandra and Mahim in the Mahim Causeway era, circa 1850",
+  "description": "Evidence and dated model states for a repeatable east-south-east view from Mount Mary shortly after the Mahim Causeway opened and before railway-led suburban growth.",
+  "status": "accepted",
+  "contributors": [
+    {"name": "project creator", "role": "project owner and historical reviewer"},
+    {"name": "OpenAI Codex", "role": "AI-assisted source research and data structuring"}
+  ],
+  "created_at": "2026-12-05",
+  "represented_period": {"valid_from": 1845, "valid_to": 1852, "label": "Early Mahim Causeway era", "precision": "range"},
+  "geographic_scope": {"description": "Bandra, Mahim Bay, Mahim and the Mount Mary approaches", "bbox_wgs84": [72.818, 19.037, 72.850, 19.065]},
+  "licence": {"status": "Original structured interpretation released under CC BY 4.0; linked source rights vary", "uri": "https://creativecommons.org/licenses/by/4.0/", "redistribution_allowed": true},
+  "files": [
+    {"path": "sources.csv", "role": "sources", "format": "text/csv"},
+    {"path": "claims.csv", "role": "claims", "format": "text/csv"},
+    {"path": "features.geojson", "role": "features", "format": "application/geo+json", "crs": "EPSG:4326"},
+    {"path": "states.csv", "role": "other", "format": "text/csv"},
+    {"path": "model_decisions.csv", "role": "other", "format": "text/csv"},
+    {"path": "README.md", "role": "document", "format": "text/markdown"}
+  ],
+  "limitations": "The causeway alignment is represented by a later-survey/current-route centreline proxy and a documented total length, not a construction drawing. The 1882 Thana Gazetteer is retrospective for 1850 land use. Architectural dimensions are bounded reconstructions, not measured elevations.",
+  "review_notes": "Accepted for the c.1850 benchmark with explicit uncertainty. No generated image was used as evidence."
+}

@@ -1,0 +1,32 @@
+{
+  "scene_id": "mount-mary-summit-ese-calibrated62",
+  "snapshot_year": 1850,
+  "camera": {
+    "longitude": 72.8225061,
+    "latitude": 19.0469307,
+    "observer_elevation_m": 33.71,
+    "bearing_true_deg": 102.0,
+    "horizontal_fov_deg": 62.0,
+    "projection_model": "rectilinear",
+    "perceptual_intent": "normal_photographic_view"
+  },
+  "camera_calibration": "data/evidence/view_calibrations/mount-mary-balmoral-2010.json",
+  "calibration_use": "terrain and camera scale only; historical camera remains at ground-level eye height",
+  "geometry_control": "examples/mount-mary-mahim-1850/geometry-control.png",
+  "scene_manifest": "examples/mount-mary-mahim-1850/camera-space-manifest.json",
+  "prompt_record": "examples/mount-mary-mahim-1850/imagegen-prompt.md",
+  "generation_method": "built-in image generation",
+  "unlocked_texture_source": {
+    "path": "outputs/scenes/1850/mount-mary-summit-ese-calibrated62/mount-mary-summit-ese-calibrated62-aquatint-unlocked-v1.png",
+    "sha256": "f2c41432b6d0799fd1782592ad14543d2ba5952649bd3dfbec712e6a9c484902",
+    "status": "non_publishable_unlocked_texture"
+  },
+  "geometry_locked_output": {
+    "path": "examples/mount-mary-mahim-1850/reference-reconstruction.png",
+    "sha256": "2679ceceab896c6de22cf533e6003e16995a1c6199c0a58619b83b5550fac0b6",
+    "geometry_lock_report": "examples/mount-mary-mahim-1850/geometry-lock-report.json",
+    "skyline_qa_overlay": "examples/mount-mary-mahim-1850/skyline-qa.png"
+  },
+  "human_review_status": "skyline_locked_pending_landmark_identity_review",
+  "review_notes": "The camera matches the c.1640 benchmark. The 1845 causeway and the denser Bandra and Mahim settlement patterns are evidence-backed dated additions; individual building placement remains reconstructive."
+}
