@@ -1,0 +1,33 @@
+{
+  "status": "completed_unreviewed",
+  "manifest": "camera-space-manifest.json",
+  "source_render": "unpublished unlocked texture source",
+  "output": "reference-reconstruction.png",
+  "qa_overlay": "skyline-qa.png",
+  "width_px": 1774,
+  "height_px": 887,
+  "geometry_mask_source": {
+    "sky": "outputs/scenes/1640/mount-mary-summit-ese-calibrated62/mount-mary-summit-ese-calibrated62_geometry_masks/sky.png",
+    "outside_historical_surface_model": "outputs/scenes/1640/mount-mary-summit-ese-calibrated62/mount-mary-summit-ese-calibrated62_geometry_masks/outside_historical_surface_model.png",
+    "intertidal": "outputs/scenes/1640/mount-mary-summit-ese-calibrated62/mount-mary-summit-ese-calibrated62_geometry_masks/intertidal.png",
+    "permanent_water": "outputs/scenes/1640/mount-mary-summit-ese-calibrated62/mount-mary-summit-ese-calibrated62_geometry_masks/permanent_water.png",
+    "river_or_creek": "outputs/scenes/1640/mount-mary-summit-ese-calibrated62/mount-mary-summit-ese-calibrated62_geometry_masks/river_or_creek.png",
+    "dry_land": "outputs/scenes/1640/mount-mary-summit-ese-calibrated62/mount-mary-summit-ese-calibrated62_geometry_masks/dry_land.png",
+    "landmass_index": "outputs/scenes/1640/mount-mary-summit-ese-calibrated62/mount-mary-summit-ese-calibrated62_geometry_masks/landmass_index.png"
+  },
+  "dedicated_texture_plates_used": {
+    "sky": false,
+    "water": false,
+    "intertidal": false,
+    "dry_land": false
+  },
+  "skyline_lock": {
+    "correction_margin_px": 71,
+    "feather_px": 16,
+    "skyline_columns_locked": 1774,
+    "sky_pixels_replaced": 125954,
+    "surface_pixels_replaced": 23062
+  },
+  "output_sha256": "0a769c1b8fb1b1a5e566b27b8e5818fc15025651720d8d3b9526eceaf3595d97",
+  "review_rule": "geographic boundary locking is deterministic; historical and visual quality still require human review"
+}

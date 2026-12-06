@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/bombay/view_calibration.schema.json",
+  "title": "Bombay historical-view camera calibration",
+  "type": "object",
+  "required": ["schema_version", "calibration_id", "status", "source", "image", "camera_site", "terrain_observations", "solved_camera", "use_policy"],
+  "properties": {
+    "schema_version": {"const": "1.0"},
+    "calibration_id": {"type": "string", "minLength": 1},
+    "status": {"enum": ["provisional", "reviewed", "rejected", "superseded"]},
+    "source": {"type": "object"},
+    "image": {"type": "object"},
+    "camera_site": {"type": "object"},
+    "terrain_observations": {"type": "array", "minItems": 1},
+    "solved_camera": {"type": "object"},
+    "derived_historical_scene_preset": {"type": "object"},
+    "use_policy": {"type": "object"},
+    "limitations": {"type": "array", "items": {"type": "string"}}
+  },
+  "additionalProperties": true
+}

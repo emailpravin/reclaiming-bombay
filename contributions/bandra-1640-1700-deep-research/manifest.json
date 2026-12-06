@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "contribution_id": "bandra-1640-1700-deep-research",
+  "title": "Bandora/Bandra, 1640-1700: administration, property, port, farming, and settlement",
+  "description": "Deep source research on Portuguese-period Bandora using contemporary travel accounts, edited official records, Portuguese archival scholarship, seventeenth-century maps, and an explicit register of archival leads. The package corrects the distinction between the Santa Ana harbour complex and the Land's End fort and adds dated economic, property, social, and built-form evidence.",
+  "status": "accepted",
+  "contributors": [
+    {"name": "project creator", "role": "project owner and historical reviewer"},
+    {"name": "OpenAI Codex", "role": "AI-assisted source research, transcription review, and data structuring"}
+  ],
+  "created_at": "2026-12-04",
+  "represented_period": {
+    "valid_from": 1640,
+    "valid_to": 1700,
+    "label": "Portuguese Bandora/Bandra, 1640-1700, with earlier ownership chain and 1705 boundary evidence",
+    "precision": "range"
+  },
+  "geographic_scope": {
+    "description": "South-western Salsette centred on Bandora/Bandra, its Mahim Creek port and ferry, Santa Ana college-town complex, St Andrew's shore parish, Mount Mary, and Land's End.",
+    "bbox_wgs84": [72.805, 19.030, 72.865, 19.085]
+  },
+  "licence": {
+    "status": "Contribution metadata and original structured interpretation released under CC BY 4.0; linked source rights vary",
+    "uri": "https://creativecommons.org/licenses/by/4.0/",
+    "redistribution_allowed": true,
+    "notes": "No restricted archive files are redistributed. Public-domain scans and open publications are registered by stable locator. Archive leads record catalogue references only and do not imply that an inaccessible original was inspected."
+  },
+  "files": [
+    {"path": "sources.csv", "role": "sources", "format": "text/csv", "crs": null, "sha256": null, "description": "Primary, cartographic, and scholarly source register"},
+    {"path": "claims.csv", "role": "claims", "format": "text/csv", "crs": null, "sha256": null, "description": "Atomic historical claims with direct/indirect evidence distinctions"},
+    {"path": "states.csv", "role": "other", "format": "text/csv", "crs": null, "sha256": null, "description": "Reviewed time-varying model states correcting and extending the Bandra model"},
+    {"path": "model_decisions.csv", "role": "other", "format": "text/csv", "crs": null, "sha256": null, "description": "Explicit reconstruction and exclusion decisions"},
+    {"path": "archive_leads.csv", "role": "other", "format": "text/csv", "crs": null, "sha256": null, "description": "Exact archival references identified for future image/order/on-site retrieval"},
+    {"path": "README.md", "role": "document", "format": "text/markdown", "crs": null, "sha256": null, "description": "Research synthesis, evidence hierarchy, and unresolved questions"}
+  ],
+  "limitations": "No seventeenth-century cadastral plan or household census for Bandora has been found. The evidence establishes institutions, ownership chains, revenue scale, social groups, economic activities, town form in 1675, and broad agricultural systems, but not exact parcel boundaries or house counts. Salsette-wide agrarian rules are not treated as direct proof of every Bandora parcel. Named pakhadis such as Pali and Ranwar remain weakly evidenced before the surviving 1715-16 parish registers. The 1705 Junta provision is included only as near-boundary continuity evidence.",
+  "review_notes": "Accepted as a corrective evidence package. Generated images and prior reconstructions were not used as evidence. The unsupported fixed house-count priors and the mandatory four-bastion Santa Ana form are explicitly retired by higher-priority model decisions."
+}

@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "contribution_id": "example-contribution",
+  "title": "Short descriptive title",
+  "description": "What this contribution adds.",
+  "status": "draft",
+  "contributors": [
+    {
+      "name": "Contributor name",
+      "role": "researcher"
+    }
+  ],
+  "created_at": "2026-12-02",
+  "represented_period": {
+    "valid_from": null,
+    "valid_to": null,
+    "label": "unknown",
+    "precision": "unknown"
+  },
+  "geographic_scope": {
+    "description": "Describe the known or approximate coverage"
+  },
+  "licence": {
+    "status": "rights status not yet determined",
+    "uri": null,
+    "redistribution_allowed": false,
+    "notes": "Do not commit restricted source files."
+  },
+  "files": [
+    {
+      "path": "sources.csv",
+      "role": "sources",
+      "format": "text/csv",
+      "crs": null,
+      "sha256": null,
+      "description": "Source register"
+    },
+    {
+      "path": "claims.csv",
+      "role": "claims",
+      "format": "text/csv",
+      "crs": null,
+      "sha256": null,
+      "description": "Claims extracted from the registered sources"
+    }
+  ],
+  "limitations": "State missing information and uncertainty.",
+  "review_notes": ""
+}

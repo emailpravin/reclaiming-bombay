@@ -1,0 +1,51 @@
+name: Source or historical clue
+description: Point to a map, record, photograph, story or correction that may improve the model.
+title: "[Source]: "
+labels: ["source-lead"]
+body:
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      description: Add a URL, archive reference, book title, photograph description or other locator.
+    validations:
+      required: true
+  - type: textarea
+    id: claim
+    attributes:
+      label: What might this source tell us?
+      description: Use your own words. It is fine if this is uncertain.
+    validations:
+      required: true
+  - type: input
+    id: place
+    attributes:
+      label: Place
+      placeholder: Bandra, Mahim, a coordinate, or an area description
+  - type: input
+    id: period
+    attributes:
+      label: Date or period
+      placeholder: 1640, late seventeenth century, before 1845, unknown
+  - type: input
+    id: locator
+    attributes:
+      label: Exact page, folio, plate or timestamp
+  - type: dropdown
+    id: directness
+    attributes:
+      label: How direct is the evidence?
+      options:
+        - I have read or viewed the source directly
+        - I found it quoted or described in another source
+        - This is a lead that still needs checking
+  - type: textarea
+    id: rights
+    attributes:
+      label: Rights or permission
+      description: Say whether the file can be redistributed. Write unknown if you are unsure.
+  - type: textarea
+    id: notes
+    attributes:
+      label: Other notes or possible conflicts
+

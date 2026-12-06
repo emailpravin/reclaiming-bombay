@@ -1,0 +1,35 @@
+# Python environment
+.venv/
+__pycache__/
+
+# Large regenerable rasters (rebuild with the scripts; see README)
+data/derived/*.tif
+data/derived/*.ovr
+data/derived/*.aux.xml
+data/derived/*.npy
+
+# QGIS / OS clutter
+*.qgz~
+.DS_Store
+
+# handoff package rasters and raw regional DEM (rebuilt by scripts/30-34)
+Bombay_1640_handoff/*.tif
+Bombay_1640_handoff/*.aux.xml
+data/raw/fabdem/
+
+# Large declared terrain inputs: distribute through a data release or rebuild.
+data/base/terrain/*.tif
+data/base/terrain/*.aux.xml
+
+# Large or generated GeoPackages. Required input fixtures are installed from
+# the versioned data release; canonical catalogues are rebuilt locally.
+contributions/initial-bombay-1640-pilot/data/*.gpkg
+data/build/*.gpkg
+data/build/snapshots/*.gpkg
+
+# Historical recovery material is not part of the active public build.
+archive/legacy/
+
+# Generated scene working files are local. Curated publishable examples belong
+# under docs/assets/.
+outputs/

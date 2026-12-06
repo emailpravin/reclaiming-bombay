@@ -1,0 +1,79 @@
+{
+  "migration_date": "2026-12-02",
+  "status": "passed",
+  "policy": "Frozen archive originals were read and copied; no source file was modified or deleted.",
+  "inputs": [
+    {
+      "source": "archive/legacy/Bombay_1640_handoff/bombay_1640.gpkg",
+      "declared_input": "contributions/initial-bombay-1640-pilot/data/stage1_model.gpkg",
+      "size_bytes": 13692928,
+      "sha256": "9f80d1b07bfa41905c3e0ee1c83c0155f1ddf11d77b9efc627fd209dd0095dc5"
+    },
+    {
+      "source": "archive/legacy/Bombay_1640_handoff/sources.csv",
+      "declared_input": "contributions/initial-bombay-1640-pilot/sources.csv",
+      "size_bytes": 4820,
+      "sha256": "ef6c75521568d798e505dd2202c258bdc7657f18b0fdfc31218ab174be2619f6"
+    },
+    {
+      "source": "archive/legacy/Bombay_1640_stage2_bandra_mahim/bandra_mahim_stage2.gpkg",
+      "declared_input": "contributions/initial-bombay-1640-pilot/data/detailed_pilot.gpkg",
+      "size_bytes": 286720,
+      "sha256": "51e19c093f813b702ebd8a2a1c7cfc8ba51197144e782ac67b18dd6c0aebc9de"
+    },
+    {
+      "source": "archive/legacy/research/bandra_mahim_1640_claims.csv",
+      "declared_input": "contributions/initial-bombay-1640-pilot/claims.csv",
+      "size_bytes": 6748,
+      "sha256": "16eb46097385cf527b290ae06324c7a085399b0116590d4d1e64f73c8f2ab5f4"
+    },
+    {
+      "source": "archive/legacy/research/bandra_mahim_landmark_coordinates.csv",
+      "declared_input": "contributions/initial-bombay-1640-pilot/coordinates.csv",
+      "size_bytes": 1807,
+      "sha256": "85126aa0bff3805343d39629a0b691c7a28efcb4bd6b52974ee3e881447317e1"
+    },
+    {
+      "source": "archive/legacy/research/bandra_mahim_1640_dossier.md",
+      "declared_input": "contributions/initial-bombay-1640-pilot/research_dossier.md",
+      "size_bytes": 20444,
+      "sha256": "57b0cf9d7ec9c8320020b48d537aeb1dabf1f6a0ef9d336ba53542185ef01ea8"
+    },
+    {
+      "source": "archive/legacy/Bombay_1640_handoff/fabdem_raw_regional.tif",
+      "declared_input": "data/base/terrain/fabdem_raw_regional.tif",
+      "size_bytes": 42795018,
+      "sha256": "10c55776bf370d8e20b020be2153ef6c3d4c22781e2914572ba18beb603241e4"
+    },
+    {
+      "source": "archive/legacy/Bombay_1640_handoff/terrain_1640_best_estimate.tif",
+      "declared_input": "data/base/terrain/terrain_1640_best_estimate.tif",
+      "size_bytes": 41810116,
+      "sha256": "ee67648018c77fbc4410a01ba27151d0580a6a6cee5e1fecf19569f6aed43063"
+    },
+    {
+      "source": "archive/legacy/Bombay_1640_stage2_bandra_mahim/camera_space/vp01/vp01_camera_space_manifest.json",
+      "declared_input": "tests/fixtures/legacy_scene_manifests/vp01.json",
+      "size_bytes": 200450,
+      "sha256": "4f001daf430533bf13004ece47e07028b9edd19b4dee8e5e71dc02dc0d9808fc"
+    },
+    {
+      "source": "archive/legacy/Bombay_1640_stage2_bandra_mahim/camera_space/vp02/vp02_camera_space_manifest.json",
+      "declared_input": "tests/fixtures/legacy_scene_manifests/vp02.json",
+      "size_bytes": 148618,
+      "sha256": "30b057311364f3a03a0fedad817c68a0b8732619cfcafabd9e7d71e36f8c35a3"
+    },
+    {
+      "source": "archive/legacy/Bombay_1640_stage2_bandra_mahim/camera_space/vp03/vp03_camera_space_manifest.json",
+      "declared_input": "tests/fixtures/legacy_scene_manifests/vp03.json",
+      "size_bytes": 162068,
+      "sha256": "57ee74461e3a284ea21c76f77b22fa9f28b2a2df288a11f0e99cd3c84a594bbd"
+    },
+    {
+      "source": "archive/legacy/Bombay_1640_stage2_bandra_mahim/bandra_mahim_stage2.gpkg:benchmark_viewpoints",
+      "declared_input": "tests/fixtures/benchmark_viewpoints.gpkg",
+      "size_bytes": 98304,
+      "sha256": "2c17e1afdb81efb3b28dd74f8ef07ed6e42d0fd032fc23448817948bc293dd9c"
+    }
+  ]
+}

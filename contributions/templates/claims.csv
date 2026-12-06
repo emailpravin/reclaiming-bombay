@@ -1,0 +1,2 @@
+claim_id,source_id,feature_id,property_name,claimed_value,source_locator,valid_from,valid_to,temporal_precision,evidence_class,confidence,interpretation_notes
+SAMPLE-C001,SAMPLE-001,,presence,,,,,unknown,lead,unknown,

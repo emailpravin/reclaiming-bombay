@@ -1,0 +1,86 @@
+{
+  "schema_version": "1.0",
+  "contribution_id": "marine-drive-back-bay-1640-1700",
+  "title": "Girgaum, Back Bay, and Malabar Hill, 1640-1700",
+  "description": "Source-backed evidence and reviewed reconstruction decisions for the natural Back Bay shore corresponding to the later Marine Drive, including Girgaum, Cavel, Chowpatty, Walkeshwar, Malabar Hill, and the distant Bombay town and castle.",
+  "status": "accepted",
+  "contributors": [
+    {
+      "name": "project creator",
+      "role": "project owner and historical reviewer"
+    },
+    {
+      "name": "OpenAI Codex",
+      "role": "AI-assisted source research and data structuring"
+    }
+  ],
+  "created_at": "2026-12-03",
+  "represented_period": {
+    "valid_from": 1640,
+    "valid_to": 1700,
+    "label": "Portuguese and early English Bombay, 1640-1700",
+    "precision": "range"
+  },
+  "geographic_scope": {
+    "description": "Western and southern Bombay Island from Malabar Point and Walkeshwar through Chowpatty, Girgaum, Cavel, Back Bay, and Bombay town/castle.",
+    "bbox_wgs84": [72.785, 18.928, 72.840, 18.965]
+  },
+  "licence": {
+    "status": "Contribution metadata and original structured interpretation released under CC BY 4.0; linked source rights vary",
+    "uri": "https://creativecommons.org/licenses/by/4.0/",
+    "redistribution_allowed": true,
+    "notes": "No restricted source scans are redistributed. Public-domain works and open web resources are registered by stable locator only. OpenStreetMap coordinate proxies remain ODbL-derived metadata."
+  },
+  "files": [
+    {
+      "path": "sources.csv",
+      "role": "sources",
+      "format": "text/csv",
+      "crs": null,
+      "sha256": null,
+      "description": "Primary and secondary source register"
+    },
+    {
+      "path": "claims.csv",
+      "role": "claims",
+      "format": "text/csv",
+      "crs": null,
+      "sha256": null,
+      "description": "Atomic historical and environmental claims"
+    },
+    {
+      "path": "features.geojson",
+      "role": "features",
+      "format": "application/geo+json",
+      "crs": "EPSG:4326",
+      "sha256": null,
+      "description": "Current-site proxies or later-survey reference points with explicit uncertainty; not seventeenth-century surveyed footprints"
+    },
+    {
+      "path": "states.csv",
+      "role": "other",
+      "format": "text/csv",
+      "crs": null,
+      "sha256": null,
+      "description": "Reviewed time-varying model states"
+    },
+    {
+      "path": "model_decisions.csv",
+      "role": "other",
+      "format": "text/csv",
+      "crs": null,
+      "sha256": null,
+      "description": "Explicit reconstruction decisions and supporting claim IDs"
+    },
+    {
+      "path": "README.md",
+      "role": "document",
+      "format": "text/markdown",
+      "crs": null,
+      "sha256": null,
+      "description": "Research synthesis and limitations"
+    }
+  ],
+  "limitations": "No cadastral survey survives for this precise area and period. Settlement points and landmark coordinates are current-site or 1812-survey proxies, not measured 1640 footprints. Fryer's direct observations date to 1673-1675 and are applied backward to 1640 only where persistence is physically or historically plausible. The 1861 flora is an ecological analogue, never direct proof of seventeenth-century individuals.",
+  "review_notes": "Accepted for the project with evidence classes and uncertainty preserved. Generated images and prior reconstructions were not used as evidence."
+}

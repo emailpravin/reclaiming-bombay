@@ -1,0 +1,86 @@
+{
+  "schema_version": "1.0",
+  "contribution_id": "initial-bombay-1640-pilot",
+  "title": "Existing Bombay 1640 reconstruction and Bandra pilot research",
+  "description": "Self-contained migration fixture registering the existing source catalogue, claims, coordinate research, and imported geographic models.",
+  "status": "validated",
+  "contributors": [
+    {
+      "name": "project creator",
+      "role": "project creator and historical director"
+    },
+    {
+      "name": "AI-assisted research and implementation",
+      "role": "data preparation; individual conclusions require source review"
+    }
+  ],
+  "created_at": "2026-12-02",
+  "represented_period": {
+    "valid_from": 1600,
+    "valid_to": 1700,
+    "label": "Reconstruction centred on 1640",
+    "precision": "range"
+  },
+  "geographic_scope": {
+    "description": "Bombay, the Seven Islands, Salsette, Trombay, and a detailed initial evidence set around Bandra and Mahim",
+    "bbox_wgs84": [72.17, 18.32, 73.59, 19.88]
+  },
+  "licence": {
+    "status": "mixed sources; redistribution must be assessed per source and artifact",
+    "uri": null,
+    "redistribution_allowed": false,
+    "notes": "Files were copied without modification from preserved legacy work. This package does not grant rights to external source material or generated images."
+  },
+  "files": [
+    {
+      "path": "sources.csv",
+      "role": "sources",
+      "format": "text/csv",
+      "crs": null,
+      "sha256": "ef6c75521568d798e505dd2202c258bdc7657f18b0fdfc31218ab174be2619f6",
+      "description": "Existing stage-1 source register"
+    },
+    {
+      "path": "claims.csv",
+      "role": "claims",
+      "format": "text/csv",
+      "crs": null,
+      "sha256": "ae18d07001ab8b71cf1679209143473174649dd7df3fa28a421a9d98391c55dd",
+      "description": "Existing Bandra and Mahim claim register"
+    },
+    {
+      "path": "coordinates.csv",
+      "role": "features",
+      "format": "text/csv",
+      "crs": "EPSG:4326",
+      "sha256": "85126aa0bff3805343d39629a0b691c7a28efcb4bd6b52974ee3e881447317e1",
+      "description": "Landmark coordinate registry with uncertainty and provenance"
+    },
+    {
+      "path": "research_dossier.md",
+      "role": "document",
+      "format": "text/markdown",
+      "crs": null,
+      "sha256": "0cb29840aa88f7e02a45221917f3314fd330fc6c416ce54dde58514a8346a631",
+      "description": "Detailed historical research narrative supporting the pilot claims and model decisions"
+    },
+    {
+      "path": "data/stage1_model.gpkg",
+      "role": "features",
+      "format": "application/geopackage+sqlite3",
+      "crs": "EPSG:32643",
+      "sha256": "9f80d1b07bfa41905c3e0ee1c83c0155f1ddf11d77b9efc627fd209dd0095dc5",
+      "description": "Imported stage-1 vector model; treated as declared migration evidence and a regression fixture"
+    },
+    {
+      "path": "data/detailed_pilot.gpkg",
+      "role": "features",
+      "format": "application/geopackage+sqlite3",
+      "crs": "EPSG:32643",
+      "sha256": "22f8611f017a15f5708fe25352137933091e5731e89c694dce70beccbdb6855b",
+      "description": "Imported detailed landmark, settlement, route, surface-exception, and benchmark pilot data"
+    }
+  ],
+  "limitations": "The compiled shoreline is a pre-reclamation reconstruction from later surveys; detailed human geography is uneven; several dates, coordinates, dimensions, and settlement estimates remain uncertain.",
+  "review_notes": "The old directory name Bandra-Mahim describes the initial pilot, not a runtime research boundary or a view-specific data partition."
+}

@@ -1,0 +1,6118 @@
+{
+  "schema_version": "2.0-camera-space",
+  "snapshot_year": 1640,
+  "purpose": "mandatory pre-render geography contract; never substitute a north-up map as the composition reference",
+  "viewpoint": {
+    "viewpoint_id": "VP03",
+    "name": "Pali Hill looking S/SW toward Mount Mary and Land's End",
+    "longitude": 72.8270326,
+    "latitude": 19.0649126,
+    "camera_ground_elevation_m": 37.3,
+    "ground_elevation_method": "maximum Stage-1 DEM elevation within 100 m; exact 30 m cell reads 27.7 m",
+    "eye_height_m": 1.65,
+    "observer_elevation_m": 38.95,
+    "bearing_true_deg": 196.6,
+    "facing": "south-southwest",
+    "horizontal_fov_deg": 60.0,
+    "left_edge_true_bearing_deg": 166.6,
+    "right_edge_true_bearing_deg": 226.6,
+    "screen_coordinate_rule": "negative offset is image-left; positive offset is image-right",
+    "maximum_distance_km": 60.0,
+    "output_aspect_ratio": "4:5 portrait"
+  },
+  "visibility_model": {
+    "terrain": "terrain_1640_best_estimate.tif; 30 m effective resolution",
+    "earth_curvature": "applied",
+    "refraction": "7/6 effective-earth radius",
+    "atmosphere": "constant clear-day baseline; no modern pollution; gradual contrast loss with distance",
+    "vegetation": "porous screening; never inserted as a solid DEM wall",
+    "dem_vertical_uncertainty_m": 3.0,
+    "angular_tolerance_deg": 0.05,
+    "classification_method": "target low/best/high height envelope compared with the maximum intervening terrain angle under symmetric DEM uncertainty"
+  },
+  "camera_space_targets_left_to_right": [
+    {
+      "target_type": "settlement_zone",
+      "target_id": "BM_ST04",
+      "name": "Ranwar",
+      "bearing_true_deg": 177.335,
+      "distance_m": 1239.2,
+      "target_base_angle_deg": -1.3953,
+      "target_top_angle_deg": -1.0949,
+      "target_top_angle_low_deg": -1.2012,
+      "target_top_angle_high_deg": -1.0949,
+      "maximum_intervening_terrain_angle_deg": -1.4431,
+      "principal_blocker_distance_m": 1200.0,
+      "principal_blocker": {
+        "distance_m": 1200.0,
+        "longitude": 72.8275627,
+        "latitude": 19.0540835,
+        "ground_elevation_m": 8.82,
+        "elevation_angle_deg": -1.4431,
+        "surface_class": "dry_land",
+        "landcover_class": "coconut_palmyra_grove",
+        "landcover_profile_derived_from_class_records": {
+          "canopy_mean_m": 14.0,
+          "canopy_max_m": 25.0,
+          "porosity": "broken",
+          "vegetation_density": "medium",
+          "record_count": 128
+        },
+        "neutral_description": "dry land, coconut palmyra grove cover, 238 m from the reconstructed dry-land boundary, ground elevation 8.8 m, local along-ray relief 0.1 m, inside research area Juhu-Khar-Bandra-Pali",
+        "distance_to_reconstructed_dry_land_boundary_m": 238.5,
+        "research_area": {
+          "area_id": "HA03",
+          "area_name": "Juhu-Khar-Bandra-Pali",
+          "attribution": "containing research-area polygon; not a landform identification"
+        }
+      },
+      "surface_sequence_camera_to_target": [
+        {
+          "from_m": 0.0,
+          "to_m": 1260.0,
+          "class": "dry_land"
+        }
+      ],
+      "surface_transition_count": 0,
+      "surface_transitions": [],
+      "shoreline_or_water_transition_count": 0,
+      "shoreline_or_water_transitions": [],
+      "clearance_angles_deg": {
+        "best_estimate": 0.3481,
+        "optimistic": 0.4913,
+        "pessimistic": 0.0987
+      },
+      "visibility_robustness": "robustly_visible",
+      "terrain_visibility": "terrain_visible",
+      "vegetation_screening": {
+        "status": "likely_porous_screening",
+        "mean_canopy_angle_deg": -0.7749,
+        "maximum_canopy_angle_deg": -0.2497,
+        "porosity": "broken"
+      },
+      "render_visibility_rule": "may render within calculated scale, but filtered or partly interrupted by porous vegetation",
+      "offset_from_centre_deg": -19.265,
+      "screen_zone": "left",
+      "height_range_m": {
+        "low": 4.2,
+        "best": 6.5,
+        "high": 6.5
+      },
+      "apparent_height_deg": 0.3005,
+      "apparent_width_deg": 19.1608,
+      "description": "Irregular compounds under trees; generate separate kitchens, sheds, yards and fences. Do not scatter identical houses uniformly.",
+      "negative_constraints": "Do not fill the uncertainty envelope uniformly; keep fields and trees between irregular compounds.",
+      "evidence_ids": "BM018;BM021",
+      "expected_screen_x_fraction": 0.1789,
+      "expected_height_pixels_at_1080px_frame_width": 5.41,
+      "expected_width_pixels_at_1080px_frame_width": 344.89,
+      "scale_tolerance": "keep apparent linear dimensions within approximately ±20%; never enlarge for legibility",
+      "count_range": {
+        "compound_low": 30,
+        "compound_central": 40,
+        "compound_high": 50
+      }
+    },
+    {
+      "target_type": "settlement_zone",
+      "target_id": "BM_ST02",
+      "name": "St Andrew–Chimbai",
+      "bearing_true_deg": 188.251,
+      "distance_m": 917.3,
+      "target_base_angle_deg": -1.8023,
+      "target_top_angle_deg": -1.3967,
+      "target_top_angle_low_deg": -1.5402,
+      "target_top_angle_high_deg": -1.3967,
+      "maximum_intervening_terrain_angle_deg": -1.8377,
+      "principal_blocker_distance_m": 870.0,
+      "principal_blocker": {
+        "distance_m": 870.0,
+        "longitude": 72.8258464,
+        "latitude": 19.0571344,
+        "ground_elevation_m": 11.09,
+        "elevation_angle_deg": -1.8377,
+        "surface_class": "dry_land",
+        "landcover_class": "coconut_palmyra_grove",
+        "landcover_profile_derived_from_class_records": {
+          "canopy_mean_m": 14.0,
+          "canopy_max_m": 25.0,
+          "porosity": "broken",
+          "vegetation_density": "medium",
+          "record_count": 128
+        },
+        "neutral_description": "dry land, coconut palmyra grove cover, 238 m from the reconstructed dry-land boundary, ground elevation 11.1 m, local along-ray relief 0.9 m, inside research area Juhu-Khar-Bandra-Pali",
+        "distance_to_reconstructed_dry_land_boundary_m": 238.4,
+        "research_area": {
+          "area_id": "HA03",
+          "area_name": "Juhu-Khar-Bandra-Pali",
+          "attribution": "containing research-area polygon; not a landform identification"
+        }
+      },
+      "surface_sequence_camera_to_target": [
+        {
+          "from_m": 0.0,
+          "to_m": 930.0,
+          "class": "dry_land"
+        }
+      ],
+      "surface_transition_count": 0,
+      "surface_transitions": [],
+      "shoreline_or_water_transition_count": 0,
+      "shoreline_or_water_transitions": [],
+      "clearance_angles_deg": {
+        "best_estimate": 0.4411,
+        "optimistic": 0.6384,
+        "pessimistic": 0.1001
+      },
+      "visibility_robustness": "robustly_visible",
+      "terrain_visibility": "terrain_visible",
+      "vegetation_screening": {
+        "status": "likely_porous_screening",
+        "mean_canopy_angle_deg": -0.9163,
+        "maximum_canopy_angle_deg": -0.1919,
+        "porosity": "broken"
+      },
+      "render_visibility_rule": "may render within calculated scale, but filtered or partly interrupted by porous vegetation",
+      "offset_from_centre_deg": -8.349,
+      "screen_zone": "centre",
+      "height_range_m": {
+        "low": 4.2,
+        "best": 6.5,
+        "high": 6.5
+      },
+      "apparent_height_deg": 0.406,
+      "apparent_width_deg": 25.3752,
+      "description": "Irregular compounds under trees; generate separate kitchens, sheds, yards and fences. Do not scatter identical houses uniformly.",
+      "negative_constraints": "Do not fill the uncertainty envelope uniformly; keep fields and trees between irregular compounds.",
+      "evidence_ids": "BM013;BM014;BM018;BM019",
+      "expected_screen_x_fraction": 0.3608,
+      "expected_height_pixels_at_1080px_frame_width": 7.31,
+      "expected_width_pixels_at_1080px_frame_width": 456.75,
+      "scale_tolerance": "keep apparent linear dimensions within approximately ±20%; never enlarge for legibility",
+      "count_range": {
+        "compound_low": 65,
+        "compound_central": 80,
+        "compound_high": 95
+      }
+    },
+    {
+      "target_type": "landmark",
+      "target_id": "BM_LM04",
+      "name": "St Andrew's Church, Bandra",
+      "bearing_true_deg": 192.858,
+      "distance_m": 1117.5,
+      "target_base_angle_deg": -1.5323,
+      "target_top_angle_deg": -0.9686,
+      "target_top_angle_low_deg": -1.1224,
+      "target_top_angle_high_deg": -0.8148,
+      "maximum_intervening_terrain_angle_deg": -1.6113,
+      "principal_blocker_distance_m": 1080.0,
+      "principal_blocker": {
+        "distance_m": 1080.0,
+        "longitude": 72.8247493,
+        "latitude": 19.0554005,
+        "ground_elevation_m": 8.65,
+        "elevation_angle_deg": -1.6113,
+        "surface_class": "dry_land",
+        "landcover_class": "coconut_palmyra_grove",
+        "landcover_profile_derived_from_class_records": {
+          "canopy_mean_m": 14.0,
+          "canopy_max_m": 25.0,
+          "porosity": "broken",
+          "vegetation_density": "medium",
+          "record_count": 128
+        },
+        "neutral_description": "dry land, coconut palmyra grove cover, 83 m from the reconstructed dry-land boundary, ground elevation 8.6 m, local along-ray relief 0.6 m, inside research area Juhu-Khar-Bandra-Pali",
+        "distance_to_reconstructed_dry_land_boundary_m": 82.8,
+        "research_area": {
+          "area_id": "HA03",
+          "area_name": "Juhu-Khar-Bandra-Pali",
+          "attribution": "containing research-area polygon; not a landform identification"
+        }
+      },
+      "surface_sequence_camera_to_target": [
+        {
+          "from_m": 0.0,
+          "to_m": 1140.0,
+          "class": "dry_land"
+        }
+      ],
+      "surface_transition_count": 0,
+      "surface_transitions": [],
+      "shoreline_or_water_transition_count": 0,
+      "shoreline_or_water_transitions": [],
+      "clearance_angles_deg": {
+        "best_estimate": 0.6427,
+        "optimistic": 0.9555,
+        "pessimistic": 0.3299
+      },
+      "visibility_robustness": "robustly_visible",
+      "terrain_visibility": "terrain_visible",
+      "vegetation_screening": {
+        "status": "likely_porous_screening",
+        "mean_canopy_angle_deg": -0.869,
+        "maximum_canopy_angle_deg": -0.2855,
+        "porosity": "broken"
+      },
+      "render_visibility_rule": "may render within calculated scale, but filtered or partly interrupted by porous vegetation",
+      "offset_from_centre_deg": -3.742,
+      "screen_zone": "centre",
+      "height_range_m": {
+        "low": 8.0,
+        "best": 11.0,
+        "high": 14.0
+      },
+      "apparent_height_deg": 0.564,
+      "apparent_width_deg": 1.6405,
+      "description": "Simple shore church whose west door opens toward the sea, surrounded by Koli houses, palms, boats and nets.",
+      "negative_constraints": "Not inland; no modern facade, Gothic tower or nineteenth-century architectural mass.",
+      "evidence_ids": "BM012;BM013;BM014",
+      "expected_screen_x_fraction": 0.4376,
+      "expected_height_pixels_at_1080px_frame_width": 10.15,
+      "expected_width_pixels_at_1080px_frame_width": 29.53,
+      "scale_tolerance": "keep apparent linear dimensions within approximately ±20%; never enlarge for legibility",
+      "coordinate_provenance": {
+        "basis": "project_geospatial_interpretation",
+        "source_uri": "research/bandra_mahim_1640_claims.csv",
+        "retrieved_on": "2026-12-02",
+        "uncertainty_m": 25.0,
+        "verification_status": "provisional",
+        "notes": "St Andrew historical church site"
+      }
+    },
+    {
+      "target_type": "landmark",
+      "target_id": "BM_LM03",
+      "name": "Mount Mary chapel",
+      "bearing_true_deg": 192.962,
+      "distance_m": 2080.1,
+      "target_base_angle_deg": -0.2821,
+      "target_top_angle_deg": -0.0893,
+      "target_top_angle_low_deg": -0.1306,
+      "target_top_angle_high_deg": -0.0342,
+      "maximum_intervening_terrain_angle_deg": -0.3018,
+      "principal_blocker_distance_m": 2010.0,
+      "principal_blocker": {
+        "distance_m": 2010.0,
+        "longitude": 72.8227493,
+        "latitude": 19.0472169,
+        "ground_elevation_m": 28.63,
+        "elevation_angle_deg": -0.3018,
+        "surface_class": "dry_land",
+        "landcover_class": "hill_woodland",
+        "landcover_profile_derived_from_class_records": {
+          "canopy_mean_m": 10.0,
+          "canopy_max_m": 20.0,
+          "porosity": "broken",
+          "vegetation_density": "medium",
+          "record_count": 491
+        },
+        "neutral_description": "dry land, hill woodland cover, 301 m from the reconstructed dry-land boundary, ground elevation 28.6 m, local along-ray relief 4.6 m, inside research area Juhu-Khar-Bandra-Pali",
+        "distance_to_reconstructed_dry_land_boundary_m": 301.4,
+        "research_area": {
+          "area_id": "HA03",
+          "area_name": "Juhu-Khar-Bandra-Pali",
+          "attribution": "containing research-area polygon; not a landform identification"
+        }
+      },
+      "surface_sequence_camera_to_target": [
+        {
+          "from_m": 0.0,
+          "to_m": 2100.0,
+          "class": "dry_land"
+        }
+      ],
+      "surface_transition_count": 0,
+      "surface_transitions": [],
+      "shoreline_or_water_transition_count": 0,
+      "shoreline_or_water_transitions": [],
+      "clearance_angles_deg": {
+        "best_estimate": 0.2125,
+        "optimistic": 0.3531,
+        "pessimistic": 0.0857
+      },
+      "visibility_robustness": "robustly_visible",
+      "terrain_visibility": "terrain_visible",
+      "vegetation_screening": {
+        "status": "likely_porous_screening",
+        "mean_canopy_angle_deg": -0.0168,
+        "maximum_canopy_angle_deg": 0.2683,
+        "porosity": "broken"
+      },
+      "render_visibility_rule": "may render within calculated scale, but filtered or partly interrupted by porous vegetation",
+      "offset_from_centre_deg": -3.638,
+      "screen_zone": "centre",
+      "height_range_m": {
+        "low": 5.5,
+        "best": 7.0,
+        "high": 9.0
+      },
+      "apparent_height_deg": 0.1928,
+      "apparent_width_deg": 0.3856,
+      "description": "Small newly enlarged hilltop chapel, visually subordinate to the hill and trees.",
+      "negative_constraints": "No Gothic architecture, twin spires, large basilica mass or conspicuous tall detached tower.",
+      "evidence_ids": "BM010;BM011",
+      "expected_screen_x_fraction": 0.4394,
+      "expected_height_pixels_at_1080px_frame_width": 3.47,
+      "expected_width_pixels_at_1080px_frame_width": 6.94,
+      "scale_tolerance": "keep apparent linear dimensions within approximately ±20%; never enlarge for legibility",
+      "coordinate_provenance": {
+        "basis": "project_geospatial_interpretation",
+        "source_uri": "research/bandra_mahim_1640_claims.csv",
+        "retrieved_on": "2026-12-02",
+        "uncertainty_m": 30.0,
+        "verification_status": "provisional",
+        "notes": "Mount Mary historical chapel site"
+      }
+    },
+    {
+      "target_type": "settlement_zone",
+      "target_id": "BM_ST06",
+      "name": "Mount Mary chapel cluster",
+      "bearing_true_deg": 192.971,
+      "distance_m": 2078.8,
+      "target_base_angle_deg": -0.2822,
+      "target_top_angle_deg": -0.103,
+      "target_top_angle_low_deg": -0.1664,
+      "target_top_angle_high_deg": -0.103,
+      "maximum_intervening_terrain_angle_deg": -0.3018,
+      "principal_blocker_distance_m": 2010.0,
+      "principal_blocker": {
+        "distance_m": 2010.0,
+        "longitude": 72.8227466,
+        "latitude": 19.0472175,
+        "ground_elevation_m": 28.63,
+        "elevation_angle_deg": -0.3018,
+        "surface_class": "dry_land",
+        "landcover_class": "hill_woodland",
+        "landcover_profile_derived_from_class_records": {
+          "canopy_mean_m": 10.0,
+          "canopy_max_m": 20.0,
+          "porosity": "broken",
+          "vegetation_density": "medium",
+          "record_count": 491
+        },
+        "neutral_description": "dry land, hill woodland cover, 302 m from the reconstructed dry-land boundary, ground elevation 28.6 m, local along-ray relief 4.6 m, inside research area Juhu-Khar-Bandra-Pali",
+        "distance_to_reconstructed_dry_land_boundary_m": 301.6,
+        "research_area": {
+          "area_id": "HA03",
+          "area_name": "Juhu-Khar-Bandra-Pali",
+          "attribution": "containing research-area polygon; not a landform identification"
+        }
+      },
+      "surface_sequence_camera_to_target": [
+        {
+          "from_m": 0.0,
+          "to_m": 2100.0,
+          "class": "dry_land"
+        }
+      ],
+      "surface_transition_count": 0,
+      "surface_transitions": [],
+      "shoreline_or_water_transition_count": 0,
+      "shoreline_or_water_transitions": [],
+      "clearance_angles_deg": {
+        "best_estimate": 0.1988,
+        "optimistic": 0.2843,
+        "pessimistic": 0.0499
+      },
+      "visibility_robustness": "uncertain_or_marginal",
+      "terrain_visibility": "terrain_marginal",
+      "vegetation_screening": {
+        "status": "likely_porous_screening",
+        "mean_canopy_angle_deg": -0.0168,
+        "maximum_canopy_angle_deg": 0.2683,
+        "porosity": "broken"
+      },
+      "render_visibility_rule": "may render only a partial or marginal target within the calculated scale envelope",
+      "offset_from_centre_deg": -3.629,
+      "screen_zone": "centre",
+      "height_range_m": {
+        "low": 4.2,
+        "best": 6.5,
+        "high": 6.5
+      },
+      "apparent_height_deg": 0.1792,
+      "apparent_width_deg": 5.0486,
+      "description": "Irregular compounds under trees; generate separate kitchens, sheds, yards and fences. Do not scatter identical houses uniformly.",
+      "negative_constraints": "Do not fill the uncertainty envelope uniformly; keep fields and trees between irregular compounds.",
+      "evidence_ids": "BM010;BM011",
+      "expected_screen_x_fraction": 0.4395,
+      "expected_height_pixels_at_1080px_frame_width": 3.23,
+      "expected_width_pixels_at_1080px_frame_width": 90.87,
+      "scale_tolerance": "keep apparent linear dimensions within approximately ±20%; never enlarge for legibility",
+      "count_range": {
+        "compound_low": 8,
+        "compound_central": 11,
+        "compound_high": 15
+      }
+    },
+    {
+      "target_type": "settlement_zone",
+      "target_id": "BM_ST07",
+      "name": "Land's End garrison cluster",
+      "bearing_true_deg": 198.631,
+      "distance_m": 2617.1,
+      "target_base_angle_deg": -0.697,
+      "target_top_angle_deg": -0.5547,
+      "target_top_angle_low_deg": -0.6051,
+      "target_top_angle_high_deg": -0.5547,
+      "maximum_intervening_terrain_angle_deg": -0.5111,
+      "principal_blocker_distance_m": 2100.0,
+      "principal_blocker": {
+        "distance_m": 2100.0,
+        "longitude": 72.820659,
+        "latitude": 19.0469353,
+        "ground_elevation_m": 20.51,
+        "elevation_angle_deg": -0.5111,
+        "surface_class": "dry_land",
+        "landcover_class": "rice_field",
+        "landcover_profile_derived_from_class_records": {
+          "canopy_mean_m": 0.8,
+          "canopy_max_m": 1.2,
+          "porosity": "open",
+          "vegetation_density": "seasonal",
+          "record_count": 517
+        },
+        "neutral_description": "dry land, rice field cover, 91 m from the reconstructed dry-land boundary, ground elevation 20.5 m, local along-ray relief 5.0 m, inside research area Juhu-Khar-Bandra-Pali",
+        "distance_to_reconstructed_dry_land_boundary_m": 90.5,
+        "research_area": {
+          "area_id": "HA03",
+          "area_name": "Juhu-Khar-Bandra-Pali",
+          "attribution": "containing research-area polygon; not a landform identification"
+        }
+      },
+      "surface_sequence_camera_to_target": [
+        {
+          "from_m": 0.0,
+          "to_m": 1050.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 1080.0,
+          "to_m": 1320.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 1350.0,
+          "to_m": 2640.0,
+          "class": "dry_land"
+        }
+      ],
+      "surface_transition_count": 2,
+      "surface_transitions": [
+        {
+          "distance_m": 1080.0,
+          "class": "intertidal"
+        },
+        {
+          "distance_m": 1350.0,
+          "class": "dry_land"
+        }
+      ],
+      "shoreline_or_water_transition_count": 2,
+      "shoreline_or_water_transitions": [
+        {
+          "distance_m": 1080.0,
+          "class": "intertidal"
+        },
+        {
+          "distance_m": 1350.0,
+          "class": "dry_land"
+        }
+      ],
+      "clearance_angles_deg": {
+        "best_estimate": -0.0436,
+        "optimistic": 0.0383,
+        "pessimistic": -0.1758
+      },
+      "visibility_robustness": "uncertain_or_marginal",
+      "terrain_visibility": "terrain_marginal",
+      "vegetation_screening": {
+        "status": "likely_porous_screening",
+        "mean_canopy_angle_deg": -0.4893,
+        "maximum_canopy_angle_deg": -0.4784,
+        "porosity": "open"
+      },
+      "render_visibility_rule": "may render only a partial or marginal target within the calculated scale envelope",
+      "offset_from_centre_deg": 2.031,
+      "screen_zone": "centre",
+      "height_range_m": {
+        "low": 4.2,
+        "best": 6.5,
+        "high": 6.5
+      },
+      "apparent_height_deg": 0.1423,
+      "apparent_width_deg": 2.0596,
+      "description": "Irregular compounds under trees; generate separate kitchens, sheds, yards and fences. Do not scatter identical houses uniformly.",
+      "negative_constraints": "Do not fill the uncertainty envelope uniformly; keep fields and trees between irregular compounds.",
+      "evidence_ids": "BM006;BM007",
+      "expected_screen_x_fraction": 0.5339,
+      "expected_height_pixels_at_1080px_frame_width": 2.56,
+      "expected_width_pixels_at_1080px_frame_width": 37.07,
+      "scale_tolerance": "keep apparent linear dimensions within approximately ±20%; never enlarge for legibility",
+      "count_range": {
+        "compound_low": 5,
+        "compound_central": 7,
+        "compound_high": 10
+      }
+    },
+    {
+      "target_type": "landmark",
+      "target_id": "BM_LM02U",
+      "name": "Bandra upper lookout tower",
+      "bearing_true_deg": 199.048,
+      "distance_m": 2658.6,
+      "target_base_angle_deg": -0.688,
+      "target_top_angle_deg": -0.5479,
+      "target_top_angle_low_deg": -0.6018,
+      "target_top_angle_high_deg": -0.4941,
+      "maximum_intervening_terrain_angle_deg": -0.6222,
+      "principal_blocker_distance_m": 2310.0,
+      "principal_blocker": {
+        "distance_m": 2310.0,
+        "longitude": 72.8198706,
+        "latitude": 19.0451866,
+        "ground_elevation_m": 14.22,
+        "elevation_angle_deg": -0.6222,
+        "surface_class": "dry_land",
+        "landcover_class": "rice_field",
+        "landcover_profile_derived_from_class_records": {
+          "canopy_mean_m": 0.8,
+          "canopy_max_m": 1.2,
+          "porosity": "open",
+          "vegetation_density": "seasonal",
+          "record_count": 517
+        },
+        "neutral_description": "dry land, rice field cover, 65 m from the reconstructed dry-land boundary, ground elevation 14.2 m, local along-ray relief 1.7 m, inside research area Juhu-Khar-Bandra-Pali",
+        "distance_to_reconstructed_dry_land_boundary_m": 65.1,
+        "research_area": {
+          "area_id": "HA03",
+          "area_name": "Juhu-Khar-Bandra-Pali",
+          "attribution": "containing research-area polygon; not a landform identification"
+        }
+      },
+      "surface_sequence_camera_to_target": [
+        {
+          "from_m": 0.0,
+          "to_m": 1050.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 1080.0,
+          "to_m": 1350.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 1380.0,
+          "to_m": 2610.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 2640.0,
+          "to_m": 2670.0,
+          "class": "intertidal"
+        }
+      ],
+      "surface_transition_count": 3,
+      "surface_transitions": [
+        {
+          "distance_m": 1080.0,
+          "class": "intertidal"
+        },
+        {
+          "distance_m": 1380.0,
+          "class": "dry_land"
+        },
+        {
+          "distance_m": 2640.0,
+          "class": "intertidal"
+        }
+      ],
+      "shoreline_or_water_transition_count": 3,
+      "shoreline_or_water_transitions": [
+        {
+          "distance_m": 1080.0,
+          "class": "intertidal"
+        },
+        {
+          "distance_m": 1380.0,
+          "class": "dry_land"
+        },
+        {
+          "distance_m": 2640.0,
+          "class": "intertidal"
+        }
+      ],
+      "clearance_angles_deg": {
+        "best_estimate": 0.0743,
+        "optimistic": 0.2026,
+        "pessimistic": -0.054
+      },
+      "visibility_robustness": "uncertain_or_marginal",
+      "terrain_visibility": "terrain_marginal",
+      "vegetation_screening": {
+        "status": "below_target_sightline",
+        "mean_canopy_angle_deg": -0.6024,
+        "maximum_canopy_angle_deg": -0.5925,
+        "porosity": "open"
+      },
+      "render_visibility_rule": "may render only a partial or marginal target within the calculated scale envelope",
+      "offset_from_centre_deg": 2.448,
+      "screen_zone": "centre",
+      "height_range_m": {
+        "low": 4.0,
+        "best": 6.5,
+        "high": 9.0
+      },
+      "apparent_height_deg": 0.1401,
+      "apparent_width_deg": 0.3233,
+      "description": "Small upper lookout roughly 50 m northeast of the shore platform, linked to it by two low curtain walls.",
+      "negative_constraints": "Keep subordinate to St Andrew's and the hill; no keep, giant gateway or tall European tower.",
+      "evidence_ids": "BM007",
+      "expected_screen_x_fraction": 0.5408,
+      "expected_height_pixels_at_1080px_frame_width": 2.52,
+      "expected_width_pixels_at_1080px_frame_width": 5.82,
+      "scale_tolerance": "keep apparent linear dimensions within approximately ±20%; never enlarge for legibility",
+      "coordinate_provenance": {
+        "basis": "project_geospatial_interpretation",
+        "source_uri": "research/bandra_mahim_1640_claims.csv",
+        "retrieved_on": "2026-12-02",
+        "uncertainty_m": 25.0,
+        "verification_status": "provisional",
+        "notes": "Upper lookout component inferred northeast of the shore platform"
+      }
+    },
+    {
+      "target_type": "landmark",
+      "target_id": "BM_LM02",
+      "name": "Baluarte do Nome de Jesus",
+      "bearing_true_deg": 199.515,
+      "distance_m": 2703.5,
+      "target_base_angle_deg": -0.8358,
+      "target_top_angle_deg": -0.7193,
+      "target_top_angle_low_deg": -0.7617,
+      "target_top_angle_high_deg": -0.6663,
+      "maximum_intervening_terrain_angle_deg": -0.6383,
+      "principal_blocker_distance_m": 2340.0,
+      "principal_blocker": {
+        "distance_m": 2340.0,
+        "longitude": 72.8196064,
+        "latitude": 19.0449873,
+        "ground_elevation_m": 13.25,
+        "elevation_angle_deg": -0.6383,
+        "surface_class": "dry_land",
+        "landcover_class": "coconut_palmyra_grove",
+        "landcover_profile_derived_from_class_records": {
+          "canopy_mean_m": 14.0,
+          "canopy_max_m": 25.0,
+          "porosity": "broken",
+          "vegetation_density": "medium",
+          "record_count": 128
+        },
+        "neutral_description": "dry land, coconut palmyra grove cover, 37 m from the reconstructed dry-land boundary, ground elevation 13.3 m, local along-ray relief 2.6 m, inside research area Juhu-Khar-Bandra-Pali",
+        "distance_to_reconstructed_dry_land_boundary_m": 37.1,
+        "research_area": {
+          "area_id": "HA03",
+          "area_name": "Juhu-Khar-Bandra-Pali",
+          "attribution": "containing research-area polygon; not a landform identification"
+        }
+      },
+      "surface_sequence_camera_to_target": [
+        {
+          "from_m": 0.0,
+          "to_m": 1050.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 1080.0,
+          "to_m": 1350.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 1380.0,
+          "to_m": 2610.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 2640.0,
+          "to_m": 2730.0,
+          "class": "intertidal"
+        }
+      ],
+      "surface_transition_count": 3,
+      "surface_transitions": [
+        {
+          "distance_m": 1080.0,
+          "class": "intertidal"
+        },
+        {
+          "distance_m": 1380.0,
+          "class": "dry_land"
+        },
+        {
+          "distance_m": 2640.0,
+          "class": "intertidal"
+        }
+      ],
+      "shoreline_or_water_transition_count": 3,
+      "shoreline_or_water_transitions": [
+        {
+          "distance_m": 1080.0,
+          "class": "intertidal"
+        },
+        {
+          "distance_m": 1380.0,
+          "class": "dry_land"
+        },
+        {
+          "distance_m": 2640.0,
+          "class": "intertidal"
+        }
+      ],
+      "clearance_angles_deg": {
+        "best_estimate": -0.081,
+        "optimistic": 0.0454,
+        "pessimistic": -0.1969
+      },
+      "visibility_robustness": "uncertain_or_marginal",
+      "terrain_visibility": "terrain_marginal",
+      "vegetation_screening": {
+        "status": "likely_porous_screening",
+        "mean_canopy_angle_deg": -0.2955,
+        "maximum_canopy_angle_deg": -0.0262,
+        "porosity": "broken"
+      },
+      "render_visibility_rule": "may render only a partial or marginal target within the calculated scale envelope",
+      "offset_from_centre_deg": 2.915,
+      "screen_zone": "centre",
+      "height_range_m": {
+        "low": 3.5,
+        "best": 5.5,
+        "high": 8.0
+      },
+      "apparent_height_deg": 0.1166,
+      "apparent_width_deg": 1.9072,
+      "description": "Low firing platform fitted to the rocky coast, joined by two curtains to a small older upper lookout about 50 m northeast.",
+      "negative_constraints": "No giant gate, keep, monumental arch, large castle mass, amphitheatre, promenade or oversized crenellations.",
+      "evidence_ids": "BM006;BM007;BM008;BM009",
+      "expected_screen_x_fraction": 0.5486,
+      "expected_height_pixels_at_1080px_frame_width": 2.1,
+      "expected_width_pixels_at_1080px_frame_width": 34.33,
+      "scale_tolerance": "keep apparent linear dimensions within approximately ±20%; never enlarge for legibility",
+      "coordinate_provenance": {
+        "basis": "project_geospatial_interpretation",
+        "source_uri": "research/bandra_mahim_1640_claims.csv",
+        "retrieved_on": "2026-12-02",
+        "uncertainty_m": 20.0,
+        "verification_status": "provisional",
+        "notes": "Castella de Aguada shore battery position"
+      }
+    }
+  ],
+  "terrain_anchors_left_to_right": [
+    {
+      "anchor_id": "TV06",
+      "name": "Malabar ridge, highest ground",
+      "source_label": "Malabar ridge, highest ground",
+      "bearing_true_deg": 190.598,
+      "distance_m": 11993.5,
+      "offset_from_centre_deg": -6.002,
+      "screen_zone": "centre",
+      "best_estimate_ground_z_m": 59.0,
+      "render_instruction": "terrain-reference point only; render its calculated position and elevation without adding unsupported structures"
+    },
+    {
+      "anchor_id": "TV01",
+      "name": "Mount Mary (basilica)",
+      "source_label": "Mount Mary (basilica)",
+      "bearing_true_deg": 192.962,
+      "distance_m": 2080.1,
+      "offset_from_centre_deg": -3.638,
+      "screen_zone": "centre",
+      "best_estimate_ground_z_m": 29.0,
+      "render_instruction": "terrain-reference point only; render its calculated position and elevation without adding unsupported structures"
+    },
+    {
+      "anchor_id": "TV05",
+      "name": "Worli (Worli Fort hill)",
+      "source_label": "Worli (Worli Fort hill)",
+      "bearing_true_deg": 193.254,
+      "distance_m": 4680.3,
+      "offset_from_centre_deg": -3.346,
+      "screen_zone": "centre",
+      "best_estimate_ground_z_m": 0.0,
+      "render_instruction": "terrain-reference point only; render its calculated position and elevation without adding unsupported structures"
+    },
+    {
+      "anchor_id": "TV07",
+      "name": "Malabar Point",
+      "source_label": "Malabar Point",
+      "bearing_true_deg": 194.15,
+      "distance_m": 14368.9,
+      "offset_from_centre_deg": -2.45,
+      "screen_zone": "centre",
+      "best_estimate_ground_z_m": 0.0,
+      "render_instruction": "terrain-reference point only; render its calculated position and elevation without adding unsupported structures"
+    },
+    {
+      "anchor_id": "TV03",
+      "name": "Land's End / Bandra headland",
+      "source_label": "Land's End / Bandra headland",
+      "bearing_true_deg": 200.32,
+      "distance_m": 2586.5,
+      "offset_from_centre_deg": 3.72,
+      "screen_zone": "centre",
+      "best_estimate_ground_z_m": 4.0,
+      "render_instruction": "terrain-reference point only; render its calculated position and elevation without adding unsupported structures"
+    }
+  ],
+  "relative_order_constraints": [
+    {
+      "left_of": "Ranwar",
+      "right_of": "St Andrew–Chimbai",
+      "minimum_angular_separation_deg": 10.92
+    },
+    {
+      "left_of": "St Andrew–Chimbai",
+      "right_of": "St Andrew's Church, Bandra",
+      "minimum_angular_separation_deg": 4.61
+    },
+    {
+      "left_of": "Mount Mary chapel cluster",
+      "right_of": "Land's End garrison cluster",
+      "minimum_angular_separation_deg": 5.66
+    },
+    {
+      "left_of": "Land's End garrison cluster",
+      "right_of": "Bandra upper lookout tower",
+      "minimum_angular_separation_deg": 0.42
+    },
+    {
+      "left_of": "Bandra upper lookout tower",
+      "right_of": "Baluarte do Nome de Jesus",
+      "minimum_angular_separation_deg": 0.47
+    }
+  ],
+  "features_just_outside_frame": [
+    {
+      "name": "Mahim earlier fortified site",
+      "offset_deg": -41.34
+    },
+    {
+      "name": "Makhdoom Ali Mahimi mosque and shrine",
+      "offset_deg": -41.11
+    }
+  ],
+  "representative_screen_rays": {
+    "left": {
+      "screen_offset_deg": -20.0,
+      "bearing_true_deg": 176.6,
+      "surface_sequence_first_15km": [
+        {
+          "from_m": 0.0,
+          "to_m": 1560.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 1590.0,
+          "to_m": 1770.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 1800.0,
+          "to_m": 2040.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 2070.0,
+          "to_m": 4650.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 4680.0,
+          "to_m": 4830.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 4860.0,
+          "to_m": 4860.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 4890.0,
+          "to_m": 4950.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 4980.0,
+          "to_m": 4980.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 5010.0,
+          "to_m": 5820.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 5850.0,
+          "to_m": 6480.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 6510.0,
+          "to_m": 6780.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 6810.0,
+          "to_m": 7230.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 7260.0,
+          "to_m": 7260.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 7290.0,
+          "to_m": 7380.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 7410.0,
+          "to_m": 7740.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 7770.0,
+          "to_m": 7800.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 7830.0,
+          "to_m": 8160.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 8190.0,
+          "to_m": 8550.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 8580.0,
+          "to_m": 9000.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 9030.0,
+          "to_m": 9660.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 9690.0,
+          "to_m": 9750.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 9780.0,
+          "to_m": 9840.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 9870.0,
+          "to_m": 9870.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 9900.0,
+          "to_m": 9930.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 9960.0,
+          "to_m": 10650.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 10680.0,
+          "to_m": 10770.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 10800.0,
+          "to_m": 15000.0,
+          "class": "dry_land"
+        }
+      ],
+      "water_contract": {
+        "first_open_water_from_m": 1800.0,
+        "first_open_water_to_m": 2040.0,
+        "first_intertidal_from_m": 1590.0,
+        "first_land_beyond_water_from_m": 5010.0
+      }
+    },
+    "centre": {
+      "screen_offset_deg": 0.0,
+      "bearing_true_deg": 196.6,
+      "surface_sequence_first_15km": [
+        {
+          "from_m": 0.0,
+          "to_m": 1110.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 1140.0,
+          "to_m": 1140.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 1170.0,
+          "to_m": 1170.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 1200.0,
+          "to_m": 1260.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 1290.0,
+          "to_m": 2610.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 2640.0,
+          "to_m": 2790.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 2820.0,
+          "to_m": 15000.0,
+          "class": "permanent_water"
+        }
+      ],
+      "water_contract": {
+        "first_open_water_from_m": 2820.0,
+        "first_open_water_to_m": 15000.0,
+        "first_intertidal_from_m": 1140.0,
+        "first_land_beyond_water_from_m": null
+      }
+    },
+    "right": {
+      "screen_offset_deg": 20.0,
+      "bearing_true_deg": 216.6,
+      "surface_sequence_first_15km": [
+        {
+          "from_m": 0.0,
+          "to_m": 900.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 930.0,
+          "to_m": 1020.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 1050.0,
+          "to_m": 12060.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 12090.0,
+          "to_m": 15000.0,
+          "class": "outside_historical_surface_model"
+        }
+      ],
+      "water_contract": {
+        "first_open_water_from_m": 1050.0,
+        "first_open_water_to_m": 12060.0,
+        "first_intertidal_from_m": 930.0,
+        "first_land_beyond_water_from_m": null
+      }
+    }
+  },
+  "horizon_and_surface_rays": [
+    {
+      "offset_from_centre_deg": -30.0,
+      "bearing_true_deg": 166.6,
+      "skyline_elevation_angle_deg": 0.0902,
+      "skyline_distance_m": 34110.0,
+      "skyline_ground_z_m": 170.92,
+      "skyline_surface_class": "outside_historical_surface_model",
+      "skyline_landcover_class": "outside_historical_landcover_model",
+      "surface_sequence_first_15km": [
+        {
+          "from_m": 0.0,
+          "to_m": 1350.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 1380.0,
+          "to_m": 1560.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 1590.0,
+          "to_m": 1770.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 1800.0,
+          "to_m": 3780.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 3810.0,
+          "to_m": 4050.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 4080.0,
+          "to_m": 4260.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 4290.0,
+          "to_m": 5610.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 5640.0,
+          "to_m": 5640.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 5670.0,
+          "to_m": 5970.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 6000.0,
+          "to_m": 6000.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 6030.0,
+          "to_m": 8670.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 8700.0,
+          "to_m": 9060.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 9090.0,
+          "to_m": 9720.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 9750.0,
+          "to_m": 10470.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 10500.0,
+          "to_m": 15000.0,
+          "class": "permanent_water"
+        }
+      ],
+      "water_contract": {
+        "first_open_water_from_m": 1590.0,
+        "first_open_water_to_m": 1770.0,
+        "first_intertidal_from_m": 1380.0,
+        "first_land_beyond_water_from_m": 4290.0
+      }
+    },
+    {
+      "offset_from_centre_deg": -29.0,
+      "bearing_true_deg": 167.6,
+      "skyline_elevation_angle_deg": 0.2073,
+      "skyline_distance_m": 41640.0,
+      "skyline_ground_z_m": 306.22,
+      "skyline_surface_class": "outside_historical_surface_model",
+      "skyline_landcover_class": "outside_historical_landcover_model",
+      "surface_sequence_first_15km": [
+        {
+          "from_m": 0.0,
+          "to_m": 1350.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 1380.0,
+          "to_m": 1590.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 1620.0,
+          "to_m": 1770.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 1800.0,
+          "to_m": 3870.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 3900.0,
+          "to_m": 4140.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 4170.0,
+          "to_m": 4380.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 4410.0,
+          "to_m": 5670.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 5700.0,
+          "to_m": 5730.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 5760.0,
+          "to_m": 6030.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 6060.0,
+          "to_m": 6120.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 6150.0,
+          "to_m": 8760.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 8790.0,
+          "to_m": 9030.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 9060.0,
+          "to_m": 9480.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 9510.0,
+          "to_m": 9960.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 9990.0,
+          "to_m": 10320.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 10350.0,
+          "to_m": 11130.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 11160.0,
+          "to_m": 15000.0,
+          "class": "permanent_water"
+        }
+      ],
+      "water_contract": {
+        "first_open_water_from_m": 1620.0,
+        "first_open_water_to_m": 1770.0,
+        "first_intertidal_from_m": 1380.0,
+        "first_land_beyond_water_from_m": 4410.0
+      }
+    },
+    {
+      "offset_from_centre_deg": -28.0,
+      "bearing_true_deg": 168.6,
+      "skyline_elevation_angle_deg": 0.1804,
+      "skyline_distance_m": 40980.0,
+      "skyline_ground_z_m": 280.92,
+      "skyline_surface_class": "outside_historical_surface_model",
+      "skyline_landcover_class": "outside_historical_landcover_model",
+      "surface_sequence_first_15km": [
+        {
+          "from_m": 0.0,
+          "to_m": 1350.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 1380.0,
+          "to_m": 1590.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 1620.0,
+          "to_m": 1830.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 1860.0,
+          "to_m": 3960.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 3990.0,
+          "to_m": 4320.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 4350.0,
+          "to_m": 4440.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 4470.0,
+          "to_m": 5730.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 5760.0,
+          "to_m": 5790.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 5820.0,
+          "to_m": 6120.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 6150.0,
+          "to_m": 6180.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 6210.0,
+          "to_m": 8820.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 8850.0,
+          "to_m": 9000.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 9030.0,
+          "to_m": 9300.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 9330.0,
+          "to_m": 9930.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 9960.0,
+          "to_m": 10620.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 10650.0,
+          "to_m": 10800.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 10830.0,
+          "to_m": 11010.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 11040.0,
+          "to_m": 11490.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 11520.0,
+          "to_m": 15000.0,
+          "class": "permanent_water"
+        }
+      ],
+      "water_contract": {
+        "first_open_water_from_m": 1620.0,
+        "first_open_water_to_m": 1830.0,
+        "first_intertidal_from_m": 1380.0,
+        "first_land_beyond_water_from_m": 4470.0
+      }
+    },
+    {
+      "offset_from_centre_deg": -27.0,
+      "bearing_true_deg": 169.6,
+      "skyline_elevation_angle_deg": 0.0436,
+      "skyline_distance_m": 42690.0,
+      "skyline_ground_z_m": 194.04,
+      "skyline_surface_class": "outside_historical_surface_model",
+      "skyline_landcover_class": "outside_historical_landcover_model",
+      "surface_sequence_first_15km": [
+        {
+          "from_m": 0.0,
+          "to_m": 1380.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 1410.0,
+          "to_m": 1620.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 1650.0,
+          "to_m": 1860.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 1890.0,
+          "to_m": 4170.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 4200.0,
+          "to_m": 4320.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 4350.0,
+          "to_m": 4440.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 4470.0,
+          "to_m": 5790.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 5820.0,
+          "to_m": 5880.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 5910.0,
+          "to_m": 6210.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 6240.0,
+          "to_m": 6270.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 6300.0,
+          "to_m": 8880.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 8910.0,
+          "to_m": 8910.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 8940.0,
+          "to_m": 9240.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 9270.0,
+          "to_m": 9330.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 9360.0,
+          "to_m": 9390.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 9420.0,
+          "to_m": 10020.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 10050.0,
+          "to_m": 11430.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 11460.0,
+          "to_m": 11610.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 11640.0,
+          "to_m": 15000.0,
+          "class": "permanent_water"
+        }
+      ],
+      "water_contract": {
+        "first_open_water_from_m": 1650.0,
+        "first_open_water_to_m": 1860.0,
+        "first_intertidal_from_m": 1410.0,
+        "first_land_beyond_water_from_m": 4470.0
+      }
+    },
+    {
+      "offset_from_centre_deg": -26.0,
+      "bearing_true_deg": 170.6,
+      "skyline_elevation_angle_deg": -0.0702,
+      "skyline_distance_m": 42030.0,
+      "skyline_ground_z_m": 106.26,
+      "skyline_surface_class": "outside_historical_surface_model",
+      "skyline_landcover_class": "outside_historical_landcover_model",
+      "surface_sequence_first_15km": [
+        {
+          "from_m": 0.0,
+          "to_m": 1410.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 1440.0,
+          "to_m": 1650.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 1680.0,
+          "to_m": 1920.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 1950.0,
+          "to_m": 4320.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 4350.0,
+          "to_m": 4380.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 4410.0,
+          "to_m": 4560.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 4590.0,
+          "to_m": 5730.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 5760.0,
+          "to_m": 5790.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 5820.0,
+          "to_m": 5820.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 5850.0,
+          "to_m": 5940.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 5970.0,
+          "to_m": 6360.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 6390.0,
+          "to_m": 6480.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 6510.0,
+          "to_m": 8820.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 8850.0,
+          "to_m": 9240.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 9270.0,
+          "to_m": 11340.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 11370.0,
+          "to_m": 11670.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 11700.0,
+          "to_m": 15000.0,
+          "class": "permanent_water"
+        }
+      ],
+      "water_contract": {
+        "first_open_water_from_m": 1680.0,
+        "first_open_water_to_m": 1920.0,
+        "first_intertidal_from_m": 1440.0,
+        "first_land_beyond_water_from_m": 4590.0
+      }
+    },
+    {
+      "offset_from_centre_deg": -25.0,
+      "bearing_true_deg": 171.6,
+      "skyline_elevation_angle_deg": -0.1104,
+      "skyline_distance_m": 10980.0,
+      "skyline_ground_z_m": 25.9,
+      "skyline_surface_class": "dry_land",
+      "skyline_landcover_class": "scrub",
+      "surface_sequence_first_15km": [
+        {
+          "from_m": 0.0,
+          "to_m": 1440.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 1470.0,
+          "to_m": 1680.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 1710.0,
+          "to_m": 1950.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 1980.0,
+          "to_m": 4380.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 4410.0,
+          "to_m": 4470.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 4500.0,
+          "to_m": 4650.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 4680.0,
+          "to_m": 5970.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 6000.0,
+          "to_m": 6060.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 6090.0,
+          "to_m": 6450.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 6480.0,
+          "to_m": 6660.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 6690.0,
+          "to_m": 8790.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 8820.0,
+          "to_m": 9090.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 9120.0,
+          "to_m": 11250.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 11280.0,
+          "to_m": 11490.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 11520.0,
+          "to_m": 15000.0,
+          "class": "permanent_water"
+        }
+      ],
+      "water_contract": {
+        "first_open_water_from_m": 1710.0,
+        "first_open_water_to_m": 1950.0,
+        "first_intertidal_from_m": 1470.0,
+        "first_land_beyond_water_from_m": 4680.0
+      }
+    },
+    {
+      "offset_from_centre_deg": -24.0,
+      "bearing_true_deg": 172.6,
+      "skyline_elevation_angle_deg": -0.154,
+      "skyline_distance_m": 41100.0,
+      "skyline_ground_z_m": 42.15,
+      "skyline_surface_class": "outside_historical_surface_model",
+      "skyline_landcover_class": "outside_historical_landcover_model",
+      "surface_sequence_first_15km": [
+        {
+          "from_m": 0.0,
+          "to_m": 1440.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 1470.0,
+          "to_m": 1710.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 1740.0,
+          "to_m": 1980.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 2010.0,
+          "to_m": 4440.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 4470.0,
+          "to_m": 4560.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 4590.0,
+          "to_m": 4680.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 4710.0,
+          "to_m": 4710.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 4740.0,
+          "to_m": 6000.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 6030.0,
+          "to_m": 6180.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 6210.0,
+          "to_m": 6720.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 6750.0,
+          "to_m": 6840.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 6870.0,
+          "to_m": 8730.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 8760.0,
+          "to_m": 9060.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 9090.0,
+          "to_m": 11250.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 11280.0,
+          "to_m": 11280.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 11310.0,
+          "to_m": 11550.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 11580.0,
+          "to_m": 11640.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 11670.0,
+          "to_m": 13110.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 13140.0,
+          "to_m": 15000.0,
+          "class": "permanent_water"
+        }
+      ],
+      "water_contract": {
+        "first_open_water_from_m": 1740.0,
+        "first_open_water_to_m": 1980.0,
+        "first_intertidal_from_m": 1470.0,
+        "first_land_beyond_water_from_m": 4740.0
+      }
+    },
+    {
+      "offset_from_centre_deg": -23.0,
+      "bearing_true_deg": 173.6,
+      "skyline_elevation_angle_deg": -0.1572,
+      "skyline_distance_m": 42240.0,
+      "skyline_ground_z_m": 43.07,
+      "skyline_surface_class": "outside_historical_surface_model",
+      "skyline_landcover_class": "outside_historical_landcover_model",
+      "surface_sequence_first_15km": [
+        {
+          "from_m": 0.0,
+          "to_m": 1440.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 1470.0,
+          "to_m": 1710.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 1740.0,
+          "to_m": 1950.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 1980.0,
+          "to_m": 4500.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 4530.0,
+          "to_m": 4650.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 4680.0,
+          "to_m": 4740.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 4770.0,
+          "to_m": 4770.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 4800.0,
+          "to_m": 6030.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 6060.0,
+          "to_m": 6300.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 6330.0,
+          "to_m": 6990.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 7020.0,
+          "to_m": 7170.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 7200.0,
+          "to_m": 7200.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 7230.0,
+          "to_m": 7260.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 7290.0,
+          "to_m": 8790.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 8820.0,
+          "to_m": 9090.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 9120.0,
+          "to_m": 10980.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 11010.0,
+          "to_m": 11490.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 11520.0,
+          "to_m": 11520.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 11550.0,
+          "to_m": 11850.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 11880.0,
+          "to_m": 12390.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 12420.0,
+          "to_m": 12540.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 12570.0,
+          "to_m": 12570.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 12600.0,
+          "to_m": 12600.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 12630.0,
+          "to_m": 14400.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 14430.0,
+          "to_m": 14580.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 14610.0,
+          "to_m": 14700.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 14730.0,
+          "to_m": 14730.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 14760.0,
+          "to_m": 15000.0,
+          "class": "permanent_water"
+        }
+      ],
+      "water_contract": {
+        "first_open_water_from_m": 1740.0,
+        "first_open_water_to_m": 1950.0,
+        "first_intertidal_from_m": 1470.0,
+        "first_land_beyond_water_from_m": 4800.0
+      }
+    },
+    {
+      "offset_from_centre_deg": -22.0,
+      "bearing_true_deg": 174.6,
+      "skyline_elevation_angle_deg": -0.1537,
+      "skyline_distance_m": 14430.0,
+      "skyline_ground_z_m": 14.25,
+      "skyline_surface_class": "dry_land",
+      "skyline_landcover_class": "rice_field",
+      "surface_sequence_first_15km": [
+        {
+          "from_m": 0.0,
+          "to_m": 1470.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 1500.0,
+          "to_m": 1740.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 1770.0,
+          "to_m": 1980.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 2010.0,
+          "to_m": 4560.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 4590.0,
+          "to_m": 4710.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 4740.0,
+          "to_m": 4770.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 4800.0,
+          "to_m": 4830.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 4860.0,
+          "to_m": 6030.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 6060.0,
+          "to_m": 6390.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 6420.0,
+          "to_m": 7530.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 7560.0,
+          "to_m": 7590.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 7620.0,
+          "to_m": 7620.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 7650.0,
+          "to_m": 7680.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 7710.0,
+          "to_m": 7980.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 8010.0,
+          "to_m": 8220.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 8250.0,
+          "to_m": 8250.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 8280.0,
+          "to_m": 8280.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 8310.0,
+          "to_m": 8340.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 8370.0,
+          "to_m": 8670.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 8700.0,
+          "to_m": 8700.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 8730.0,
+          "to_m": 9000.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 9030.0,
+          "to_m": 10710.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 10740.0,
+          "to_m": 11130.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 11160.0,
+          "to_m": 12240.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 12270.0,
+          "to_m": 12270.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 12300.0,
+          "to_m": 12990.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 13020.0,
+          "to_m": 14370.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 14400.0,
+          "to_m": 14610.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 14640.0,
+          "to_m": 14820.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 14850.0,
+          "to_m": 14850.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 14880.0,
+          "to_m": 15000.0,
+          "class": "permanent_water"
+        }
+      ],
+      "water_contract": {
+        "first_open_water_from_m": 1770.0,
+        "first_open_water_to_m": 1980.0,
+        "first_intertidal_from_m": 1500.0,
+        "first_land_beyond_water_from_m": 4860.0
+      }
+    },
+    {
+      "offset_from_centre_deg": -21.0,
+      "bearing_true_deg": 175.6,
+      "skyline_elevation_angle_deg": -0.1544,
+      "skyline_distance_m": 12210.0,
+      "skyline_ground_z_m": 16.09,
+      "skyline_surface_class": "dry_land",
+      "skyline_landcover_class": "rice_field",
+      "surface_sequence_first_15km": [
+        {
+          "from_m": 0.0,
+          "to_m": 1530.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 1560.0,
+          "to_m": 1740.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 1770.0,
+          "to_m": 2010.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 2040.0,
+          "to_m": 4590.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 4620.0,
+          "to_m": 4740.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 4770.0,
+          "to_m": 4800.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 4830.0,
+          "to_m": 4890.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 4920.0,
+          "to_m": 5910.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 5940.0,
+          "to_m": 6420.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 6450.0,
+          "to_m": 6750.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 6780.0,
+          "to_m": 6870.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 6900.0,
+          "to_m": 7680.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 7710.0,
+          "to_m": 8730.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 8760.0,
+          "to_m": 9030.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 9060.0,
+          "to_m": 9210.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 9240.0,
+          "to_m": 10470.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 10500.0,
+          "to_m": 10890.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 10920.0,
+          "to_m": 15000.0,
+          "class": "dry_land"
+        }
+      ],
+      "water_contract": {
+        "first_open_water_from_m": 1770.0,
+        "first_open_water_to_m": 2010.0,
+        "first_intertidal_from_m": 1560.0,
+        "first_land_beyond_water_from_m": 4920.0
+      }
+    },
+    {
+      "offset_from_centre_deg": -20.0,
+      "bearing_true_deg": 176.6,
+      "skyline_elevation_angle_deg": -0.1396,
+      "skyline_distance_m": 14520.0,
+      "skyline_ground_z_m": 17.76,
+      "skyline_surface_class": "dry_land",
+      "skyline_landcover_class": "rice_field",
+      "surface_sequence_first_15km": [
+        {
+          "from_m": 0.0,
+          "to_m": 1560.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 1590.0,
+          "to_m": 1770.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 1800.0,
+          "to_m": 2040.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 2070.0,
+          "to_m": 4650.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 4680.0,
+          "to_m": 4830.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 4860.0,
+          "to_m": 4860.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 4890.0,
+          "to_m": 4950.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 4980.0,
+          "to_m": 4980.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 5010.0,
+          "to_m": 5820.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 5850.0,
+          "to_m": 6480.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 6510.0,
+          "to_m": 6780.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 6810.0,
+          "to_m": 7230.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 7260.0,
+          "to_m": 7260.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 7290.0,
+          "to_m": 7380.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 7410.0,
+          "to_m": 7740.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 7770.0,
+          "to_m": 7800.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 7830.0,
+          "to_m": 8160.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 8190.0,
+          "to_m": 8550.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 8580.0,
+          "to_m": 9000.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 9030.0,
+          "to_m": 9660.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 9690.0,
+          "to_m": 9750.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 9780.0,
+          "to_m": 9840.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 9870.0,
+          "to_m": 9870.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 9900.0,
+          "to_m": 9930.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 9960.0,
+          "to_m": 10650.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 10680.0,
+          "to_m": 10770.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 10800.0,
+          "to_m": 15000.0,
+          "class": "dry_land"
+        }
+      ],
+      "water_contract": {
+        "first_open_water_from_m": 1800.0,
+        "first_open_water_to_m": 2040.0,
+        "first_intertidal_from_m": 1590.0,
+        "first_land_beyond_water_from_m": 5010.0
+      }
+    },
+    {
+      "offset_from_centre_deg": -19.0,
+      "bearing_true_deg": 177.6,
+      "skyline_elevation_angle_deg": -0.1339,
+      "skyline_distance_m": 14250.0,
+      "skyline_ground_z_m": 19.3,
+      "skyline_surface_class": "dry_land",
+      "skyline_landcover_class": "rice_field",
+      "surface_sequence_first_15km": [
+        {
+          "from_m": 0.0,
+          "to_m": 1590.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 1620.0,
+          "to_m": 1800.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 1830.0,
+          "to_m": 2070.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 2100.0,
+          "to_m": 4800.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 4830.0,
+          "to_m": 5010.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 5040.0,
+          "to_m": 5040.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 5070.0,
+          "to_m": 5880.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 5910.0,
+          "to_m": 6540.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 6570.0,
+          "to_m": 6840.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 6870.0,
+          "to_m": 7050.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 7080.0,
+          "to_m": 7230.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 7260.0,
+          "to_m": 7410.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 7440.0,
+          "to_m": 7950.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 7980.0,
+          "to_m": 8040.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 8070.0,
+          "to_m": 8190.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 8220.0,
+          "to_m": 8250.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 8280.0,
+          "to_m": 8760.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 8790.0,
+          "to_m": 8910.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 8940.0,
+          "to_m": 9120.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 9150.0,
+          "to_m": 9300.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 9330.0,
+          "to_m": 10260.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 10290.0,
+          "to_m": 10890.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 10920.0,
+          "to_m": 10950.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 10980.0,
+          "to_m": 10980.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 11010.0,
+          "to_m": 11130.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 11160.0,
+          "to_m": 11340.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 11370.0,
+          "to_m": 11400.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 11430.0,
+          "to_m": 15000.0,
+          "class": "dry_land"
+        }
+      ],
+      "water_contract": {
+        "first_open_water_from_m": 1830.0,
+        "first_open_water_to_m": 2070.0,
+        "first_intertidal_from_m": 1620.0,
+        "first_land_beyond_water_from_m": 5070.0
+      }
+    },
+    {
+      "offset_from_centre_deg": -18.0,
+      "bearing_true_deg": 178.6,
+      "skyline_elevation_angle_deg": -0.1513,
+      "skyline_distance_m": 15510.0,
+      "skyline_ground_z_m": 14.16,
+      "skyline_surface_class": "dry_land",
+      "skyline_landcover_class": "coconut_palmyra_grove",
+      "surface_sequence_first_15km": [
+        {
+          "from_m": 0.0,
+          "to_m": 1650.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 1680.0,
+          "to_m": 1860.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 1890.0,
+          "to_m": 2070.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 2100.0,
+          "to_m": 4890.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 4920.0,
+          "to_m": 5040.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 5070.0,
+          "to_m": 5100.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 5130.0,
+          "to_m": 5850.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 5880.0,
+          "to_m": 6480.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 6510.0,
+          "to_m": 6840.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 6870.0,
+          "to_m": 6990.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 7020.0,
+          "to_m": 7290.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 7320.0,
+          "to_m": 7500.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 7530.0,
+          "to_m": 8280.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 8310.0,
+          "to_m": 8790.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 8820.0,
+          "to_m": 9000.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 9030.0,
+          "to_m": 9060.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 9090.0,
+          "to_m": 9300.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 9330.0,
+          "to_m": 10050.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 10080.0,
+          "to_m": 10140.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 10170.0,
+          "to_m": 10170.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 10200.0,
+          "to_m": 10290.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 10320.0,
+          "to_m": 10590.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 10620.0,
+          "to_m": 11400.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 11430.0,
+          "to_m": 11700.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 11730.0,
+          "to_m": 11850.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 11880.0,
+          "to_m": 15000.0,
+          "class": "dry_land"
+        }
+      ],
+      "water_contract": {
+        "first_open_water_from_m": 1890.0,
+        "first_open_water_to_m": 2070.0,
+        "first_intertidal_from_m": 1680.0,
+        "first_land_beyond_water_from_m": 5130.0
+      }
+    },
+    {
+      "offset_from_centre_deg": -17.0,
+      "bearing_true_deg": 179.6,
+      "skyline_elevation_angle_deg": -0.1623,
+      "skyline_distance_m": 16560.0,
+      "skyline_ground_z_m": 10.49,
+      "skyline_surface_class": "dry_land",
+      "skyline_landcover_class": "coconut_palmyra_grove",
+      "surface_sequence_first_15km": [
+        {
+          "from_m": 0.0,
+          "to_m": 1680.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 1710.0,
+          "to_m": 1890.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 1920.0,
+          "to_m": 2130.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 2160.0,
+          "to_m": 4920.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 4950.0,
+          "to_m": 5070.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 5100.0,
+          "to_m": 5130.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 5160.0,
+          "to_m": 5850.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 5880.0,
+          "to_m": 6330.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 6360.0,
+          "to_m": 6780.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 6810.0,
+          "to_m": 7050.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 7080.0,
+          "to_m": 7380.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 7410.0,
+          "to_m": 7560.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 7590.0,
+          "to_m": 7860.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 7890.0,
+          "to_m": 7920.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 7950.0,
+          "to_m": 8100.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 8130.0,
+          "to_m": 9000.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 9030.0,
+          "to_m": 9060.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 9090.0,
+          "to_m": 10200.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 10230.0,
+          "to_m": 10620.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 10650.0,
+          "to_m": 11700.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 11730.0,
+          "to_m": 15000.0,
+          "class": "dry_land"
+        }
+      ],
+      "water_contract": {
+        "first_open_water_from_m": 1920.0,
+        "first_open_water_to_m": 2130.0,
+        "first_intertidal_from_m": 1710.0,
+        "first_land_beyond_water_from_m": 5160.0
+      }
+    },
+    {
+      "offset_from_centre_deg": -16.0,
+      "bearing_true_deg": 180.6,
+      "skyline_elevation_angle_deg": -0.1604,
+      "skyline_distance_m": 16590.0,
+      "skyline_ground_z_m": 11.01,
+      "skyline_surface_class": "dry_land",
+      "skyline_landcover_class": "coconut_palmyra_grove",
+      "surface_sequence_first_15km": [
+        {
+          "from_m": 0.0,
+          "to_m": 1770.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 1800.0,
+          "to_m": 1920.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 1950.0,
+          "to_m": 2100.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 2130.0,
+          "to_m": 2160.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 2190.0,
+          "to_m": 4920.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 4950.0,
+          "to_m": 5100.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 5130.0,
+          "to_m": 5190.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 5220.0,
+          "to_m": 5850.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 5880.0,
+          "to_m": 6180.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 6210.0,
+          "to_m": 6660.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 6690.0,
+          "to_m": 7140.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 7170.0,
+          "to_m": 7890.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 7920.0,
+          "to_m": 7920.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 7950.0,
+          "to_m": 8130.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 8160.0,
+          "to_m": 10200.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 10230.0,
+          "to_m": 10740.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 10770.0,
+          "to_m": 11790.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 11820.0,
+          "to_m": 13560.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 13590.0,
+          "to_m": 14700.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 14730.0,
+          "to_m": 14910.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 14940.0,
+          "to_m": 14970.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 15000.0,
+          "to_m": 15000.0,
+          "class": "permanent_water"
+        }
+      ],
+      "water_contract": {
+        "first_open_water_from_m": 1950.0,
+        "first_open_water_to_m": 2100.0,
+        "first_intertidal_from_m": 1800.0,
+        "first_land_beyond_water_from_m": 5220.0
+      }
+    },
+    {
+      "offset_from_centre_deg": -15.0,
+      "bearing_true_deg": 181.6,
+      "skyline_elevation_angle_deg": -0.1616,
+      "skyline_distance_m": 16920.0,
+      "skyline_ground_z_m": 10.49,
+      "skyline_surface_class": "dry_land",
+      "skyline_landcover_class": "coconut_palmyra_grove",
+      "surface_sequence_first_15km": [
+        {
+          "from_m": 0.0,
+          "to_m": 1800.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 1830.0,
+          "to_m": 1980.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 2010.0,
+          "to_m": 2130.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 2160.0,
+          "to_m": 2220.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 2250.0,
+          "to_m": 4920.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 4950.0,
+          "to_m": 5100.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 5130.0,
+          "to_m": 5220.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 5250.0,
+          "to_m": 5880.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 5910.0,
+          "to_m": 6060.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 6090.0,
+          "to_m": 6450.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 6480.0,
+          "to_m": 7260.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 7290.0,
+          "to_m": 7590.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 7620.0,
+          "to_m": 7860.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 7890.0,
+          "to_m": 8070.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 8100.0,
+          "to_m": 10290.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 10320.0,
+          "to_m": 10680.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 10710.0,
+          "to_m": 11550.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 11580.0,
+          "to_m": 13170.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 13200.0,
+          "to_m": 13200.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 13230.0,
+          "to_m": 13260.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 13290.0,
+          "to_m": 13560.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 13590.0,
+          "to_m": 15000.0,
+          "class": "permanent_water"
+        }
+      ],
+      "water_contract": {
+        "first_open_water_from_m": 2010.0,
+        "first_open_water_to_m": 2130.0,
+        "first_intertidal_from_m": 1830.0,
+        "first_land_beyond_water_from_m": 5250.0
+      }
+    },
+    {
+      "offset_from_centre_deg": -14.0,
+      "bearing_true_deg": 182.6,
+      "skyline_elevation_angle_deg": -0.1658,
+      "skyline_distance_m": 17070.0,
+      "skyline_ground_z_m": 9.15,
+      "skyline_surface_class": "dry_land",
+      "skyline_landcover_class": "coconut_palmyra_grove",
+      "surface_sequence_first_15km": [
+        {
+          "from_m": 0.0,
+          "to_m": 1860.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 1890.0,
+          "to_m": 2010.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 2040.0,
+          "to_m": 2130.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 2160.0,
+          "to_m": 2280.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 2310.0,
+          "to_m": 4890.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 4920.0,
+          "to_m": 5130.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 5160.0,
+          "to_m": 5250.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 5280.0,
+          "to_m": 5880.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 5910.0,
+          "to_m": 5940.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 5970.0,
+          "to_m": 6330.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 6360.0,
+          "to_m": 7200.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 7230.0,
+          "to_m": 7440.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 7470.0,
+          "to_m": 7470.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 7500.0,
+          "to_m": 7500.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 7530.0,
+          "to_m": 7860.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 7890.0,
+          "to_m": 8070.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 8100.0,
+          "to_m": 10530.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 10560.0,
+          "to_m": 11460.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 11490.0,
+          "to_m": 12660.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 12690.0,
+          "to_m": 12810.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 12840.0,
+          "to_m": 12870.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 12900.0,
+          "to_m": 13290.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 13320.0,
+          "to_m": 15000.0,
+          "class": "permanent_water"
+        }
+      ],
+      "water_contract": {
+        "first_open_water_from_m": 2040.0,
+        "first_open_water_to_m": 2130.0,
+        "first_intertidal_from_m": 1890.0,
+        "first_land_beyond_water_from_m": 5280.0
+      }
+    },
+    {
+      "offset_from_centre_deg": -13.0,
+      "bearing_true_deg": 183.6,
+      "skyline_elevation_angle_deg": -0.1621,
+      "skyline_distance_m": 17580.0,
+      "skyline_ground_z_m": 10.0,
+      "skyline_surface_class": "dry_land",
+      "skyline_landcover_class": "coconut_palmyra_grove",
+      "surface_sequence_first_15km": [
+        {
+          "from_m": 0.0,
+          "to_m": 1980.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 2010.0,
+          "to_m": 2010.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 2040.0,
+          "to_m": 2160.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 2190.0,
+          "to_m": 2280.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 2310.0,
+          "to_m": 4920.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 4950.0,
+          "to_m": 5160.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 5190.0,
+          "to_m": 5340.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 5370.0,
+          "to_m": 5790.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 5820.0,
+          "to_m": 6240.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 6270.0,
+          "to_m": 7110.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 7140.0,
+          "to_m": 7290.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 7320.0,
+          "to_m": 7860.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 7890.0,
+          "to_m": 8100.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 8130.0,
+          "to_m": 10440.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 10470.0,
+          "to_m": 10800.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 10830.0,
+          "to_m": 11010.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 11040.0,
+          "to_m": 11400.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 11430.0,
+          "to_m": 12630.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 12660.0,
+          "to_m": 12900.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 12930.0,
+          "to_m": 15000.0,
+          "class": "permanent_water"
+        }
+      ],
+      "water_contract": {
+        "first_open_water_from_m": 2040.0,
+        "first_open_water_to_m": 2160.0,
+        "first_intertidal_from_m": 2010.0,
+        "first_land_beyond_water_from_m": 5370.0
+      }
+    },
+    {
+      "offset_from_centre_deg": -12.0,
+      "bearing_true_deg": 184.6,
+      "skyline_elevation_angle_deg": -0.1567,
+      "skyline_distance_m": 18570.0,
+      "skyline_ground_z_m": 11.36,
+      "skyline_surface_class": "dry_land",
+      "skyline_landcover_class": "coconut_palmyra_grove",
+      "surface_sequence_first_15km": [
+        {
+          "from_m": 0.0,
+          "to_m": 2130.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 2160.0,
+          "to_m": 2160.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 2190.0,
+          "to_m": 2340.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 2370.0,
+          "to_m": 4920.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 4950.0,
+          "to_m": 5160.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 5190.0,
+          "to_m": 5340.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 5370.0,
+          "to_m": 5640.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 5670.0,
+          "to_m": 6150.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 6180.0,
+          "to_m": 6360.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 6390.0,
+          "to_m": 6720.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 6750.0,
+          "to_m": 7890.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 7920.0,
+          "to_m": 8130.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 8160.0,
+          "to_m": 10380.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 10410.0,
+          "to_m": 10440.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 10470.0,
+          "to_m": 11550.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 11580.0,
+          "to_m": 12360.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 12390.0,
+          "to_m": 12390.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 12420.0,
+          "to_m": 12420.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 12450.0,
+          "to_m": 12450.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 12480.0,
+          "to_m": 12480.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 12510.0,
+          "to_m": 12810.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 12840.0,
+          "to_m": 15000.0,
+          "class": "permanent_water"
+        }
+      ],
+      "water_contract": {
+        "first_open_water_from_m": 2160.0,
+        "first_open_water_to_m": 2160.0,
+        "first_intertidal_from_m": 2190.0,
+        "first_land_beyond_water_from_m": 5370.0
+      }
+    },
+    {
+      "offset_from_centre_deg": -11.0,
+      "bearing_true_deg": 185.6,
+      "skyline_elevation_angle_deg": -0.1644,
+      "skyline_distance_m": 18510.0,
+      "skyline_ground_z_m": 8.88,
+      "skyline_surface_class": "dry_land",
+      "skyline_landcover_class": "coconut_palmyra_grove",
+      "surface_sequence_first_15km": [
+        {
+          "from_m": 0.0,
+          "to_m": 2190.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 2220.0,
+          "to_m": 2220.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 2250.0,
+          "to_m": 2400.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 2430.0,
+          "to_m": 4920.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 4950.0,
+          "to_m": 5130.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 5160.0,
+          "to_m": 5310.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 5340.0,
+          "to_m": 5490.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 5520.0,
+          "to_m": 6030.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 6060.0,
+          "to_m": 6840.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 6870.0,
+          "to_m": 8010.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 8040.0,
+          "to_m": 8070.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 8100.0,
+          "to_m": 8250.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 8280.0,
+          "to_m": 10140.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 10170.0,
+          "to_m": 10230.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 10260.0,
+          "to_m": 11490.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 11520.0,
+          "to_m": 12480.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 12510.0,
+          "to_m": 12720.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 12750.0,
+          "to_m": 15000.0,
+          "class": "permanent_water"
+        }
+      ],
+      "water_contract": {
+        "first_open_water_from_m": 2220.0,
+        "first_open_water_to_m": 2220.0,
+        "first_intertidal_from_m": 2250.0,
+        "first_land_beyond_water_from_m": 5340.0
+      }
+    },
+    {
+      "offset_from_centre_deg": -10.0,
+      "bearing_true_deg": 186.6,
+      "skyline_elevation_angle_deg": -0.172,
+      "skyline_distance_m": 12030.0,
+      "skyline_ground_z_m": 12.58,
+      "skyline_surface_class": "dry_land",
+      "skyline_landcover_class": "rice_field",
+      "surface_sequence_first_15km": [
+        {
+          "from_m": 0.0,
+          "to_m": 2220.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 2250.0,
+          "to_m": 2430.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 2460.0,
+          "to_m": 4890.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 4920.0,
+          "to_m": 5160.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 5190.0,
+          "to_m": 5190.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 5220.0,
+          "to_m": 5400.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 5430.0,
+          "to_m": 5460.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 5490.0,
+          "to_m": 5880.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 5910.0,
+          "to_m": 7020.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 7050.0,
+          "to_m": 7800.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 7830.0,
+          "to_m": 8160.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 8190.0,
+          "to_m": 8340.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 8370.0,
+          "to_m": 9930.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 9960.0,
+          "to_m": 9990.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 10020.0,
+          "to_m": 10740.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 10770.0,
+          "to_m": 11100.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 11130.0,
+          "to_m": 11580.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 11610.0,
+          "to_m": 12240.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 12270.0,
+          "to_m": 12600.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 12630.0,
+          "to_m": 15000.0,
+          "class": "permanent_water"
+        }
+      ],
+      "water_contract": {
+        "first_open_water_from_m": 2460.0,
+        "first_open_water_to_m": 4890.0,
+        "first_intertidal_from_m": 2250.0,
+        "first_land_beyond_water_from_m": 5430.0
+      }
+    },
+    {
+      "offset_from_centre_deg": -9.0,
+      "bearing_true_deg": 187.6,
+      "skyline_elevation_angle_deg": -0.1821,
+      "skyline_distance_m": 12030.0,
+      "skyline_ground_z_m": 10.46,
+      "skyline_surface_class": "dry_land",
+      "skyline_landcover_class": "rice_field",
+      "surface_sequence_first_15km": [
+        {
+          "from_m": 0.0,
+          "to_m": 2250.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 2280.0,
+          "to_m": 2430.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 2460.0,
+          "to_m": 4860.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 4890.0,
+          "to_m": 5820.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 5850.0,
+          "to_m": 7140.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 7170.0,
+          "to_m": 7620.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 7650.0,
+          "to_m": 8220.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 8250.0,
+          "to_m": 8370.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 8400.0,
+          "to_m": 9690.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 9720.0,
+          "to_m": 9840.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 9870.0,
+          "to_m": 9930.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 9960.0,
+          "to_m": 10260.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 10290.0,
+          "to_m": 10440.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 10470.0,
+          "to_m": 11130.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 11160.0,
+          "to_m": 11520.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 11550.0,
+          "to_m": 12180.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 12210.0,
+          "to_m": 12270.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 12300.0,
+          "to_m": 12480.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 12510.0,
+          "to_m": 15000.0,
+          "class": "permanent_water"
+        }
+      ],
+      "water_contract": {
+        "first_open_water_from_m": 2460.0,
+        "first_open_water_to_m": 4860.0,
+        "first_intertidal_from_m": 2280.0,
+        "first_land_beyond_water_from_m": 5850.0
+      }
+    },
+    {
+      "offset_from_centre_deg": -8.0,
+      "bearing_true_deg": 188.6,
+      "skyline_elevation_angle_deg": -0.0329,
+      "skyline_distance_m": 10830.0,
+      "skyline_ground_z_m": 40.62,
+      "skyline_surface_class": "dry_land",
+      "skyline_landcover_class": "scrub",
+      "surface_sequence_first_15km": [
+        {
+          "from_m": 0.0,
+          "to_m": 2310.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 2340.0,
+          "to_m": 2430.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 2460.0,
+          "to_m": 4800.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 4830.0,
+          "to_m": 5100.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 5130.0,
+          "to_m": 5130.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 5160.0,
+          "to_m": 5280.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 5310.0,
+          "to_m": 5610.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 5640.0,
+          "to_m": 5670.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 5700.0,
+          "to_m": 5730.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 5760.0,
+          "to_m": 8160.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 8190.0,
+          "to_m": 8310.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 8340.0,
+          "to_m": 9690.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 9720.0,
+          "to_m": 9810.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 9840.0,
+          "to_m": 9840.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 9870.0,
+          "to_m": 9870.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 9900.0,
+          "to_m": 12210.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 12240.0,
+          "to_m": 12300.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 12330.0,
+          "to_m": 12540.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 12570.0,
+          "to_m": 15000.0,
+          "class": "permanent_water"
+        }
+      ],
+      "water_contract": {
+        "first_open_water_from_m": 2460.0,
+        "first_open_water_to_m": 4800.0,
+        "first_intertidal_from_m": 2340.0,
+        "first_land_beyond_water_from_m": 5640.0
+      }
+    },
+    {
+      "offset_from_centre_deg": -7.0,
+      "bearing_true_deg": 189.6,
+      "skyline_elevation_angle_deg": 0.0263,
+      "skyline_distance_m": 10920.0,
+      "skyline_ground_z_m": 51.99,
+      "skyline_surface_class": "dry_land",
+      "skyline_landcover_class": "scrub",
+      "surface_sequence_first_15km": [
+        {
+          "from_m": 0.0,
+          "to_m": 2280.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 2310.0,
+          "to_m": 2460.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 2490.0,
+          "to_m": 4770.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 4800.0,
+          "to_m": 4830.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 4860.0,
+          "to_m": 5100.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 5130.0,
+          "to_m": 5340.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 5370.0,
+          "to_m": 5520.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 5550.0,
+          "to_m": 5880.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 5910.0,
+          "to_m": 5940.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 5970.0,
+          "to_m": 8040.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 8070.0,
+          "to_m": 8220.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 8250.0,
+          "to_m": 9630.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 9660.0,
+          "to_m": 9810.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 9840.0,
+          "to_m": 12330.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 12360.0,
+          "to_m": 12450.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 12480.0,
+          "to_m": 12570.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 12600.0,
+          "to_m": 12660.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 12690.0,
+          "to_m": 12690.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 12720.0,
+          "to_m": 15000.0,
+          "class": "permanent_water"
+        }
+      ],
+      "water_contract": {
+        "first_open_water_from_m": 2490.0,
+        "first_open_water_to_m": 4770.0,
+        "first_intertidal_from_m": 2310.0,
+        "first_land_beyond_water_from_m": 5130.0
+      }
+    },
+    {
+      "offset_from_centre_deg": -6.0,
+      "bearing_true_deg": 190.6,
+      "skyline_elevation_angle_deg": 0.0495,
+      "skyline_distance_m": 12000.0,
+      "skyline_ground_z_m": 59.01,
+      "skyline_surface_class": "dry_land",
+      "skyline_landcover_class": "scrub",
+      "surface_sequence_first_15km": [
+        {
+          "from_m": 0.0,
+          "to_m": 2340.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 2370.0,
+          "to_m": 2490.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 2520.0,
+          "to_m": 4650.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 4680.0,
+          "to_m": 4920.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 4950.0,
+          "to_m": 4980.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 5010.0,
+          "to_m": 5010.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 5040.0,
+          "to_m": 5430.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 5460.0,
+          "to_m": 6030.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 6060.0,
+          "to_m": 6300.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 6330.0,
+          "to_m": 6330.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 6360.0,
+          "to_m": 7860.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 7890.0,
+          "to_m": 7890.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 7920.0,
+          "to_m": 7980.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 8010.0,
+          "to_m": 8160.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 8190.0,
+          "to_m": 9630.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 9660.0,
+          "to_m": 9780.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 9810.0,
+          "to_m": 12630.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 12660.0,
+          "to_m": 12660.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 12690.0,
+          "to_m": 12780.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 12810.0,
+          "to_m": 12960.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 12990.0,
+          "to_m": 15000.0,
+          "class": "permanent_water"
+        }
+      ],
+      "water_contract": {
+        "first_open_water_from_m": 2520.0,
+        "first_open_water_to_m": 4650.0,
+        "first_intertidal_from_m": 2370.0,
+        "first_land_beyond_water_from_m": 4950.0
+      }
+    },
+    {
+      "offset_from_centre_deg": -5.0,
+      "bearing_true_deg": 191.6,
+      "skyline_elevation_angle_deg": 0.026,
+      "skyline_distance_m": 12300.0,
+      "skyline_ground_z_m": 54.7,
+      "skyline_surface_class": "dry_land",
+      "skyline_landcover_class": "scrub",
+      "surface_sequence_first_15km": [
+        {
+          "from_m": 0.0,
+          "to_m": 2340.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 2370.0,
+          "to_m": 2520.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 2550.0,
+          "to_m": 4590.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 4620.0,
+          "to_m": 4800.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 4830.0,
+          "to_m": 5160.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 5190.0,
+          "to_m": 5580.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 5610.0,
+          "to_m": 5760.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 5790.0,
+          "to_m": 5790.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 5820.0,
+          "to_m": 5940.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 5970.0,
+          "to_m": 6870.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 6900.0,
+          "to_m": 7470.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 7500.0,
+          "to_m": 8040.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 8070.0,
+          "to_m": 9600.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 9630.0,
+          "to_m": 9780.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 9810.0,
+          "to_m": 12990.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 13020.0,
+          "to_m": 13020.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 13050.0,
+          "to_m": 13050.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 13080.0,
+          "to_m": 13230.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 13260.0,
+          "to_m": 15000.0,
+          "class": "permanent_water"
+        }
+      ],
+      "water_contract": {
+        "first_open_water_from_m": 2550.0,
+        "first_open_water_to_m": 4590.0,
+        "first_intertidal_from_m": 2370.0,
+        "first_land_beyond_water_from_m": 4830.0
+      }
+    },
+    {
+      "offset_from_centre_deg": -4.0,
+      "bearing_true_deg": 192.6,
+      "skyline_elevation_angle_deg": 0.0017,
+      "skyline_distance_m": 12750.0,
+      "skyline_ground_z_m": 50.27,
+      "skyline_surface_class": "dry_land",
+      "skyline_landcover_class": "scrub",
+      "surface_sequence_first_15km": [
+        {
+          "from_m": 0.0,
+          "to_m": 2340.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 2370.0,
+          "to_m": 2580.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 2610.0,
+          "to_m": 2610.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 2640.0,
+          "to_m": 2640.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 2670.0,
+          "to_m": 4530.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 4560.0,
+          "to_m": 4710.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 4740.0,
+          "to_m": 5010.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 5040.0,
+          "to_m": 5430.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 5460.0,
+          "to_m": 5970.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 6000.0,
+          "to_m": 6000.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 6030.0,
+          "to_m": 6090.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 6120.0,
+          "to_m": 6150.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 6180.0,
+          "to_m": 6810.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 6840.0,
+          "to_m": 7560.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 7590.0,
+          "to_m": 9690.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 9720.0,
+          "to_m": 9870.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 9900.0,
+          "to_m": 9990.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 10020.0,
+          "to_m": 10470.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 10500.0,
+          "to_m": 13200.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 13230.0,
+          "to_m": 13230.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 13260.0,
+          "to_m": 13320.0,
+          "class": "river_or_creek"
+        },
+        {
+          "from_m": 13350.0,
+          "to_m": 13410.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 13440.0,
+          "to_m": 15000.0,
+          "class": "permanent_water"
+        }
+      ],
+      "water_contract": {
+        "first_open_water_from_m": 2610.0,
+        "first_open_water_to_m": 2610.0,
+        "first_intertidal_from_m": 2370.0,
+        "first_land_beyond_water_from_m": 4740.0
+      }
+    },
+    {
+      "offset_from_centre_deg": -3.0,
+      "bearing_true_deg": 193.6,
+      "skyline_elevation_angle_deg": -0.0334,
+      "skyline_distance_m": 12990.0,
+      "skyline_ground_z_m": 42.73,
+      "skyline_surface_class": "dry_land",
+      "skyline_landcover_class": "scrub",
+      "surface_sequence_first_15km": [
+        {
+          "from_m": 0.0,
+          "to_m": 2400.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 2430.0,
+          "to_m": 2700.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 2730.0,
+          "to_m": 4530.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 4560.0,
+          "to_m": 4650.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 4680.0,
+          "to_m": 4800.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 4830.0,
+          "to_m": 5100.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 5130.0,
+          "to_m": 9930.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 9960.0,
+          "to_m": 9960.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 9990.0,
+          "to_m": 10440.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 10470.0,
+          "to_m": 10800.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 10830.0,
+          "to_m": 10860.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 10890.0,
+          "to_m": 10920.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 10950.0,
+          "to_m": 10950.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 10980.0,
+          "to_m": 11040.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 11070.0,
+          "to_m": 11400.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 11430.0,
+          "to_m": 11430.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 11460.0,
+          "to_m": 11490.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 11520.0,
+          "to_m": 11640.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 11670.0,
+          "to_m": 11670.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 11700.0,
+          "to_m": 12360.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 12390.0,
+          "to_m": 13620.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 13650.0,
+          "to_m": 14400.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 14430.0,
+          "to_m": 15000.0,
+          "class": "permanent_water"
+        }
+      ],
+      "water_contract": {
+        "first_open_water_from_m": 2730.0,
+        "first_open_water_to_m": 4530.0,
+        "first_intertidal_from_m": 2430.0,
+        "first_land_beyond_water_from_m": 4680.0
+      }
+    },
+    {
+      "offset_from_centre_deg": -2.0,
+      "bearing_true_deg": 194.6,
+      "skyline_elevation_angle_deg": -0.1082,
+      "skyline_distance_m": 13260.0,
+      "skyline_ground_z_m": 25.74,
+      "skyline_surface_class": "dry_land",
+      "skyline_landcover_class": "scrub",
+      "surface_sequence_first_15km": [
+        {
+          "from_m": 0.0,
+          "to_m": 2430.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 2460.0,
+          "to_m": 2730.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 2760.0,
+          "to_m": 4560.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 4590.0,
+          "to_m": 5010.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 5040.0,
+          "to_m": 12300.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 12330.0,
+          "to_m": 12450.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 12480.0,
+          "to_m": 13950.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 13980.0,
+          "to_m": 14040.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 14070.0,
+          "to_m": 14100.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 14130.0,
+          "to_m": 14250.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 14280.0,
+          "to_m": 14310.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 14340.0,
+          "to_m": 14490.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 14520.0,
+          "to_m": 15000.0,
+          "class": "permanent_water"
+        }
+      ],
+      "water_contract": {
+        "first_open_water_from_m": 2760.0,
+        "first_open_water_to_m": 4560.0,
+        "first_intertidal_from_m": 2460.0,
+        "first_land_beyond_water_from_m": 12480.0
+      }
+    },
+    {
+      "offset_from_centre_deg": -1.0,
+      "bearing_true_deg": 195.6,
+      "skyline_elevation_angle_deg": -0.1593,
+      "skyline_distance_m": 13260.0,
+      "skyline_ground_z_m": 13.91,
+      "skyline_surface_class": "dry_land",
+      "skyline_landcover_class": "coconut_palmyra_grove",
+      "surface_sequence_first_15km": [
+        {
+          "from_m": 0.0,
+          "to_m": 1170.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 1200.0,
+          "to_m": 1230.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 1260.0,
+          "to_m": 2550.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 2580.0,
+          "to_m": 2760.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 2790.0,
+          "to_m": 4620.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 4650.0,
+          "to_m": 4800.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 4830.0,
+          "to_m": 12390.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 12420.0,
+          "to_m": 13080.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 13110.0,
+          "to_m": 13470.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 13500.0,
+          "to_m": 13890.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 13920.0,
+          "to_m": 15000.0,
+          "class": "permanent_water"
+        }
+      ],
+      "water_contract": {
+        "first_open_water_from_m": 2790.0,
+        "first_open_water_to_m": 4620.0,
+        "first_intertidal_from_m": 1200.0,
+        "first_land_beyond_water_from_m": 13110.0
+      }
+    },
+    {
+      "offset_from_centre_deg": 0.0,
+      "bearing_true_deg": 196.6,
+      "skyline_elevation_angle_deg": -0.1855,
+      "skyline_distance_m": 24060.0,
+      "skyline_ground_z_m": 0.0,
+      "skyline_surface_class": "outside_historical_surface_model",
+      "skyline_landcover_class": "outside_historical_landcover_model",
+      "surface_sequence_first_15km": [
+        {
+          "from_m": 0.0,
+          "to_m": 1110.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 1140.0,
+          "to_m": 1140.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 1170.0,
+          "to_m": 1170.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 1200.0,
+          "to_m": 1260.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 1290.0,
+          "to_m": 2610.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 2640.0,
+          "to_m": 2790.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 2820.0,
+          "to_m": 15000.0,
+          "class": "permanent_water"
+        }
+      ],
+      "water_contract": {
+        "first_open_water_from_m": 2820.0,
+        "first_open_water_to_m": 15000.0,
+        "first_intertidal_from_m": 1140.0,
+        "first_land_beyond_water_from_m": null
+      }
+    },
+    {
+      "offset_from_centre_deg": 1.0,
+      "bearing_true_deg": 197.6,
+      "skyline_elevation_angle_deg": -0.1855,
+      "skyline_distance_m": 24060.0,
+      "skyline_ground_z_m": 0.0,
+      "skyline_surface_class": "outside_historical_surface_model",
+      "skyline_landcover_class": "outside_historical_landcover_model",
+      "surface_sequence_first_15km": [
+        {
+          "from_m": 0.0,
+          "to_m": 1050.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 1080.0,
+          "to_m": 1260.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 1290.0,
+          "to_m": 2670.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 2700.0,
+          "to_m": 2790.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 2820.0,
+          "to_m": 15000.0,
+          "class": "permanent_water"
+        }
+      ],
+      "water_contract": {
+        "first_open_water_from_m": 2820.0,
+        "first_open_water_to_m": 15000.0,
+        "first_intertidal_from_m": 1080.0,
+        "first_land_beyond_water_from_m": null
+      }
+    },
+    {
+      "offset_from_centre_deg": 2.0,
+      "bearing_true_deg": 198.6,
+      "skyline_elevation_angle_deg": -0.1855,
+      "skyline_distance_m": 24060.0,
+      "skyline_ground_z_m": 0.0,
+      "skyline_surface_class": "outside_historical_surface_model",
+      "skyline_landcover_class": "outside_historical_landcover_model",
+      "surface_sequence_first_15km": [
+        {
+          "from_m": 0.0,
+          "to_m": 1050.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 1080.0,
+          "to_m": 1320.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 1350.0,
+          "to_m": 2640.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 2670.0,
+          "to_m": 2790.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 2820.0,
+          "to_m": 15000.0,
+          "class": "permanent_water"
+        }
+      ],
+      "water_contract": {
+        "first_open_water_from_m": 2820.0,
+        "first_open_water_to_m": 15000.0,
+        "first_intertidal_from_m": 1080.0,
+        "first_land_beyond_water_from_m": null
+      }
+    },
+    {
+      "offset_from_centre_deg": 3.0,
+      "bearing_true_deg": 199.6,
+      "skyline_elevation_angle_deg": -0.1855,
+      "skyline_distance_m": 24060.0,
+      "skyline_ground_z_m": 0.0,
+      "skyline_surface_class": "outside_historical_surface_model",
+      "skyline_landcover_class": "outside_historical_landcover_model",
+      "surface_sequence_first_15km": [
+        {
+          "from_m": 0.0,
+          "to_m": 1050.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 1080.0,
+          "to_m": 1350.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 1380.0,
+          "to_m": 2610.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 2640.0,
+          "to_m": 2760.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 2790.0,
+          "to_m": 15000.0,
+          "class": "permanent_water"
+        }
+      ],
+      "water_contract": {
+        "first_open_water_from_m": 2790.0,
+        "first_open_water_to_m": 15000.0,
+        "first_intertidal_from_m": 1080.0,
+        "first_land_beyond_water_from_m": null
+      }
+    },
+    {
+      "offset_from_centre_deg": 4.0,
+      "bearing_true_deg": 200.6,
+      "skyline_elevation_angle_deg": -0.1855,
+      "skyline_distance_m": 24060.0,
+      "skyline_ground_z_m": 0.0,
+      "skyline_surface_class": "outside_historical_surface_model",
+      "skyline_landcover_class": "outside_historical_landcover_model",
+      "surface_sequence_first_15km": [
+        {
+          "from_m": 0.0,
+          "to_m": 990.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 1020.0,
+          "to_m": 1380.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 1410.0,
+          "to_m": 2310.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 2340.0,
+          "to_m": 2370.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 2400.0,
+          "to_m": 2430.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 2460.0,
+          "to_m": 2730.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 2760.0,
+          "to_m": 15000.0,
+          "class": "permanent_water"
+        }
+      ],
+      "water_contract": {
+        "first_open_water_from_m": 2760.0,
+        "first_open_water_to_m": 15000.0,
+        "first_intertidal_from_m": 1020.0,
+        "first_land_beyond_water_from_m": null
+      }
+    },
+    {
+      "offset_from_centre_deg": 5.0,
+      "bearing_true_deg": 201.6,
+      "skyline_elevation_angle_deg": -0.1855,
+      "skyline_distance_m": 24060.0,
+      "skyline_ground_z_m": 0.0,
+      "skyline_surface_class": "outside_historical_surface_model",
+      "skyline_landcover_class": "outside_historical_landcover_model",
+      "surface_sequence_first_15km": [
+        {
+          "from_m": 0.0,
+          "to_m": 990.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 1020.0,
+          "to_m": 1470.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 1500.0,
+          "to_m": 1650.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 1680.0,
+          "to_m": 1800.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 1830.0,
+          "to_m": 2070.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 2100.0,
+          "to_m": 2190.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 2220.0,
+          "to_m": 2220.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 2250.0,
+          "to_m": 2250.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 2280.0,
+          "to_m": 2280.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 2310.0,
+          "to_m": 2730.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 2760.0,
+          "to_m": 15000.0,
+          "class": "permanent_water"
+        }
+      ],
+      "water_contract": {
+        "first_open_water_from_m": 2760.0,
+        "first_open_water_to_m": 15000.0,
+        "first_intertidal_from_m": 1020.0,
+        "first_land_beyond_water_from_m": null
+      }
+    },
+    {
+      "offset_from_centre_deg": 6.0,
+      "bearing_true_deg": 202.6,
+      "skyline_elevation_angle_deg": -0.1855,
+      "skyline_distance_m": 24060.0,
+      "skyline_ground_z_m": 0.0,
+      "skyline_surface_class": "outside_historical_surface_model",
+      "skyline_landcover_class": "outside_historical_landcover_model",
+      "surface_sequence_first_15km": [
+        {
+          "from_m": 0.0,
+          "to_m": 990.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 1020.0,
+          "to_m": 1470.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 1500.0,
+          "to_m": 1530.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 1560.0,
+          "to_m": 2640.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 2670.0,
+          "to_m": 15000.0,
+          "class": "permanent_water"
+        }
+      ],
+      "water_contract": {
+        "first_open_water_from_m": 2670.0,
+        "first_open_water_to_m": 15000.0,
+        "first_intertidal_from_m": 1020.0,
+        "first_land_beyond_water_from_m": null
+      }
+    },
+    {
+      "offset_from_centre_deg": 7.0,
+      "bearing_true_deg": 203.6,
+      "skyline_elevation_angle_deg": -0.1855,
+      "skyline_distance_m": 24060.0,
+      "skyline_ground_z_m": 0.0,
+      "skyline_surface_class": "outside_historical_surface_model",
+      "skyline_landcover_class": "outside_historical_landcover_model",
+      "surface_sequence_first_15km": [
+        {
+          "from_m": 0.0,
+          "to_m": 960.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 990.0,
+          "to_m": 1170.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 1200.0,
+          "to_m": 1200.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 1230.0,
+          "to_m": 2490.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 2520.0,
+          "to_m": 2520.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 2550.0,
+          "to_m": 2550.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 2580.0,
+          "to_m": 15000.0,
+          "class": "permanent_water"
+        }
+      ],
+      "water_contract": {
+        "first_open_water_from_m": 1200.0,
+        "first_open_water_to_m": 1200.0,
+        "first_intertidal_from_m": 990.0,
+        "first_land_beyond_water_from_m": null
+      }
+    },
+    {
+      "offset_from_centre_deg": 8.0,
+      "bearing_true_deg": 204.6,
+      "skyline_elevation_angle_deg": -0.1855,
+      "skyline_distance_m": 24060.0,
+      "skyline_ground_z_m": 0.0,
+      "skyline_surface_class": "outside_historical_surface_model",
+      "skyline_landcover_class": "outside_historical_landcover_model",
+      "surface_sequence_first_15km": [
+        {
+          "from_m": 0.0,
+          "to_m": 930.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 960.0,
+          "to_m": 1110.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 1140.0,
+          "to_m": 1230.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 1260.0,
+          "to_m": 2370.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 2400.0,
+          "to_m": 15000.0,
+          "class": "permanent_water"
+        }
+      ],
+      "water_contract": {
+        "first_open_water_from_m": 1140.0,
+        "first_open_water_to_m": 1230.0,
+        "first_intertidal_from_m": 960.0,
+        "first_land_beyond_water_from_m": null
+      }
+    },
+    {
+      "offset_from_centre_deg": 9.0,
+      "bearing_true_deg": 205.6,
+      "skyline_elevation_angle_deg": -0.1855,
+      "skyline_distance_m": 24060.0,
+      "skyline_ground_z_m": 0.0,
+      "skyline_surface_class": "outside_historical_surface_model",
+      "skyline_landcover_class": "outside_historical_landcover_model",
+      "surface_sequence_first_15km": [
+        {
+          "from_m": 0.0,
+          "to_m": 930.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 960.0,
+          "to_m": 1110.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 1140.0,
+          "to_m": 1320.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 1350.0,
+          "to_m": 2100.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 2130.0,
+          "to_m": 15000.0,
+          "class": "permanent_water"
+        }
+      ],
+      "water_contract": {
+        "first_open_water_from_m": 1140.0,
+        "first_open_water_to_m": 1320.0,
+        "first_intertidal_from_m": 960.0,
+        "first_land_beyond_water_from_m": null
+      }
+    },
+    {
+      "offset_from_centre_deg": 10.0,
+      "bearing_true_deg": 206.6,
+      "skyline_elevation_angle_deg": -0.1855,
+      "skyline_distance_m": 24060.0,
+      "skyline_ground_z_m": 0.0,
+      "skyline_surface_class": "outside_historical_surface_model",
+      "skyline_landcover_class": "outside_historical_landcover_model",
+      "surface_sequence_first_15km": [
+        {
+          "from_m": 0.0,
+          "to_m": 930.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 960.0,
+          "to_m": 1110.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 1140.0,
+          "to_m": 1350.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 1380.0,
+          "to_m": 1620.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 1650.0,
+          "to_m": 1650.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 1680.0,
+          "to_m": 1710.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 1740.0,
+          "to_m": 1800.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 1830.0,
+          "to_m": 1830.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 1860.0,
+          "to_m": 1860.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 1890.0,
+          "to_m": 1890.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 1920.0,
+          "to_m": 1920.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 1950.0,
+          "to_m": 1950.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 1980.0,
+          "to_m": 15000.0,
+          "class": "permanent_water"
+        }
+      ],
+      "water_contract": {
+        "first_open_water_from_m": 1140.0,
+        "first_open_water_to_m": 1350.0,
+        "first_intertidal_from_m": 960.0,
+        "first_land_beyond_water_from_m": null
+      }
+    },
+    {
+      "offset_from_centre_deg": 11.0,
+      "bearing_true_deg": 207.6,
+      "skyline_elevation_angle_deg": -0.1855,
+      "skyline_distance_m": 24060.0,
+      "skyline_ground_z_m": 0.0,
+      "skyline_surface_class": "outside_historical_surface_model",
+      "skyline_landcover_class": "outside_historical_landcover_model",
+      "surface_sequence_first_15km": [
+        {
+          "from_m": 0.0,
+          "to_m": 930.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 960.0,
+          "to_m": 1020.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 1050.0,
+          "to_m": 1050.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 1080.0,
+          "to_m": 1080.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 1110.0,
+          "to_m": 1410.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 1440.0,
+          "to_m": 1590.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 1620.0,
+          "to_m": 15000.0,
+          "class": "permanent_water"
+        }
+      ],
+      "water_contract": {
+        "first_open_water_from_m": 1050.0,
+        "first_open_water_to_m": 1050.0,
+        "first_intertidal_from_m": 960.0,
+        "first_land_beyond_water_from_m": null
+      }
+    },
+    {
+      "offset_from_centre_deg": 12.0,
+      "bearing_true_deg": 208.6,
+      "skyline_elevation_angle_deg": -0.1855,
+      "skyline_distance_m": 24060.0,
+      "skyline_ground_z_m": 0.0,
+      "skyline_surface_class": "outside_historical_surface_model",
+      "skyline_landcover_class": "outside_historical_landcover_model",
+      "surface_sequence_first_15km": [
+        {
+          "from_m": 0.0,
+          "to_m": 930.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 960.0,
+          "to_m": 1080.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 1110.0,
+          "to_m": 1440.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 1470.0,
+          "to_m": 1470.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 1500.0,
+          "to_m": 14940.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 14970.0,
+          "to_m": 15000.0,
+          "class": "outside_historical_surface_model"
+        }
+      ],
+      "water_contract": {
+        "first_open_water_from_m": 1110.0,
+        "first_open_water_to_m": 1440.0,
+        "first_intertidal_from_m": 960.0,
+        "first_land_beyond_water_from_m": null
+      }
+    },
+    {
+      "offset_from_centre_deg": 13.0,
+      "bearing_true_deg": 209.6,
+      "skyline_elevation_angle_deg": -0.1855,
+      "skyline_distance_m": 24060.0,
+      "skyline_ground_z_m": 0.0,
+      "skyline_surface_class": "outside_historical_surface_model",
+      "skyline_landcover_class": "outside_historical_landcover_model",
+      "surface_sequence_first_15km": [
+        {
+          "from_m": 0.0,
+          "to_m": 900.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 930.0,
+          "to_m": 1080.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 1110.0,
+          "to_m": 14490.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 14520.0,
+          "to_m": 15000.0,
+          "class": "outside_historical_surface_model"
+        }
+      ],
+      "water_contract": {
+        "first_open_water_from_m": 1110.0,
+        "first_open_water_to_m": 14490.0,
+        "first_intertidal_from_m": 930.0,
+        "first_land_beyond_water_from_m": null
+      }
+    },
+    {
+      "offset_from_centre_deg": 14.0,
+      "bearing_true_deg": 210.6,
+      "skyline_elevation_angle_deg": -0.1855,
+      "skyline_distance_m": 24060.0,
+      "skyline_ground_z_m": 0.0,
+      "skyline_surface_class": "outside_historical_surface_model",
+      "skyline_landcover_class": "outside_historical_landcover_model",
+      "surface_sequence_first_15km": [
+        {
+          "from_m": 0.0,
+          "to_m": 930.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 960.0,
+          "to_m": 1050.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 1080.0,
+          "to_m": 14070.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 14100.0,
+          "to_m": 15000.0,
+          "class": "outside_historical_surface_model"
+        }
+      ],
+      "water_contract": {
+        "first_open_water_from_m": 1080.0,
+        "first_open_water_to_m": 14070.0,
+        "first_intertidal_from_m": 960.0,
+        "first_land_beyond_water_from_m": null
+      }
+    },
+    {
+      "offset_from_centre_deg": 15.0,
+      "bearing_true_deg": 211.6,
+      "skyline_elevation_angle_deg": -0.1855,
+      "skyline_distance_m": 24060.0,
+      "skyline_ground_z_m": 0.0,
+      "skyline_surface_class": "outside_historical_surface_model",
+      "skyline_landcover_class": "outside_historical_landcover_model",
+      "surface_sequence_first_15km": [
+        {
+          "from_m": 0.0,
+          "to_m": 900.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 930.0,
+          "to_m": 1050.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 1080.0,
+          "to_m": 13680.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 13710.0,
+          "to_m": 15000.0,
+          "class": "outside_historical_surface_model"
+        }
+      ],
+      "water_contract": {
+        "first_open_water_from_m": 1080.0,
+        "first_open_water_to_m": 13680.0,
+        "first_intertidal_from_m": 930.0,
+        "first_land_beyond_water_from_m": null
+      }
+    },
+    {
+      "offset_from_centre_deg": 16.0,
+      "bearing_true_deg": 212.6,
+      "skyline_elevation_angle_deg": -0.1855,
+      "skyline_distance_m": 24060.0,
+      "skyline_ground_z_m": 0.0,
+      "skyline_surface_class": "outside_historical_surface_model",
+      "skyline_landcover_class": "outside_historical_landcover_model",
+      "surface_sequence_first_15km": [
+        {
+          "from_m": 0.0,
+          "to_m": 900.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 930.0,
+          "to_m": 1050.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 1080.0,
+          "to_m": 13320.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 13350.0,
+          "to_m": 15000.0,
+          "class": "outside_historical_surface_model"
+        }
+      ],
+      "water_contract": {
+        "first_open_water_from_m": 1080.0,
+        "first_open_water_to_m": 13320.0,
+        "first_intertidal_from_m": 930.0,
+        "first_land_beyond_water_from_m": null
+      }
+    },
+    {
+      "offset_from_centre_deg": 17.0,
+      "bearing_true_deg": 213.6,
+      "skyline_elevation_angle_deg": -0.1855,
+      "skyline_distance_m": 24060.0,
+      "skyline_ground_z_m": 0.0,
+      "skyline_surface_class": "outside_historical_surface_model",
+      "skyline_landcover_class": "outside_historical_landcover_model",
+      "surface_sequence_first_15km": [
+        {
+          "from_m": 0.0,
+          "to_m": 900.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 930.0,
+          "to_m": 1050.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 1080.0,
+          "to_m": 12990.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 13020.0,
+          "to_m": 15000.0,
+          "class": "outside_historical_surface_model"
+        }
+      ],
+      "water_contract": {
+        "first_open_water_from_m": 1080.0,
+        "first_open_water_to_m": 12990.0,
+        "first_intertidal_from_m": 930.0,
+        "first_land_beyond_water_from_m": null
+      }
+    },
+    {
+      "offset_from_centre_deg": 18.0,
+      "bearing_true_deg": 214.6,
+      "skyline_elevation_angle_deg": -0.1855,
+      "skyline_distance_m": 24060.0,
+      "skyline_ground_z_m": 0.0,
+      "skyline_surface_class": "outside_historical_surface_model",
+      "skyline_landcover_class": "outside_historical_landcover_model",
+      "surface_sequence_first_15km": [
+        {
+          "from_m": 0.0,
+          "to_m": 900.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 930.0,
+          "to_m": 1050.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 1080.0,
+          "to_m": 12660.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 12690.0,
+          "to_m": 15000.0,
+          "class": "outside_historical_surface_model"
+        }
+      ],
+      "water_contract": {
+        "first_open_water_from_m": 1080.0,
+        "first_open_water_to_m": 12660.0,
+        "first_intertidal_from_m": 930.0,
+        "first_land_beyond_water_from_m": null
+      }
+    },
+    {
+      "offset_from_centre_deg": 19.0,
+      "bearing_true_deg": 215.6,
+      "skyline_elevation_angle_deg": -0.1855,
+      "skyline_distance_m": 24060.0,
+      "skyline_ground_z_m": 0.0,
+      "skyline_surface_class": "outside_historical_surface_model",
+      "skyline_landcover_class": "outside_historical_landcover_model",
+      "surface_sequence_first_15km": [
+        {
+          "from_m": 0.0,
+          "to_m": 900.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 930.0,
+          "to_m": 1050.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 1080.0,
+          "to_m": 12360.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 12390.0,
+          "to_m": 15000.0,
+          "class": "outside_historical_surface_model"
+        }
+      ],
+      "water_contract": {
+        "first_open_water_from_m": 1080.0,
+        "first_open_water_to_m": 12360.0,
+        "first_intertidal_from_m": 930.0,
+        "first_land_beyond_water_from_m": null
+      }
+    },
+    {
+      "offset_from_centre_deg": 20.0,
+      "bearing_true_deg": 216.6,
+      "skyline_elevation_angle_deg": -0.1855,
+      "skyline_distance_m": 24060.0,
+      "skyline_ground_z_m": 0.0,
+      "skyline_surface_class": "outside_historical_surface_model",
+      "skyline_landcover_class": "outside_historical_landcover_model",
+      "surface_sequence_first_15km": [
+        {
+          "from_m": 0.0,
+          "to_m": 900.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 930.0,
+          "to_m": 1020.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 1050.0,
+          "to_m": 12060.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 12090.0,
+          "to_m": 15000.0,
+          "class": "outside_historical_surface_model"
+        }
+      ],
+      "water_contract": {
+        "first_open_water_from_m": 1050.0,
+        "first_open_water_to_m": 12060.0,
+        "first_intertidal_from_m": 930.0,
+        "first_land_beyond_water_from_m": null
+      }
+    },
+    {
+      "offset_from_centre_deg": 21.0,
+      "bearing_true_deg": 217.6,
+      "skyline_elevation_angle_deg": -0.1855,
+      "skyline_distance_m": 24060.0,
+      "skyline_ground_z_m": 0.0,
+      "skyline_surface_class": "outside_historical_surface_model",
+      "skyline_landcover_class": "outside_historical_landcover_model",
+      "surface_sequence_first_15km": [
+        {
+          "from_m": 0.0,
+          "to_m": 900.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 930.0,
+          "to_m": 1050.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 1080.0,
+          "to_m": 11790.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 11820.0,
+          "to_m": 15000.0,
+          "class": "outside_historical_surface_model"
+        }
+      ],
+      "water_contract": {
+        "first_open_water_from_m": 1080.0,
+        "first_open_water_to_m": 11790.0,
+        "first_intertidal_from_m": 930.0,
+        "first_land_beyond_water_from_m": null
+      }
+    },
+    {
+      "offset_from_centre_deg": 22.0,
+      "bearing_true_deg": 218.6,
+      "skyline_elevation_angle_deg": -0.1855,
+      "skyline_distance_m": 24060.0,
+      "skyline_ground_z_m": 0.0,
+      "skyline_surface_class": "outside_historical_surface_model",
+      "skyline_landcover_class": "outside_historical_landcover_model",
+      "surface_sequence_first_15km": [
+        {
+          "from_m": 0.0,
+          "to_m": 900.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 930.0,
+          "to_m": 1050.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 1080.0,
+          "to_m": 11550.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 11580.0,
+          "to_m": 15000.0,
+          "class": "outside_historical_surface_model"
+        }
+      ],
+      "water_contract": {
+        "first_open_water_from_m": 1080.0,
+        "first_open_water_to_m": 11550.0,
+        "first_intertidal_from_m": 930.0,
+        "first_land_beyond_water_from_m": null
+      }
+    },
+    {
+      "offset_from_centre_deg": 23.0,
+      "bearing_true_deg": 219.6,
+      "skyline_elevation_angle_deg": -0.1855,
+      "skyline_distance_m": 24060.0,
+      "skyline_ground_z_m": 0.0,
+      "skyline_surface_class": "outside_historical_surface_model",
+      "skyline_landcover_class": "outside_historical_landcover_model",
+      "surface_sequence_first_15km": [
+        {
+          "from_m": 0.0,
+          "to_m": 870.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 900.0,
+          "to_m": 1020.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 1050.0,
+          "to_m": 11310.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 11340.0,
+          "to_m": 15000.0,
+          "class": "outside_historical_surface_model"
+        }
+      ],
+      "water_contract": {
+        "first_open_water_from_m": 1050.0,
+        "first_open_water_to_m": 11310.0,
+        "first_intertidal_from_m": 900.0,
+        "first_land_beyond_water_from_m": null
+      }
+    },
+    {
+      "offset_from_centre_deg": 24.0,
+      "bearing_true_deg": 220.6,
+      "skyline_elevation_angle_deg": -0.1855,
+      "skyline_distance_m": 24060.0,
+      "skyline_ground_z_m": 0.0,
+      "skyline_surface_class": "outside_historical_surface_model",
+      "skyline_landcover_class": "outside_historical_landcover_model",
+      "surface_sequence_first_15km": [
+        {
+          "from_m": 0.0,
+          "to_m": 870.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 900.0,
+          "to_m": 1050.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 1080.0,
+          "to_m": 11070.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 11100.0,
+          "to_m": 15000.0,
+          "class": "outside_historical_surface_model"
+        }
+      ],
+      "water_contract": {
+        "first_open_water_from_m": 1080.0,
+        "first_open_water_to_m": 11070.0,
+        "first_intertidal_from_m": 900.0,
+        "first_land_beyond_water_from_m": null
+      }
+    },
+    {
+      "offset_from_centre_deg": 25.0,
+      "bearing_true_deg": 221.6,
+      "skyline_elevation_angle_deg": -0.1855,
+      "skyline_distance_m": 24060.0,
+      "skyline_ground_z_m": 0.0,
+      "skyline_surface_class": "outside_historical_surface_model",
+      "skyline_landcover_class": "outside_historical_landcover_model",
+      "surface_sequence_first_15km": [
+        {
+          "from_m": 0.0,
+          "to_m": 840.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 870.0,
+          "to_m": 1020.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 1050.0,
+          "to_m": 10860.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 10890.0,
+          "to_m": 15000.0,
+          "class": "outside_historical_surface_model"
+        }
+      ],
+      "water_contract": {
+        "first_open_water_from_m": 1050.0,
+        "first_open_water_to_m": 10860.0,
+        "first_intertidal_from_m": 870.0,
+        "first_land_beyond_water_from_m": null
+      }
+    },
+    {
+      "offset_from_centre_deg": 26.0,
+      "bearing_true_deg": 222.6,
+      "skyline_elevation_angle_deg": -0.1855,
+      "skyline_distance_m": 24060.0,
+      "skyline_ground_z_m": 0.0,
+      "skyline_surface_class": "outside_historical_surface_model",
+      "skyline_landcover_class": "outside_historical_landcover_model",
+      "surface_sequence_first_15km": [
+        {
+          "from_m": 0.0,
+          "to_m": 780.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 810.0,
+          "to_m": 990.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 1020.0,
+          "to_m": 10650.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 10680.0,
+          "to_m": 15000.0,
+          "class": "outside_historical_surface_model"
+        }
+      ],
+      "water_contract": {
+        "first_open_water_from_m": 1020.0,
+        "first_open_water_to_m": 10650.0,
+        "first_intertidal_from_m": 810.0,
+        "first_land_beyond_water_from_m": null
+      }
+    },
+    {
+      "offset_from_centre_deg": 27.0,
+      "bearing_true_deg": 223.6,
+      "skyline_elevation_angle_deg": -0.1855,
+      "skyline_distance_m": 24060.0,
+      "skyline_ground_z_m": 0.0,
+      "skyline_surface_class": "outside_historical_surface_model",
+      "skyline_landcover_class": "outside_historical_landcover_model",
+      "surface_sequence_first_15km": [
+        {
+          "from_m": 0.0,
+          "to_m": 780.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 810.0,
+          "to_m": 990.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 1020.0,
+          "to_m": 10470.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 10500.0,
+          "to_m": 15000.0,
+          "class": "outside_historical_surface_model"
+        }
+      ],
+      "water_contract": {
+        "first_open_water_from_m": 1020.0,
+        "first_open_water_to_m": 10470.0,
+        "first_intertidal_from_m": 810.0,
+        "first_land_beyond_water_from_m": null
+      }
+    },
+    {
+      "offset_from_centre_deg": 28.0,
+      "bearing_true_deg": 224.6,
+      "skyline_elevation_angle_deg": -0.1855,
+      "skyline_distance_m": 24060.0,
+      "skyline_ground_z_m": 0.0,
+      "skyline_surface_class": "outside_historical_surface_model",
+      "skyline_landcover_class": "outside_historical_landcover_model",
+      "surface_sequence_first_15km": [
+        {
+          "from_m": 0.0,
+          "to_m": 750.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 780.0,
+          "to_m": 990.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 1020.0,
+          "to_m": 10290.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 10320.0,
+          "to_m": 15000.0,
+          "class": "outside_historical_surface_model"
+        }
+      ],
+      "water_contract": {
+        "first_open_water_from_m": 1020.0,
+        "first_open_water_to_m": 10290.0,
+        "first_intertidal_from_m": 780.0,
+        "first_land_beyond_water_from_m": null
+      }
+    },
+    {
+      "offset_from_centre_deg": 29.0,
+      "bearing_true_deg": 225.6,
+      "skyline_elevation_angle_deg": -0.1855,
+      "skyline_distance_m": 24060.0,
+      "skyline_ground_z_m": 0.0,
+      "skyline_surface_class": "outside_historical_surface_model",
+      "skyline_landcover_class": "outside_historical_landcover_model",
+      "surface_sequence_first_15km": [
+        {
+          "from_m": 0.0,
+          "to_m": 750.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 780.0,
+          "to_m": 990.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 1020.0,
+          "to_m": 10110.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 10140.0,
+          "to_m": 15000.0,
+          "class": "outside_historical_surface_model"
+        }
+      ],
+      "water_contract": {
+        "first_open_water_from_m": 1020.0,
+        "first_open_water_to_m": 10110.0,
+        "first_intertidal_from_m": 780.0,
+        "first_land_beyond_water_from_m": null
+      }
+    },
+    {
+      "offset_from_centre_deg": 30.0,
+      "bearing_true_deg": 226.6,
+      "skyline_elevation_angle_deg": -0.1855,
+      "skyline_distance_m": 24060.0,
+      "skyline_ground_z_m": 0.0,
+      "skyline_surface_class": "outside_historical_surface_model",
+      "skyline_landcover_class": "outside_historical_landcover_model",
+      "surface_sequence_first_15km": [
+        {
+          "from_m": 0.0,
+          "to_m": 720.0,
+          "class": "dry_land"
+        },
+        {
+          "from_m": 750.0,
+          "to_m": 960.0,
+          "class": "intertidal"
+        },
+        {
+          "from_m": 990.0,
+          "to_m": 9960.0,
+          "class": "permanent_water"
+        },
+        {
+          "from_m": 9990.0,
+          "to_m": 15000.0,
+          "class": "outside_historical_surface_model"
+        }
+      ],
+      "water_contract": {
+        "first_open_water_from_m": 990.0,
+        "first_open_water_to_m": 9960.0,
+        "first_intertidal_from_m": 750.0,
+        "first_land_beyond_water_from_m": null
+      }
+    }
+  ],
+  "render_contract": {
+    "must_preserve": [
+      "left/right positions are determined only by signed angular offsets",
+      "water and land bands follow the per-ray camera-space surface sequences",
+      "terrain-visible, marginal and occluded targets retain those statuses",
+      "apparent landmark scale follows calculated angular height and width",
+      "distant terrain follows the calculated skyline rather than picturesque invention"
+    ],
+    "must_exclude": [
+      "No modern buildings, roads, railways, bridges, causeways, seawalls, reclamation or landfill.",
+      "No structure or architectural phase whose supplied validity interval begins after the snapshot year.",
+      "No church, chapel, mosque, shrine, fort, tower, bastion, monumental gate or other landmark-like structure unless it appears as target_type=landmark in camera_space_targets_left_to_right.",
+      "Do not duplicate a named landmark: each target may have at most one architectural depiction at its calculated screen position.",
+      "Generic settlement compounds must remain low vernacular domestic or working buildings and must not acquire religious, military or monumental silhouettes.",
+      "No uniformly scattered carpet of identical houses.",
+      "No opaque wall of vegetation that erases the calculated geography.",
+      "No landmark larger than its apparent-angle range permits.",
+      "Do not pull Mahim earlier fortified site into the frame; calculated offset is -41.3°.",
+      "Do not pull Makhdoom Ali Mahimi mosque and shrine into the frame; calculated offset is -41.1°."
+    ],
+    "reference_policy": {
+      "allowed": [
+        "this camera-space contract and its camera-space verification plate",
+        "Stage-1 and Stage-2 geospatial data",
+        "historical research claims and textual architectural constraints",
+        "James Wales historical aquatints solely for medium and engraving language"
+      ],
+      "forbidden": [
+        "north-up plan maps as image-composition references",
+        "old or modern photographs previously supplied in the project",
+        "all previous AI paintings and generated reconstructions"
+      ]
+    }
+  },
+  "pre_generation_gate": {
+    "checks": [
+      {
+        "check": "screen axes resolved",
+        "result": "pass"
+      },
+      {
+        "check": "one terrain/surface ray per whole degree compiled",
+        "result": "pass",
+        "expected": 61,
+        "observed": 61
+      },
+      {
+        "check": "targets converted to signed screen offsets",
+        "result": "pass",
+        "observed": 8
+      },
+      {
+        "check": "every in-frame target has apparent scale and uncertainty-based visibility",
+        "result": "pass"
+      },
+      {
+        "check": "every in-frame landmark carries coordinate provenance",
+        "result": "pass"
+      },
+      {
+        "check": "every intervening blocker has resolved surface and landcover codes",
+        "result": "pass"
+      },
+      {
+        "check": "earth curvature and refraction applied",
+        "result": "pass"
+      },
+      {
+        "check": "north-up plan excluded from generation references",
+        "result": "pass"
+      }
+    ],
+    "status": "pass"
+  }
+}

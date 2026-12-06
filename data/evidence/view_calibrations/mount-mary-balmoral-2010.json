@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.0",
+  "calibration_id": "CAL-MOUNT-MARY-BALMORAL-2010-01",
+  "status": "provisional",
+  "source": {
+    "source_type": "user_supplied_modern_photograph",
+    "represented_date": "circa 2010",
+    "local_locator": "data/evidence/source_photographs/mount-mary-balmoral-c2010-stacked.png",
+    "sha256": "04a463f9e062eaaca56a96dea7d1baba3b6e74c5b11a1e46251daebe7113a4cc",
+    "rights_status": "photographer_owned_publication_permission_granted",
+    "copyright_holder": "project creator and photographer",
+    "redistribution_permitted": true,
+    "reuse_licence": "not_yet_selected_copyright_retained",
+    "permission_recorded_date": "2026-12-05",
+    "notes": "Top panel only. The photographer identifies the camera as an eleventh-floor view from Balmoral Hall and authorised publication in the Reclaiming Bombay repository."
+  },
+  "image": {
+    "container_width_px": 1080,
+    "container_height_px": 1350,
+    "calibration_crop_xywh_px": [90, 0, 900, 678],
+    "crop_aspect_ratio": 1.3274,
+    "building_edge_visible": "right border",
+    "crop_uncertainty_px": 3
+  },
+  "camera_site": {
+    "longitude": 72.8229404,
+    "latitude": 19.0496029,
+    "horizontal_uncertainty_m": 35,
+    "coordinate_source": "https://www.geocords.com/place/bal-moral-hall-7-mount-mary-rd-bal-moral-hall-neelam-apartment-2-road-mount-mary-bandra-west-mumbai-maharashtra-400050-india-195900/",
+    "platform_description": "eleventh floor, user supplied",
+    "observer_elevation_m_range": [58, 75],
+    "observer_elevation_status": "estimated_not_surveyed"
+  },
+  "terrain_observations": [
+    {
+      "feature_id": "TV09",
+      "name": "Neat's Tongue / Trombay summit and ridge",
+      "model_bearing_true_deg": 102.3421,
+      "model_distance_m": 10121.4,
+      "summit_crop_pixel_xy": [405, 343],
+      "summit_pixel_uncertainty": 18,
+      "observed_ridge_crop_x_range_px": [205, 700],
+      "ridge_edge_uncertainty_px": 35,
+      "observation_role": "immutable terrain silhouette only"
+    }
+  ],
+  "solved_camera": {
+    "method": "provisional manual rectilinear silhouette registration against the corrected 30 m DEM; one broad terrain feature, therefore ranges rather than a unique solution",
+    "horizontal_fov_deg_range": [48, 58],
+    "centre_bearing_true_deg_range": [102, 106],
+    "best_estimate_horizontal_fov_deg": 53,
+    "best_estimate_centre_bearing_true_deg": 104,
+    "pitch_deg_range": [-5, 1],
+    "roll_deg_range": [-1, 1],
+    "solution_confidence": "low_to_medium",
+    "requires_additional_tie_points": true
+  },
+  "derived_historical_scene_preset": {
+    "purpose": "retain Santa Ana at the extreme left while preserving photographically calibrated Trombay scale",
+    "bearing_true_deg": 102,
+    "horizontal_fov_deg": 62,
+    "projection_model": "rectilinear",
+    "observer_policy": "use historical ground-level camera, not the modern eleventh-floor elevation",
+    "derivation": "widened from the provisional 48-58 degree photographic solution just enough to include the registered Santa Ana bearing"
+  },
+  "use_policy": {
+    "terrain_and_camera_only": true,
+    "historical_shoreline_from_photo": false,
+    "historical_buildings_from_photo": false,
+    "historical_vegetation_from_photo": false,
+    "modern_reclamation_from_photo": false
+  },
+  "limitations": [
+    "The original standalone uncropped photograph and EXIF metadata were unavailable; the published evidence is the stacked composition supplied by the photographer.",
+    "The stacked social-media composition may have resized or cropped the source photograph.",
+    "Only one broad terrain feature has been manually registered, so bearing and field of view remain correlated.",
+    "Modern buildings obscure portions of the terrain base and all modern shoreline evidence is temporally inapplicable to 1640."
+  ]
+}

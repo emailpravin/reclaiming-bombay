@@ -1,0 +1,32 @@
+{
+  "scene_id": "mount-mary-summit-ese-calibrated62",
+  "snapshot_year": 1640,
+  "camera": {
+    "longitude": 72.8225061,
+    "latitude": 19.0469307,
+    "observer_elevation_m": 33.71,
+    "bearing_true_deg": 102.0,
+    "horizontal_fov_deg": 62.0,
+    "projection_model": "rectilinear",
+    "perceptual_intent": "normal_photographic_view"
+  },
+  "camera_calibration": "data/evidence/view_calibrations/mount-mary-balmoral-2010.json",
+  "calibration_use": "terrain and camera scale only; historical camera remains at ground-level eye height",
+  "geometry_control": "outputs/scenes/1640/mount-mary-summit-ese-calibrated62/mount-mary-summit-ese-calibrated62_geometry_control.png",
+  "scene_manifest": "outputs/scenes/1640/mount-mary-summit-ese-calibrated62/mount-mary-summit-ese-calibrated62_camera_space_manifest.json",
+  "prompt_record": "outputs/scenes/1640/mount-mary-summit-ese-calibrated62/mount-mary-summit-ese-calibrated62-imagegen-prompt.md",
+  "generation_method": "built-in image generation",
+  "unlocked_texture_source": {
+    "path": "outputs/scenes/1640/mount-mary-summit-ese-calibrated62/mount-mary-summit-ese-calibrated62-aquatint-unlocked-v1.png",
+    "sha256": "a8276c18e3d8e1d0b6a756f77d63b2c6f4985e0959f968fddc8ee699fae5dccc",
+    "status": "non_publishable_unlocked_texture"
+  },
+  "geometry_locked_output": {
+    "path": "outputs/scenes/1640/mount-mary-summit-ese-calibrated62/mount-mary-summit-ese-calibrated62-geometry-locked-v1.png",
+    "sha256": "0a769c1b8fb1b1a5e566b27b8e5818fc15025651720d8d3b9526eceaf3595d97",
+    "geometry_lock_report": "outputs/scenes/1640/mount-mary-summit-ese-calibrated62/mount-mary-summit-ese-calibrated62-geometry-locked-v1-geometry-lock-report.json",
+    "skyline_qa_overlay": "outputs/scenes/1640/mount-mary-summit-ese-calibrated62/mount-mary-summit-ese-calibrated62-geometry-locked-v1-skyline-qa.png"
+  },
+  "human_review_status": "skyline_locked_pending_landmark_identity_review",
+  "review_notes": "The Trombay ridge now has photographically calibrated visual mass without changing DEM distance or elevation. The calibration is provisional because only one broad terrain silhouette and no EXIF metadata were available."
+}

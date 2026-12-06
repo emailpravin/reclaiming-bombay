@@ -1,0 +1,71 @@
+{
+  "status": "passed",
+  "failures": [],
+  "viewpoints": {
+    "VP01": {
+      "passed": true,
+      "legacy_target_count": 4,
+      "canonical_target_count": 4,
+      "target_ids_match": true,
+      "missing_legacy_targets": [],
+      "accepted_new_targets": [],
+      "unreviewed_new_targets": [],
+      "target_field_differences": [],
+      "accepted_intentional_differences": [
+        {
+          "target_id": "BM_LM05",
+          "field": "apparent_height_deg",
+          "legacy": 0.1674,
+          "canonical": 0.1004,
+          "reason": "BM031 replaced the generic 5 m Mahim-site best height with a 3 m minimal-rampart model while retaining the legacy coordinate."
+        }
+      ],
+      "terrain_and_surface_profile_match": true,
+      "viewpoint_inputs_match": true,
+      "topology_control_valid": true,
+      "geometry_control_files_exist": true,
+      "geometry_mask_files_exist": true,
+      "canonical_pre_generation_gate": "pass"
+    },
+    "VP02": {
+      "passed": true,
+      "legacy_target_count": 5,
+      "canonical_target_count": 5,
+      "target_ids_match": true,
+      "missing_legacy_targets": [],
+      "accepted_new_targets": [],
+      "unreviewed_new_targets": [],
+      "target_field_differences": [],
+      "accepted_intentional_differences": [],
+      "terrain_and_surface_profile_match": true,
+      "viewpoint_inputs_match": true,
+      "topology_control_valid": true,
+      "geometry_control_files_exist": true,
+      "geometry_mask_files_exist": true,
+      "canonical_pre_generation_gate": "pass"
+    },
+    "VP03": {
+      "passed": true,
+      "legacy_target_count": 8,
+      "canonical_target_count": 12,
+      "target_ids_match": false,
+      "missing_legacy_targets": [],
+      "accepted_new_targets": [
+        "landmark:banganga-tank",
+        "landmark:bombay-manor-house-castle",
+        "landmark:our-lady-of-hope-esperanca",
+        "landmark:walkeshwar-temple"
+      ],
+      "unreviewed_new_targets": [],
+      "target_field_differences": [],
+      "accepted_intentional_differences": [],
+      "terrain_and_surface_profile_match": true,
+      "viewpoint_inputs_match": true,
+      "topology_control_valid": true,
+      "geometry_control_files_exist": true,
+      "geometry_mask_files_exist": true,
+      "canonical_pre_generation_gate": "pass"
+    }
+  },
+  "comparison_note": "Canonical target IDs intentionally differ; legacy_target_id provides the audited crosswalk. Reviewed model changes are reported separately from regressions."
+}

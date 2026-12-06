@@ -1,0 +1,14 @@
+# Core geospatial and validation environment tested on Python 3.12.
+# QGIS and Blender are optional desktop applications and are not installed by
+# this file.
+numpy==2.5.5
+pandas==3.1.1
+geopandas==1.2.0
+shapely==2.2.0
+rasterio==1.5.2
+pyproj==3.8.0
+pyogrio==0.13.0
+Pillow==13.0.0
+matplotlib==3.11.2
+scipy==1.18.1
+scikit-image==0.26.0

@@ -1,0 +1,184 @@
+{
+  "status": "passed",
+  "original_file_sha256": {
+    "contributions/initial-bombay-1640-pilot/data/stage1_model.gpkg": "9f80d1b07bfa41905c3e0ee1c83c0155f1ddf11d77b9efc627fd209dd0095dc5",
+    "contributions/initial-bombay-1640-pilot/data/detailed_pilot.gpkg": "22f8611f017a15f5708fe25352137933091e5731e89c694dce70beccbdb6855b"
+  },
+  "checks": {
+    "geometry_imports": {
+      "stage1_landmarks": {
+        "source_count": 20,
+        "imported_count": 20,
+        "missing_ids": [],
+        "extra_ids": [],
+        "changed_geometry_ids": [],
+        "passed": true
+      },
+      "stage1_settlements": {
+        "source_count": 84,
+        "imported_count": 84,
+        "missing_ids": [],
+        "extra_ids": [],
+        "changed_geometry_ids": [],
+        "passed": true
+      },
+      "stage2_landmarks": {
+        "source_count": 8,
+        "imported_count": 8,
+        "missing_ids": [],
+        "extra_ids": [],
+        "changed_geometry_ids": [],
+        "passed": true
+      },
+      "stage2_settlements": {
+        "source_count": 7,
+        "imported_count": 7,
+        "missing_ids": [],
+        "extra_ids": [],
+        "changed_geometry_ids": [],
+        "passed": true
+      },
+      "stage2_routes": {
+        "source_count": 7,
+        "imported_count": 7,
+        "missing_ids": [],
+        "extra_ids": [],
+        "changed_geometry_ids": [],
+        "passed": true
+      },
+      "stage2_surface_exceptions": {
+        "source_count": 1,
+        "imported_count": 1,
+        "missing_ids": [],
+        "extra_ids": [],
+        "changed_geometry_ids": [],
+        "passed": true
+      }
+    },
+    "environmental_compatibility": {
+      "surface_1640": {
+        "source_count": 2672,
+        "snapshot_count": 2672,
+        "same_columns": true,
+        "same_rows_and_geometry": true,
+        "same_crs": true,
+        "passed": true
+      },
+      "landcover_1640": {
+        "source_count": 2591,
+        "snapshot_count": 2591,
+        "same_columns": true,
+        "same_rows_and_geometry": true,
+        "same_crs": true,
+        "passed": true
+      },
+      "hydrology_1640": {
+        "source_count": 328,
+        "snapshot_count": 328,
+        "same_columns": true,
+        "same_rows_and_geometry": true,
+        "same_crs": true,
+        "passed": true
+      },
+      "hydrology_1640_areas": {
+        "source_count": 197,
+        "snapshot_count": 197,
+        "same_columns": true,
+        "same_rows_and_geometry": true,
+        "same_crs": true,
+        "passed": true
+      },
+      "modern_disturbance": {
+        "source_count": 509,
+        "snapshot_count": 509,
+        "same_columns": true,
+        "same_rows_and_geometry": true,
+        "same_crs": true,
+        "passed": true
+      },
+      "terrain_corrections": {
+        "source_count": 1500,
+        "snapshot_count": 1500,
+        "same_columns": true,
+        "same_rows_and_geometry": true,
+        "same_crs": true,
+        "passed": true
+      },
+      "terrain_validation_points": {
+        "source_count": 19,
+        "snapshot_count": 19,
+        "same_columns": true,
+        "same_rows_and_geometry": true,
+        "same_crs": true,
+        "passed": true
+      },
+      "historical_areas_1640": {
+        "source_count": 10,
+        "snapshot_count": 10,
+        "same_columns": true,
+        "same_rows_and_geometry": true,
+        "same_crs": true,
+        "passed": true
+      },
+      "selectable_area": {
+        "source_count": 1,
+        "snapshot_count": 1,
+        "same_columns": true,
+        "same_rows_and_geometry": true,
+        "same_crs": true,
+        "passed": true
+      },
+      "dem_footprint": {
+        "source_count": 1,
+        "snapshot_count": 1,
+        "same_columns": true,
+        "same_rows_and_geometry": true,
+        "same_crs": true,
+        "passed": true
+      }
+    },
+    "canonical_catalog": {
+      "counts": {
+        "source": 69,
+        "feature": 141,
+        "feature_external_id": 142,
+        "feature_state": 162,
+        "claim": 207,
+        "claim_source": 227,
+        "model_decision": 59,
+        "geometry_registry": 142
+      },
+      "expected_external_id_count": 142,
+      "expected_claim_count": 207,
+      "additional_contributions": {
+        "bandra-1640-1700-deep-research": {
+          "features": 0,
+          "claims": 35
+        },
+        "marine-drive-back-bay-1640-1700": {
+          "features": 15,
+          "claims": 37
+        }
+      },
+      "foreign_key_errors": [],
+      "duplicate_external_ids": [],
+      "passed": true
+    },
+    "feature_identity_map": {
+      "registered_matches": 17,
+      "mismatches": {},
+      "passed": true
+    },
+    "snapshot_temporal_filter": {
+      "layer_counts": {
+        "historical_feature_points": 106,
+        "historical_feature_lines": 7,
+        "historical_feature_polygons": 8
+      },
+      "excluded_absent_feature_count": 8,
+      "absent_features_in_snapshot": [],
+      "passed": true
+    }
+  },
+  "failures": []
+}

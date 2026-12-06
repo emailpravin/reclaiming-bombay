@@ -1,0 +1,18 @@
+source_dataset,external_id,canonical_feature_id,match_basis,review_status
+stage1_landmarks,LM01,landmark:castella-de-aguada,Same physical fort as detailed pilot BM_LM02,reviewed
+stage2_landmarks,BM_LM02,landmark:castella-de-aguada,Detailed model of Stage-1 LM01,reviewed
+stage2_landmarks,BM_LM02U,landmark:bandra-upper-lookout-tower,Separate architectural component of Castella de Aguada,reviewed
+stage1_landmarks,LM02,landmark:mount-mary-chapel,Same historical site as detailed pilot BM_LM03,reviewed
+stage2_landmarks,BM_LM03,landmark:mount-mary-chapel,Detailed model of Stage-1 LM02,reviewed
+stage1_landmarks,LM03,landmark:st-andrews-church-bandra,Same historical site as detailed pilot BM_LM04,reviewed
+stage2_landmarks,BM_LM04,landmark:st-andrews-church-bandra,Detailed model of Stage-1 LM03,reviewed
+stage1_landmarks,LM04,landmark:mahim-earlier-fortified-site,Same historical site as detailed pilot BM_LM05,reviewed
+stage2_landmarks,BM_LM05,landmark:mahim-earlier-fortified-site,Detailed model of Stage-1 LM04,reviewed
+stage1_landmarks,LM19,landmark:st-michaels-church-mahim,Same historical site as detailed pilot BM_LM06,reviewed
+stage2_landmarks,BM_LM06,landmark:st-michaels-church-mahim,Detailed model of Stage-1 LM19,reviewed
+stage1_landmarks,LM20,landmark:makhdoom-ali-mahimi-shrine,Same historical site as detailed pilot BM_LM07,reviewed
+stage2_landmarks,BM_LM07,landmark:makhdoom-ali-mahimi-shrine,Detailed model of Stage-1 LM20,reviewed
+stage2_landmarks,BM_LM01,landmark:santa-ana-fortified-residence,Detailed pilot landmark absent from Stage 1,reviewed
+stage2_settlements,BM_ST03,settlement:pali,Settlement-zone model for Stage-1 Pali point,reviewed
+stage2_settlements,BM_ST04,settlement:ranwar,Settlement-zone model for Stage-1 Ranwar point,reviewed
+stage2_settlements,BM_ST05,settlement:chuim,Settlement-zone model for Stage-1 Chuim point,reviewed

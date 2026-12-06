@@ -1,0 +1,39 @@
+{
+  "model_build": {
+    "model": "data/build/historical_model.gpkg",
+    "sources": 69,
+    "features": 141,
+    "feature_states": 162,
+    "claims": 207,
+    "model_decisions": 59,
+    "geometry_counts": {
+      "point": 127,
+      "polygon": 8,
+      "line": 7
+    }
+  },
+  "snapshot_build": {
+    "snapshot": "data/build/snapshots/bombay_1640.gpkg",
+    "year": 1640,
+    "layers": {
+      "historical_feature_points": 106,
+      "historical_feature_lines": 7,
+      "historical_feature_polygons": 8,
+      "render_landmarks": 12,
+      "render_settlements": 7,
+      "benchmark_viewpoints": 3
+    },
+    "environmental_layers": [
+      "surface_1640",
+      "landcover_1640",
+      "hydrology_1640",
+      "hydrology_1640_areas",
+      "modern_disturbance",
+      "terrain_corrections",
+      "terrain_validation_points",
+      "historical_areas_1640",
+      "selectable_area",
+      "dem_footprint"
+    ]
+  }
+}

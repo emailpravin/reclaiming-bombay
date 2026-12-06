@@ -1,0 +1,9 @@
+landmark_id,longitude,latitude,coordinate_basis,source_uri,retrieved_on,uncertainty_m,verification_status,notes
+BM_LM01,72.839444,19.052222,project_geospatial_interpretation,research/bandra_mahim_1640_claims.csv,2026-12-02,50,provisional,"Santa Ana site; retain as provisional until a surveyed footprint source is registered"
+BM_LM02,72.818453,19.041892,project_geospatial_interpretation,research/bandra_mahim_1640_claims.csv,2026-12-02,20,provisional,"Castella de Aguada shore battery position"
+BM_LM02U,72.818790,19.042210,project_geospatial_interpretation,research/bandra_mahim_1640_claims.csv,2026-12-02,25,provisional,"Upper lookout component inferred northeast of the shore platform"
+BM_LM03,72.822600,19.046600,project_geospatial_interpretation,research/bandra_mahim_1640_claims.csv,2026-12-02,30,provisional,"Mount Mary historical chapel site"
+BM_LM04,72.824670,19.055070,project_geospatial_interpretation,research/bandra_mahim_1640_claims.csv,2026-12-02,25,provisional,"St Andrew historical church site"
+BM_LM05,72.838127,19.042011,current_mapped_footprint_centroid,https://www.openstreetmap.org/?mlat=19.042011&mlon=72.838127#map=19/19.042011/72.838127,2026-12-02,15,verified_current_site,"Mahim fortified-site coordinate independently matched the mapped fort location"
+BM_LM06,72.8407925,19.0427721,current_mapped_footprint_centroid,https://www.openstreetmap.org/way/194654625,2026-12-02,15,verified_current_site,"St Michael's current church footprint; historical continuity of the site is used, not the modern building form"
+BM_LM07,72.8388518,19.0402599,current_mapped_footprint_centroid,https://www.openstreetmap.org/way/1387161509,2026-12-02,20,verified_current_site,"Makhdoom Ali Shah Mahimi Dargah current footprint; historical continuity of the site is used, not the modern building form"
