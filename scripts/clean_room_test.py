@@ -8,13 +8,14 @@ import hashlib
 import json
 import shutil
 import subprocess
+import sys
 import tempfile
 from datetime import date
 from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[1]
-PYTHON = ROOT / ".venv" / "bin" / "python"
+PYTHON = Path(sys.executable)
 REPORT = ROOT / "migration" / "clean_room_report.json"
 BANNED_DIRECTORIES = (
     "Bombay_1640_handoff",
@@ -58,11 +59,22 @@ def copy_item(relative: str, destination_root: Path) -> None:
 
 def run(command: list[str], cwd: Path) -> dict:
     result = subprocess.run(command, cwd=cwd, text=True, capture_output=True)
+    def portable(text: str) -> str:
+        return (
+            text.replace(str(cwd), "<clean-room>")
+            .replace(str(ROOT), "<project-root>")
+            .replace(str(PYTHON), ".venv/bin/python")
+        )
+
+    displayed_command = [
+        ".venv/bin/python" if argument == str(PYTHON) else portable(argument)
+        for argument in command
+    ]
     return {
-        "command": command,
+        "command": displayed_command,
         "returncode": result.returncode,
-        "stdout_tail": result.stdout[-4000:],
-        "stderr_tail": result.stderr[-4000:],
+        "stdout_tail": portable(result.stdout[-4000:]),
+        "stderr_tail": portable(result.stderr[-4000:]),
     }
 
 

@@ -1,0 +1,115 @@
+{
+  "test_date": "2026-12-07",
+  "status": "passed",
+  "clean_room_path": "deleted after test",
+  "legacy_directories_deliberately_absent": [
+    "Bombay_1640_handoff",
+    "Bombay_1640_stage2_bandra_mahim",
+    "research"
+  ],
+  "unexpected_legacy_directories": [],
+  "copied_declared_inputs": [
+    "contributions/initial-bombay-1640-pilot",
+    "data/base/terrain",
+    "tests/fixtures",
+    "schemas/core.sql",
+    "schemas/contribution.schema.json",
+    "schemas/VOCABULARIES.md",
+    "migration/feature_identity_map.csv",
+    "scripts/build_canonical_model.py",
+    "scripts/validate_canonical_migration.py",
+    "scripts/validate_scene_migration.py",
+    "scripts/validate_contribution.py",
+    "scripts/42_camera_space_guardrails.py",
+    "scripts/44_geometry_locked_compositor.py"
+  ],
+  "commands": [
+    {
+      "command": [
+        ".venv/bin/python",
+        "scripts/validate_contribution.py",
+        "contributions/initial-bombay-1640-pilot"
+      ],
+      "returncode": 0,
+      "stdout_tail": "OK: contributions/initial-bombay-1640-pilot/manifest.json\n",
+      "stderr_tail": ""
+    },
+    {
+      "command": [
+        ".venv/bin/python",
+        "scripts/build_canonical_model.py"
+      ],
+      "returncode": 0,
+      "stdout_tail": "{\n  \"model_build\": {\n    \"model\": \"data/build/historical_model.gpkg\",\n    \"sources\": 42,\n    \"features\": 127,\n    \"feature_states\": 127,\n    \"claims\": 135,\n    \"model_decisions\": 31,\n    \"geometry_counts\": {\n      \"point\": 112,\n      \"polygon\": 8,\n      \"line\": 7\n    }\n  },\n  \"snapshot_build\": {\n    \"snapshot\": \"data/build/snapshots/bombay_1640.gpkg\",\n    \"year\": 1640,\n    \"layers\": {\n      \"historical_feature_points\": 100,\n      \"historical_feature_lines\": 7,\n      \"historical_feature_polygons\": 8,\n      \"render_landmarks\": 8,\n      \"render_settlements\": 7,\n      \"render_linear_features\": 0,\n      \"benchmark_viewpoints\": 3\n    },\n    \"environmental_layers\": [\n      \"surface_1640\",\n      \"landcover_1640\",\n      \"hydrology_1640\",\n      \"hydrology_1640_areas\",\n      \"modern_disturbance\",\n      \"terrain_corrections\",\n      \"terrain_validation_points\",\n      \"historical_areas_1640\",\n      \"selectable_area\",\n      \"dem_footprint\"\n    ]\n  }\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "command": [
+        ".venv/bin/python",
+        "scripts/validate_canonical_migration.py"
+      ],
+      "returncode": 0,
+      "stdout_tail": "{\n  \"status\": \"passed\",\n  \"failures\": []\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "command": [
+        ".venv/bin/python",
+        "scripts/42_camera_space_guardrails.py",
+        "--all"
+      ],
+      "returncode": 0,
+      "stdout_tail": "{\n  \"outputs\": [\n    {\n      \"viewpoint_id\": \"VP01\",\n      \"manifest\": \"outputs/scenes/1640/vp01/vp01_camera_space_manifest.json\",\n      \"guardrails\": \"outputs/scenes/1640/vp01/vp01_render_guardrails.md\",\n      \"visual_prompt\": \"outputs/scenes/1640/vp01/vp01_visual_generation_prompt.md\",\n      \"plate\": \"outputs/scenes/1640/vp01/vp01_camera_space_plate.png\",\n      \"geometry_control\": \"outputs/scenes/1640/vp01/vp01_geometry_control.png\",\n      \"geometry_control_annotated\": \"outputs/scenes/1640/vp01/vp01_geometry_control_annotated.png\",\n      \"target_count\": 4,\n      \"pre_generation_gate\": \"pass\"\n    },\n    {\n      \"viewpoint_id\": \"VP02\",\n      \"manifest\": \"outputs/scenes/1640/vp02/vp02_camera_space_manifest.json\",\n      \"guardrails\": \"outputs/scenes/1640/vp02/vp02_render_guardrails.md\",\n      \"visual_prompt\": \"outputs/scenes/1640/vp02/vp02_visual_generation_prompt.md\",\n      \"plate\": \"outputs/scenes/1640/vp02/vp02_camera_space_plate.png\",\n      \"geometry_control\": \"outputs/scenes/1640/vp02/vp02_geometry_control.png\",\n      \"geometry_control_annotated\": \"outputs/scenes/1640/vp02/vp02_geometry_control_annotated.png\",\n      \"target_count\": 5,\n      \"pre_generation_gate\": \"pass\"\n    },\n    {\n      \"viewpoint_id\": \"VP03\",\n      \"manifest\": \"outputs/scenes/1640/vp03/vp03_camera_space_manifest.json\",\n      \"guardrails\": \"outputs/scenes/1640/vp03/vp03_render_guardrails.md\",\n      \"visual_prompt\": \"outputs/scenes/1640/vp03/vp03_visual_generation_prompt.md\",\n      \"plate\": \"outputs/scenes/1640/vp03/vp03_camera_space_plate.png\",\n      \"geometry_control\": \"outputs/scenes/1640/vp03/vp03_geometry_control.png\",\n      \"geometry_control_annotated\": \"outputs/scenes/1640/vp03/vp03_geometry_control_annotated.png\",\n      \"target_count\": 8,\n      \"pre_generation_gate\": \"pass\"\n    }\n  ],\n  \"summary\": \"outputs/scenes/1640/camera_space_build_summary.json\"\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "command": [
+        ".venv/bin/python",
+        "scripts/44_geometry_locked_compositor.py",
+        "--manifest",
+        "outputs/scenes/1640/vp01/vp01_camera_space_manifest.json",
+        "--render",
+        "outputs/scenes/1640/vp01/vp01_geometry_control.png",
+        "--output",
+        "outputs/scenes/1640/vp01/vp01_geometry_lock_smoke.png"
+      ],
+      "returncode": 0,
+      "stdout_tail": "{\n  \"output\": \"/private<clean-room>/outputs/scenes/1640/vp01/vp01_geometry_lock_smoke.png\",\n  \"report\": \"/private<clean-room>/outputs/scenes/1640/vp01/vp01_geometry_lock_smoke-geometry-lock-report.json\",\n  \"correction_margin_px\": 108,\n  \"feather_px\": 24,\n  \"skyline_columns_locked\": 1080,\n  \"sky_pixels_replaced\": 116640,\n  \"surface_pixels_replaced\": 20520\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "command": [
+        ".venv/bin/python",
+        "scripts/validate_scene_migration.py"
+      ],
+      "returncode": 0,
+      "stdout_tail": "{\n  \"status\": \"passed\",\n  \"failures\": []\n}\n",
+      "stderr_tail": ""
+    }
+  ],
+  "missing_outputs": [],
+  "output_sha256": {
+    "data/build/historical_model.gpkg": "140b0c6e2d92023261b039e75f86f93a795863431c6aaa4f1357d22c62348376",
+    "data/build/snapshots/bombay_1640.gpkg": "d7c38b36079a98c9a15eccb45be560bd57a8b52b1a154289d08369f3c4969c6f",
+    "outputs/scenes/1640/vp01/vp01_camera_space_manifest.json": "08bdd4b6d18aff3303e25a2855581931327df5f3a3f5cad6fac6bacd8acb231e",
+    "outputs/scenes/1640/vp01/vp01_geometry_control.png": "d553aba68b4acf4e7216a2e6eb208e520ce42c9ed025af87a813b6a4d4bc7e96",
+    "outputs/scenes/1640/vp01/vp01_geometry_control_annotated.png": "673ddeaa8f81866c12c09b9c39014c7fa5e7bf8c90404dd3056a9b4fa51ce732",
+    "outputs/scenes/1640/vp01/vp01_geometry_masks/sky.png": "e1ef9b3735137aad396842048ba7c01bc366dd021fa4c93ba38c949177294b1a",
+    "outputs/scenes/1640/vp01/vp01_geometry_masks/dry_land.png": "1981aaea737904ae0316d91957d18228bd51f712225163cd3484f68143e00c69",
+    "outputs/scenes/1640/vp01/vp01_geometry_lock_smoke.png": "a760d663bb0549d481bde6a4e853219c118d0fdc1d577ba6059843c15c5a5559",
+    "outputs/scenes/1640/vp01/vp01_geometry_lock_smoke-skyline-qa.png": "459a361188670417b0dc91e02dc86dae0bc3f3f8e42454c79716f751d5b7dad9",
+    "outputs/scenes/1640/vp01/vp01_geometry_lock_smoke-geometry-lock-report.json": "be11344156fd8c13ec875cc5a8c514c40e77152d8786bb08c2b7056d9dbade02",
+    "outputs/scenes/1640/vp02/vp02_camera_space_manifest.json": "8f1796dc7d8b648f10110f280b2c0ba0f3d595a4baedde1877f73bd345976740",
+    "outputs/scenes/1640/vp02/vp02_geometry_control.png": "8ea6fc947ee06634ab9b3e89eede21d68a4e0940bae16c0d5ddfd5d37910956a",
+    "outputs/scenes/1640/vp02/vp02_geometry_control_annotated.png": "1883b731b800f2b5fa52ba9c3564936e38c15a7b2346bddff491356944fca024",
+    "outputs/scenes/1640/vp02/vp02_geometry_masks/sky.png": "ce513990a2515b3ce3a3baeef120d5c929cf6e11a544ac20fdf1e4763b961875",
+    "outputs/scenes/1640/vp02/vp02_geometry_masks/dry_land.png": "e02b99ff825066e079bcb4a7f74d270412c1fd5da8854efc860848055e2b16e6",
+    "outputs/scenes/1640/vp03/vp03_camera_space_manifest.json": "7b8fddbe8943248cfe4bbd4be6ce7132a256c6ff5d591e30f7a6740a02e6d7f0",
+    "outputs/scenes/1640/vp03/vp03_geometry_control.png": "1fd8b5cb9f854f21bf6031fbe3e7707dd8eadb2c0d3e4f88fcffd9785a5032a9",
+    "outputs/scenes/1640/vp03/vp03_geometry_control_annotated.png": "457e849c23c0d46033d8ee04f911641a57ebb0501f4c396d1f224fb0db64c9fd",
+    "outputs/scenes/1640/vp03/vp03_geometry_masks/sky.png": "608e6480c186bef50a29cf8d257f376e9f1a988f0e72d8331754b98a5c7509aa",
+    "outputs/scenes/1640/vp03/vp03_geometry_masks/dry_land.png": "7dd8b03f896a2569ae26c0d7d78d36defa05e2c01a935e7ceea3ea06204d94c7",
+    "migration/canonical_migration_report.json": "fb529df821000b76c63504ca24f0b98486f44a722a86bd11b28551022c2f5cb0",
+    "migration/scene_migration_report.json": "c1d4141b3effe6e220f9e6455d663be751bd612e1edc43fe595329db699840aa"
+  }
+}

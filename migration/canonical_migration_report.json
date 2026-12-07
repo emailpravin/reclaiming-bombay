@@ -139,25 +139,25 @@
     },
     "canonical_catalog": {
       "counts": {
-        "source": 80,
-        "feature": 149,
-        "feature_external_id": 150,
-        "feature_state": 171,
-        "claim": 228,
-        "claim_source": 248,
-        "model_decision": 67,
-        "geometry_registry": 150
+        "source": 83,
+        "feature": 151,
+        "feature_external_id": 153,
+        "feature_state": 174,
+        "claim": 234,
+        "claim_source": 254,
+        "model_decision": 70,
+        "geometry_registry": 153
       },
-      "expected_external_id_count": 150,
-      "expected_claim_count": 228,
+      "expected_external_id_count": 153,
+      "expected_claim_count": 234,
       "additional_contributions": {
         "bandra-1640-1700-deep-research": {
           "features": 0,
           "claims": 35
         },
         "mahim-causeway-era-c1850": {
-          "features": 8,
-          "claims": 21
+          "features": 11,
+          "claims": 27
         },
         "marine-drive-back-bay-1640-1700": {
           "features": 15,
@@ -175,7 +175,7 @@
     },
     "snapshot_temporal_filter": {
       "layer_counts": {
-        "historical_feature_points": 102,
+        "historical_feature_points": 109,
         "historical_feature_lines": 7,
         "historical_feature_polygons": 8
       },

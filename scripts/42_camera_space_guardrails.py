@@ -36,6 +36,7 @@ import colorsys
 import json
 import math
 import re
+import sqlite3
 import textwrap
 from pathlib import Path
 
@@ -51,15 +52,17 @@ from pyproj import Geod, Transformer
 from rasterio.features import rasterize
 from rasterio.transform import rowcol
 from shapely.geometry import Point
+from shapely.ops import nearest_points
 
 
 ROOT = Path(__file__).resolve().parents[1]
 CONTRIBUTION = ROOT / "contributions" / "initial-bombay-1640-pilot"
 STAGE1_GPKG = CONTRIBUTION / "data" / "stage1_model.gpkg"
 STAGE2_GPKG = CONTRIBUTION / "data" / "detailed_pilot.gpkg"
-CANONICAL_SNAPSHOT = ROOT / "data" / "build" / "snapshots" / "bombay_1640.gpkg"
+CANONICAL_SNAPSHOT_DIRECTORY = ROOT / "data" / "build" / "snapshots"
 DEM_PATH = ROOT / "data" / "base" / "terrain" / "terrain_1640_best_estimate.tif"
-CANONICAL_OUT_ROOT = ROOT / "outputs" / "scenes" / "1640"
+RAW_DEM_PATH = ROOT / "data" / "base" / "terrain" / "fabdem_raw_regional.tif"
+CANONICAL_OUT_DIRECTORY = ROOT / "outputs" / "scenes"
 LEGACY_OUT_ROOT = ROOT / "outputs" / "regression" / "legacy-scene-compiler"
 CRS = "EPSG:32643"
 GEOD = Geod(ellps="WGS84")
@@ -95,7 +98,11 @@ def parse_args() -> argparse.Namespace:
         help="maximum horizontal angular spacing; the compiler increases density to at least one ray per control-image pixel",
     )
     p.add_argument("--year", type=int, default=1640, help="historical snapshot year")
-    p.add_argument("--snapshot", type=Path, default=CANONICAL_SNAPSHOT, help="canonical dated GeoPackage")
+    p.add_argument(
+        "--snapshot",
+        type=Path,
+        help="canonical dated GeoPackage; defaults to data/build/snapshots/bombay_<year>.gpkg",
+    )
     p.add_argument(
         "--calibration",
         type=Path,
@@ -198,6 +205,210 @@ def bearing_distance(a: Point, b: Point) -> tuple[float, float]:
 
 def angular_offset(bearing: float, centre: float) -> float:
     return ((bearing - centre + 180.0) % 360.0) - 180.0
+
+
+def cardinal_direction(bearing: float) -> str:
+    """Return the principal N/E/S/W direction for a true bearing."""
+    names = ("N", "E", "S", "W")
+    return names[int(((bearing % 360.0) + 45.0) // 90.0) % 4]
+
+
+def shoreline_relationship(point: Point, shoreline) -> dict:
+    """Measure a point against the nearest reconstructed land-water edge."""
+    if shoreline is None or shoreline.is_empty:
+        return {
+            "status": "unresolved",
+            "distance_m": None,
+            "bearing_true_deg": None,
+            "compass_direction": None,
+            "cardinal_direction": None,
+            "nearest_edge_longitude": None,
+            "nearest_edge_latitude": None,
+        }
+    edge_point = nearest_points(point, shoreline)[1]
+    bearing, distance = bearing_distance(point, edge_point)
+    lon, lat = lonlat(edge_point)
+    at_edge = distance <= 0.5
+    return {
+        "status": "at_water_edge" if at_edge else "resolved",
+        "distance_m": round(float(distance), 1),
+        "bearing_true_deg": None if at_edge else round(float(bearing), 3),
+        "compass_direction": "at edge" if at_edge else compass_name(bearing),
+        "cardinal_direction": "at edge" if at_edge else cardinal_direction(bearing),
+        "nearest_edge_longitude": round(float(lon), 7),
+        "nearest_edge_latitude": round(float(lat), 7),
+    }
+
+
+def dated_water_edge(surface: gpd.GeoDataFrame):
+    """Return only boundaries belonging to dated wet or intertidal surfaces.
+
+    Dry-land boundaries may also encode tile seams, overlay edges and model
+    gaps. Treating all of them as shoreline creates false water distances.
+    """
+    wet_or_tidal = surface.loc[
+        surface.surface_class.isin(WATER_CLASSES | INTERTIDAL_CLASSES)
+    ]
+    return wet_or_tidal.geometry.union_all().boundary if not wet_or_tidal.empty else None
+
+
+def apply_dated_terrain_overrides(
+    ds: rasterio.DatasetReader,
+    terrain: np.ndarray,
+    surface: gpd.GeoDataFrame,
+    raw_dem_path: Path = RAW_DEM_PATH,
+) -> tuple[np.ndarray, list[dict]]:
+    """Apply dated surface states to the visibility terrain.
+
+    Positive historical land restores raw bare-earth elevation where the base
+    historical DEM had previously substituted a water level. Engineered
+    surfaces may instead supply an explicit constant height. Constants are
+    applied last so a causeway remains above any broader land correction.
+    """
+    result = terrain.copy()
+    audit = []
+    if "terrain_override_method" not in surface.columns:
+        return result, audit
+    overrides = surface.loc[surface.terrain_override_method.notna()].copy()
+    if overrides.empty:
+        return result, audit
+
+    raw = None
+    if (overrides.terrain_override_method == "raw_dem").any():
+        with rasterio.open(raw_dem_path) as raw_ds:
+            if raw_ds.shape != ds.shape or raw_ds.transform != ds.transform or raw_ds.crs != ds.crs:
+                raise ValueError("Raw DEM is not aligned with the visibility DEM")
+            raw = raw_ds.read(1)
+            raw_nodata = raw_ds.nodata
+        raw_rows = overrides.loc[overrides.terrain_override_method == "raw_dem"]
+        mask = rasterize(
+            ((geom, 1) for geom in raw_rows.geometry),
+            out_shape=result.shape,
+            transform=ds.transform,
+            fill=0,
+            dtype="uint8",
+        ).astype(bool)
+        valid = mask & np.isfinite(raw)
+        if raw_nodata is not None:
+            valid &= raw != raw_nodata
+        result[valid] = raw[valid]
+        audit.append({
+            "method": "raw_dem",
+            "feature_count": int(len(raw_rows)),
+            "cell_count": int(valid.sum()),
+        })
+
+    constant_rows = overrides.loc[overrides.terrain_override_method == "constant"]
+    for _, row in constant_rows.iterrows():
+        if row.get("z_best_m") is None or not math.isfinite(float(row.get("z_best_m"))):
+            raise ValueError(f"Constant terrain override lacks z_best_m: {row.get('surface_id')}")
+        mask = rasterize(
+            [(row.geometry, 1)],
+            out_shape=result.shape,
+            transform=ds.transform,
+            fill=0,
+            dtype="uint8",
+            all_touched=True,
+        ).astype(bool)
+        result[mask] = float(row.z_best_m)
+        audit.append({
+            "method": "constant",
+            "surface_id": row.get("surface_id"),
+            "z_best_m": float(row.z_best_m),
+            "cell_count": int(mask.sum()),
+        })
+    return result, audit
+
+
+def plan_space_topology_audit(
+    surface: gpd.GeoDataFrame,
+    landmarks: gpd.GeoDataFrame,
+    settlements: gpd.GeoDataFrame,
+    linear_features: gpd.GeoDataFrame,
+) -> dict:
+    """Check dated plan-space relationships before perspective projection.
+
+    This is deliberately geography-neutral. Features state the relationships
+    they require; the audit checks those requirements against the compiled
+    dated surface. A north-up map may inform this stage, but never substitutes
+    for the later camera-space projection.
+    """
+    dry = surface.loc[surface.surface_class == "dry_land"]
+    wet = surface.loc[surface.surface_class.isin(WATER_CLASSES | INTERTIDAL_CLASSES)]
+    if "shore_type" in dry:
+        constructed_mask = dry.shore_type.fillna("").astype(str).str.startswith("constructed")
+    else:
+        constructed_mask = np.zeros(len(dry), dtype=bool)
+    nonconstructed_dry = dry.loc[~constructed_mask]
+    dry_union = dry.geometry.union_all() if not dry.empty else None
+    natural_dry_union = nonconstructed_dry.geometry.union_all() if not nonconstructed_dry.empty else None
+    wet_union = wet.geometry.union_all() if not wet.empty else None
+
+    route_checks = []
+    hard_failures = []
+    for _, row in linear_features.iterrows():
+        if row.geometry.is_empty:
+            continue
+        shore_type = optional_text(row.get("surface_override_shore_type"))
+        if shore_type != "constructed_embankment":
+            continue
+        coords = list(row.geometry.coords)
+        endpoint_rows = []
+        tolerance = max(30.0, float(row.get("surface_override_buffer_m", 0.0)) * 2.0 + 15.0)
+        for label, coord in (("start", coords[0]), ("end", coords[-1])):
+            point = Point(coord)
+            distance = float(point.distance(natural_dry_union)) if natural_dry_union is not None else float("inf")
+            endpoint_rows.append({
+                "endpoint": label,
+                "distance_to_nonconstructed_dry_land_m": round(distance, 2),
+                "tolerance_m": round(tolerance, 2),
+                "result": "pass" if distance <= tolerance else "fail",
+            })
+        requires_wet_crossing = bool(row.get("requires_wet_crossing", False))
+        crossing_result = "not_required"
+        if requires_wet_crossing:
+            crossing_zone = row.geometry.buffer(max(30.0, tolerance))
+            wet_area = 0.0 if wet_union is None else float(crossing_zone.intersection(wet_union).area)
+            crossing_result = "pass" if wet_area > 0.0 else "fail"
+        result = "pass" if all(item["result"] == "pass" for item in endpoint_rows) and crossing_result != "fail" else "fail"
+        check = {
+            "feature_id": row.get("feature_id"),
+            "endpoint_support": endpoint_rows,
+            "requires_wet_crossing": requires_wet_crossing,
+            "wet_crossing_result": crossing_result,
+            "result": result,
+        }
+        route_checks.append(check)
+        if result == "fail":
+            hard_failures.append(f"unsupported constructed embankment endpoints or crossing: {row.get('feature_id')}")
+
+    landmark_checks = []
+    for _, row in landmarks.iterrows():
+        on_dry = bool(dry_union is not None and dry_union.covers(row.geometry))
+        landmark_checks.append({"feature_id": row.get("feature_id"), "on_dated_dry_land": on_dry})
+
+    settlement_checks = []
+    for _, row in settlements.iterrows():
+        dry_fraction = 0.0 if dry_union is None or row.geometry.area <= 0 else float(row.geometry.intersection(dry_union).area / row.geometry.area)
+        settlement_checks.append({
+            "feature_id": row.get("feature_id"),
+            "dry_land_fraction": round(dry_fraction, 4),
+            "result": "warning" if dry_fraction < 0.25 else "pass",
+        })
+
+    warnings = [
+        f"settlement envelope has less than 25% dated dry land: {item['feature_id']}"
+        for item in settlement_checks if item["result"] == "warning"
+    ]
+    return {
+        "method": "north-up dated-surface topology QA before camera projection",
+        "route_checks": route_checks,
+        "landmark_checks": landmark_checks,
+        "settlement_checks": settlement_checks,
+        "failures": hard_failures,
+        "warnings": warnings,
+        "status": "fail" if hard_failures else ("warning" if warnings else "pass"),
+    }
 
 
 def screen_zone(offset: float, fov: float) -> str:
@@ -586,6 +797,20 @@ def first_water_contract(segments: list[dict]) -> dict:
     }
 
 
+def blocker_environment_resolved(target: dict) -> bool:
+    """Water and tidal blockers do not require a terrestrial land-cover code."""
+    blocker = target.get("principal_blocker")
+    if blocker is None:
+        return True
+    surface_class = blocker.get("surface_class", "outside_historical_surface_model")
+    cover_class = blocker.get("landcover_class", "outside_historical_landcover_model")
+    if surface_class.startswith("outside_"):
+        return False
+    if surface_class in WATER_CLASSES | INTERTIDAL_CLASSES:
+        return True
+    return not cover_class.startswith("outside_")
+
+
 def camera_scale_contract(horizontal_fov_deg: float) -> dict:
     """Describe the perceptual scale implied by a rectilinear camera."""
     if horizontal_fov_deg <= 65.0:
@@ -785,6 +1010,17 @@ def target_records(
                 "target_landmass_assignment": None,
                 **vis,
                 "offset_from_centre_deg": round(off, 3),
+                "direction_from_viewpoint": {
+                    "bearing_true_deg": round(bearing, 3),
+                    "compass": compass_name(bearing),
+                    "cardinal": cardinal_direction(bearing),
+                },
+                "direction_back_to_viewpoint": {
+                    "bearing_true_deg": round((bearing + 180.0) % 360.0, 3),
+                    "compass": compass_name((bearing + 180.0) % 360.0),
+                    "cardinal": cardinal_direction((bearing + 180.0) % 360.0),
+                },
+                "nearest_water_edge": shoreline_relationship(point, shoreline),
                 "screen_zone": screen_zone(off, fov),
                 "height_range_m": {"low": height_low, "best": height_best, "high": height_high},
                 "apparent_height_deg": round(math.degrees(math.atan2(height_best, max(distance, 1.0))), 4),
@@ -880,6 +1116,34 @@ def target_records(
     return visible, outside_near_frame
 
 
+def origin_context_records(vp: dict, landmarks: gpd.GeoDataFrame, radius_m: float = 250.0) -> list[dict]:
+    """Account for dated landmarks near the observer, including behind-camera ones."""
+    records = []
+    for _, row in landmarks.iterrows():
+        bearing, distance = bearing_distance(vp["origin"], row.geometry)
+        if distance > radius_m:
+            continue
+        offset = angular_offset(bearing, vp["bearing"])
+        records.append({
+            "feature_id": row.get("feature_id"),
+            "name": optional_text(row.get("name"), str(row.get("feature_id", "nearby landmark"))),
+            "distance_m": round(distance, 1),
+            "bearing_true_deg": round(bearing, 3),
+            "offset_from_centre_deg": round(offset, 3),
+            "inside_horizontal_frame": abs(offset) <= vp["fov"] / 2.0,
+            "frame_relationship": (
+                "inside frame"
+                if abs(offset) <= vp["fov"] / 2.0
+                else ("outside image-left" if offset < 0 else "outside image-right")
+            ),
+            "description": optional_text(row.get("visual_description"), "No visual description supplied."),
+            "negative_constraints": optional_text(row.get("negative_constraints"), "No additional constraint supplied."),
+            "coordinate_uncertainty_m": float(row.get("coordinate_uncertainty_m", 100.0)),
+        })
+    records.sort(key=lambda item: (item["distance_m"], item["offset_from_centre_deg"]))
+    return records
+
+
 def terrain_anchor_records(vp: dict, terrain_anchors: gpd.GeoDataFrame) -> list[dict]:
     """Project supplied terrain-validation points into camera space unchanged."""
     output = []
@@ -903,33 +1167,81 @@ def terrain_anchor_records(vp: dict, terrain_anchors: gpd.GeoDataFrame) -> list[
     return output
 
 
-def linear_feature_records(vp: dict, linear_features: gpd.GeoDataFrame) -> list[dict]:
-    """Project dated routes/waterways into the horizontal camera frame."""
+def linear_feature_records(
+    vp: dict,
+    linear_features: gpd.GeoDataFrame,
+    ds: rasterio.DatasetReader,
+    terrain: np.ndarray,
+) -> list[dict]:
+    """Project complete dated route geometry into camera space.
+
+    Retaining only a route's minimum and maximum horizontal offsets destroys
+    its orientation and curvature. Preserve ordered, terrain-height-aware
+    samples so the control renderer can draw the actual projected polyline.
+    """
     output = []
     for _, row in linear_features.iterrows():
         if row.geometry.is_empty:
             coords = []
         else:
-            sample_count = max(2, int(math.ceil(row.geometry.length / 50.0)) + 1)
+            sample_count = max(2, int(math.ceil(row.geometry.length / 25.0)) + 1)
             coords = [
                 row.geometry.interpolate(distance, normalized=True).coords[0]
                 for distance in np.linspace(0.0, 1.0, sample_count)
             ]
         samples = []
         for coord in coords:
-            bearing, distance = bearing_distance(vp["origin"], Point(coord))
-            samples.append((angular_offset(bearing, vp["bearing"]), distance, bearing))
-        in_frame = [sample for sample in samples if abs(sample[0]) <= vp["fov"] / 2.0]
-        if not in_frame:
+            point = Point(coord)
+            bearing, distance = bearing_distance(vp["origin"], point)
+            offset = angular_offset(bearing, vp["bearing"])
+            raster_row, raster_col = ds.index(point.x, point.y)
+            ground_z = float("nan")
+            if 0 <= raster_row < ds.height and 0 <= raster_col < ds.width:
+                ground_z = float(terrain[raster_row, raster_col])
+                if ds.nodata is not None and ground_z == ds.nodata:
+                    ground_z = float("nan")
+            curvature = distance**2 / (2.0 * R_EARTH * REFRACTION_EFFECTIVE_RADIUS)
+            elevation_angle = (
+                math.degrees(math.atan2(
+                    ground_z - (vp["ground_z"] + vp["eye_height"]) - curvature,
+                    max(distance, 1.0),
+                ))
+                if math.isfinite(ground_z)
+                else None
+            )
+            samples.append({
+                "offset_from_centre_deg": round(offset, 4),
+                "bearing_true_deg": round(bearing, 4),
+                "distance_m": round(distance, 2),
+                "ground_z_m": None if not math.isfinite(ground_z) else round(ground_z, 3),
+                "elevation_angle_deg": None if elevation_angle is None else round(elevation_angle, 5),
+                "inside_horizontal_frame": abs(offset) <= vp["fov"] / 2.0,
+            })
+        visible_segments = [
+            (left, right)
+            for left, right in zip(samples, samples[1:])
+            if min(left["offset_from_centre_deg"], right["offset_from_centre_deg"]) <= vp["fov"] / 2.0
+            and max(left["offset_from_centre_deg"], right["offset_from_centre_deg"]) >= -vp["fov"] / 2.0
+            and left["elevation_angle_deg"] is not None
+            and right["elevation_angle_deg"] is not None
+        ]
+        if not visible_segments:
             continue
+        in_frame = [sample for sample in samples if sample["inside_horizontal_frame"]]
+        relevant = in_frame or [sample for segment in visible_segments for sample in segment]
         output.append({
             "feature_id": row.get("feature_id"),
             "render_category": optional_text(row.get("render_category"), "linear context"),
             "name": optional_text(row.get("name"), str(row.get("feature_id", "dated linear feature"))),
-            "screen_offset_min_deg": round(min(x[0] for x in in_frame), 3),
-            "screen_offset_max_deg": round(max(x[0] for x in in_frame), 3),
-            "distance_min_m": round(min(x[1] for x in in_frame), 1),
-            "distance_max_m": round(max(x[1] for x in in_frame), 1),
+            "screen_offset_min_deg": round(min(x["offset_from_centre_deg"] for x in relevant), 3),
+            "screen_offset_max_deg": round(max(x["offset_from_centre_deg"] for x in relevant), 3),
+            "distance_min_m": round(min(x["distance_m"] for x in relevant), 1),
+            "distance_max_m": round(max(x["distance_m"] for x in relevant), 1),
+            "physical_width_m": round(float(row.get("surface_override_buffer_m", 0.5)) * 2.0, 2),
+            "surface_override_shore_type": optional_text(
+                row.get("surface_override_shore_type"), "constructed_route"
+            ),
+            "camera_path": samples,
             "description": optional_text(row.get("visual_description"), "Dated linear landscape feature."),
             "negative_constraints": optional_text(row.get("negative_constraints"), "Do not modernize or widen."),
             "evidence_ids": optional_text(row.get("evidence_ids")),
@@ -957,6 +1269,7 @@ def build_contract(
     cover_profiles: dict[str, dict],
     shoreline,
     historical_areas: gpd.GeoDataFrame,
+    plan_topology_audit: dict,
     dem_uncertainty_m: float,
     angular_tolerance_deg: float,
 ) -> tuple[dict, dict[str, np.ndarray]]:
@@ -981,6 +1294,7 @@ def build_contract(
     angular_step = float(np.max(np.diff(offsets)))
     projection_distances = np.arange(0.0, maximum_distance_m + 30.0, 30.0)
     surface_matrix = np.zeros((len(projection_distances), len(offsets)), dtype=np.int16)
+    cover_matrix = np.zeros_like(surface_matrix, dtype=np.int16)
     landmass_matrix = np.zeros_like(surface_matrix, dtype=np.int16)
     elevation_angle_matrix = np.full(surface_matrix.shape, np.nan, dtype="float32")
     horizon_rows = []
@@ -998,6 +1312,7 @@ def build_contract(
         rows = np.asarray(rows, dtype=int)
         cols = np.asarray(cols, dtype=int)
         raster_good = good & (rows >= 0) & (rows < ds.height) & (cols >= 0) & (cols < ds.width)
+        cover_matrix[indices[raster_good], col] = cover_grid[rows[raster_good], cols[raster_good]]
         landmass_matrix[indices[raster_good], col] = landmass_grid[rows[raster_good], cols[raster_good]]
         angular_use = good & (d >= 30.0)
         curvature_all = d[angular_use] ** 2 / (2.0 * R_EARTH * REFRACTION_EFFECTIVE_RADIUS)
@@ -1017,6 +1332,12 @@ def build_contract(
             d[near], ray["surface"][near], ray_landmasses,
             surface_labels, landmass_labels,
         )
+        all_indices = np.rint(d / 30.0).astype(int)
+        all_landmasses = landmass_matrix[all_indices, col]
+        all_segments = collapse_surface_landmass_segments(
+            d, ray["surface"], all_landmasses,
+            surface_labels, landmass_labels,
+        )
         horizon_rows.append({
             "offset_from_centre_deg": round(float(off), 2),
             "bearing_true_deg": round(float(bearing), 2),
@@ -1026,6 +1347,7 @@ def build_contract(
             "skyline_surface_class": surface_labels.get(int(ray["surface"][absolute_i]), "outside_model"),
             "skyline_landcover_class": cover_labels.get(int(ray["cover"][absolute_i]), "outside_model"),
             "surface_sequence_first_15km": segments,
+            "surface_sequence_to_horizon": all_segments,
             "water_contract": first_water_contract(segments),
         })
 
@@ -1035,7 +1357,8 @@ def build_contract(
         dem_uncertainty_m, angular_tolerance_deg,
     )
     anchors = terrain_anchor_records(vp, terrain_anchors)
-    dated_linear_features = linear_feature_records(vp, linear_features)
+    dated_linear_features = linear_feature_records(vp, linear_features, ds, terrain)
+    origin_context = origin_context_records(vp, landmarks)
     order_constraints = []
     for left, right in zip(targets, targets[1:]):
         if right["offset_from_centre_deg"] - left["offset_from_centre_deg"] >= 0.2:
@@ -1067,6 +1390,12 @@ def build_contract(
         "No readable doorway, window, façade or tower detail on a landmark classified as tiny_accent or near_subvisual_trace.",
     ]
     must_exclude.extend([f"Do not pull {x['name']} into the frame; calculated offset is {x['offset_deg']:+.1f}°." for x in near_outside])
+    must_exclude.extend([
+        f"Do not show nearby origin feature {feature['name']}; it is {feature['frame_relationship']} "
+        f"at offset {feature['offset_from_centre_deg']:+.1f}°."
+        for feature in origin_context
+        if not feature["inside_horizontal_frame"]
+    ])
 
     lon, lat = lonlat(origin)
     origin_row, origin_col = ds.index(origin.x, origin.y)
@@ -1074,6 +1403,7 @@ def build_contract(
         0 <= origin_row < ds.height and 0 <= origin_col < ds.width
     ) else 0
     encountered_landmass_codes = sorted(int(code) for code in np.unique(landmass_matrix) if int(code) > 0)
+    viewpoint_water_edge = shoreline_relationship(origin, shoreline)
     contract = {
         "schema_version": "2.1-camera-space-topology",
         "snapshot_year": snapshot_year,
@@ -1113,7 +1443,17 @@ def build_contract(
             "angular_tolerance_deg": angular_tolerance_deg,
             "classification_method": "target low/best/high height envelope compared with the maximum intervening terrain angle under symmetric DEM uncertainty",
         },
+        "viewpoint_spatial_context": {
+            "surface_position": "observer point evaluated against the dated surface model",
+            "nearest_water_edge": viewpoint_water_edge,
+            "camera_bearing": {
+                "bearing_true_deg": round(centre, 3),
+                "compass": compass_name(centre),
+                "cardinal": cardinal_direction(centre),
+            },
+        },
         "camera_space_targets_left_to_right": targets,
+        "origin_context_features": origin_context,
         "dated_linear_features": dated_linear_features,
         "terrain_anchors_left_to_right": anchors,
         "relative_order_constraints": order_constraints,
@@ -1126,6 +1466,19 @@ def build_contract(
         },
         "representative_screen_rays": representative_rays,
         "horizon_and_surface_rays": horizon_rows,
+        "full_horizon_coverage": {
+            "ray_count": len(horizon_rows),
+            "maximum_distance_km": vp["max_distance_km"],
+            "surface_sequence_recorded_to_ray_limit": True,
+            "skyline_outside_surface_model_count": sum(
+                1 for row in horizon_rows
+                if row["skyline_surface_class"].startswith("outside")
+            ),
+            "skyline_outside_landcover_model_count": sum(
+                1 for row in horizon_rows
+                if row["skyline_landcover_class"].startswith("outside")
+            ),
+        },
         "render_contract": {
             "must_preserve": [
                 "left/right positions are determined only by signed angular offsets",
@@ -1140,13 +1493,14 @@ def build_contract(
             "must_exclude": must_exclude,
             "reference_policy": {
                 "allowed": [
+                    "north-up dated source and reconstruction maps for preprocessing and topology QA only",
                     "this camera-space contract, its unlabelled perspective geometry control and its annotated verification plates",
                     "the canonical dated snapshot and its registered historical claims",
                     "historical research claims and textual architectural constraints",
                     "James Wales historical aquatints solely for medium and engraving language",
                 ],
                 "forbidden": [
-                    "north-up plan maps as image-composition references",
+                    "north-up plan maps as final image-composition or perspective references",
                     "old or modern photographs previously supplied in the project",
                     "all previous AI paintings and generated reconstructions",
                 ],
@@ -1164,16 +1518,23 @@ def build_contract(
                 {"check": "screen axes resolved", "result": "pass"},
                 {"check": "pixel-density rectilinear terrain/surface ray fan compiled", "result": "pass" if len(horizon_rows) == ray_count and angular_step <= requested_angular_step + 1e-9 and ray_count >= control_width else "fail", "expected_minimum": control_width, "observed": len(horizon_rows), "maximum_angular_step_deg": angular_step, "maximum_control_pixel_angular_width_deg": one_pixel_angular_step},
                 {"check": "landmass topology resolved", "result": "pass" if observer_landmass_code > 0 and encountered_landmass_codes else "fail", "observer_component_id": landmass_labels.get(observer_landmass_code), "observed_component_count": len(encountered_landmass_codes)},
+                {"check": "viewpoint distance and direction to nearest water edge resolved", "result": "pass" if viewpoint_water_edge["status"] != "unresolved" and viewpoint_water_edge["distance_m"] is not None else "fail", "relationship": viewpoint_water_edge},
                 {"check": "targets converted to signed screen offsets", "result": "pass" if targets else "warning", "observed": len(targets)},
+                {"check": "target bearings, compass directions and signed screen offsets agree", "result": "pass" if all(abs(angular_offset(float(x["direction_from_viewpoint"]["bearing_true_deg"]), centre) - float(x["offset_from_centre_deg"])) <= 0.01 for x in targets) else "fail"},
+                {"check": "every target has a measured relationship to the nearest water edge", "result": "pass" if all(x["nearest_water_edge"]["status"] != "unresolved" and x["nearest_water_edge"]["distance_m"] is not None for x in targets) else "fail"},
                 {"check": "every in-frame target has apparent scale and uncertainty-based visibility", "result": "pass" if all("apparent_height_deg" in x and "visibility_robustness" in x and "clearance_angles_deg" in x for x in targets) else "fail"},
                 {"check": "every in-frame landmark carries coordinate provenance", "result": "pass" if all(x["target_type"] != "landmark" or (x.get("coordinate_provenance", {}).get("source_uri") and x.get("coordinate_provenance", {}).get("uncertainty_m", 0) > 0) for x in targets) else "fail"},
                 {"check": "every in-frame landmark has a visual scale budget", "result": "pass" if all(x["target_type"] != "landmark" or x.get("visual_scale_budget", {}).get("class") for x in targets) else "fail"},
-                {"check": "every intervening blocker has resolved surface and landcover codes", "result": "pass" if all(x["principal_blocker"] is None or (not x["principal_blocker"]["surface_class"].startswith("outside_") and not x["principal_blocker"]["landcover_class"].startswith("outside_")) for x in targets) else "warning"},
+                {"check": "nearby origin landmarks are explicitly classified inside or outside the frame", "result": "pass", "observed": len(origin_context)},
+                {"check": "every intervening blocker has resolved environmental context", "result": "pass" if all(blocker_environment_resolved(x) for x in targets) else "warning"},
                 {"check": "earth curvature and refraction applied", "result": "pass"},
-                {"check": "north-up plan excluded from generation references", "result": "pass"},
+                {"check": "plan-space topology audit completed before camera projection", "result": plan_topology_audit["status"], "audit": plan_topology_audit},
+                {"check": "dated linear features retain ordered projected paths", "result": "pass" if all(len(x.get("camera_path", [])) >= 2 for x in dated_linear_features) else "fail", "observed": len(dated_linear_features)},
+                {"check": "north-up plan limited to preprocessing and topology QA", "result": "pass"},
             ],
         },
     }
+    contract["plan_space_topology_audit"] = plan_topology_audit
     gate_results = [x["result"] for x in contract["pre_generation_gate"]["checks"]]
     contract["pre_generation_gate"]["status"] = "fail" if "fail" in gate_results else ("warning" if "warning" in gate_results else "pass")
     skyline = np.asarray([r["skyline_elevation_angle_deg"] for r in horizon_rows], dtype=float)
@@ -1181,6 +1542,7 @@ def build_contract(
         "offsets": offsets,
         "distances": projection_distances,
         "surface_matrix": surface_matrix,
+        "cover_matrix": cover_matrix,
         "landmass_matrix": landmass_matrix,
         "elevation_angle_matrix": elevation_angle_matrix,
         "skyline": skyline,
@@ -1235,6 +1597,15 @@ def write_checklist(contract: dict, path: Path) -> None:
     lines.extend(["", "## Supplied terrain-reference points", "", "| Source label | Offset | Distance | Rendering rule |", "|---|---:|---:|---|"])
     for a in contract["terrain_anchors_left_to_right"]:
         lines.append(f"| {a['name']} | {a['offset_from_centre_deg']:+.2f}° | {a['distance_m']/1000:.2f} km | {a['render_instruction']} |")
+    lines.extend(["", "## Origin context", ""])
+    if contract.get("origin_context_features"):
+        for feature in contract["origin_context_features"]:
+            lines.append(
+                f"- {feature['name']}: {feature['distance_m']:.0f} m away, offset "
+                f"{feature['offset_from_centre_deg']:+.1f}°, {feature['frame_relationship']}."
+            )
+    else:
+        lines.append("- No registered dated landmark lies within 250 m of the observer.")
     lines.extend(["", "## Representative land/water rays", ""])
     for side, ray in contract["representative_screen_rays"].items():
         wc = ray["water_contract"]
@@ -1268,8 +1639,11 @@ def write_visual_prompt(contract: dict, path: Path) -> None:
         f"Reconstruct Bombay in {contract['snapshot_year']} from {vp['name']}, facing {vp['bearing_true_deg']:.1f}° true "
         f"with a {vp['horizontal_fov_deg']:.1f}° horizontal field of view. Negative offsets are image-left; "
         "positive offsets are image-right. Follow the camera-space terrain, shoreline and water rays exactly.",
-        f"Use `{contract['geometry_control']['unlabelled_file']}` as the normative flat-colour geometry control. Preserve its projected shoreline, "
-        "terrain silhouette and separation between differently coloured dry-land components. Replace its colours with historical materials and vegetation; "
+        f"Use `{contract['geometry_control']['unlabelled_file']}` as the normative flat-colour geometry control, "
+        f"`{contract['geometry_control']['natural_surface_file']}` for natural cover, "
+        f"`{contract['geometry_control']['dated_construction_file']}` for registered construction, and "
+        f"`{contract['geometry_control']['combined_file']}` as the combined QA control. Preserve the projected shoreline, "
+        "terrain silhouette, landmass separation and construction positions. Replace control colours with historical materials; "
         "do not copy them as the final palette.",
         "",
         "## Composition hierarchy — geography before named structures",
@@ -1322,6 +1696,16 @@ def write_visual_prompt(contract: dict, path: Path) -> None:
             )
     else:
         lines.append("- No dated route, causeway, canal or other linear work is registered inside this frame.")
+    lines.extend(["", "### Observer precinct", ""])
+    if contract.get("origin_context_features"):
+        for feature in contract["origin_context_features"]:
+            lines.append(
+                f"- **{feature['name']}**: {feature['distance_m']:.0f} m from the camera, "
+                f"offset {feature['offset_from_centre_deg']:+.1f}°, {feature['frame_relationship']}. "
+                f"{feature['description']} Constraint: {feature['negative_constraints']}"
+            )
+    else:
+        lines.append("- No registered dated landmark lies within 250 m of the observer.")
     lines.extend([
         "",
         "## Closed landmark inventory with mandatory visual-scale budgets",
@@ -1415,6 +1799,7 @@ def render_geometry_controls(
     contract: dict,
     projection: dict[str, np.ndarray],
     surface_labels: dict[int, str],
+    cover_labels: dict[int, str],
     landmass_labels: dict[int, str],
     unlabelled_path: Path,
     annotated_path: Path,
@@ -1433,6 +1818,7 @@ def render_geometry_controls(
     offsets = projection["offsets"]
     angles = projection["elevation_angle_matrix"]
     surfaces = projection["surface_matrix"]
+    covers = projection["cover_matrix"]
     landmasses = projection["landmass_matrix"]
     observer_id = contract["derived_landmass_topology"]["observer_component_id"]
     observer_code = next((code for code, label in landmass_labels.items() if label == observer_id), 0)
@@ -1490,6 +1876,112 @@ def render_geometry_controls(
     image = Image.fromarray(canvas, mode="RGB")
     image.save(unlabelled_path)
 
+    natural_path = unlabelled_path.with_name(
+        unlabelled_path.name.replace("_geometry_control.png", "_natural_surface_control.png")
+    )
+    construction_path = unlabelled_path.with_name(
+        unlabelled_path.name.replace("_geometry_control.png", "_dated_construction_control.png")
+    )
+    combined_path = unlabelled_path.with_name(
+        unlabelled_path.name.replace("_geometry_control.png", "_combined_control.png")
+    )
+
+    cover_codes = sorted(int(code) for code in np.unique(covers) if int(code) > 0)
+    cover_colors = {code: landmass_color(code + 97, -1) for code in cover_codes}
+    natural_canvas = np.empty((height, width, 3), dtype=np.uint8)
+    natural_canvas[:, :] = hex_rgb(sky_color)
+    for ray_index in range(len(offsets)):
+        x0, x1 = int(ray_edges[ray_index]), int(ray_edges[ray_index + 1])
+        if x1 <= x0:
+            continue
+        ray_angles = angles[:, ray_index]
+        finite_indices = np.flatnonzero(np.isfinite(ray_angles) & (surfaces[:, ray_index] > 0))
+        if not len(finite_indices):
+            continue
+        skyline_angle = float(np.nanmax(ray_angles[finite_indices]))
+        skyline_y = int(math.floor(height / 2.0 - focal_pixels * math.tan(math.radians(skyline_angle - pitch))))
+        skyline_y = max(0, min(height - 1, skyline_y))
+        near_index = int(finite_indices[0])
+        near_surface = surface_labels.get(
+            int(surfaces[near_index, ray_index]), "outside_historical_surface_model"
+        )
+        if near_surface == "dry_land":
+            near_color = cover_colors.get(int(covers[near_index, ray_index]), "#aaa69b")
+        else:
+            near_color = surface_colors.get(near_surface, "#c9c6bd")
+        natural_canvas[skyline_y:, x0:x1] = hex_rgb(near_color)
+        for distance_index in range(len(ray_angles) - 2, 0, -1):
+            a0 = float(ray_angles[distance_index])
+            a1 = float(ray_angles[distance_index + 1])
+            if not (math.isfinite(a0) and math.isfinite(a1)):
+                continue
+            y0 = height / 2.0 - focal_pixels * math.tan(math.radians(a0 - pitch))
+            y1 = height / 2.0 - focal_pixels * math.tan(math.radians(a1 - pitch))
+            top = max(skyline_y, max(0, min(height - 1, int(math.floor(min(y0, y1))))))
+            bottom = max(0, min(height - 1, int(math.ceil(max(y0, y1)))))
+            if bottom < top:
+                continue
+            surface_class = surface_labels.get(int(surfaces[distance_index, ray_index]), "outside_historical_surface_model")
+            if surface_class == "dry_land":
+                color = cover_colors.get(int(covers[distance_index, ray_index]), "#aaa69b")
+            else:
+                color = surface_colors.get(surface_class, "#c9c6bd")
+            natural_canvas[top:bottom + 1, x0:x1] = hex_rgb(color)
+    Image.fromarray(natural_canvas, mode="RGB").save(natural_path)
+
+    construction = Image.new("RGB", (width, height), "#f2efe8")
+    construction_draw = ImageDraw.Draw(construction)
+    combined = image.copy()
+    combined_draw = ImageDraw.Draw(combined)
+
+    def screen_x(offset: float) -> int:
+        return max(0, min(width - 1, int(round(
+            rectilinear_screen_x_fraction(offset, horizontal_fov) * (width - 1)
+        ))))
+
+    for feature in contract.get("dated_linear_features", []):
+        path = feature.get("camera_path", [])
+        feature_colour = (
+            "#81512f"
+            if feature.get("surface_override_shore_type") == "constructed_embankment"
+            else "#b07b42"
+        )
+        physical_width_m = max(1.0, float(feature.get("physical_width_m", 1.0)))
+        for left, right in zip(path, path[1:]):
+            if left.get("elevation_angle_deg") is None or right.get("elevation_angle_deg") is None:
+                continue
+            if min(float(left["offset_from_centre_deg"]), float(right["offset_from_centre_deg"])) > horizontal_fov / 2.0:
+                continue
+            if max(float(left["offset_from_centre_deg"]), float(right["offset_from_centre_deg"])) < -horizontal_fov / 2.0:
+                continue
+            points = []
+            for sample in (left, right):
+                x = screen_x(float(sample["offset_from_centre_deg"]))
+                angle = float(sample["elevation_angle_deg"])
+                y = int(round(height / 2.0 - focal_pixels * math.tan(math.radians(angle - pitch))))
+                points.append((x, max(0, min(height - 1, y))))
+            mean_distance = max(1.0, (float(left["distance_m"]) + float(right["distance_m"])) / 2.0)
+            projected_width = max(1, min(12, int(round(focal_pixels * physical_width_m / mean_distance))))
+            construction_draw.line(points, fill=feature_colour, width=projected_width)
+            combined_draw.line(points, fill=feature_colour, width=projected_width)
+
+    for target in contract["camera_space_targets_left_to_right"]:
+        x = screen_x(float(target["offset_from_centre_deg"]))
+        base_angle = float(target["target_base_angle_deg"])
+        top_angle = float(target["target_top_angle_deg"])
+        y_base = int(round(height / 2.0 - focal_pixels * math.tan(math.radians(base_angle - pitch))))
+        y_top = int(round(height / 2.0 - focal_pixels * math.tan(math.radians(top_angle - pitch))))
+        y0, y1 = sorted((max(0, min(height - 1, y_top)), max(0, min(height - 1, y_base))))
+        width_px = max(2, int(round(float(target.get("expected_width_pixels_at_1080px_frame_width", 2.0)) * width / 1080.0)))
+        half = min(width // 2, width_px // 2)
+        box = (max(0, x - half), y0, min(width - 1, x + half), max(y0 + 1, y1))
+        color = "#6f3029" if target["target_type"] == "landmark" else "#8b7047"
+        construction_draw.rectangle(box, fill=color)
+        combined_draw.rectangle(box, fill=color)
+
+    construction.save(construction_path)
+    combined.save(combined_path)
+
     mask_directory.mkdir(parents=True, exist_ok=True)
     mask_files = {}
 
@@ -1545,9 +2037,13 @@ def render_geometry_controls(
         "height_px": height,
         "unlabelled_file": str(unlabelled_path.relative_to(ROOT)),
         "annotated_file": str(annotated_path.relative_to(ROOT)),
+        "natural_surface_file": str(natural_path.relative_to(ROOT)),
+        "dated_construction_file": str(construction_path.relative_to(ROOT)),
+        "combined_file": str(combined_path.relative_to(ROOT)),
         "palette": palette,
         "masks": mask_files,
         "generation_rule": "use the unlabelled control as the normative geography reference; colours encode topology and surface only, not final appearance",
+        "construction_control_limitations": "routes and registered structures are simplified camera-space masses; footprint orientation and complete 3D mutual occlusion remain approximate",
     }
 
 
@@ -1641,7 +2137,7 @@ def main() -> None:
     if args.output_root:
         out_root = args.output_root if args.output_root.is_absolute() else ROOT / args.output_root
     else:
-        out_root = LEGACY_OUT_ROOT if args.legacy_data else CANONICAL_OUT_ROOT
+        out_root = LEGACY_OUT_ROOT if args.legacy_data else CANONICAL_OUT_DIRECTORY / str(args.year)
     out_root.mkdir(parents=True, exist_ok=True)
     if args.legacy_data:
         data_source = "legacy Stage-1 handoff plus Stage-2 pilot overlay"
@@ -1654,7 +2150,18 @@ def main() -> None:
         terrain_anchors = gpd.read_file(STAGE1_GPKG, layer="terrain_validation_points")
         saved = gpd.read_file(STAGE2_GPKG, layer="benchmark_viewpoints")
     else:
-        snapshot = args.snapshot if args.snapshot.is_absolute() else ROOT / args.snapshot
+        if args.snapshot is None:
+            snapshot = CANONICAL_SNAPSHOT_DIRECTORY / f"bombay_{args.year}.gpkg"
+        else:
+            snapshot = args.snapshot if args.snapshot.is_absolute() else ROOT / args.snapshot
+        with sqlite3.connect(snapshot) as database:
+            metadata_year = int(database.execute(
+                "SELECT snapshot_year FROM snapshot_metadata LIMIT 1"
+            ).fetchone()[0])
+        if metadata_year != args.year:
+            raise SystemExit(
+                f"Snapshot year mismatch: request is {args.year}, but {snapshot} contains {metadata_year}"
+            )
         data_source = str(snapshot.relative_to(ROOT)) if snapshot.is_relative_to(ROOT) else str(snapshot)
         surface = gpd.read_file(snapshot, layer="surface_1640")
         landcover = gpd.read_file(snapshot, layer="landcover_1640")
@@ -1673,7 +2180,14 @@ def main() -> None:
     cover_labels[0] = "outside_historical_landcover_model"
     cover_profile_lookup = landcover_profiles(landcover)
     dry_land = surface.loc[surface.surface_class == "dry_land"]
-    shoreline = dry_land.geometry.union_all().boundary if not dry_land.empty else None
+    # A dry-land polygon can contain internal boundaries introduced by dated
+    # roads, reclamation overlays, tiling, or small gaps in the source model.
+    # Those are not shorelines. Measure water-edge relationships against the
+    # boundary of the dated wet/intertidal surface instead.
+    shoreline = dated_water_edge(surface)
+    plan_topology_audit = plan_space_topology_audit(
+        surface, landmarks, settlements, linear_features
+    )
     landmass_components = derived_landmass_components(dry_land)
     landmass_labels = {
         int(row.component_code): row.component_id for _, row in landmass_components.iterrows()
@@ -1690,7 +2204,9 @@ def main() -> None:
 
     results = []
     with rasterio.open(DEM_PATH) as ds:
-        terrain = ds.read(1)
+        terrain, dated_terrain_audit = apply_dated_terrain_overrides(
+            ds, ds.read(1), surface
+        )
         surface_grid = rasterize(
             ((geom, surface_codes[cls]) for geom, cls in zip(surface.geometry, surface.surface_class)),
             out_shape=terrain.shape,
@@ -1719,9 +2235,20 @@ def main() -> None:
                 vp, ds, terrain, surface_grid, cover_grid, landmass_grid, landmass_components, surface_labels, cover_labels,
                 landmass_labels, landmass_metadata,
                 landmarks, settlements, linear_features, terrain_anchors, cover_profile_lookup, shoreline,
-                historical_areas, args.dem_uncertainty_m, args.angular_tolerance_deg,
+                historical_areas, plan_topology_audit,
+                args.dem_uncertainty_m, args.angular_tolerance_deg,
             )
             contract["data_source"] = data_source
+            contract["dated_terrain_overrides"] = dated_terrain_audit
+            has_dated_terrain_overrides = (
+                "terrain_override_method" in surface.columns
+                and surface["terrain_override_method"].notna().any()
+            )
+            contract["pre_generation_gate"]["checks"].append({
+                "check": "dated dry-surface terrain overrides applied",
+                "result": "pass" if not has_dated_terrain_overrides or dated_terrain_audit else "fail",
+                "audit": dated_terrain_audit,
+            })
             out = out_root / safe_slug(vp["id"])
             out.mkdir(parents=True, exist_ok=True)
             manifest_path = out / f"{safe_slug(vp['id'])}_camera_space_manifest.json"
@@ -1732,8 +2259,23 @@ def main() -> None:
             geometry_control_annotated_path = out / f"{safe_slug(vp['id'])}_geometry_control_annotated.png"
             geometry_mask_directory = out / f"{safe_slug(vp['id'])}_geometry_masks"
             contract["geometry_control"] = render_geometry_controls(
-                contract, projection, surface_labels, landmass_labels,
+                contract, projection, surface_labels, cover_labels, landmass_labels,
                 geometry_control_path, geometry_control_annotated_path, geometry_mask_directory,
+            )
+            for check_name, key in (
+                ("natural-surface camera plate exists", "natural_surface_file"),
+                ("dated-construction camera plate exists", "dated_construction_file"),
+                ("combined camera plate exists", "combined_file"),
+            ):
+                control_file_path = ROOT / contract["geometry_control"][key]
+                contract["pre_generation_gate"]["checks"].append({
+                    "check": check_name,
+                    "result": "pass" if control_file_path.exists() else "fail",
+                    "file": contract["geometry_control"][key],
+                })
+            gate_results = [row["result"] for row in contract["pre_generation_gate"]["checks"]]
+            contract["pre_generation_gate"]["status"] = (
+                "fail" if "fail" in gate_results else ("warning" if "warning" in gate_results else "pass")
             )
             manifest_path.write_text(json.dumps(contract, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
             write_checklist(contract, checklist_path)

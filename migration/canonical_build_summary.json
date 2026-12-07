@@ -1,27 +1,27 @@
 {
   "model_build": {
     "model": "data/build/historical_model.gpkg",
-    "sources": 80,
-    "features": 149,
-    "feature_states": 171,
-    "claims": 228,
-    "model_decisions": 67,
+    "sources": 83,
+    "features": 151,
+    "feature_states": 174,
+    "claims": 234,
+    "model_decisions": 70,
     "geometry_counts": {
-      "point": 131,
-      "polygon": 10,
+      "point": 132,
+      "polygon": 12,
       "line": 9
     }
   },
   "snapshot_build": {
-    "snapshot": "data/build/snapshots/bombay_1640.gpkg",
-    "year": 1640,
+    "snapshot": "data/build/snapshots/bombay_1850.gpkg",
+    "year": 1850,
     "layers": {
-      "historical_feature_points": 102,
-      "historical_feature_lines": 7,
-      "historical_feature_polygons": 8,
-      "render_landmarks": 8,
-      "render_settlements": 7,
-      "render_linear_features": 0,
+      "historical_feature_points": 5,
+      "historical_feature_lines": 2,
+      "historical_feature_polygons": 4,
+      "render_landmarks": 5,
+      "render_settlements": 2,
+      "render_linear_features": 2,
       "benchmark_viewpoints": 3
     },
     "environmental_layers": [

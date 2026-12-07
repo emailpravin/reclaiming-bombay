@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the geography-neutral historical catalog and a 1640 compatibility snapshot.
+"""Build the geography-neutral historical catalog and a dated snapshot.
 
 The builder imports the existing Stage-1 handoff and detailed pilot without
 modifying either. Every legacy identifier is retained in `feature_external_id`.
@@ -34,7 +34,7 @@ BENCHMARK_VIEWPOINTS = ROOT / "tests" / "fixtures" / "benchmark_viewpoints.gpkg"
 IDENTITY_MAP = ROOT / "migration" / "feature_identity_map.csv"
 CORE_SCHEMA = ROOT / "schemas" / "core.sql"
 DEFAULT_MODEL = ROOT / "data" / "build" / "historical_model.gpkg"
-DEFAULT_SNAPSHOT = ROOT / "data" / "build" / "snapshots" / "bombay_1640.gpkg"
+DEFAULT_SNAPSHOT_DIRECTORY = ROOT / "data" / "build" / "snapshots"
 CONTRIBUTION_ID = "initial-bombay-1640-pilot"
 MODEL_VERSION = "migration-0.1"
 RECORDED_AT = date.today().isoformat()
@@ -842,6 +842,10 @@ def build_snapshot(model: Path, output: Path, year: int) -> dict[str, Any]:
             """,
             (year, year),
         ).fetchall()
+        stage2_landmark_ids = dict(database.execute(
+            """SELECT feature_id, external_id FROM feature_external_id
+               WHERE source_dataset = 'stage2_landmarks'"""
+        ).fetchall())
     state_by_feature = {
         feature_id: {"status": status, "attributes": json.loads(attributes_json)}
         for feature_id, status, attributes_json in state_rows
@@ -860,12 +864,45 @@ def build_snapshot(model: Path, output: Path, year: int) -> dict[str, Any]:
         ("polygon", "feature_polygon_geometry", "historical_feature_polygons"),
     ):
         frame = read_layer(model, source_layer)
-        selected = frame[
+        eligible = frame[
             frame.feature_id.isin(included_features)
-            & (frame.preferred_for_model == 1)
             & (frame.valid_from.isna() | (frame.valid_from <= year))
             & (frame.valid_to.isna() | (frame.valid_to >= year))
         ].copy()
+        state_geometry_id = {
+            feature_id: next(
+                (
+                    attributes.get(key)
+                    for key in ("landmark_id", "settlement_id", "route_id", "exception_id")
+                    if attributes.get(key)
+                ),
+                None,
+            )
+            for feature_id, state in state_by_feature.items()
+            for attributes in [state["attributes"]]
+        }
+        eligible["_state_geometry_match"] = eligible.apply(
+            lambda row: int(
+                state_geometry_id.get(row.feature_id) is not None
+                and row.external_id == state_geometry_id[row.feature_id]
+            ),
+            axis=1,
+        )
+        # `preferred_for_model` is global catalogue preference, not permission
+        # to erase a feature from earlier snapshots when that preferred
+        # geometry only becomes valid later. First match the geometry explicitly
+        # named by the selected dated state, then rank the remaining geometries
+        # that are valid in this snapshot and fall back to the best predecessor.
+        selected = (
+            eligible.sort_values(
+                ["feature_id", "_state_geometry_match", "preferred_for_model"],
+                ascending=[True, False, False],
+                kind="stable",
+            )
+            .drop_duplicates("feature_id", keep="first")
+            .drop(columns=["_state_geometry_match"])
+            .copy()
+        )
         selected["snapshot_year"] = year
         selected.to_file(temp_output, layer=target_layer, driver="GPKG", engine="pyogrio")
         selected_geometry[kind] = selected
@@ -876,7 +913,10 @@ def build_snapshot(model: Path, output: Path, year: int) -> dict[str, Any]:
     # causeways, canals, embankments, roads and later reclamations without
     # hard-coding any geography in the application.
     surface = environmental_frames["surface_1640"].copy()
+    if "terrain_override_method" not in surface.columns:
+        surface["terrain_override_method"] = None
     landcover = environmental_frames["landcover_1640"].copy()
+    base_dry_land = surface.loc[surface.surface_class == "dry_land"].geometry.union_all()
     override_records = []
     for kind in ("line", "polygon"):
         for _, geometry_row in selected_geometry[kind].iterrows():
@@ -904,13 +944,32 @@ def build_snapshot(model: Path, output: Path, year: int) -> dict[str, Any]:
                 "confidence": attrs.get("confidence", "medium"),
                 "notes": attrs.get("visual_description", "Dated environmental override from canonical feature state."),
                 "model_class": 90,
+                "terrain_override_method": attrs.get("terrain_override_method"),
+                "z_low_m": attrs.get("surface_override_z_low_m"),
+                "z_best_m": attrs.get("surface_override_z_best_m"),
+                "z_high_m": attrs.get("surface_override_z_high_m"),
                 "geometry": geom,
             })
             override_records.append(template)
 
             cover_class = attrs.get("landcover_override_class")
             if cover_class:
-                landcover["geometry"] = landcover.geometry.difference(geom)
+                cover_geom = geom
+                if attrs.get("landcover_override_scope") == "converted_surface_only":
+                    # A positive-land correction may overlap valid older dry
+                    # land whose established cover must survive. Replace cover
+                    # only where this state converts the environmental base
+                    # from wet/tidal to dry, and never erase a dated constructed
+                    # surface already applied by another feature.
+                    cover_geom = cover_geom.difference(base_dry_land)
+                    constructed = landcover.loc[
+                        landcover.primary_class == "constructed_surface"
+                    ]
+                    if not constructed.empty:
+                        cover_geom = cover_geom.difference(constructed.geometry.union_all())
+                if cover_geom.is_empty:
+                    continue
+                landcover["geometry"] = landcover.geometry.difference(cover_geom)
                 landcover = landcover.loc[~landcover.geometry.is_empty].copy()
                 cover = {column: None for column in landcover.columns if column != "geometry"}
                 cover.update({
@@ -929,7 +988,7 @@ def build_snapshot(model: Path, output: Path, year: int) -> dict[str, Any]:
                     "evidence_class": state_by_feature[geometry_row.feature_id].get("evidence_class", "plausible"),
                     "confidence": attrs.get("confidence", "medium"),
                     "visual_notes": attrs.get("visual_description", "Constructed route."),
-                    "geometry": geom,
+                    "geometry": cover_geom,
                 })
                 landcover = gpd.GeoDataFrame(
                     pd.concat([landcover, gpd.GeoDataFrame([cover], geometry="geometry", crs=landcover.crs)], ignore_index=True),
@@ -940,6 +999,12 @@ def build_snapshot(model: Path, output: Path, year: int) -> dict[str, Any]:
             pd.concat([surface, gpd.GeoDataFrame(override_records, geometry="geometry", crs=surface.crs)], ignore_index=True),
             geometry="geometry", crs=surface.crs,
         )
+    elif surface["terrain_override_method"].isna().all():
+        # Keep an era with no dated terrain overrides byte-for-byte compatible
+        # at the layer-schema level with the imported environmental source.
+        # The column is an implementation detail needed only in snapshots that
+        # actually contain a dated override.
+        surface = surface.drop(columns=["terrain_override_method"])
     environmental_frames["surface_1640"] = surface
     environmental_frames["landcover_1640"] = landcover
     for layer, frame in environmental_frames.items():
@@ -952,14 +1017,19 @@ def build_snapshot(model: Path, output: Path, year: int) -> dict[str, Any]:
     points = selected_geometry["point"]
     for _, geometry_row in points.iterrows():
         attributes = dict(state_by_feature[geometry_row.feature_id]["attributes"])
+        legacy_landmark_id = stage2_landmark_ids.get(geometry_row.feature_id)
         if (
-            geometry_row.source_dataset != "stage2_landmarks"
+            legacy_landmark_id is None
             and attributes.get("render_category") != "landmark"
         ):
             continue
         attributes["feature_id"] = geometry_row.feature_id
-        attributes.setdefault("landmark_id", geometry_row.feature_id)
-        attributes["legacy_target_id"] = attributes.get("landmark_id")
+        attributes.setdefault(
+            "landmark_id", legacy_landmark_id or geometry_row.feature_id
+        )
+        attributes["legacy_target_id"] = (
+            legacy_landmark_id or attributes.get("landmark_id")
+        )
         attributes["snapshot_year"] = year
         attributes["geometry"] = geometry_row.geometry
         render_landmark_rows.append(attributes)
@@ -1037,11 +1107,18 @@ def build_snapshot(model: Path, output: Path, year: int) -> dict[str, Any]:
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--model", type=Path, default=DEFAULT_MODEL)
-    parser.add_argument("--snapshot", type=Path, default=DEFAULT_SNAPSHOT)
+    parser.add_argument(
+        "--snapshot",
+        type=Path,
+        help="output GeoPackage; defaults to data/build/snapshots/bombay_<year>.gpkg",
+    )
     parser.add_argument("--year", type=int, default=1640)
     args = parser.parse_args()
     model = args.model if args.model.is_absolute() else ROOT / args.model
-    snapshot = args.snapshot if args.snapshot.is_absolute() else ROOT / args.snapshot
+    if args.snapshot is None:
+        snapshot = DEFAULT_SNAPSHOT_DIRECTORY / f"bombay_{args.year}.gpkg"
+    else:
+        snapshot = args.snapshot if args.snapshot.is_absolute() else ROOT / args.snapshot
     summary = {
         "model_build": build_model(model),
         "snapshot_build": build_snapshot(model, snapshot, args.year),

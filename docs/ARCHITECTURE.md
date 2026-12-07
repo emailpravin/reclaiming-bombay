@@ -1,5 +1,10 @@
 # Bombay 1640 view-generation architecture
 
+> [`MAKING_IMAGES.md`](../MAKING_IMAGES.md) is the normative, geography-neutral
+> image-making workflow. This document describes the current implementation and
+> its archived pilot lineage; where implementation is incomplete, the workflow
+> specification governs.
+
 > **Migration status:** the geography-neutral, time-aware architecture is now
 > active. “Bandra–Mahim” is only the name of the initial research contribution,
 > not a database boundary or camera type. New work must follow
@@ -199,18 +204,25 @@ These are derived artifacts. If source data changes, they must be regenerated.
 
 1. Convert the input longitude and latitude into EPSG:32643.
 2. Determine camera elevation from the DEM or an explicit surveyed override.
-3. Convert the true bearing and field of view into signed image offsets: negative is image-left and positive is image-right.
-4. Cast terrain, surface and connected-landmass rays through the frame at an adaptive horizontal interval: at least one geographic ray per control-image pixel and never coarser than the requested maximum (0.25 degrees by default), with approximately 30 m samples along each ray.
-5. Apply earth curvature and standard refraction.
-6. Find the terrain skyline and the sequence of dry land, intertidal ground and open water along every ray.
-7. Calculate bearing, distance and screen position for every in-frame landmark and settlement zone.
-8. Compare each landmark's low/best/high height range with intervening terrain to classify it as robustly visible, marginal or occluded.
-9. Apply vegetation as porous screening using stored landcover height and porosity. Vegetation is not treated as an opaque terrain wall.
-10. Calculate apparent angular height and width, plus approximate pixel size for a 1080-pixel-wide frame.
-11. Sort all targets into locked left-to-right order.
-12. Generate the JSON contract, checklist, prompt and verification plate.
-13. Render unlabelled and annotated perspective geometry controls from the dense ray fan; the unlabelled control is the normative image-generation reference.
-14. Run a pre-generation gate. Missing target scale, visibility analysis, coordinate provenance, dense-ray coverage or landmass topology causes failure.
+3. Apply dated terrain overrides: restore registered positive-land corrections
+   from raw bare-earth terrain, then apply explicit constructed heights.
+4. Run a north-up plan-space topology audit. Constructed embankments must join
+   dated non-constructed dry land at both ends and, when declared, cross a
+   dated wet/tidal zone.
+5. Convert the true bearing and field of view into signed image offsets: negative is image-left and positive is image-right.
+6. Cast terrain, surface and connected-landmass rays through the frame at an adaptive horizontal interval: at least one geographic ray per control-image pixel and never coarser than the requested maximum (0.25 degrees by default), with approximately 30 m samples along each ray.
+7. Apply earth curvature and standard refraction.
+8. Find the terrain skyline and the sequence of dry land, intertidal ground and open water along every ray.
+9. Calculate bearing, distance and screen position for every in-frame landmark and settlement zone.
+10. Project dated linear features from ordered samples along their actual line
+    geometry; do not replace them with screen-wide bands.
+11. Compare each landmark's low/best/high height range with intervening terrain to classify it as robustly visible, marginal or occluded.
+12. Apply vegetation as porous screening using stored landcover height and porosity. Vegetation is not treated as an opaque terrain wall.
+13. Calculate apparent angular height and width, plus approximate pixel size for a 1080-pixel-wide frame.
+14. Sort all targets into locked left-to-right order.
+15. Generate the JSON contract, checklist, prompt and verification plate.
+16. Render unlabelled and annotated perspective geometry controls from the dense ray fan; the unlabelled control is the normative image-generation reference.
+17. Run a pre-generation gate. Missing target scale, visibility analysis, coordinate provenance, dense-ray coverage, plan topology or landmass topology causes failure.
 
 No language model is required for these steps. Re-running the compiler with the same data and inputs should produce the same result.
 

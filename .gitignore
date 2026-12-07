@@ -10,6 +10,8 @@ data/derived/*.npy
 
 # QGIS / OS clutter
 *.qgz~
+*.gpkg-shm
+*.gpkg-wal
 .DS_Store
 
 # handoff package rasters and raw regional DEM (rebuilt by scripts/30-34)
