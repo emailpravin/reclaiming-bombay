@@ -225,6 +225,7 @@ def build_model(output: Path) -> dict[str, Any]:
     decision_claims: list[tuple[str, str, str]] = []
     geometry_rows: dict[str, list[dict[str, Any]]] = defaultdict(list)
     relations: list[dict[str, Any]] = []
+    evidence_vector_layers: dict[str, gpd.GeoDataFrame] = {}
     contribution_records: dict[str, dict[str, Any]] = {
         CONTRIBUTION_ID: {
             "contribution_id": CONTRIBUTION_ID,
@@ -547,6 +548,20 @@ def build_model(output: Path) -> dict[str, Any]:
                         "contribution_id": package_id,
                     }
 
+        # Preserve reviewed spatial evidence that is not a feature catalogue
+        # (for example geology, soil or survey polygons) as an attributed
+        # evidence layer. Attributes remain intact for downstream scene
+        # compilation; the layer does not become a dated historical surface.
+        for file_index, file_entry in enumerate(manifest.get("files", [])):
+            if file_entry.get("role") != "features" or file_entry.get("path") == "features.geojson":
+                continue
+            evidence_path = package / file_entry["path"]
+            frame = gpd.read_file(evidence_path, engine="pyogrio").to_crs(CRS)
+            frame["source_contribution_id"] = package_id
+            frame["source_relative_path"] = file_entry["path"]
+            layer_name = f"evidence_{slug(package_id)[:40]}_{file_index:02d}"
+            evidence_vector_layers[layer_name] = frame
+
         feature_path = package / "features.geojson"
         if feature_path.exists():
             frame = gpd.read_file(feature_path, engine="pyogrio").to_crs(CRS)
@@ -680,6 +695,8 @@ def build_model(output: Path) -> dict[str, Any]:
     for kind in ("point", "line", "polygon"):
         frame = gpd.GeoDataFrame(geometry_rows[kind], geometry="geometry", crs=CRS)
         frame.to_file(temp_output, layer=layer_names[kind], driver="GPKG", engine="pyogrio")
+    for layer_name, frame in evidence_vector_layers.items():
+        frame.to_file(temp_output, layer=layer_name, driver="GPKG", engine="pyogrio")
 
     with sqlite3.connect(temp_output) as database:
         database.executescript(CORE_SCHEMA.read_text(encoding="utf-8"))
@@ -813,6 +830,7 @@ def build_model(output: Path) -> dict[str, Any]:
         "claims": len(claims),
         "model_decisions": len(decisions),
         "geometry_counts": {kind: len(rows) for kind, rows in geometry_rows.items()},
+        "evidence_vector_layers": {name: len(frame) for name, frame in evidence_vector_layers.items()},
     }
 
 
@@ -825,6 +843,14 @@ def build_snapshot(model: Path, output: Path, year: int) -> dict[str, Any]:
     # infrastructure may then override surface/cover through generic state
     # attributes; the builder never names a particular road or place.
     environmental_frames = {layer: read_layer(STAGE1, layer) for layer in BASE_SNAPSHOT_LAYERS}
+
+    with sqlite3.connect(model) as database:
+        evidence_layer_names = [
+            row[0] for row in database.execute(
+                "SELECT table_name FROM gpkg_contents WHERE data_type = 'features' AND table_name LIKE 'evidence_%' ORDER BY table_name"
+            )
+        ]
+    evidence_frames = {layer: read_layer(model, layer) for layer in evidence_layer_names}
 
     with sqlite3.connect(model) as database:
         state_rows = database.execute(
@@ -1080,6 +1106,10 @@ def build_snapshot(model: Path, output: Path, year: int) -> dict[str, Any]:
     benchmark_viewpoints = read_layer(BENCHMARK_VIEWPOINTS, "benchmark_viewpoints")
     benchmark_viewpoints.to_file(temp_output, layer="benchmark_viewpoints", driver="GPKG", engine="pyogrio")
     output_layers["benchmark_viewpoints"] = len(benchmark_viewpoints)
+
+    for layer_name, frame in evidence_frames.items():
+        frame.to_file(temp_output, layer=layer_name, driver="GPKG", engine="pyogrio")
+        output_layers[layer_name] = len(frame)
 
     # Copy canonical non-spatial tables into the dated exchange snapshot.
     core_tables = [

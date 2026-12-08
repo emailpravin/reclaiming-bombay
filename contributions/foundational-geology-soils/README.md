@@ -1,6 +1,6 @@
 # Foundational geology and broad soil associations
 
-This draft contribution adds two different kinds of evidence for the Bombay
+This reviewed contribution adds two different kinds of evidence for the Bombay
 islands, Salsette, and their immediate mainland setting:
 
 1. a reproducible spatial subset of the Geological Survey of India / National
@@ -55,6 +55,6 @@ soil geometry status remains `unresolved`.
 - Tidal mud, beach sand, alluvium, mangrove sediment, and later reclamation fill
   must come from dated surface evidence, not be inferred from association 001.
 - No soil or lithology polygon may change a historical coastline on its own.
-- This package remains `draft` until a human reviewer checks the spatial subset
-  and decides whether the NBSS WMS can be lawfully and reliably converted into
-  a local derivative.
+- The CC0 geology subset is approved for local pipeline use. The NBSS soil
+  evidence remains a broad regional constraint; converting the WMS into a local
+  derivative still requires a separate rights and accuracy decision.

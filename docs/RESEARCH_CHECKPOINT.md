@@ -22,4 +22,8 @@ After that:
 2. derive major transport links from the dated maps; and
 3. generate the first theme-by-period research-coverage map.
 
-Both current foundational contributions remain drafts until human review.
+The geology/soil contribution is reviewed and active locally: its CC0 geology
+layer enters the canonical model, the dated snapshot, and scene prompts as
+substrate context. Its NBSS soil claims remain broad non-spatial constraints.
+The historical-map-spine contribution remains a draft until its dated surface
+derivatives are reviewed.

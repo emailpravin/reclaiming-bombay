@@ -139,21 +139,25 @@
     },
     "canonical_catalog": {
       "counts": {
-        "source": 83,
-        "feature": 151,
+        "source": 87,
+        "feature": 154,
         "feature_external_id": 153,
         "feature_state": 174,
-        "claim": 234,
-        "claim_source": 254,
+        "claim": 242,
+        "claim_source": 262,
         "model_decision": 70,
         "geometry_registry": 153
       },
       "expected_external_id_count": 153,
-      "expected_claim_count": 234,
+      "expected_claim_count": 242,
       "additional_contributions": {
         "bandra-1640-1700-deep-research": {
           "features": 0,
           "claims": 35
+        },
+        "foundational-geology-soils": {
+          "features": 0,
+          "claims": 8
         },
         "mahim-causeway-era-c1850": {
           "features": 11,

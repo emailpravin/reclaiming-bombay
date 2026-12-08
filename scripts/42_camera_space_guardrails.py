@@ -75,6 +75,42 @@ INTERTIDAL_CLASSES = {"intertidal"}
 LAND_CLASSES = {"dry_land"}
 
 
+def foundational_context_at_point(
+    origin: Point, evidence_layers: dict[str, gpd.GeoDataFrame]
+) -> list[dict]:
+    """Return reviewed foundational evidence intersecting the camera origin."""
+    context = []
+    for layer_name, frame in evidence_layers.items():
+        if frame.empty:
+            continue
+        matches = frame.loc[frame.geometry.intersects(origin)]
+        relationship = "intersects observer"
+        distance_m = 0.0
+        if matches.empty:
+            distances = frame.geometry.distance(origin)
+            nearest_index = distances.idxmin()
+            distance_m = float(distances.loc[nearest_index])
+            if distance_m > 1000.0:
+                continue
+            matches = frame.loc[[nearest_index]]
+            relationship = "nearest mapped unit"
+        row = matches.iloc[0]
+        attributes = {
+            key: row.get(key)
+            for key in ("lithologic", "age", "supergroup", "group_name", "formation", "stratigraphy_new")
+            if key in row.index and row.get(key) not in (None, "")
+        }
+        context.append({
+            "layer": layer_name,
+            "relationship": relationship,
+            "distance_m": round(distance_m, 1),
+            "attributes": attributes,
+            "source_contribution_id": row.get("source_contribution_id"),
+            "rule": "substrate context only; it cannot change dated coastline, land cover or construction",
+        })
+    return context
+
+
 def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(description=__doc__)
     selection = p.add_mutually_exclusive_group(required=True)
@@ -1676,6 +1712,14 @@ def write_visual_prompt(contract: dict, path: Path) -> None:
         "### Distant terrain anchors",
         "",
     ])
+    if contract.get("foundational_context_at_observer"):
+        lines.extend(["", "### Foundational substrate at the observer", ""])
+        for item in contract["foundational_context_at_observer"]:
+            attributes = ", ".join(f"{key}={value}" for key, value in item["attributes"].items())
+            lines.append(
+                f"- {item['relationship']} in `{item['layer']}` ({item['distance_m']:.0f} m): {attributes}. "
+                "Use only as material and ground-character context; do not alter dated geography."
+            )
     if contract["terrain_anchors_left_to_right"]:
         for anchor in contract["terrain_anchors_left_to_right"]:
             lines.append(
@@ -2171,6 +2215,13 @@ def main() -> None:
         linear_features = gpd.read_file(snapshot, layer="render_linear_features")
         terrain_anchors = gpd.read_file(snapshot, layer="terrain_validation_points")
         saved = gpd.read_file(snapshot, layer="benchmark_viewpoints")
+        with sqlite3.connect(snapshot) as database:
+            evidence_layer_names = [
+                row[0] for row in database.execute(
+                    "SELECT table_name FROM gpkg_contents WHERE data_type = 'features' AND table_name LIKE 'evidence_%' ORDER BY table_name"
+                )
+            ]
+        evidence_layers = {layer: gpd.read_file(snapshot, layer=layer) for layer in evidence_layer_names}
 
     surface_codes = {name: i + 1 for i, name in enumerate(sorted(surface.surface_class.unique()))}
     surface_labels = {v: k for k, v in surface_codes.items()}
@@ -2239,6 +2290,9 @@ def main() -> None:
                 args.dem_uncertainty_m, args.angular_tolerance_deg,
             )
             contract["data_source"] = data_source
+            contract["foundational_context_at_observer"] = foundational_context_at_point(
+                vp["origin"], evidence_layers if not args.legacy_data else {}
+            )
             contract["dated_terrain_overrides"] = dated_terrain_audit
             has_dated_terrain_overrides = (
                 "terrain_override_method" in surface.columns

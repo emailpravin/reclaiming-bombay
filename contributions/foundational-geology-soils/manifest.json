@@ -3,7 +3,7 @@
   "contribution_id": "foundational-geology-soils",
   "title": "Foundational GSI geology and broad NBSS soil associations",
   "description": "A reproducible Bombay-Salsette subset of GSI/NGDR 1:50,000 lithology plus official ICAR-NBSS&LUP evidence for Maharashtra and Konkan soil associations, with explicit scale and access limitations.",
-  "status": "draft",
+  "status": "reviewed",
   "contributors": [
     {"name": "project creator", "role": "project owner and historical reviewer"},
     {"name": "OpenAI Codex", "role": "AI-assisted source registration, spatial extraction, and evidence structuring"}
@@ -33,5 +33,5 @@
     {"path": "README.md", "role": "document", "format": "text/markdown", "crs": null, "sha256": null, "description": "Provenance, extraction, limitations, and modelling rules"}
   ],
   "limitations": "The lithology layer is modern geological mapping and must be combined with dated shorelines and disturbance masks. The NBSS Maharashtra soil map is regional (1:250,000), and its official WFS is disabled; no exact local soil polygons are included. Association 001 is registered only as broad Konkan residual-hill evidence. Lowlands, beaches, tidal flats, creek sediment, and reclaimed fill require separate dated evidence.",
-  "review_notes": "Draft pending human review of the geology subset and a rights/accuracy decision for any future local derivative of the NBSS WMS."
+  "review_notes": "Reviewed for local pipeline use on 2026-12-08. The CC0 geology geometry is approved as stable substrate evidence. NBSS soil claims are approved only as broad regional constraints; no local soil geometry is accepted or inferred."
 }
