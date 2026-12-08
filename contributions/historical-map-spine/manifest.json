@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "contribution_id": "historical-map-spine",
+  "title": "Bombay and Salsette dated map spine, 1764 to present",
+  "description": "Source register and georeferencing record for the principal historical map sequence used to reconstruct dated land, water, settlement and transport change.",
+  "status": "draft",
+  "contributors": [
+    {"name": "project creator", "role": "source selection and historical review"},
+    {"name": "OpenAI Codex", "role": "metadata, georeferencing and validation assistance"}
+  ],
+  "created_at": "2026-12-07",
+  "represented_period": {"valid_from": 1764, "valid_to": 2026, "label": "Historical map reference sequence", "precision": "range"},
+  "geographic_scope": {"description": "Bombay, Salsette, Bombay Harbour and adjacent mainland visible from regional viewpoints", "bbox_wgs84": [72.70, 18.64, 73.07, 19.31]},
+  "licence": {"status": "Original metadata and control-point work released under CC BY 4.0; source-image rights vary by record", "uri": "https://creativecommons.org/licenses/by/4.0/", "redistribution_allowed": true},
+  "files": [
+    {"path": "sources.csv", "role": "sources", "format": "text/csv"},
+    {"path": "map_registry.csv", "role": "other", "format": "text/csv"},
+    {"path": "checksums.csv", "role": "other", "format": "text/csv"},
+    {"path": "coverage_assessment.csv", "role": "other", "format": "text/csv"},
+    {"path": "control_points/dickinson-1812-16.csv", "role": "control_points", "format": "text/csv", "crs": "EPSG:4326"},
+    {"path": "control_points/admiralty-2621-1879.csv", "role": "control_points", "format": "text/csv", "crs": "EPSG:4326"},
+    {"path": "control_points/ams-bombay-vicinity-1954.csv", "role": "control_points", "format": "text/csv", "crs": "EPSG:4326"},
+    {"path": "georeferencing/dickinson-1812-16-report.md", "role": "document", "format": "text/markdown"},
+    {"path": "georeferencing/bellin-1764-report.md", "role": "document", "format": "text/markdown"},
+    {"path": "georeferencing/admiralty-2621-1879-report.md", "role": "document", "format": "text/markdown"},
+    {"path": "georeferencing/bombay-guide-1933-report.md", "role": "document", "format": "text/markdown"},
+    {"path": "georeferencing/ams-1954-report.md", "role": "document", "format": "text/markdown"},
+    {"path": "georeferencing/modern-reference-2026-report.md", "role": "document", "format": "text/markdown"},
+    {"path": "MAP_COMPARISON.md", "role": "document", "format": "text/markdown"},
+    {"path": "README.md", "role": "document", "format": "text/markdown"}
+  ],
+  "limitations": "All historical alignments remain provisional and target regional topology rather than metre-scale coastlines. Princeton's source scan is research-use only and is not redistributed. Coverage is strong for Bombay, Bandra, Mahim and southern Salsette but thins north of Juhu-Andheri. Modern OSM and Sentinel sources describe the present, not historical truth.",
+  "review_notes": "Dickinson, Admiralty and AMS control sets have been fitted and reviewed for broad topology. The 1933 map uses a cited public community georeference. Source pixels and derived rasters remain rebuildable local cache material."
+}

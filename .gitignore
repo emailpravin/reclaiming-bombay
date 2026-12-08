@@ -1,12 +1,26 @@
 # Python environment
 .venv/
 __pycache__/
+tmp/
 
 # Large regenerable rasters (rebuild with the scripts; see README)
 data/derived/*.tif
 data/derived/*.ovr
 data/derived/*.aux.xml
 data/derived/*.npy
+data/derived/*.gpkg
+
+# Archival map scans are source-cache material. Track their metadata, control
+# points and checksums, but not the downloaded pixels themselves.
+data/raw/historical/*.jpg
+data/raw/historical/*.jpeg
+data/raw/historical/*.png
+data/raw/historical/*.tif
+data/raw/historical/*.tiff
+data/raw/modern/*.json
+data/raw/modern/*.jpg
+data/raw/modern/*.jpeg
+data/raw/modern/*.png
 
 # QGIS / OS clutter
 *.qgz~

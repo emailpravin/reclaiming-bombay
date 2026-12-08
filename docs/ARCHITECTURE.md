@@ -76,6 +76,12 @@ Archived original: `archive/legacy/Bombay_1640_handoff/`
 Active migrated inputs: `contributions/initial-bombay-1640-pilot/data/` and
 `data/base/terrain/`. Canonical output: `data/build/historical_model.gpkg`.
 
+The draft `contributions/foundational-geology-soils/` package adds a
+reproducible GSI/NGDR 1:50,000 lithology subset and registered NBSS regional
+soil-association evidence. These are foundational substrate constraints, not
+dated historical surface states; they enter a snapshot only after review and an
+explicit model decision.
+
 Stage 1 is the reusable regional model. It is intended to answer questions that do not depend on a particular camera:
 
 - reconstructed 1640 land, water, intertidal ground and shore character;

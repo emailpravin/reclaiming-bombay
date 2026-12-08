@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "contribution_id": "foundational-geology-soils",
+  "title": "Foundational GSI geology and broad NBSS soil associations",
+  "description": "A reproducible Bombay-Salsette subset of GSI/NGDR 1:50,000 lithology plus official ICAR-NBSS&LUP evidence for Maharashtra and Konkan soil associations, with explicit scale and access limitations.",
+  "status": "draft",
+  "contributors": [
+    {"name": "project creator", "role": "project owner and historical reviewer"},
+    {"name": "OpenAI Codex", "role": "AI-assisted source registration, spatial extraction, and evidence structuring"}
+  ],
+  "created_at": "2026-12-08",
+  "represented_period": {
+    "valid_from": null,
+    "valid_to": null,
+    "label": "stable geological substrate and modern regional soil survey evidence",
+    "precision": "unknown"
+  },
+  "geographic_scope": {
+    "description": "Bombay islands, Salsette, and immediately adjacent creek and mainland margins",
+    "bbox_wgs84": [72.68, 18.84, 73.10, 19.40]
+  },
+  "licence": {
+    "status": "Mixed: geology subset CC0; soil source metadata and original structured interpretation CC BY 4.0; NBSS source vectors not redistributed",
+    "uri": "https://creativecommons.org/licenses/by/4.0/",
+    "redistribution_allowed": true,
+    "notes": "The GSI/NGDR lithology distribution is identified as CC0 by Bharatlas. NBSS publications and the view-only WMS are cited but not copied; their vector redistribution rights remain unresolved."
+  },
+  "files": [
+    {"path": "sources.csv", "role": "sources", "format": "text/csv", "crs": null, "sha256": null, "description": "Geology and soil source register"},
+    {"path": "claims.csv", "role": "claims", "format": "text/csv", "crs": null, "sha256": null, "description": "Atomic substrate and soil claims"},
+    {"path": "soil_associations.csv", "role": "other", "format": "text/csv", "crs": null, "sha256": null, "description": "Broad NBSS Konkan association members and guarded model-use rules"},
+    {"path": "data/gsi_ngdr_lithology_50k_bombay_salsette.geojson", "role": "features", "format": "application/geo+json", "crs": "EPSG:4326", "sha256": null, "description": "CC0 GSI/NGDR 1:50,000 lithology features clipped to the declared study box"},
+    {"path": "README.md", "role": "document", "format": "text/markdown", "crs": null, "sha256": null, "description": "Provenance, extraction, limitations, and modelling rules"}
+  ],
+  "limitations": "The lithology layer is modern geological mapping and must be combined with dated shorelines and disturbance masks. The NBSS Maharashtra soil map is regional (1:250,000), and its official WFS is disabled; no exact local soil polygons are included. Association 001 is registered only as broad Konkan residual-hill evidence. Lowlands, beaches, tidal flats, creek sediment, and reclaimed fill require separate dated evidence.",
+  "review_notes": "Draft pending human review of the geology subset and a rights/accuracy decision for any future local derivative of the NBSS WMS."
+}

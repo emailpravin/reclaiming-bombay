@@ -1,0 +1,53 @@
+# Dated historical map spine
+
+This draft contribution registers the principal maps selected to anchor changes
+in Bombay and Salsette between the early nineteenth century and the present.
+
+The source scans are research inputs, not automatically trusted geometry. Each
+map must pass three checks before it can support a dated surface:
+
+1. source date, edition history, purpose and rights are recorded;
+2. control points and transformation error are reviewed;
+3. independent stable features are checked after warping.
+
+Downloaded archival pixels live under `data/raw/historical/` and are ignored by
+Git. Project-created metadata and control points live in this contribution.
+
+## Status
+
+- Bellin 1764: registered as the earliest regional relational anchor. It shows
+  the major islands relatively separate, but is deliberately not treated as
+  measured shoreline geometry.
+- Dickinson 1812-16: provisional affine alignment, 31 m internal RMS. It is
+  useful for topology; the later printed reproduction is not cadastral truth.
+- Admiralty 2621: provisional affine alignment, 96 m internal RMS. Record the
+  chart as surveyed by 1864 and corrected through the 1879 issue.
+- Survey of India 1933 / 1945 reprint: provisional alignment obtained from the
+  public MapWarper service. The scan is used for research and cited, but source
+  pixels are not redistributed.
+- AMS 1954: the two sheet versos contain substantially the same Bombay and
+  Vicinity inset. NE 43-1 is the primary colour copy (76 m internal RMS) and
+  NE 43-5 is a duplicate check, not a second half of a mosaic.
+- Modern Sentinel-2: STAC item and preview frozen on 2026-12-07.
+- Modern OSM coastline: source and extraction recipe registered. A local
+  snapshot remains pending when the public Overpass service is unavailable.
+
+## Coverage conclusion
+
+The spine is strong enough for Bandra, Mahim, Bombay Island and southern
+Salsette shoreline/route comparisons. It is not equally strong for all of
+Salsette. North of roughly Juhu-Andheri, terrain coverage continues but the
+dated urban-map sequence becomes sparse. The research-coverage layer must
+show that decline rather than extrapolate the southern evidence silently.
+
+The acceptance target is historical topology: which land mass a feature sits
+on, where water or marsh intervenes, which shore a route reaches, and the broad
+direction and order of features. It is explicitly not metre-scale coastline
+measurement.
+
+Bellin has a narrower role within that topology: it may support an island's
+identity and broad separation when corroborated, but later surveys and terrain
+control its shape, bearing, scale and position.
+
+No coastline, settlement or route claim is created merely by registering a
+map. Those observations will be extracted only after geometric review.

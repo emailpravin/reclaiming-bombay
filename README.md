@@ -39,6 +39,12 @@ same Mount Mary view around 1850, after the Mahim Causeway opened but before the
 railway reached Bandra. Each period needs its own dated evidence. These are
 reconstructions, not surveys.
 
+The regional foundation now also includes a draft GSI/NGDR 1:50,000 geology
+subset and registered ICAR-NBSS&LUP soil-association evidence in
+[`contributions/foundational-geology-soils/`](contributions/foundational-geology-soils/).
+Geology supplies stable substrate context; it does not replace dated shoreline,
+surface, vegetation, or land-use evidence.
+
 The first reproducible example is
 **[Mount Mary toward Mahim and Trombay, c. 1640](examples/mount-mary-mahim-1640/)**.
 The matching later example is

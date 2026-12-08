@@ -1,0 +1,6 @@
+area_id,area_name,geometry_coverage,dated_surface_evidence,settlement_transport_evidence,overall_status,notes
+AREA-BOMBAY-ISLAND,Bombay Island,strong,strong,strong,strong,"Covered by all historical anchors and modern references."
+AREA-BANDRA-MAHIM,Bandra and Mahim,strong,strong,strong,strong,"Admiralty, 1933, 1954 and modern overlap; adequate for causeway and shoreline topology."
+AREA-SOUTH-SALSETTE,Southern Salsette from Juhu-Andheri through Bandra,strong,moderate,strong,moderate,"Terrain is strong; dated urban/coast maps improve after 1864."
+AREA-NORTH-SALSETTE,Northern Salsette,strong,weak,weak,weak,"Regional terrain continues, but this five-map city spine does not provide uniform dated coast or settlement evidence."
+AREA-HARBOUR-MAINLAND,Bombay Harbour and adjacent mainland,strong,strong,moderate,moderate,"Admiralty is strongest for water/islands; transport and settlement detail varies by date."
