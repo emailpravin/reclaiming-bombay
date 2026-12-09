@@ -1,0 +1,16 @@
+index_id,claim_or_record,feature_id,value_kind,value_as_recorded,notes
+RSG-P001,MCE-C016,settlement:mahim,documented_population,"17,713 people (1826)",Mahim district including Worli; district boundary differs from 1864
+RSG-P002,MCE-C016,settlement:mahim,documented_household_count,"4,904 houses (1826)",Same district as above
+RSG-P003,MCE-C017,settlement:mahim,documented_population,"19,459 people (1864)",
+RSG-P004,MCE-C017,settlement:mahim,documented_household_count,"2,540 inhabited houses (1864)",Average of 7.66 people per house is derived in the claim
+RSG-P005,MCE-C018,settlement:bandra-villages,documented_population,"14,996 (1881, Bandra municipal total)","Distributed among Bandra proper, Bandra Hill, Pali, Chimbai-Katvadi, Mala, Chuim, Khar, Naupada and Danda"
+RSG-P006,BM016,settlement:bandra-settlement-system,documented_parishioner_count,"1,477 St Andrew and 2,690 Santa Ana parishioners (1726)","Parishioners, not total population"
+RSG-P007,BM015,settlement:bandra-settlement-system,documented_description,Thousands of Christian residents/converts (1588-1603),Descriptive order of magnitude only
+RSG-P008,BANDRA-C018,settlement:bandra-settlement-system,documented_description,"'Large town' with tiled houses (Fryer, 1675)",Must not be converted to a number without a separate labelled interpretation
+RSG-P009,MDBB-C002,settlement:bombay-town,documented_description,"Town about a mile long, mostly low palm-roofed houses (1673-75)",
+RSG-P010,MCE-C020,settlement:bandra-villages,inferred_range,"8,000-12,000 people (1850 rendering model)",Plausible/low model inference
+RSG-P011,MCE-C021,settlement:mahim,inferred_range,"17,000-20,000 people; 900-1,600 visible compounds (1850 rendering model)",Plausible/medium model inference
+RSG-P012,BM017,settlement:bandra-settlement-system,inferred_range,350-600 domestic compounds (1640 prior),Speculative/low; not a census
+RSG-P013,BM018,settlement-zone:st-andrew-chimbai,inferred_range,150-250 compounds for the Pali-Mount Mary-Chimbai sector (1640 prior),Plausible/medium
+RSG-P014,BM_ST01-BM_ST07,settlement-zone polygons,speculative_rendering_density,Compound low/central/high per zone (e.g. Pali 30/40/50),"Pilot 'plausible_range_model' rendering ranges, 1600-1700"
+RSG-P015,settlement_model_1640 (84 rows),84 settlement identities,no_values,"population_low/central/high, household_size and estimated_houses are empty in all 84 rows",Nothing to carry forward

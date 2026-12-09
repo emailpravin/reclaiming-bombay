@@ -1,0 +1,257 @@
+name_id,feature_id,name,normalized_name,name_type,language,source_id,claim_id,valid_from,valid_to,notes
+RSG-N001,settlement:mahim-koliwada,Mahim Colewarra,mahim colewarra,source_spelling,English (colonial transcription),RSG-S001,RSG-C001,1812,1816,
+RSG-N002,settlement:mahim-koliwada,Mahim Koliwada,mahim koliwada,pilot_record_name,,,,,,Name used by the pilot record.
+RSG-N003,settlement:mahim,Mahim,mahim,source_spelling,English (colonial transcription),RSG-S001,RSG-C002,1812,1816,
+RSG-N004,settlement:matunga,Matoonga,matoonga,source_spelling,English (colonial transcription),RSG-S001,RSG-C003,1812,1816,
+RSG-N005,settlement:matunga,Matunga,matunga,pilot_record_name,,,,,,Name used by the pilot record.
+RSG-N006,settlement:sion,Sion,sion,source_spelling,English (colonial transcription),RSG-S001,RSG-C004,1812,1816,
+RSG-N007,settlement:dharavi,Dharavee,dharavee,source_spelling,English (colonial transcription),RSG-S001,RSG-C005,1812,1816,
+RSG-N008,settlement:dharavi,Dharavi,dharavi,pilot_record_name,,,,,,Name used by the pilot record.
+RSG-N009,settlement:wadala,Wadalla,wadalla,source_spelling,English (colonial transcription),RSG-S001,RSG-C006,1812,1816,
+RSG-N010,settlement:wadala,Wadala,wadala,pilot_record_name,,,,,,Name used by the pilot record.
+RSG-N011,settlement:naigaon,Naigaum,naigaum,source_spelling,English (colonial transcription),RSG-S001,RSG-C007,1812,1816,
+RSG-N012,settlement:naigaon,Naigaon,naigaon,pilot_record_name,,,,,,Name used by the pilot record.
+RSG-N013,settlement:parel,Parel,parel,source_spelling,English (colonial transcription),RSG-S001,RSG-C008,1812,1816,
+RSG-N014,settlement:worli,Worlee,worlee,source_spelling,English (colonial transcription),RSG-S001,RSG-C009,1812,1816,
+RSG-N015,settlement:worli,Worli,worli,pilot_record_name,,,,,,Name used by the pilot record.
+RSG-N016,settlement:mazagaon,Mazagaon,mazagaon,source_spelling,English (colonial transcription),RSG-S001,RSG-C010,1812,1816,
+RSG-N017,settlement:girgaon,Girgaon,girgaon,source_spelling,English (colonial transcription),RSG-S001,RSG-C011,1812,1816,
+RSG-N018,settlement:walkeshwar,Walkeshwar,walkeshwar,source_spelling,English (colonial transcription),RSG-S001,RSG-C012,1812,1816,
+RSG-N019,settlement:agripada,Agripada,agripada,source_spelling,,RSG-S003,RSG-C013,1917,1917,
+RSG-N020,settlement:cavel-koli-hamlet,Cavel (Koli hamlet),cavel koli hamlet,source_spelling,,RSG-S003,RSG-C014,1917,1917,
+RSG-N021,settlement:colaba,Kolbhat (Colaba Koli hamlet),kolbhat colaba koli hamlet,source_spelling,,RSG-S003,RSG-C015,1917,1917,
+RSG-N022,settlement:dadar,Dadar,dadar,source_spelling,,RSG-S003,RSG-C016,1917,1917,
+RSG-N023,settlement:trombay-koliwada,Trombay Koliwada,trombay koliwada,source_spelling,,RSG-S002,RSG-C017,2025,2026,
+RSG-N024,settlement:paspoli,Paspoli,paspoli,source_spelling,,RSG-S002,RSG-C018,2025,2026,
+RSG-N025,settlement:sunder-wadi,Sunder Wadi,sunder wadi,source_spelling,,RSG-S002,RSG-C019,2025,2026,
+RSG-N026,settlement:thakur,Thakur,thakur,source_spelling,,RSG-S002,RSG-C020,2025,2026,
+RSG-N027,settlement:worli-koliwada,Worli Koliwada,worli koliwada,source_spelling,,RSG-S002,RSG-C021,2025,2026,
+RSG-N028,settlement:dongri-uttan,Dongri,dongri,source_spelling,,RSG-S002,RSG-C022,2025,2026,
+RSG-N029,settlement:gorai,Gorai,gorai,source_spelling,,RSG-S002,RSG-C023,2025,2026,
+RSG-N030,settlement:ghansoli,Ghansoli,ghansoli,source_spelling,,RSG-S002,RSG-C024,2025,2026,
+RSG-N031,settlement:talavali,Talavali,talavali,source_spelling,,RSG-S002,RSG-C025,2025,2026,
+RSG-N032,settlement:gothivali,Gothivali,gothivali,source_spelling,,RSG-S002,RSG-C026,2025,2026,
+RSG-N033,settlement:airoli,Airoli,airoli,source_spelling,,RSG-S002,RSG-C027,2025,2026,
+RSG-N034,settlement:koli-nagar,Koli Nagar,koli nagar,source_spelling,,RSG-S002,RSG-C028,2025,2026,
+RSG-N035,settlement:manori,Manori,manori,source_spelling,,RSG-S002,RSG-C029,2025,2026,
+RSG-N036,settlement:ghodbunder,Ghodbunder,ghodbunder,source_spelling,,RSG-S002,RSG-C030,2025,2026,
+RSG-N037,settlement:sewri-koliwada,Sewri Koliwada,sewri koliwada,source_spelling,,RSG-S002,RSG-C031,2025,2026,
+RSG-N038,settlement:uttan,Uttan,uttan,source_spelling,,RSG-S002,RSG-C032,2025,2026,
+RSG-N039,settlement:koliwada,Koliwada,koliwada,source_spelling,,RSG-S002,RSG-C033,2025,2026,
+RSG-N040,settlement:versova-koliwada,Versova Koliwada,versova koliwada,source_spelling,,RSG-S002,RSG-C034,2025,2026,
+RSG-N041,settlement:nahur,Nahur,nahur,source_spelling,,RSG-S002,RSG-C035,2025,2026,
+RSG-N042,settlement:chuim,Chuim,chuim,source_spelling,,RSG-S002,RSG-C036,2025,2026,
+RSG-N043,settlement:khar-danda-koliwada,Khar Danda Koliwada,khar danda koliwada,source_spelling,,RSG-S002,RSG-C037,2025,2026,
+RSG-N044,settlement:sahar,Sahar,sahar,source_spelling,,RSG-S002,RSG-C038,2025,2026,
+RSG-N045,settlement:mankhurd,Mankhurd,mankhurd,source_spelling,,RSG-S002,RSG-C039,2025,2026,
+RSG-N046,settlement:diva,Diva,diva,source_spelling,,RSG-S002,RSG-C040,2025,2026,
+RSG-N047,settlement:chena,Chena,chena,source_spelling,,RSG-S002,RSG-C041,2025,2026,
+RSG-N048,settlement:gaumukh,Gaumukh,gaumukh,source_spelling,,RSG-S002,RSG-C042,2025,2026,
+RSG-N049,settlement:kaju-pada,Kaju Pada,kaju pada,source_spelling,,RSG-S002,RSG-C043,2025,2026,
+RSG-N050,settlement:varsova-ghodbunder,Versova,versova,source_spelling,,RSG-S002,RSG-C044,2025,2026,
+RSG-N051,settlement:charkop,Charkop,charkop,source_spelling,,RSG-S002,RSG-C045,2025,2026,
+RSG-N052,settlement:malvani-koliwada,Malvani Koliwada,malvani koliwada,source_spelling,,RSG-S002,RSG-C046,2025,2026,
+RSG-N053,settlement:mohli,Mohli,mohli,source_spelling,,RSG-S002,RSG-C047,2025,2026,
+RSG-N054,settlement:tunga,Tunga,tunga,source_spelling,,RSG-S002,RSG-C048,2025,2026,
+RSG-N055,settlement:kanjur,Kanjur,kanjur,source_spelling,,RSG-S002,RSG-C049,2025,2026,
+RSG-N056,settlement:mahul-koliwada,Mahul Koliwada,mahul koliwada,source_spelling,,RSG-S002,RSG-C050,2025,2026,
+RSG-N057,settlement:pali,Pali,pali,source_spelling,,RSG-S002,RSG-C051,2025,2026,
+RSG-N058,settlement:chembur,Chembur,chembur,source_spelling,,RSG-S002,RSG-C052,2025,2026,
+RSG-N059,settlement:chimbai,Chimbai,chimbai,source_spelling,,RSG-S002,RSG-C053,2025,2026,
+RSG-N060,settlement:anik,Anik,anik,source_spelling,,RSG-S002,RSG-C054,2025,2026,
+RSG-N061,settlement:deonar,Deonar,deonar,source_spelling,,RSG-S002,RSG-C055,2025,2026,
+RSG-N062,settlement:vikhroli,Vikhroli,vikhroli,source_spelling,,RSG-S002,RSG-C056,2025,2026,
+RSG-N063,settlement:digha,Digha,digha,source_spelling,,RSG-S002,RSG-C057,2025,2026,
+RSG-N064,settlement:vitawa-koliwada,Vitawa Koliwada,vitawa koliwada,source_spelling,,RSG-S002,RSG-C058,2025,2026,
+RSG-N065,settlement:gavan-pada-koliwada,Gavan Pada Koliwada,gavan pada koliwada,source_spelling,,RSG-S002,RSG-C059,2025,2026,
+RSG-N066,settlement:vashi,Vashi,vashi,source_spelling,,RSG-S002,RSG-C060,2025,2026,
+RSG-N067,settlement:maraoli,Maraoli,maraoli,source_spelling,,RSG-S002,RSG-C061,2025,2026,
+RSG-N068,settlement:kurla,Kurla,kurla,source_spelling,,RSG-S002,RSG-C062,2025,2026,
+RSG-N069,settlement:kalina,Kalina,kalina,source_spelling,,RSG-S002,RSG-C063,2025,2026,
+RSG-N070,settlement:kolivery,Kolivery,kolivery,source_spelling,,RSG-S002,RSG-C064,2025,2026,
+RSG-N071,settlement:tara,Tara,tara,source_spelling,,RSG-S002,RSG-C065,2025,2026,
+RSG-N072,settlement:chakala,Chakala,chakala,source_spelling,,RSG-S002,RSG-C066,2025,2026,
+RSG-N073,settlement:sion-koliwada,Sion Koliwada,sion koliwada,source_spelling,,RSG-S002,RSG-C067,2025,2026,
+RSG-N074,settlement:wadavli,Wadavli,wadavli,source_spelling,,RSG-S002,RSG-C068,2025,2026,
+RSG-N075,settlement:vakola,Vakola,vakola,source_spelling,,RSG-S002,RSG-C069,2025,2026,
+RSG-N076,settlement:ghatla,Ghatla,ghatla,source_spelling,,RSG-S002,RSG-C070,2025,2026,
+RSG-N077,settlement:agarwadi,Agarwadi,agarwadi,source_spelling,,RSG-S002,RSG-C071,2025,2026,
+RSG-N078,settlement:govandi,Govandi,govandi,source_spelling,,RSG-S002,RSG-C072,2025,2026,
+RSG-N079,settlement:chendani-koliwada,Chendani Koliwada,chendani koliwada,source_spelling,,RSG-S002,RSG-C073,2025,2026,
+RSG-N080,settlement:bhandup,Bhandup,bhandup,source_spelling,,RSG-S002,RSG-C074,2025,2026,
+RSG-N081,settlement:kondivita,Kondivita,kondivita,source_spelling,,RSG-S002,RSG-C075,2025,2026,
+RSG-N082,settlement:sai-bangoda-adivasi,Sai Bangoda Adivasi,sai bangoda adivasi,source_spelling,,RSG-S002,RSG-C076,2025,2026,
+RSG-N083,settlement:marol,Marol,marol,source_spelling,,RSG-S002,RSG-C077,2025,2026,
+RSG-N084,settlement:tirandaz,Tirandaz,tirandaz,source_spelling,,RSG-S002,RSG-C078,2025,2026,
+RSG-N085,settlement:majiwada,Majiwada,majiwada,source_spelling,,RSG-S002,RSG-C079,2025,2026,
+RSG-N086,settlement:ranwar,Ranwar,ranwar,source_spelling,,RSG-S002,RSG-C080,2025,2026,
+RSG-N087,settlement:irla,Irla,irla,source_spelling,,RSG-S002,RSG-C081,2025,2026,
+RSG-N088,settlement:juhu,Juhu,juhu,source_spelling,,RSG-S002,RSG-C082,2025,2026,
+RSG-N089,settlement:mora,Mora,mora,source_spelling,,RSG-S002,RSG-C083,2025,2026,
+RSG-N090,settlement:bunder-pakhadi,Bunder Pakhadi,bunder pakhadi,source_spelling,,RSG-S002,RSG-C084,2025,2026,
+RSG-N091,settlement:anik,Aniqua,aniqua,historical_form_lead,Portuguese-period transcription,RSG-S004,RSG-C085,1554,1739,Lead; column and exact date not verified.
+RSG-N092,settlement:anik,Anica,anica,historical_form_lead,Portuguese-period transcription,RSG-S004,RSG-C085,1554,1739,Lead; column and exact date not verified.
+RSG-N093,settlement:airoli,Ariali Virssavem,ariali virssavem,historical_form_lead,Portuguese-period transcription,RSG-S004,RSG-C086,1554,1739,Lead; column and exact date not verified.
+RSG-N094,settlement:airoli,Arvali Virfravem,arvali virfravem,historical_form_lead,Portuguese-period transcription,RSG-S004,RSG-C086,1554,1739,Lead; column and exact date not verified.
+RSG-N095,settlement:airoli,Arioli Versola,arioli versola,historical_form_lead,Portuguese-period transcription,RSG-S004,RSG-C086,1554,1739,Lead; column and exact date not verified.
+RSG-N096,settlement:bhandup,Bandupo,bandupo,historical_form_lead,Portuguese-period transcription,RSG-S004,RSG-C087,1554,1739,Lead; column and exact date not verified.
+RSG-N097,settlement:kurla,Carlem,carlem,historical_form_lead,Portuguese-period transcription,RSG-S004,RSG-C088,1554,1739,Lead; column and exact date not verified.
+RSG-N098,settlement:kurla,Curlem,curlem,historical_form_lead,Portuguese-period transcription,RSG-S004,RSG-C088,1554,1739,Lead; column and exact date not verified.
+RSG-N099,settlement:chembur,Chambur,chambur,historical_form_lead,Portuguese-period transcription,RSG-S004,RSG-C089,1554,1739,Lead; column and exact date not verified.
+RSG-N100,settlement:chembur,Chimbur,chimbur,historical_form_lead,Portuguese-period transcription,RSG-S004,RSG-C089,1554,1739,Lead; column and exact date not verified.
+RSG-N101,settlement:chembur,Chembur,chembur,historical_form_lead,Portuguese-period transcription,RSG-S004,RSG-C089,1554,1739,Lead; column and exact date not verified.
+RSG-N102,settlement:chendani,Chandani,chandani,historical_form_lead,Portuguese-period transcription,RSG-S004,RSG-C090,1554,1739,Lead; column and exact date not verified.
+RSG-N103,settlement:chendani,Chandori,chandori,historical_form_lead,Portuguese-period transcription,RSG-S004,RSG-C090,1554,1739,Lead; column and exact date not verified.
+RSG-N104,settlement:chena,Chene,chene,historical_form_lead,Portuguese-period transcription,RSG-S004,RSG-C091,1554,1739,Lead; column and exact date not verified.
+RSG-N105,settlement:charkop,Chercopa,chercopa,historical_form_lead,Portuguese-period transcription,RSG-S004,RSG-C092,1554,1739,Lead; column and exact date not verified.
+RSG-N106,settlement:charkop,Char/Sarcopa,char sarcopa,historical_form_lead,Portuguese-period transcription,RSG-S004,RSG-C092,1554,1739,Lead; column and exact date not verified.
+RSG-N107,settlement:charkop,Charcopa,charcopa,historical_form_lead,Portuguese-period transcription,RSG-S004,RSG-C092,1554,1739,Lead; column and exact date not verified.
+RSG-N108,settlement:deonar,Deunara,deunara,historical_form_lead,Portuguese-period transcription,RSG-S004,RSG-C093,1554,1739,Lead; column and exact date not verified.
+RSG-N109,settlement:deonar,Dunnora,dunnora,historical_form_lead,Portuguese-period transcription,RSG-S004,RSG-C093,1554,1739,Lead; column and exact date not verified.
+RSG-N110,settlement:manori,Manori,manori,historical_form_lead,Portuguese-period transcription,RSG-S004,RSG-C094,1554,1739,Lead; column and exact date not verified.
+RSG-N111,settlement:marol,Marol,marol,historical_form_lead,Portuguese-period transcription,RSG-S004,RSG-C095,1554,1739,Lead; column and exact date not verified.
+RSG-N112,settlement:pali,Pale,pale,historical_form_lead,Portuguese-period transcription,RSG-S004,RSG-C096,1554,1739,Lead; column and exact date not verified.
+RSG-N113,settlement:ranwar,Ravalem,ravalem,historical_form_lead,Portuguese-period transcription,RSG-S004,RSG-C097,1554,1739,Lead; column and exact date not verified.
+RSG-N114,settlement:chimbai,Sanvar,sanvar,historical_form_lead,Portuguese-period transcription,RSG-S004,RSG-C098,1554,1739,Lead; column and exact date not verified.
+RSG-N115,settlement:sahar,Sar,sar,historical_form_lead,Portuguese-period transcription,RSG-S004,RSG-C099,1554,1739,Lead; column and exact date not verified.
+RSG-N116,settlement:tunga,Tungavem,tungavem,historical_form_lead,Portuguese-period transcription,RSG-S004,RSG-C100,1554,1739,Lead; column and exact date not verified.
+RSG-N117,settlement:trombay,Turumba,turumba,historical_form_lead,Portuguese-period transcription,RSG-S004,RSG-C101,1554,1739,Lead; column and exact date not verified.
+RSG-N118,settlement:vikhroli,Vervana Derli,vervana derli,historical_form_lead,Portuguese-period transcription,RSG-S004,RSG-C102,1554,1739,Lead; column and exact date not verified.
+RSG-N119,settlement:versova-andheri-west,Versava,versava,historical_form_lead,Portuguese-period transcription,RSG-S004,RSG-C103,1554,1739,Lead; column and exact date not verified.
+RSG-N120,settlement:versova-andheri-west,Versavá e Amboli,versava e amboli,historical_form_lead,Portuguese-period transcription,RSG-S004,RSG-C103,1554,1739,Lead; column and exact date not verified.
+RSG-N121,settlement:danda,Dancali,dancali,historical_form_lead,Portuguese-period transcription,RSG-S004,RSG-C104,1554,1739,Lead; column and exact date not verified.
+RSG-N122,settlement:danda,Danculi,danculi,historical_form_lead,Portuguese-period transcription,RSG-S004,RSG-C104,1554,1739,Lead; column and exact date not verified.
+RSG-N123,settlement:matunga,Matuguem,matuguem,historical_form_lead,Portuguese-period transcription,RSG-S004,RSG-C105,1554,1739,Lead; column and exact date not verified.
+RSG-N124,settlement:mahim,Mahim (caçabé),mahim cacabe,historical_form_lead,Portuguese-period transcription,RSG-S004,RSG-C106,1554,1739,Lead; column and exact date not verified.
+RSG-N125,settlement:mazagaon,Mazagão,mazagao,historical_form_lead,Portuguese-period transcription,RSG-S004,RSG-C107,1554,1739,Lead; column and exact date not verified.
+RSG-N126,settlement:naigaon,Nagão,nagao,historical_form_lead,Portuguese-period transcription,RSG-S004,RSG-C108,1554,1739,Lead; column and exact date not verified.
+RSG-N127,settlement:parel,Parela,parela,historical_form_lead,Portuguese-period transcription,RSG-S004,RSG-C109,1554,1739,Lead; column and exact date not verified.
+RSG-N128,settlement:sion,Sião,siao,historical_form_lead,Portuguese-period transcription,RSG-S004,RSG-C110,1554,1739,Lead; column and exact date not verified.
+RSG-N129,settlement:sewri,Siuri,siuri,historical_form_lead,Portuguese-period transcription,RSG-S004,RSG-C111,1554,1739,Lead; column and exact date not verified.
+RSG-N130,settlement:wadala,Vadalá,vadala,historical_form_lead,Portuguese-period transcription,RSG-S004,RSG-C112,1554,1739,Lead; column and exact date not verified.
+RSG-N131,settlement:wadala,Vadalla,vadalla,historical_form_lead,Portuguese-period transcription,RSG-S004,RSG-C112,1554,1739,Lead; column and exact date not verified.
+RSG-N132,settlement:worli,Varoli,varoli,historical_form_lead,Portuguese-period transcription,RSG-S004,RSG-C113,1554,1739,Lead; column and exact date not verified.
+RSG-N133,settlement:worli,Varella,varella,historical_form_lead,Portuguese-period transcription,RSG-S004,RSG-C113,1554,1739,Lead; column and exact date not verified.
+RSG-N134,settlement:worli,Worli,worli,historical_form_lead,Portuguese-period transcription,RSG-S004,RSG-C113,1554,1739,Lead; column and exact date not verified.
+RSG-N135,settlement:cavel-koli-hamlet,Cavalem,cavalem,historical_form_lead,Portuguese-period transcription,RSG-S004,RSG-C114,1554,1739,Lead; column and exact date not verified.
+RSG-N136,settlement:colaba,Colaba,colaba,historical_form_lead,Portuguese-period transcription,RSG-S004,RSG-C115,1554,1739,Lead; column and exact date not verified.
+RSG-N137,settlement:dongri-south-mumbai,Gory (pacaria),gory pacaria,historical_form_lead,Portuguese-period transcription,RSG-S004,RSG-C116,1554,1739,Lead; column and exact date not verified.
+RSG-N138,settlement:bombay-town,Mombaim,mombaim,historical_form_lead,Portuguese-period transcription,RSG-S004,RSG-C117,1554,1739,Lead; column and exact date not verified.
+RSG-N139,settlement:bombay-town,Bombaim,bombaim,historical_form_lead,Portuguese-period transcription,RSG-S004,RSG-C117,1554,1739,Lead; column and exact date not verified.
+RSG-N140,settlement:bandra,Bandorá,bandora,historical_form_lead,Portuguese-period transcription,RSG-S004,RSG-C118,1554,1739,Lead; column and exact date not verified.
+RSG-N141,settlement-zone:bandra-east-central-c1850,"East and central Bandra villages, c.1850 (model envelope)",east and central bandra villages c 1850 model envelope,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N142,settlement-zone:lands-end-garrison-cluster,Land's End (Bandra Fort) garrison cluster,land s end bandra fort garrison cluster,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N143,settlement-zone:mahim-west-north-c1850,"Mahim west and north settlement, c.1850 (model envelope)",mahim west and north settlement c 1850 model envelope,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N144,settlement-zone:mount-mary-chapel-cluster,Mount Mary chapel cluster,mount mary chapel cluster,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N145,settlement-zone:santa-ana-bandra-landing,Santa Ana / Bandra landing,santa ana bandra landing,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N146,settlement-zone:st-andrew-chimbai,St Andrew–Chimbai shore cluster,st andrewchimbai shore cluster,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N147,settlement:agarwadi,Agarwadi,agarwadi,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N148,settlement:agripada,Agripada,agripada,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N149,settlement:airoli,Airoli,airoli,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N150,settlement:anik,Anik,anik,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N151,settlement:bandra,Bandra,bandra,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N152,settlement:bhandup,Bhandup,bhandup,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N153,settlement:bombay-town,Bombay town,bombay town,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N154,settlement:bunder-pakhadi,Bunder Pakhadi,bunder pakhadi,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N155,settlement:cavel-koli-hamlet,Cavel,cavel,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N156,settlement:chakala,Chakala,chakala,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N157,settlement:charkop,Charkop,charkop,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N158,settlement:chembur,Chembur,chembur,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N159,settlement:chena,Chena,chena,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N160,settlement:chendani,Chendani,chendani,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N161,settlement:chendani-koliwada,Chendani Koliwada,chendani koliwada,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N162,settlement:chimbai,Chimbai,chimbai,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N163,settlement:chuim,Chuim,chuim,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N164,settlement:colaba,Colaba,colaba,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N165,settlement:dadar,Dadar,dadar,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N166,settlement:danda,Danda,danda,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N167,settlement:deonar,Deonar,deonar,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N168,settlement:dharavi,Dharavi,dharavi,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N169,settlement:digha,Digha,digha,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N170,settlement:diva,Diva (Airoli),diva airoli,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N171,settlement:dongri-south-mumbai,Dongri (South Mumbai),dongri south mumbai,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N172,settlement:dongri-uttan,Dongri (Uttan),dongri uttan,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N173,settlement:gaumukh,Gaimukh,gaimukh,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N174,settlement:gavan-pada-koliwada,Gavanpada Koliwada,gavanpada koliwada,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N175,settlement:gavanpada,Gavanpada,gavanpada,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N176,settlement:ghansoli,Ghansoli,ghansoli,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N177,settlement:ghatla,Ghatla,ghatla,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N178,settlement:ghodbunder,Ghodbunder,ghodbunder,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N179,settlement:girgaon,Girgaon,girgaon,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N180,settlement:gorai,Gorai,gorai,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N181,settlement:gothivali,Gothivali,gothivali,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N182,settlement:govandi,Govandi,govandi,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N183,settlement:irla,Irla,irla,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N184,settlement:juhu,Juhu,juhu,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N185,settlement:kaju-pada,Kaju Pada,kaju pada,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N186,settlement:kalina,Kalina,kalina,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N187,settlement:kanjur,Kanjur,kanjur,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N188,settlement:khar-danda-koliwada,Khar Danda Koliwada,khar danda koliwada,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N189,settlement:koli-nagar,Koli Nagar,koli nagar,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N190,settlement:kolivery,Kolivery,kolivery,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N191,settlement:koliwada,Koliwada (Sion),koliwada sion,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N192,settlement:kondivita,Kondivita,kondivita,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N193,settlement:kurla,Kurla,kurla,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N194,settlement:mahim,Mahim,mahim,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N195,settlement:mahim-koliwada,Mahim Koliwada,mahim koliwada,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N196,settlement:mahul,Mahul,mahul,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N197,settlement:mahul-koliwada,Mahul Koliwada,mahul koliwada,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N198,settlement:majiwada,Majiwada,majiwada,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N199,settlement:mala,Mala,mala,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N200,settlement:malvani,Malvani,malvani,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N201,settlement:malvani-koliwada,Malvani Koliwada,malvani koliwada,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N202,settlement:mankhurd,Mankhurd,mankhurd,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N203,settlement:manori,Manori,manori,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N204,settlement:maraoli,Maravli,maravli,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N205,settlement:marol,Marol,marol,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N206,settlement:matunga,Matunga,matunga,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N207,settlement:mazagaon,Mazagaon,mazagaon,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N208,settlement:mohli,Mohili,mohili,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N209,settlement:mora,Mora Gaon,mora gaon,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N210,settlement:nahur,Nahur,nahur,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N211,settlement:naigaon,Naigaon,naigaon,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N212,settlement:pali,Pali,pali,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N213,settlement:parel,Parel,parel,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N214,settlement:paspoli,Paspoli,paspoli,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N215,settlement:ranwar,Ranwar,ranwar,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N216,settlement:sahar,Sahar,sahar,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N217,settlement:sai-bangoda-adivasi,Sai Bangoda Adivasi Pada,sai bangoda adivasi pada,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N218,settlement:sewri,Sewri,sewri,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N219,settlement:sewri-koliwada,Sewri Koliwada,sewri koliwada,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N220,settlement:sherly-rajan,Sherly Rajan,sherly rajan,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N221,settlement:sion,Sion,sion,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N222,settlement:sion-koliwada,Sion Koliwada,sion koliwada,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N223,settlement:sunder-wadi,Sunder Wadi,sunder wadi,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N224,settlement:talavali,Talavali,talavali,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N225,settlement:tara,Tara,tara,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N226,settlement:thakur,Thakur Village,thakur village,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N227,settlement:tirandaz,Tirandaz,tirandaz,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N228,settlement:trombay,Trombay,trombay,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N229,settlement:trombay-koliwada,Trombay Koliwada,trombay koliwada,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N230,settlement:tunga,Tunga,tunga,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N231,settlement:uttan,Uttan,uttan,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N232,settlement:vakola,Vakola,vakola,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N233,settlement:varsova-ghodbunder,Varsova (Ghodbunder),varsova ghodbunder,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N234,settlement:vashi,Vashi (Mahul),vashi mahul,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N235,settlement:versova-andheri-west,Versova (Andheri West),versova andheri west,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N236,settlement:versova-koliwada,Versova Koliwada,versova koliwada,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N237,settlement:vikhroli,Vikhroli,vikhroli,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N238,settlement:vitawa,Vitawa,vitawa,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N239,settlement:vitawa-koliwada,Vitawa Koliwada,vitawa koliwada,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N240,settlement:wadala,Wadala,wadala,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N241,settlement:wadavli,Wadavli,wadavli,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N242,settlement:walkeshwar,Walkeshwar,walkeshwar,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N243,settlement:worli,Worli,worli,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N244,settlement:worli-koliwada,Worli Koliwada,worli koliwada,modern_name,English (current usage),,,,,Main label (owner rule: use modern names).
+RSG-N245,settlement:bandra,Bandora,bandora,alternate_name,,,,,,Alternate spelling or older form used in project sources or by the owner.
+RSG-N246,settlement:bandra,Bandorá,bandora,alternate_name,,,,,,Alternate spelling or older form used in project sources or by the owner.
+RSG-N247,settlement:sherly-rajan,Sherli Rajan,sherli rajan,alternate_name,,,,,,Alternate spelling or older form used in project sources or by the owner.
+RSG-N248,settlement:mala,Malla,malla,alternate_name,,,,,,Alternate spelling or older form used in project sources or by the owner.
+RSG-N249,settlement:mala,Pali Mala,pali mala,alternate_name,,,,,,Alternate spelling or older form used in project sources or by the owner.
+RSG-N250,settlement:varsova-ghodbunder,Versova,versova,alternate_name,,,,,,Alternate spelling or older form used in project sources or by the owner.
+RSG-N251,settlement:gaumukh,Gaumukh,gaumukh,alternate_name,,,,,,Alternate spelling or older form used in project sources or by the owner.
+RSG-N252,settlement:mohli,Mohli,mohli,alternate_name,,,,,,Alternate spelling or older form used in project sources or by the owner.
+RSG-N253,settlement:maraoli,Maraoli,maraoli,alternate_name,,,,,,Alternate spelling or older form used in project sources or by the owner.
+RSG-N254,settlement:colaba,Kolbhat,kolbhat,alternate_name,,,,,,Alternate spelling or older form used in project sources or by the owner.
+RSG-N255,settlement:colaba,Kola-bhat,kola bhat,alternate_name,,,,,,Alternate spelling or older form used in project sources or by the owner.
+RSG-N256,settlement:colaba,Koluan,koluan,alternate_name,,,,,,Alternate spelling or older form used in project sources or by the owner.

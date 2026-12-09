@@ -1,0 +1,100 @@
+{
+  "schema_version": "1.0",
+  "contribution_id": "regional-settlement-gazetteer",
+  "title": "Regional settlement gazetteer: consolidated identities, names and attested locations",
+  "description": "Consolidates the 84 pilot settlement records and the settlement records in later packages into one continuous regional gazetteer of 104 identities, labelled by modern name and modern area. Each source record keeps its own name, date, coordinates, CRS and uncertainty. Koliwadas and Mora Gaon are recorded as quarters of their villages; Bandra is one broad area; same-name places are separate identities qualified by locality. Later and modern coordinates are attestation or proxy geometries dated to their source, never historical positions.",
+  "status": "validated",
+  "contributors": [
+    {
+      "name": "project creator",
+      "role": "project owner and historical reviewer"
+    },
+    {
+      "name": "Claude (Anthropic)",
+      "role": "AI-assisted consolidation and data structuring; identity proposals require human review"
+    }
+  ],
+  "created_at": "2026-12-08",
+  "represented_period": {
+    "valid_from": 1554,
+    "valid_to": 2026,
+    "label": "Attestation dates from the 1554 Tombo (leads) to OSM lookups of December 2026",
+    "precision": "range"
+  },
+  "geographic_scope": {
+    "description": "Bombay island, Salsette, Trombay and the facing Thane-creek shore; one continuous geography with no camera or neighbourhood partition",
+    "bbox_wgs84": [
+      72.78,
+      18.9,
+      73.0,
+      19.3
+    ]
+  },
+  "licence": {
+    "status": "Original structured interpretation released under CC BY 4.0; OSM-derived attributes remain ODbL; other linked source rights vary",
+    "uri": "https://creativecommons.org/licenses/by/4.0/",
+    "redistribution_allowed": true,
+    "notes": "No source scans or thesis files are included."
+  },
+  "files": [
+    {
+      "path": "sources.csv",
+      "role": "sources",
+      "format": "text/csv"
+    },
+    {
+      "path": "claims.csv",
+      "role": "claims",
+      "format": "text/csv"
+    },
+    {
+      "path": "features.geojson",
+      "role": "features",
+      "format": "application/geo+json",
+      "crs": "EPSG:4326",
+      "description": "91 attestation/proxy points: 84 pilot records (original EPSG:32643 coordinates kept) and 7 modern OSM points for named places that lacked one"
+    },
+    {
+      "path": "settlements.csv",
+      "role": "other",
+      "format": "text/csv",
+      "description": "One row per stable identity: modern name, modern area, historical area, part_of for quarters, linked point records"
+    },
+    {
+      "path": "names.csv",
+      "role": "other",
+      "format": "text/csv",
+      "description": "Source spellings, modern reference names and historical-form leads per identity"
+    },
+    {
+      "path": "identity_crosswalk.csv",
+      "role": "other",
+      "format": "text/csv",
+      "description": "Every existing settlement record mapped to a proposed stable identity"
+    },
+    {
+      "path": "candidate_matches.csv",
+      "role": "other",
+      "format": "text/csv",
+      "description": "Proposed relationships, homonyms and rejected similarities for review"
+    },
+    {
+      "path": "population_evidence_index.csv",
+      "role": "other",
+      "format": "text/csv",
+      "description": "Index of existing population, household and density records by kind; no new values"
+    },
+    {
+      "path": "model_decisions.csv",
+      "role": "other",
+      "format": "text/csv"
+    },
+    {
+      "path": "README.md",
+      "role": "document",
+      "format": "text/markdown"
+    }
+  ],
+  "limitations": "Beyond the pilot data, only Teixeira's village concordance (as leads), OSM lookups for modern names and locations, and the owner's review statements were used. OSM node IDs for the 68 original pilot points and the Sheppard page locators were not preserved by the pilot. Historical presence before each attestation date is unresearched for most places. settlements.csv, names.csv, identity_crosswalk.csv and candidate_matches.csv are not yet read by the canonical builder.",
+  "review_notes": "Owner review of 2026-12-08 applied: modern names, areas, koliwada quarters (including Koliwada in Sion), Bandra as one area, Colaba with Kolbhat as its historical name and Koli Nagar within it, same-name places separated. Still open: Trombay village vs Koliwada, and all concordance leads."
+}

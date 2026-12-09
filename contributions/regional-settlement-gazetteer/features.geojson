@@ -1,0 +1,3288 @@
+{
+ "type": "FeatureCollection",
+ "name": "regional_settlement_gazetteer_attestations",
+ "crs": {
+  "type": "name",
+  "properties": {
+   "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+  }
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.83927,
+     19.04321
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:mahim-koliwada",
+    "feature_type": "settlement",
+    "canonical_name": "Mahim Koliwada",
+    "external_id": "RSG-G001",
+    "source_record": "SE0001/ST0001",
+    "source_id": "RSG-S001",
+    "claim_id": "RSG-C001",
+    "original_source_name": "Mahim Colewarra",
+    "original_x": 272599.5,
+    "original_y": 2107008.1,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "survey_label_point_1812_16",
+    "valid_from": 1812,
+    "valid_to": 1816,
+    "horizontal_uncertainty_m": 150.0,
+    "uncertainty_basis": "74 m RMS affine georeference plus allowance for label placement",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Mahim",
+    "historical_area": "",
+    "part_of": "settlement:mahim",
+    "osm_area_at_point": "Mahim Parsi Colony, Mahim"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.83747,
+     19.03813
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:mahim",
+    "feature_type": "settlement",
+    "canonical_name": "Mahim",
+    "external_id": "RSG-G002",
+    "source_record": "SE0002/ST0002",
+    "source_id": "RSG-S001",
+    "claim_id": "RSG-C002",
+    "original_source_name": "Mahim",
+    "original_x": 272403.0,
+    "original_y": 2106448.0,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "survey_label_point_1812_16",
+    "valid_from": 1812,
+    "valid_to": 1816,
+    "horizontal_uncertainty_m": 150.0,
+    "uncertainty_basis": "74 m RMS affine georeference plus allowance for label placement",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Mahim",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": "Kapad Bazar, Mahim"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.85995,
+     19.02693
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:matunga",
+    "feature_type": "settlement",
+    "canonical_name": "Matunga",
+    "external_id": "RSG-G003",
+    "source_record": "SE0003/ST0003",
+    "source_id": "RSG-S001",
+    "claim_id": "RSG-C003",
+    "original_source_name": "Matoonga",
+    "original_x": 274754.7,
+    "original_y": 2105179.0,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "survey_label_point_1812_16",
+    "valid_from": 1812,
+    "valid_to": 1816,
+    "horizontal_uncertainty_m": 150.0,
+    "uncertainty_basis": "74 m RMS affine georeference plus allowance for label placement",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Matunga",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": "Nadkarni Park, Matunga East"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.86328,
+     19.04381
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:sion",
+    "feature_type": "settlement",
+    "canonical_name": "Sion",
+    "external_id": "RSG-G004",
+    "source_record": "SE0004/ST0004",
+    "source_id": "RSG-S001",
+    "claim_id": "RSG-C004",
+    "original_source_name": "Sion",
+    "original_x": 275128.1,
+    "original_y": 2107043.5,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "survey_label_point_1812_16",
+    "valid_from": 1812,
+    "valid_to": 1816,
+    "horizontal_uncertainty_m": 150.0,
+    "uncertainty_basis": "74 m RMS affine georeference plus allowance for label placement",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Sion",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": "Sindhi Colony, Sion East"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.84556,
+     19.04597
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:dharavi",
+    "feature_type": "settlement",
+    "canonical_name": "Dharavi",
+    "external_id": "RSG-G005",
+    "source_record": "SE0005/ST0005",
+    "source_id": "RSG-S001",
+    "claim_id": "RSG-C005",
+    "original_source_name": "Dharavee",
+    "original_x": 273265.4,
+    "original_y": 2107305.5,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "survey_label_point_1812_16",
+    "valid_from": 1812,
+    "valid_to": 1816,
+    "horizontal_uncertainty_m": 150.0,
+    "uncertainty_basis": "74 m RMS affine georeference plus allowance for label placement",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Dharavi",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": "Navjivan Society, Mahim"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.85808,
+     19.01613
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:wadala",
+    "feature_type": "settlement",
+    "canonical_name": "Wadala",
+    "external_id": "RSG-G006",
+    "source_record": "SE0006/ST0006",
+    "source_id": "RSG-S001",
+    "claim_id": "RSG-C006",
+    "original_source_name": "Wadalla",
+    "original_x": 274543.2,
+    "original_y": 2103985.8,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "survey_label_point_1812_16",
+    "valid_from": 1812,
+    "valid_to": 1816,
+    "horizontal_uncertainty_m": 150.0,
+    "uncertainty_basis": "74 m RMS affine georeference plus allowance for label placement",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Wadala",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": "Wadala Village, Matunga East"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.84516,
+     19.01228
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:naigaon",
+    "feature_type": "settlement",
+    "canonical_name": "Naigaon",
+    "external_id": "RSG-G007",
+    "source_record": "SE0007/ST0007",
+    "source_id": "RSG-S001",
+    "claim_id": "RSG-C007",
+    "original_source_name": "Naigaum",
+    "original_x": 273177.6,
+    "original_y": 2103576.2,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "survey_label_point_1812_16",
+    "valid_from": 1812,
+    "valid_to": 1816,
+    "horizontal_uncertainty_m": 150.0,
+    "uncertainty_basis": "74 m RMS affine georeference plus allowance for label placement",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Naigaon (Dadar East)",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": "Shindewadi, Parel"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.83459,
+     19.00037
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:parel",
+    "feature_type": "settlement",
+    "canonical_name": "Parel",
+    "external_id": "RSG-G008",
+    "source_record": "SE0008/ST0008",
+    "source_id": "RSG-S001",
+    "claim_id": "RSG-C008",
+    "original_source_name": "Parel",
+    "original_x": 272048.3,
+    "original_y": 2102271.3,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "survey_label_point_1812_16",
+    "valid_from": 1812,
+    "valid_to": 1816,
+    "horizontal_uncertainty_m": 150.0,
+    "uncertainty_basis": "74 m RMS affine georeference plus allowance for label placement",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Parel",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": "Railway Colony, Lalbaug"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.81847,
+     19.0204
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:worli",
+    "feature_type": "settlement",
+    "canonical_name": "Worli",
+    "external_id": "RSG-G009",
+    "source_record": "SE0009/ST0009",
+    "source_id": "RSG-S001",
+    "claim_id": "RSG-C009",
+    "original_source_name": "Worlee",
+    "original_x": 270378.2,
+    "original_y": 2104509.8,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "survey_label_point_1812_16",
+    "valid_from": 1812,
+    "valid_to": 1816,
+    "horizontal_uncertainty_m": 150.0,
+    "uncertainty_basis": "74 m RMS affine georeference plus allowance for label placement",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Worli",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": "Worli Koliwada, Worli"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.84319,
+     18.96374
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:mazagaon",
+    "feature_type": "settlement",
+    "canonical_name": "Mazagaon",
+    "external_id": "RSG-G010",
+    "source_record": "SE0010/ST0010",
+    "source_id": "RSG-S001",
+    "claim_id": "RSG-C010",
+    "original_source_name": "Mazagaon",
+    "original_x": 272904.3,
+    "original_y": 2098204.9,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "survey_label_point_1812_16",
+    "valid_from": 1812,
+    "valid_to": 1816,
+    "horizontal_uncertainty_m": 150.0,
+    "uncertainty_basis": "74 m RMS affine georeference plus allowance for label placement",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Mazagaon",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": "Umerkhadi, Dongri"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.80897,
+     18.9519
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:girgaon",
+    "feature_type": "settlement",
+    "canonical_name": "Girgaon",
+    "external_id": "RSG-G011",
+    "source_record": "SE0011/ST0011",
+    "source_id": "RSG-S001",
+    "claim_id": "RSG-C011",
+    "original_source_name": "Girgaon",
+    "original_x": 269283.5,
+    "original_y": 2096938.5,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "survey_label_point_1812_16",
+    "valid_from": 1812,
+    "valid_to": 1816,
+    "horizontal_uncertainty_m": 150.0,
+    "uncertainty_basis": "74 m RMS affine georeference plus allowance for label placement",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Girgaon",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": "Gamdevi"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.78768,
+     18.94425
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:walkeshwar",
+    "feature_type": "settlement",
+    "canonical_name": "Walkeshwar",
+    "external_id": "RSG-G012",
+    "source_record": "SE0012/ST0012",
+    "source_id": "RSG-S001",
+    "claim_id": "RSG-C012",
+    "original_source_name": "Walkeshwar",
+    "original_x": 267030.1,
+    "original_y": 2096119.6,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "survey_label_point_1812_16",
+    "valid_from": 1812,
+    "valid_to": 1816,
+    "horizontal_uncertainty_m": 150.0,
+    "uncertainty_basis": "74 m RMS affine georeference plus allowance for label placement",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Malabar Hill",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": "Malabar Hill"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.825,
+     18.975
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:agripada",
+    "feature_type": "settlement",
+    "canonical_name": "Agripada",
+    "external_id": "RSG-G013",
+    "source_record": "SE0013/ST0013",
+    "source_id": "RSG-S003",
+    "claim_id": "RSG-C013",
+    "original_source_name": "Agripada",
+    "original_x": 271003.7,
+    "original_y": 2099475.0,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "project_assigned_approximate_point",
+    "valid_from": 1917,
+    "valid_to": 1917,
+    "horizontal_uncertainty_m": 1000.0,
+    "uncertainty_basis": "Source gives no coordinates; project-assigned position, method unrecorded",
+    "confidence": "low",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Byculla",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": "Agripada, Byculla West"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.827,
+     18.9505
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:cavel-koli-hamlet",
+    "feature_type": "settlement",
+    "canonical_name": "Cavel",
+    "external_id": "RSG-G014",
+    "source_record": "SE0014/ST0014",
+    "source_id": "RSG-S003",
+    "claim_id": "RSG-C014",
+    "original_source_name": "Cavel (Koli hamlet)",
+    "original_x": 271180.9,
+    "original_y": 2096760.0,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "project_assigned_approximate_point",
+    "valid_from": 1917,
+    "valid_to": 1917,
+    "horizontal_uncertainty_m": 1000.0,
+    "uncertainty_basis": "Source gives no coordinates; project-assigned position, method unrecorded",
+    "confidence": "low",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Kalbadevi",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": "Navi Wadi, Kalbadevi"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.815,
+     18.907
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:colaba",
+    "feature_type": "settlement",
+    "canonical_name": "Colaba",
+    "external_id": "RSG-G015",
+    "source_record": "SE0015/ST0015",
+    "source_id": "RSG-S003",
+    "claim_id": "RSG-C015",
+    "original_source_name": "Kolbhat (Colaba Koli hamlet)",
+    "original_x": 269857.2,
+    "original_y": 2091959.7,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "project_assigned_approximate_point",
+    "valid_from": 1917,
+    "valid_to": 1917,
+    "horizontal_uncertainty_m": 1000.0,
+    "uncertainty_basis": "Source gives no coordinates; project-assigned position, method unrecorded",
+    "confidence": "low",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Colaba",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": "Dhobi Ghat, Colaba"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.843,
+     19.019
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:dadar",
+    "feature_type": "settlement",
+    "canonical_name": "Dadar",
+    "external_id": "RSG-G016",
+    "source_record": "SE0016/ST0016",
+    "source_id": "RSG-S003",
+    "claim_id": "RSG-C016",
+    "original_source_name": "Dadar",
+    "original_x": 272959.2,
+    "original_y": 2104322.9,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "project_assigned_approximate_point",
+    "valid_from": 1917,
+    "valid_to": 1917,
+    "horizontal_uncertainty_m": 1000.0,
+    "uncertainty_basis": "Source gives no coordinates; project-assigned position, method unrecorded",
+    "confidence": "low",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Dadar",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": "Dadar West"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9489,
+     19.033207
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:trombay-koliwada",
+    "feature_type": "settlement",
+    "canonical_name": "Trombay Koliwada",
+    "external_id": "RSG-G017",
+    "source_record": "SE0017/ST0017",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C017",
+    "original_source_name": "Trombay Koliwada",
+    "original_x": 284128.2,
+    "original_y": 2105762.2,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Trombay",
+    "historical_area": "",
+    "part_of": "settlement:trombay",
+    "osm_area_at_point": "Cheeta Camp"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.897593,
+     19.133623
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:paspoli",
+    "feature_type": "settlement",
+    "canonical_name": "Paspoli",
+    "external_id": "RSG-G018",
+    "source_record": "SE0018/ST0018",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C018",
+    "original_source_name": "Paspoli",
+    "original_x": 278859.9,
+    "original_y": 2116943.0,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Powai",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": "Paspoli Village, Powai"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8165,
+     19.1348
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:sunder-wadi",
+    "feature_type": "settlement",
+    "canonical_name": "Sunder Wadi",
+    "external_id": "RSG-G019",
+    "source_record": "SE0019/ST0019",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C019",
+    "original_source_name": "Sunder Wadi",
+    "original_x": 270328.6,
+    "original_y": 2117177.9,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Andheri West",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": "K/W Ward"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.875925,
+     19.209719
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:thakur",
+    "feature_type": "settlement",
+    "canonical_name": "Thakur Village",
+    "external_id": "RSG-G020",
+    "source_record": "SE0020/ST0020",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C020",
+    "original_source_name": "Thakur",
+    "original_x": 276682.5,
+    "original_y": 2125395.1,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Kandivali East",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": "Dattani Park, Thakur Village"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.817356,
+     19.021561
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:worli-koliwada",
+    "feature_type": "settlement",
+    "canonical_name": "Worli Koliwada",
+    "external_id": "RSG-G021",
+    "source_record": "SE0021/ST0021",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C021",
+    "original_source_name": "Worli Koliwada",
+    "original_x": 270262.5,
+    "original_y": 2104639.8,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Worli",
+    "historical_area": "",
+    "part_of": "settlement:worli",
+    "osm_area_at_point": "Worli Koliwada, Worli"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.802514,
+     19.291166
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:dongri-uttan",
+    "feature_type": "settlement",
+    "canonical_name": "Dongri (Uttan)",
+    "external_id": "RSG-G022",
+    "source_record": "SE0022/ST0022",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C022",
+    "original_source_name": "Dongri",
+    "original_x": 269075.5,
+    "original_y": 2134508.3,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Uttan, Mira-Bhayandar",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.782199,
+     19.241013
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:gorai",
+    "feature_type": "settlement",
+    "canonical_name": "Gorai",
+    "external_id": "RSG-G023",
+    "source_record": "SE0023/ST0023",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C023",
+    "original_source_name": "Gorai",
+    "original_x": 266868.9,
+    "original_y": 2128982.8,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Gorai",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": "Kajori Wadi, R/C Ward"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.996222,
+     19.125167
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:ghansoli",
+    "feature_type": "settlement",
+    "canonical_name": "Ghansoli",
+    "external_id": "RSG-G024",
+    "source_record": "SE0024/ST0024",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C024",
+    "original_source_name": "Ghansoli",
+    "original_x": 289226.8,
+    "original_y": 2115884.9,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Ghansoli, Navi Mumbai",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": "Ghansoli Village, Ghansoli"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.995421,
+     19.131149
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:talavali",
+    "feature_type": "settlement",
+    "canonical_name": "Talavali",
+    "external_id": "RSG-G025",
+    "source_record": "SE0025/ST0025",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C025",
+    "original_source_name": "Talavali",
+    "original_x": 289150.2,
+    "original_y": 2116548.1,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Ghansoli, Navi Mumbai",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": "Sector 23, Ghansoli"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.998939,
+     19.138853
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:gothivali",
+    "feature_type": "settlement",
+    "canonical_name": "Gothivali",
+    "external_id": "RSG-G026",
+    "source_record": "SE0026/ST0026",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C026",
+    "original_source_name": "Gothivali",
+    "original_x": 289530.1,
+    "original_y": 2117396.7,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Rabale, Navi Mumbai",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": "Gothivali Gaon, MIDC - Rabale"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.992888,
+     19.163319
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:airoli",
+    "feature_type": "settlement",
+    "canonical_name": "Airoli",
+    "external_id": "RSG-G027",
+    "source_record": "SE0027/ST0027",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C027",
+    "original_source_name": "Airoli",
+    "original_x": 288924.5,
+    "original_y": 2120112.4,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Airoli, Navi Mumbai",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": "Airoli Gaon, Airoli"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.829508,
+     18.915257
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:koli-nagar",
+    "feature_type": "settlement",
+    "canonical_name": "Koli Nagar",
+    "external_id": "RSG-G028",
+    "source_record": "SE0028/ST0028",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C028",
+    "original_source_name": "Koli Nagar",
+    "original_x": 271397.1,
+    "original_y": 2092855.0,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Colaba",
+    "historical_area": "",
+    "part_of": "settlement:colaba",
+    "osm_area_at_point": "Machimar Nagar, A Ward"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.78501,
+     19.206792
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:manori",
+    "feature_type": "settlement",
+    "canonical_name": "Manori",
+    "external_id": "RSG-G029",
+    "source_record": "SE0029/ST0029",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C029",
+    "original_source_name": "Manori",
+    "original_x": 267116.2,
+    "original_y": 2125190.2,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Manori",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": "Marve"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.895574,
+     19.288213
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:ghodbunder",
+    "feature_type": "settlement",
+    "canonical_name": "Ghodbunder",
+    "external_id": "RSG-G030",
+    "source_record": "SE0030/ST0030",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C030",
+    "original_source_name": "Ghodbunder",
+    "original_x": 278854.4,
+    "original_y": 2134060.0,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Ghodbunder, Thane district",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": "Kashimira"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.857357,
+     19.000664
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:sewri-koliwada",
+    "feature_type": "settlement",
+    "canonical_name": "Sewri Koliwada",
+    "external_id": "RSG-G031",
+    "source_record": "SE0031/ST0031",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C031",
+    "original_source_name": "Sewri Koliwada",
+    "original_x": 274446.2,
+    "original_y": 2102274.5,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Sewri",
+    "historical_area": "",
+    "part_of": "settlement:sewri",
+    "osm_area_at_point": "Sewri Koliwada, Sewri"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.785261,
+     19.281611
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:uttan",
+    "feature_type": "settlement",
+    "canonical_name": "Uttan",
+    "external_id": "RSG-G032",
+    "source_record": "SE0032/ST0032",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C032",
+    "original_source_name": "Uttan",
+    "original_x": 267248.2,
+    "original_y": 2133473.5,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Uttan, Mira-Bhayandar",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.853704,
+     19.046575
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:koliwada",
+    "feature_type": "settlement",
+    "canonical_name": "Koliwada (Sion)",
+    "external_id": "RSG-G033",
+    "source_record": "SE0033/ST0033",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C033",
+    "original_source_name": "Koliwada",
+    "original_x": 274123.7,
+    "original_y": 2107362.0,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Sion",
+    "historical_area": "",
+    "part_of": "settlement:sion",
+    "osm_area_at_point": "Koliwada, G/N Ward"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.805196,
+     19.142287
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:versova-koliwada",
+    "feature_type": "settlement",
+    "canonical_name": "Versova Koliwada",
+    "external_id": "RSG-G034",
+    "source_record": "SE0034/ST0034",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C034",
+    "original_source_name": "Versova Koliwada",
+    "original_x": 269149.5,
+    "original_y": 2118021.7,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Versova, Andheri West",
+    "historical_area": "",
+    "part_of": "settlement:versova-andheri-west",
+    "osm_area_at_point": "Versova Koliwada, Madh"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9479,
+     19.161899
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:nahur",
+    "feature_type": "settlement",
+    "canonical_name": "Nahur",
+    "external_id": "RSG-G035",
+    "source_record": "SE0035/ST0035",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C035",
+    "original_source_name": "Nahur",
+    "original_x": 284190.0,
+    "original_y": 2120010.4,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Mulund West",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": "Mulund West"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.825306,
+     19.074242
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:chuim",
+    "feature_type": "settlement",
+    "canonical_name": "Chuim",
+    "external_id": "RSG-G036",
+    "source_record": "SE0036/ST0036",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C036",
+    "original_source_name": "Chuim",
+    "original_x": 271171.9,
+    "original_y": 2110461.8,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Khar West",
+    "historical_area": "Bandra",
+    "part_of": "",
+    "osm_area_at_point": "Khar"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.824487,
+     19.077137
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:khar-danda-koliwada",
+    "feature_type": "settlement",
+    "canonical_name": "Khar Danda Koliwada",
+    "external_id": "RSG-G037",
+    "source_record": "SE0037/ST0037",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C037",
+    "original_source_name": "Khar Danda Koliwada",
+    "original_x": 271089.7,
+    "original_y": 2110783.4,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Khar West",
+    "historical_area": "Bandra",
+    "part_of": "settlement:danda",
+    "osm_area_at_point": "Khar Danda Koliwada, Bandra West"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.86693,
+     19.10068
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:sahar",
+    "feature_type": "settlement",
+    "canonical_name": "Sahar",
+    "external_id": "RSG-G038",
+    "source_record": "SE0038/ST0038",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C038",
+    "original_source_name": "Sahar",
+    "original_x": 275589.0,
+    "original_y": 2113334.9,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Andheri East",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": "Sahar Village, K/E Ward"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.929379,
+     19.04668
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:mankhurd",
+    "feature_type": "settlement",
+    "canonical_name": "Mankhurd",
+    "external_id": "RSG-G039",
+    "source_record": "SE0039/ST0039",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C039",
+    "original_source_name": "Mankhurd",
+    "original_x": 282090.7,
+    "original_y": 2107277.9,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Mankhurd",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": "Mankhurd"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.991425,
+     19.147122
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:diva",
+    "feature_type": "settlement",
+    "canonical_name": "Diva (Airoli)",
+    "external_id": "RSG-G040",
+    "source_record": "SE0040/ST0040",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C040",
+    "original_source_name": "Diva",
+    "original_x": 288750.0,
+    "original_y": 2118321.2,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Airoli, Navi Mumbai",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": "Diva Gaon, Airoli"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.916967,
+     19.274378
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:chena",
+    "feature_type": "settlement",
+    "canonical_name": "Chena",
+    "external_id": "RSG-G041",
+    "source_record": "SE0041/ST0041",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C041",
+    "original_source_name": "Chena",
+    "original_x": 281084.9,
+    "original_y": 2132501.2,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Ghodbunder, Thane district",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.935962,
+     19.285757
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:gaumukh",
+    "feature_type": "settlement",
+    "canonical_name": "Gaimukh",
+    "external_id": "RSG-G042",
+    "source_record": "SE0042/ST0042",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C042",
+    "original_source_name": "Gaumukh",
+    "original_x": 283096.8,
+    "original_y": 2133737.1,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Ghodbunder Road, Thane",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": "Bhayander Pada"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.922372,
+     19.279816
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:kaju-pada",
+    "feature_type": "settlement",
+    "canonical_name": "Kaju Pada",
+    "external_id": "RSG-G043",
+    "source_record": "SE0043/ST0043",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C043",
+    "original_source_name": "Kaju Pada",
+    "original_x": 281660.3,
+    "original_y": 2133096.4,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Mira-Bhayandar",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.899557,
+     19.284531
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:varsova-ghodbunder",
+    "feature_type": "settlement",
+    "canonical_name": "Varsova (Ghodbunder)",
+    "external_id": "RSG-G044",
+    "source_record": "SE0044/ST0044",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C044",
+    "original_source_name": "Versova",
+    "original_x": 279268.1,
+    "original_y": 2133647.3,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Kashimira, Mira-Bhayandar",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": "Kashimira"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.818222,
+     19.208851
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:charkop",
+    "feature_type": "settlement",
+    "canonical_name": "Charkop",
+    "external_id": "RSG-G045",
+    "source_record": "SE0045/ST0045",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C045",
+    "original_source_name": "Charkop",
+    "original_x": 270612.4,
+    "original_y": 2125374.1,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Kandivali West",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": "Charkop Village, Charkop"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.809343,
+     19.198268
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:malvani-koliwada",
+    "feature_type": "settlement",
+    "canonical_name": "Malvani Koliwada",
+    "external_id": "RSG-G046",
+    "source_record": "SE0046/ST0046",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C046",
+    "original_source_name": "Malvani Koliwada",
+    "original_x": 269663.7,
+    "original_y": 2124214.1,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Malvani, Malad West",
+    "historical_area": "",
+    "part_of": "settlement:malvani",
+    "osm_area_at_point": "Malvani Koliwada, Marve"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.89163,
+     19.103233
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:mohli",
+    "feature_type": "settlement",
+    "canonical_name": "Mohili",
+    "external_id": "RSG-G047",
+    "source_record": "SE0047/ST0047",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C047",
+    "original_source_name": "Mohli",
+    "original_x": 278191.9,
+    "original_y": 2113586.1,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Chandivali",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": "Mohli Village, Chandivali"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.892434,
+     19.119371
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:tunga",
+    "feature_type": "settlement",
+    "canonical_name": "Tunga",
+    "external_id": "RSG-G048",
+    "source_record": "SE0048/ST0048",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C048",
+    "original_source_name": "Tunga",
+    "original_x": 278298.0,
+    "original_y": 2115371.6,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Powai",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": "Tunga Village, Chandivali"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.938194,
+     19.133697
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:kanjur",
+    "feature_type": "settlement",
+    "canonical_name": "Kanjur",
+    "external_id": "RSG-G049",
+    "source_record": "SE0049/ST0049",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C049",
+    "original_source_name": "Kanjur",
+    "original_x": 283132.0,
+    "original_y": 2116900.2,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Kanjurmarg",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": "Kanjur Gaon, Bhandup East"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.889241,
+     19.014618
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:mahul-koliwada",
+    "feature_type": "settlement",
+    "canonical_name": "Mahul Koliwada",
+    "external_id": "RSG-G050",
+    "source_record": "SE0050/ST0050",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C050",
+    "original_source_name": "Mahul Koliwada",
+    "original_x": 277822.4,
+    "original_y": 2103778.7,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Mahul",
+    "historical_area": "",
+    "part_of": "settlement:mahul",
+    "osm_area_at_point": "Mahul Koliwada, Mahul"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.830454,
+     19.063506
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:pali",
+    "feature_type": "settlement",
+    "canonical_name": "Pali",
+    "external_id": "RSG-G051",
+    "source_record": "SE0051/ST0051",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C051",
+    "original_source_name": "Pali",
+    "original_x": 271699.0,
+    "original_y": 2109266.5,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Bandra West",
+    "historical_area": "Bandra",
+    "part_of": "",
+    "osm_area_at_point": "Pali Village, Khar"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.896895,
+     19.057938
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:chembur",
+    "feature_type": "settlement",
+    "canonical_name": "Chembur",
+    "external_id": "RSG-G052",
+    "source_record": "SE0052/ST0052",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C052",
+    "original_source_name": "Chembur",
+    "original_x": 278685.8,
+    "original_y": 2108564.8,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Chembur",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": "Chembur Gaothan, Chembur"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.82422,
+     19.056514
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:chimbai",
+    "feature_type": "settlement",
+    "canonical_name": "Chimbai",
+    "external_id": "RSG-G053",
+    "source_record": "SE0053/ST0053",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C053",
+    "original_source_name": "Chimbai",
+    "original_x": 271033.2,
+    "original_y": 2108500.6,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Bandra West",
+    "historical_area": "Bandra",
+    "part_of": "",
+    "osm_area_at_point": "Chimbai Village, Khar"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.898422,
+     19.028753
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:anik",
+    "feature_type": "settlement",
+    "canonical_name": "Anik",
+    "external_id": "RSG-G054",
+    "source_record": "SE0054/ST0054",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C054",
+    "original_source_name": "Anik",
+    "original_x": 278807.8,
+    "original_y": 2105331.9,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Chembur",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": "Anik Gaon, Fertilizer Colony"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.920903,
+     19.049883
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:deonar",
+    "feature_type": "settlement",
+    "canonical_name": "Deonar",
+    "external_id": "RSG-G055",
+    "source_record": "SE0055/ST0055",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C055",
+    "original_source_name": "Deonar",
+    "original_x": 281202.6,
+    "original_y": 2107643.0,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Deonar",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": "Deonar Village, Govandi West"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.928902,
+     19.104803
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:vikhroli",
+    "feature_type": "settlement",
+    "canonical_name": "Vikhroli",
+    "external_id": "RSG-G056",
+    "source_record": "SE0056/ST0056",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C056",
+    "original_source_name": "Vikhroli",
+    "original_x": 282116.5,
+    "original_y": 2113713.0,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Vikhroli",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": "Vikhroli Gaon, Pirojsha Godrej Nagar"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.998097,
+     19.173423
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:digha",
+    "feature_type": "settlement",
+    "canonical_name": "Digha",
+    "external_id": "RSG-G057",
+    "source_record": "SE0057/ST0057",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C057",
+    "original_source_name": "Digha",
+    "original_x": 289485.4,
+    "original_y": 2121224.7,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Digha, Navi Mumbai",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": "Digha Gaon, Digha"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.990231,
+     19.184633
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:vitawa-koliwada",
+    "feature_type": "settlement",
+    "canonical_name": "Vitawa Koliwada",
+    "external_id": "RSG-G058",
+    "source_record": "SE0058/ST0058",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C058",
+    "original_source_name": "Vitawa Koliwada",
+    "original_x": 288672.3,
+    "original_y": 2122475.2,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Kalwa, Thane",
+    "historical_area": "",
+    "part_of": "settlement:vitawa",
+    "osm_area_at_point": "Vitawa Koliwada, Jambli Naka"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.963208,
+     19.172202
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:gavan-pada-koliwada",
+    "feature_type": "settlement",
+    "canonical_name": "Gavanpada Koliwada",
+    "external_id": "RSG-G059",
+    "source_record": "SE0059/ST0059",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C059",
+    "original_source_name": "Gavan Pada Koliwada",
+    "original_x": 285813.8,
+    "original_y": 2121132.0,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Mulund East",
+    "historical_area": "",
+    "part_of": "settlement:gavanpada",
+    "osm_area_at_point": "Gavan Pada Koliwada, Mulund East"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.888215,
+     19.031876
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:vashi",
+    "feature_type": "settlement",
+    "canonical_name": "Vashi (Mahul)",
+    "external_id": "RSG-G060",
+    "source_record": "SE0060/ST0060",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C060",
+    "original_source_name": "Vashi",
+    "original_x": 277737.3,
+    "original_y": 2105690.6,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Mahul",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": "Vashi Village, Mahul"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.891701,
+     19.040725
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:maraoli",
+    "feature_type": "settlement",
+    "canonical_name": "Maravli",
+    "external_id": "RSG-G061",
+    "source_record": "SE0061/ST0061",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C061",
+    "original_source_name": "Maraoli",
+    "original_x": 278116.2,
+    "original_y": 2106665.8,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Chembur",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": "Maraoli Village, Deonar"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.884009,
+     19.082266
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:kurla",
+    "feature_type": "settlement",
+    "canonical_name": "Kurla",
+    "external_id": "RSG-G062",
+    "source_record": "SE0062/ST0062",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C062",
+    "original_source_name": "Kurla",
+    "original_x": 277361.8,
+    "original_y": 2111274.5,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Kurla",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": "Kurla Christian Village, Kurla West"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.86768,
+     19.0753
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:kalina",
+    "feature_type": "settlement",
+    "canonical_name": "Kalina",
+    "external_id": "RSG-G063",
+    "source_record": "SE0063/ST0063",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C063",
+    "original_source_name": "Kalina",
+    "original_x": 275633.6,
+    "original_y": 2110524.1,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Santacruz East",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": "Kalina Village, Kalina"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.864322,
+     19.078788
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:kolivery",
+    "feature_type": "settlement",
+    "canonical_name": "Kolivery",
+    "external_id": "RSG-G064",
+    "source_record": "SE0064/ST0064",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C064",
+    "original_source_name": "Kolivery",
+    "original_x": 275284.9,
+    "original_y": 2110914.6,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Santacruz East",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": "Kolivery Village, Kalina"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.827441,
+     19.084253
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:tara",
+    "feature_type": "settlement",
+    "canonical_name": "Tara",
+    "external_id": "RSG-G065",
+    "source_record": "SE0065/ST0065",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C065",
+    "original_source_name": "Tara",
+    "original_x": 271410.4,
+    "original_y": 2111567.4,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Santacruz West",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": "Tara Village, K/W Ward"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.859703,
+     19.108474
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:chakala",
+    "feature_type": "settlement",
+    "canonical_name": "Chakala",
+    "external_id": "RSG-G066",
+    "source_record": "SE0066/ST0066",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C066",
+    "original_source_name": "Chakala",
+    "original_x": 274838.9,
+    "original_y": 2114207.1,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Andheri East",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": "Chakala Village, Andheri East"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.86423,
+     19.04073
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:sion-koliwada",
+    "feature_type": "settlement",
+    "canonical_name": "Sion Koliwada",
+    "external_id": "RSG-G067",
+    "source_record": "SE0067/ST0067",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C067",
+    "original_source_name": "Sion Koliwada",
+    "original_x": 275224.0,
+    "original_y": 2106701.4,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Sion",
+    "historical_area": "",
+    "part_of": "settlement:sion",
+    "osm_area_at_point": "Agarwada Colony, Sion East"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.900647,
+     19.045266
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:wadavli",
+    "feature_type": "settlement",
+    "canonical_name": "Wadavli",
+    "external_id": "RSG-G068",
+    "source_record": "SE0068/ST0068",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C068",
+    "original_source_name": "Wadavli",
+    "original_x": 279063.9,
+    "original_y": 2107157.3,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Chembur",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": "Fertilizer Colony"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.856318,
+     19.079944
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:vakola",
+    "feature_type": "settlement",
+    "canonical_name": "Vakola",
+    "external_id": "RSG-G069",
+    "source_record": "SE0069/ST0069",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C069",
+    "original_source_name": "Vakola",
+    "original_x": 274444.0,
+    "original_y": 2111052.9,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Santacruz East",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": "Vakola Village, Kalina"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.904024,
+     19.052633
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:ghatla",
+    "feature_type": "settlement",
+    "canonical_name": "Ghatla",
+    "external_id": "RSG-G070",
+    "source_record": "SE0070/ST0070",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C070",
+    "original_source_name": "Ghatla",
+    "original_x": 279429.2,
+    "original_y": 2107968.5,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Chembur",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": "Ghatla Village, Deonar"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.926012,
+     19.048387
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:agarwadi",
+    "feature_type": "settlement",
+    "canonical_name": "Agarwadi",
+    "external_id": "RSG-G071",
+    "source_record": "SE0071/ST0071",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C071",
+    "original_source_name": "Agarwadi",
+    "original_x": 281738.4,
+    "original_y": 2107471.0,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Govandi",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": "Agarwadi Gaon, Govandi East"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.913213,
+     19.055121
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:govandi",
+    "feature_type": "settlement",
+    "canonical_name": "Govandi",
+    "external_id": "RSG-G072",
+    "source_record": "SE0072/ST0072",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C072",
+    "original_source_name": "Govandi",
+    "original_x": 280399.8,
+    "original_y": 2108232.5,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Govandi",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": "Govandi West"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.98052,
+     19.186416
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:chendani-koliwada",
+    "feature_type": "settlement",
+    "canonical_name": "Chendani Koliwada",
+    "external_id": "RSG-G073",
+    "source_record": "SE0073/ST0073",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C073",
+    "original_source_name": "Chendani Koliwada",
+    "original_x": 287653.0,
+    "original_y": 2122684.5,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Kopri, Thane",
+    "historical_area": "",
+    "part_of": "settlement:chendani",
+    "osm_area_at_point": "Chendani Koliwada, Jambli Naka"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.943253,
+     19.151011
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:bhandup",
+    "feature_type": "settlement",
+    "canonical_name": "Bhandup",
+    "external_id": "RSG-G074",
+    "source_record": "SE0074/ST0074",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C074",
+    "original_source_name": "Bhandup",
+    "original_x": 283687.0,
+    "original_y": 2118810.7,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Bhandup",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": "Bhandup Village West, Nahur"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.870973,
+     19.116452
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:kondivita",
+    "feature_type": "settlement",
+    "canonical_name": "Kondivita",
+    "external_id": "RSG-G075",
+    "source_record": "SE0075/ST0075",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C075",
+    "original_source_name": "Kondivita",
+    "original_x": 276035.7,
+    "original_y": 2115075.8,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Andheri East",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": "Kondivita Village, MIDC"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.894942,
+     19.147053
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:sai-bangoda-adivasi",
+    "feature_type": "settlement",
+    "canonical_name": "Sai Bangoda Adivasi Pada",
+    "external_id": "RSG-G076",
+    "source_record": "SE0076/ST0076",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C076",
+    "original_source_name": "Sai Bangoda Adivasi",
+    "original_x": 278598.8,
+    "original_y": 2118433.1,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Goregaon East (Film City)",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": "Sai Bangoda Adivasi Gaothan, Film City"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.877615,
+     19.114435
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:marol",
+    "feature_type": "settlement",
+    "canonical_name": "Marol",
+    "external_id": "RSG-G077",
+    "source_record": "SE0077/ST0077",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C077",
+    "original_source_name": "Marol",
+    "original_x": 276731.9,
+    "original_y": 2114844.0,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Andheri East",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": "Marol Village, Saki Naka"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.917874,
+     19.124241
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:tirandaz",
+    "feature_type": "settlement",
+    "canonical_name": "Tirandaz",
+    "external_id": "RSG-G078",
+    "source_record": "SE0078/ST0078",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C078",
+    "original_source_name": "Tirandaz",
+    "original_x": 280981.5,
+    "original_y": 2115878.7,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Powai",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": "Kanjur West"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.983025,
+     19.213365
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:majiwada",
+    "feature_type": "settlement",
+    "canonical_name": "Majiwada",
+    "external_id": "RSG-G079",
+    "source_record": "SE0079/ST0079",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C079",
+    "original_source_name": "Majiwada",
+    "original_x": 287951.1,
+    "original_y": 2125664.8,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Thane",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": "Majiwada Gaon, Majiwada"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.82758,
+     19.053726
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:ranwar",
+    "feature_type": "settlement",
+    "canonical_name": "Ranwar",
+    "external_id": "RSG-G080",
+    "source_record": "SE0080/ST0080",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C080",
+    "original_source_name": "Ranwar",
+    "original_x": 271383.1,
+    "original_y": 2108187.5,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Bandra West",
+    "historical_area": "Bandra",
+    "part_of": "",
+    "osm_area_at_point": "Ranwar Village Square, H/W Ward"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.843684,
+     19.108094
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:irla",
+    "feature_type": "settlement",
+    "canonical_name": "Irla",
+    "external_id": "RSG-G081",
+    "source_record": "SE0081/ST0081",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C081",
+    "original_source_name": "Irla",
+    "original_x": 273152.6,
+    "original_y": 2114185.7,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Vile Parle West",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": "Irla Gaon, Vile Parle West"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.826588,
+     19.110233
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:juhu",
+    "feature_type": "settlement",
+    "canonical_name": "Juhu",
+    "external_id": "RSG-G082",
+    "source_record": "SE0082/ST0082",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C082",
+    "original_source_name": "Juhu",
+    "original_x": 271356.3,
+    "original_y": 2114444.8,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Juhu",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": "Juhu Market, Juhu"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.821197,
+     19.117684
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:mora",
+    "feature_type": "settlement",
+    "canonical_name": "Mora Gaon",
+    "external_id": "RSG-G083",
+    "source_record": "SE0083/ST0083",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C083",
+    "original_source_name": "Mora",
+    "original_x": 270799.2,
+    "original_y": 2115276.7,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Juhu",
+    "historical_area": "",
+    "part_of": "settlement:juhu",
+    "osm_area_at_point": "Mora Gaon, Juhu"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.831464,
+     19.213512
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:bunder-pakhadi",
+    "feature_type": "settlement",
+    "canonical_name": "Bunder Pakhadi",
+    "external_id": "RSG-G084",
+    "source_record": "SE0084/ST0084",
+    "source_id": "RSG-S002",
+    "claim_id": "RSG-C084",
+    "original_source_name": "Bunder Pakhadi",
+    "original_x": 272011.6,
+    "original_y": 2125872.7,
+    "original_crs": "EPSG:32643",
+    "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
+    "geometry_role": "modern_village_core_proxy",
+    "valid_from": 2025,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 50.0,
+    "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "area": "Kandivali West",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": "Bunder Pakhadi Gaon, Charkop"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.82473,
+     19.07597
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:danda",
+    "feature_type": "settlement",
+    "canonical_name": "Danda",
+    "external_id": "RSG-G085",
+    "source_record": "OSM way 878077082",
+    "source_id": "RSG-S006",
+    "claim_id": "RSG-C134",
+    "original_source_name": "Khar Danda",
+    "original_x": 72.82473,
+    "original_y": 19.07597,
+    "original_crs": "EPSG:4326",
+    "transformation": "none (WGS 84 from Nominatim; way positions are Nominatim centroids)",
+    "geometry_role": "modern_locality_proxy",
+    "valid_from": 2026,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 150.0,
+    "uncertainty_basis": "Position of a modern OSM label or way centroid; areas and roads are larger than a point",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: modern location proxy; not a historical location or extent",
+    "area": "Khar West",
+    "historical_area": "Bandra",
+    "part_of": "",
+    "osm_area_at_point": "Khar West"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.82539,
+     19.06356
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:mala",
+    "feature_type": "settlement",
+    "canonical_name": "Mala",
+    "external_id": "RSG-G086",
+    "source_record": "OSM node 5265596382",
+    "source_id": "RSG-S006",
+    "claim_id": "RSG-C135",
+    "original_source_name": "Malla",
+    "original_x": 72.82539,
+    "original_y": 19.06356,
+    "original_crs": "EPSG:4326",
+    "transformation": "none (WGS 84 from Nominatim; way positions are Nominatim centroids)",
+    "geometry_role": "modern_neighbourhood_proxy",
+    "valid_from": 2026,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 300.0,
+    "uncertainty_basis": "Position of a modern OSM label or way centroid; areas and roads are larger than a point",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: modern location proxy; not a historical location or extent",
+    "area": "Bandra West",
+    "historical_area": "Bandra",
+    "part_of": "",
+    "osm_area_at_point": "Bandra West"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.82479,
+     19.06562
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:sherly-rajan",
+    "feature_type": "settlement",
+    "canonical_name": "Sherly Rajan",
+    "external_id": "RSG-G087",
+    "source_record": "OSM way 31233580",
+    "source_id": "RSG-S006",
+    "claim_id": "RSG-C136",
+    "original_source_name": "Sherly Rajan Road",
+    "original_x": 72.82479,
+    "original_y": 19.06562,
+    "original_crs": "EPSG:4326",
+    "transformation": "none (WGS 84 from Nominatim; way positions are Nominatim centroids)",
+    "geometry_role": "modern_street_name_proxy",
+    "valid_from": 2026,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 300.0,
+    "uncertainty_basis": "Position of a modern OSM label or way centroid; areas and roads are larger than a point",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: modern location proxy; not a historical location or extent",
+    "area": "Bandra West",
+    "historical_area": "Bandra",
+    "part_of": "",
+    "osm_area_at_point": "Bandra West"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.85426,
+     19.00142
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:sewri",
+    "feature_type": "settlement",
+    "canonical_name": "Sewri",
+    "external_id": "RSG-G088",
+    "source_record": "OSM node 528866707",
+    "source_id": "RSG-S006",
+    "claim_id": "RSG-C137",
+    "original_source_name": "Sewri",
+    "original_x": 72.85426,
+    "original_y": 19.00142,
+    "original_crs": "EPSG:4326",
+    "transformation": "none (WGS 84 from Nominatim; way positions are Nominatim centroids)",
+    "geometry_role": "modern_area_label_proxy",
+    "valid_from": 2026,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 300.0,
+    "uncertainty_basis": "Position of a modern OSM label or way centroid; areas and roads are larger than a point",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: modern location proxy; not a historical location or extent",
+    "area": "Sewri",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": "Sewri"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.89723,
+     19.01418
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:mahul",
+    "feature_type": "settlement",
+    "canonical_name": "Mahul",
+    "external_id": "RSG-G089",
+    "source_record": "OSM node 622002639",
+    "source_id": "RSG-S006",
+    "claim_id": "RSG-C138",
+    "original_source_name": "Mahul",
+    "original_x": 72.89723,
+    "original_y": 19.01418,
+    "original_crs": "EPSG:4326",
+    "transformation": "none (WGS 84 from Nominatim; way positions are Nominatim centroids)",
+    "geometry_role": "modern_area_label_proxy",
+    "valid_from": 2026,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 300.0,
+    "uncertainty_basis": "Position of a modern OSM label or way centroid; areas and roads are larger than a point",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: modern location proxy; not a historical location or extent",
+    "area": "Mahul",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": "Mahul"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.81959,
+     19.1856
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:malvani",
+    "feature_type": "settlement",
+    "canonical_name": "Malvani",
+    "external_id": "RSG-G090",
+    "source_record": "OSM node 1375170588",
+    "source_id": "RSG-S006",
+    "claim_id": "RSG-C139",
+    "original_source_name": "Malwani",
+    "original_x": 72.81959,
+    "original_y": 19.1856,
+    "original_crs": "EPSG:4326",
+    "transformation": "none (WGS 84 from Nominatim; way positions are Nominatim centroids)",
+    "geometry_role": "modern_area_label_proxy",
+    "valid_from": 2026,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 300.0,
+    "uncertainty_basis": "Position of a modern OSM label or way centroid; areas and roads are larger than a point",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: modern location proxy; not a historical location or extent",
+    "area": "Malvani, Malad West",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": "Malvani, Malad West"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.83679,
+     18.96223
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:dongri-south-mumbai",
+    "feature_type": "settlement",
+    "canonical_name": "Dongri (South Mumbai)",
+    "external_id": "RSG-G091",
+    "source_record": "OSM node 1640253262",
+    "source_id": "RSG-S006",
+    "claim_id": "RSG-C140",
+    "original_source_name": "Dongri",
+    "original_x": 72.83679,
+    "original_y": 18.96223,
+    "original_crs": "EPSG:4326",
+    "transformation": "none (WGS 84 from Nominatim; way positions are Nominatim centroids)",
+    "geometry_role": "modern_area_label_proxy",
+    "valid_from": 2026,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 300.0,
+    "uncertainty_basis": "Position of a modern OSM label or way centroid; areas and roads are larger than a point",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "attestation_only: modern location proxy; not a historical location or extent",
+    "area": "Dongri",
+    "historical_area": "",
+    "part_of": "",
+    "osm_area_at_point": "Dongri"
+   }
+  }
+ ]
+}
