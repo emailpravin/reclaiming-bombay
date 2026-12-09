@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0",
+  "contribution_id": "settlement-presence-review",
+  "title": "Settlement presence review for 1640",
+  "description": "Scores whether each gazetteer settlement was present in 1640 from all dated evidence already in the repository (eyewitness accounts, landmarks, Gazetteer histories, Teixeira's concordance) plus Teixeira's dated 1535-1550 revenue tables. More independent sources make a stronger claim; places with only 1812 or modern records are not placed in 1640.",
+  "status": "reviewed",
+  "contributors": [
+    {
+      "name": "project creator",
+      "role": "project owner and historical reviewer"
+    },
+    {
+      "name": "Claude (Anthropic)",
+      "role": "AI-assisted evidence collation and scoring; requires owner review"
+    }
+  ],
+  "created_at": "2026-12-08",
+  "represented_period": {
+    "valid_from": 1534,
+    "valid_to": 1700,
+    "label": "Portuguese period to the late seventeenth century, focused on 1640",
+    "precision": "range"
+  },
+  "geographic_scope": {
+    "description": "Bombay island and Salsette, one continuous geography",
+    "bbox_wgs84": [
+      72.78,
+      18.9,
+      73.0,
+      19.3
+    ]
+  },
+  "licence": {
+    "status": "Original structured interpretation released under CC BY 4.0; linked source rights vary",
+    "uri": "https://creativecommons.org/licenses/by/4.0/",
+    "redistribution_allowed": true
+  },
+  "files": [
+    {
+      "path": "sources.csv",
+      "role": "sources",
+      "format": "text/csv"
+    },
+    {
+      "path": "claims.csv",
+      "role": "claims",
+      "format": "text/csv"
+    },
+    {
+      "path": "states.csv",
+      "role": "other",
+      "format": "text/csv",
+      "description": "Proposed dated presence states"
+    },
+    {
+      "path": "model_decisions.csv",
+      "role": "other",
+      "format": "text/csv"
+    },
+    {
+      "path": "presence_review.csv",
+      "role": "other",
+      "format": "text/csv",
+      "description": "One row per settlement: evidence found and proposed 1640 status"
+    },
+    {
+      "path": "README.md",
+      "role": "document",
+      "format": "text/markdown"
+    }
+  ],
+  "limitations": "Uses only evidence already registered plus Teixeira's Appendix II revenue tables. Concordance pairings are dated only to the Portuguese period (1534-1739). The 1639 and 1685 maps were not re-read for individual village labels.",
+  "review_notes": "Reviewed by the project owner on 2026-12-08. 'Siva' and 'Maula' identifications remain open; plausible places await concordance column dates or a map check.",
+  "updated_at": "2026-12-08"
+}

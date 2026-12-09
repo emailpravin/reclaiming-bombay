@@ -14,6 +14,11 @@ Checkpoint date: 2026-12-08
    same-name places separated by locality, and later points used only as
    location proxies. Settlement presence in a snapshot now comes only from
    dated, evidence-backed states.
+5. Reviewed 1640 settlement presence (`settlement-presence-review`): 34
+   settlements now have dated presence states from independent sources
+   (eyewitness accounts, landmarks, Gazetteer histories, and Teixeira's
+   1535-1550 revenue tables and concordance); 61 places with only later
+   records stay out of 1640.
 
 ## Resume here
 
@@ -25,8 +30,10 @@ After that:
 1. derive major transport links from the dated maps; and
 2. generate the first theme-by-period research-coverage map.
 
-Open gazetteer questions: whether Trombay village and Trombay Koliwada are one
-core, and the 32 Teixeira concordance leads (check against the page images).
+Open settlement questions: whether Trombay village and Trombay Koliwada are one
+core; which column (date) each of the 34 Teixeira concordance names comes from;
+whether 'Siva' (1548) is Sion or Sewri and 'Maula' is Mahul; and gazetteer
+identities for villages named in the 1548 tables, such as Malad and Borivali.
 
 The geology/soil contribution is reviewed and active locally: its CC0 geology
 layer enters the canonical model, the dated snapshot, and scene prompts as

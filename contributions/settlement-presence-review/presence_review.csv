@@ -1,0 +1,100 @@
+feature_id,modern_name,area,dated_before_1640,after_1640_17th_c,landmarks_1640,concordance,proposed_1640,basis
+settlement:agarwadi,Agarwadi,Govandi,,,,,not included,"Only 1812-16, 1917 or modern records in the repository."
+settlement:agripada,Agripada,Byculla,,,,,not included,"Only 1812-16, 1917 or modern records in the repository."
+settlement:airoli,Airoli,"Airoli, Navi Mumbai",,,,yes,plausible / low,"Only evidence before 1700 is Teixeira's concordance pairing (RSG-C086), from Portuguese-period records whose date has not been checked."
+settlement:anik,Anik,Chembur,RSP-C009,,,yes,strongly_inferred / medium,Named in the 1548 grant and in the concordance; village core survives.
+settlement:bandra,Bandra,Bandra West,,,,,unchanged (existing state),Already present in 1640 through BANDRA-ST005.
+settlement:bhandup,Bhandup,Bhandup,,,,yes,plausible / low,"Only evidence before 1700 is Teixeira's concordance pairing (RSG-C087), from Portuguese-period records whose date has not been checked."
+settlement:bombay-town,Bombay town,Fort,,,,,unchanged (existing state),Already present in 1640 through MDBB-ST018.
+settlement:bunder-pakhadi,Bunder Pakhadi,Kandivali West,,,,,not included,"Only 1812-16, 1917 or modern records in the repository."
+settlement:cavel-koli-hamlet,Cavel,Kalbadevi,,,,,unchanged (existing state),Already present in 1640 through MDBB-ST005.
+settlement:chakala,Chakala,Andheri East,,,,,not included,"Only 1812-16, 1917 or modern records in the repository."
+settlement:charkop,Charkop,Kandivali West,,,,yes,plausible / low,"Only evidence before 1700 is Teixeira's concordance pairing (RSG-C092), from Portuguese-period records whose date has not been checked."
+settlement:chembur,Chembur,Chembur,RSP-C008,,,yes,strongly_inferred / medium,Named in the 1548 grant and in the Portuguese-period concordance; village core survives.
+settlement:chena,Chena,"Ghodbunder, Thane district",,,,yes,plausible / low,"Only evidence before 1700 is Teixeira's concordance pairing (RSG-C091), from Portuguese-period records whose date has not been checked."
+settlement:chendani,Chendani,"Kopri, Thane",,,,yes,plausible / low,"Only evidence before 1700 is Teixeira's concordance pairing (RSG-C090), from Portuguese-period records whose date has not been checked."
+settlement:chendani-koliwada,Chendani Koliwada,"Kopri, Thane",,,,,not included,"Only 1812-16, 1917 or modern records in the repository."
+settlement:chimbai,Chimbai,Bandra West,,,,,unchanged (existing state),Already present in 1640 through BANDRA-ST010.
+settlement:chuim,Chuim,Khar West,,,,,unchanged (existing state),Already present in 1640 through state:stage2_settlements:BM_ST05.
+settlement:colaba,Colaba,Colaba,,,,yes,plausible / low,"Only evidence before 1700 is Teixeira's concordance pairing (RSG-C115), from Portuguese-period records whose date has not been checked."
+settlement:dadar,Dadar,Dadar,,,,,not included,"Only 1812-16, 1917 or modern records in the repository."
+settlement:danda,Danda,Khar West,,,,yes,plausible / low,"Only evidence before 1700 is Teixeira's concordance pairing (RSG-C104), from Portuguese-period records whose date has not been checked."
+settlement:deonar,Deonar,Deonar,RSP-C010,,,yes,strongly_inferred / medium,Named in the 1548 grant and in the concordance; village core survives.
+settlement:dharavi,Dharavi,Dharavi,,,,,not included,"Only 1812-16, 1917 or modern records in the repository."
+settlement:digha,Digha,"Digha, Navi Mumbai",,,,,not included,"Only 1812-16, 1917 or modern records in the repository."
+settlement:diva,Diva (Airoli),"Airoli, Navi Mumbai",,,,,not included,"Only 1812-16, 1917 or modern records in the repository."
+settlement:dongri-south-mumbai,Dongri (South Mumbai),Dongri,,,,yes,plausible / low,"Only evidence before 1700 is Teixeira's concordance pairing (RSG-C116), from Portuguese-period records whose date has not been checked."
+settlement:dongri-uttan,Dongri (Uttan),"Uttan, Mira-Bhayandar",,,,,not included,"Only 1812-16, 1917 or modern records in the repository."
+settlement:gaumukh,Gaimukh,"Ghodbunder Road, Thane",,,,,not included,"Only 1812-16, 1917 or modern records in the repository."
+settlement:gavan-pada-koliwada,Gavanpada Koliwada,Mulund East,,,,,not included,"Only 1812-16, 1917 or modern records in the repository."
+settlement:gavanpada,Gavanpada,Mulund East,,,,,not included,"Only 1812-16, 1917 or modern records in the repository."
+settlement:ghansoli,Ghansoli,"Ghansoli, Navi Mumbai",,,,,not included,"Only 1812-16, 1917 or modern records in the repository."
+settlement:ghatla,Ghatla,Chembur,,,,,not included,"Only 1812-16, 1917 or modern records in the repository."
+settlement:ghodbunder,Ghodbunder,"Ghodbunder, Thane district",,,,,not included,"Only 1812-16, 1917 or modern records in the repository."
+settlement:girgaon,Girgaon,Girgaon,,,,,unchanged (existing state),Already present in 1640 through MDBB-ST003.
+settlement:gorai,Gorai,Gorai,,,,,not included,"Only 1812-16, 1917 or modern records in the repository."
+settlement:gothivali,Gothivali,"Rabale, Navi Mumbai",,,,,not included,"Only 1812-16, 1917 or modern records in the repository."
+settlement:govandi,Govandi,Govandi,,,,,not included,"Only 1812-16, 1917 or modern records in the repository."
+settlement:irla,Irla,Vile Parle West,,,,,not included,"Only 1812-16, 1917 or modern records in the repository."
+settlement:juhu,Juhu,Juhu,,,,,not included,"Only 1812-16, 1917 or modern records in the repository."
+settlement:kaju-pada,Kaju Pada,Mira-Bhayandar,,,,,not included,"Only 1812-16, 1917 or modern records in the repository."
+settlement:kalina,Kalina,Santacruz East,,,,,not included,"Only 1812-16, 1917 or modern records in the repository."
+settlement:kanjur,Kanjur,Kanjurmarg,,,,,not included,"Only 1812-16, 1917 or modern records in the repository."
+settlement:khar-danda-koliwada,Khar Danda Koliwada,Khar West,,,,,not included,"Only 1812-16, 1917 or modern records in the repository."
+settlement:koli-nagar,Koli Nagar,Colaba,,,,,not included,"Only 1812-16, 1917 or modern records in the repository."
+settlement:kolivery,Kolivery,Santacruz East,,,,,not included,"Only 1812-16, 1917 or modern records in the repository."
+settlement:koliwada,Koliwada (Sion),Sion,,,,,not included,"Only 1812-16, 1917 or modern records in the repository."
+settlement:kondivita,Kondivita,Andheri East,,,,,not included,"Only 1812-16, 1917 or modern records in the repository."
+settlement:kurla,Kurla,Kurla,BANDRA-C003,,,yes,strongly_inferred / medium,'Curlem' transferred in the 1570 royal confirmation; Carlem/Curlem in the concordance.
+settlement:mahim,Mahim,Mahim,RSP-C001,RSP-C015; RSP-C019,"Mahim Fort, St Michael's Church, Makhdoom Ali Mahimi shrine",yes,strongly_inferred / high,District seat with revenue recorded 1535-1548; three landmarks of the period; seen by Fryer in 1675 and fortified 1673-84.
+settlement:mahim-koliwada,Mahim Koliwada,Mahim,,,,,not included,"Only 1812-16, 1917 or modern records in the repository."
+settlement:mahul,Mahul,Mahul,RSP-C011,,,,plausible / low,"'Maula' in the 1548 grant is probably Mahul, but the identification is an inference."
+settlement:mahul-koliwada,Mahul Koliwada,Mahul,,,,,not included,"Only 1812-16, 1917 or modern records in the repository."
+settlement:majiwada,Majiwada,Thane,,,,,not included,"Only 1812-16, 1917 or modern records in the repository."
+settlement:mala,Mala,Bandra West,,,,,not included,"Only 1812-16, 1917 or modern records in the repository."
+settlement:malvani,Malvani,"Malvani, Malad West",,,,,not included,"Only 1812-16, 1917 or modern records in the repository."
+settlement:malvani-koliwada,Malvani Koliwada,"Malvani, Malad West",,,,,not included,"Only 1812-16, 1917 or modern records in the repository."
+settlement:mankhurd,Mankhurd,Mankhurd,,,,,not included,"Only 1812-16, 1917 or modern records in the repository."
+settlement:manori,Manori,Manori,RSP-C013,,Portuguese church (1559),yes,strongly_inferred / medium,Portuguese church built 1559; named in the concordance.
+settlement:maraoli,Maravli,Chembur,,,,,not included,"Only 1812-16, 1917 or modern records in the repository."
+settlement:marol,Marol,Andheri East,RSP-C012,,,yes,strongly_inferred / medium,Revenue district (pragana) of Marol recorded 1548; village named in the concordance.
+settlement:matunga,Matunga,Matunga,,,,yes,plausible / low,"Only evidence before 1700 is Teixeira's concordance pairing (RSG-C105), from Portuguese-period records whose date has not been checked."
+settlement:mazagaon,Mazagaon,Mazagaon,RSP-C002; RSP-C014,RSP-C017,,yes,strongly_inferred / high,Revenue recorded 1535-1547; manor and church 1548-71; fort supplied with cannon 1684.
+settlement:mohli,Mohili,Chandivali,,,,,not included,"Only 1812-16, 1917 or modern records in the repository."
+settlement:mora,Mora Gaon,Juhu,,,,,not included,"Only 1812-16, 1917 or modern records in the repository."
+settlement:nahur,Nahur,Mulund West,,,,,not included,"Only 1812-16, 1917 or modern records in the repository."
+settlement:naigaon,Naigaon,Naigaon (Dadar East),,,,yes,plausible / low,"Only evidence before 1700 is Teixeira's concordance pairing (RSG-C108), from Portuguese-period records whose date has not been checked."
+settlement:pali,Pali,Bandra West,,,,,unchanged (existing state),Already present in 1640 through BANDRA-ST011.
+settlement:pali-mount-mary-chimbai-sector,Pali-Mount Mary-Chimbai sector,,,,,,not included,"Only 1812-16, 1917 or modern records in the repository."
+settlement:parel,Parel,Parel,RSP-C004,RSP-C021,,yes,strongly_inferred / medium,Granted as a village in the 1540s; Jesuit monastery and lands there confiscated 1689-90.
+settlement:paspoli,Paspoli,Powai,,,,,not included,"Only 1812-16, 1917 or modern records in the repository."
+settlement:ranwar,Ranwar,Bandra West,,,,,unchanged (existing state),Already present in 1640 through BANDRA-ST012.
+settlement:sahar,Sahar,Andheri East,,,,yes,plausible / low,"Only evidence before 1700 is Teixeira's concordance pairing (RSG-C099), from Portuguese-period records whose date has not been checked."
+settlement:sai-bangoda-adivasi,Sai Bangoda Adivasi Pada,Goregaon East (Film City),,,,,not included,"Only 1812-16, 1917 or modern records in the repository."
+settlement:sewri,Sewri,Sewri,,,,yes,plausible / low,"Only evidence before 1700 is Teixeira's concordance pairing (RSG-C111), from Portuguese-period records whose date has not been checked."
+settlement:sewri-koliwada,Sewri Koliwada,Sewri,,,,,not included,"Only 1812-16, 1917 or modern records in the repository."
+settlement:sherly-rajan,Sherly Rajan,Bandra West,,,,,not included,"Only 1812-16, 1917 or modern records in the repository."
+settlement:sion,Sion,Sion,,RSP-C016; RSP-C018,,yes,plausible / medium,Named in the Portuguese-period concordance (date unchecked) and fortified 1673-84; the 1548 'Siva' may or may not be Sion.
+settlement:sion-koliwada,Sion Koliwada,Sion,,,,,not included,"Only 1812-16, 1917 or modern records in the repository."
+settlement:sunder-wadi,Sunder Wadi,Andheri West,,,,,not included,"Only 1812-16, 1917 or modern records in the repository."
+settlement:talavali,Talavali,"Ghansoli, Navi Mumbai",,,,,not included,"Only 1812-16, 1917 or modern records in the repository."
+settlement:tara,Tara,Santacruz West,,,,,not included,"Only 1812-16, 1917 or modern records in the repository."
+settlement:thakur,Thakur Village,Kandivali East,,,,,not included,"Only 1812-16, 1917 or modern records in the repository."
+settlement:tirandaz,Tirandaz,Powai,,,,,not included,"Only 1812-16, 1917 or modern records in the repository."
+settlement:trombay,Trombay,Trombay,RSP-C007,,,yes,strongly_inferred / medium,Turumbá named in the 1548 grant and in the concordance. No point of its own (the Koliwada may be its core).
+settlement:trombay-koliwada,Trombay Koliwada,Trombay,,,,,not included,"Only 1812-16, 1917 or modern records in the repository."
+settlement:tunga,Tunga,Powai,,,,yes,plausible / low,"Only evidence before 1700 is Teixeira's concordance pairing (RSG-C100), from Portuguese-period records whose date has not been checked."
+settlement:uttan,Uttan,"Uttan, Mira-Bhayandar",,,,,not included,"Only 1812-16, 1917 or modern records in the repository."
+settlement:vakola,Vakola,Santacruz East,,,,,not included,"Only 1812-16, 1917 or modern records in the repository."
+settlement:varsova-ghodbunder,Varsova (Ghodbunder),"Kashimira, Mira-Bhayandar",,,,,not included,"Only 1812-16, 1917 or modern records in the repository."
+settlement:vashi,Vashi (Mahul),Mahul,,,,,not included,"Only 1812-16, 1917 or modern records in the repository."
+settlement:versova-andheri-west,Versova (Andheri West),"Versova, Andheri West",,BANDRA-C024,,yes,plausible / medium,Named in the concordance (Versava; Versavá e Amboli) and a shipping-dues destination in 1681.
+settlement:versova-koliwada,Versova Koliwada,"Versova, Andheri West",,,,,not included,"Only 1812-16, 1917 or modern records in the repository."
+settlement:vikhroli,Vikhroli,Vikhroli,,,,yes,plausible / low,"Only evidence before 1700 is Teixeira's concordance pairing (RSG-C102), from Portuguese-period records whose date has not been checked."
+settlement:vitawa,Vitawa,"Kalwa, Thane",,,,,not included,"Only 1812-16, 1917 or modern records in the repository."
+settlement:vitawa-koliwada,Vitawa Koliwada,"Kalwa, Thane",,,,,not included,"Only 1812-16, 1917 or modern records in the repository."
+settlement:wadala,Wadala,Wadala,,,,yes,plausible / low,"Only evidence before 1700 is Teixeira's concordance pairing (RSG-C112), from Portuguese-period records whose date has not been checked."
+settlement:wadavli,Wadavli,Chembur,,,,,not included,"Only 1812-16, 1917 or modern records in the repository."
+settlement:walkeshwar,Walkeshwar,Malabar Hill,,,,,unchanged (existing state),Already present in 1640 through MDBB-ST006.
+settlement:worli,Worli,Worli,RSP-C005,RSP-C020,,yes,strongly_inferred / medium,'Varela' granted in the 1540s (concordance: Worli); fort at Worli supplied with cannon 1684.
+settlement:worli-koliwada,Worli Koliwada,Worli,,,,,not included,"Only 1812-16, 1917 or modern records in the repository."

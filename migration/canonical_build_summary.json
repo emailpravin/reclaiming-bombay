@@ -1,11 +1,11 @@
 {
   "model_build": {
     "model": "data/build/historical_model.gpkg",
-    "sources": 93,
+    "sources": 94,
     "features": 165,
-    "feature_states": 174,
-    "claims": 382,
-    "model_decisions": 76,
+    "feature_states": 203,
+    "claims": 403,
+    "model_decisions": 105,
     "geometry_counts": {
       "point": 223,
       "polygon": 12,
@@ -19,7 +19,7 @@
     "snapshot": "data/build/snapshots/bombay_1640.gpkg",
     "year": 1640,
     "layers": {
-      "historical_feature_points": 32,
+      "historical_feature_points": 58,
       "historical_feature_lines": 7,
       "historical_feature_polygons": 8,
       "render_landmarks": 12,

@@ -139,17 +139,17 @@
     },
     "canonical_catalog": {
       "counts": {
-        "source": 93,
+        "source": 94,
         "feature": 165,
         "feature_external_id": 244,
-        "feature_state": 174,
-        "claim": 382,
-        "claim_source": 402,
-        "model_decision": 76,
+        "feature_state": 203,
+        "claim": 403,
+        "claim_source": 423,
+        "model_decision": 105,
         "geometry_registry": 244
       },
       "expected_external_id_count": 244,
-      "expected_claim_count": 382,
+      "expected_claim_count": 403,
       "additional_contributions": {
         "bandra-1640-1700-deep-research": {
           "features": 0,
@@ -170,6 +170,10 @@
         "regional-settlement-gazetteer": {
           "features": 91,
           "claims": 140
+        },
+        "settlement-presence-review": {
+          "features": 0,
+          "claims": 21
         }
       },
       "foreign_key_errors": [],
@@ -183,7 +187,7 @@
     },
     "snapshot_temporal_filter": {
       "layer_counts": {
-        "historical_feature_points": 32,
+        "historical_feature_points": 58,
         "historical_feature_lines": 7,
         "historical_feature_polygons": 8
       },

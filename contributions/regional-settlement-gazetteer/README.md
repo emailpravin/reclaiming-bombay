@@ -92,7 +92,7 @@ Mumbai).
 ## Still open
 
 - Whether Trombay village and Trombay Koliwada are the same core.
-- All 32 Teixeira concordance leads, which need checking against the page
+- All 34 Teixeira concordance leads, which need checking against the page
   images.
 - Historical presence before each attestation date for most places.
 
