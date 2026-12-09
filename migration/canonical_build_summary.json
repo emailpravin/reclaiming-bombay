@@ -1,13 +1,13 @@
 {
   "model_build": {
     "model": "data/build/historical_model.gpkg",
-    "sources": 94,
-    "features": 165,
+    "sources": 97,
+    "features": 188,
     "feature_states": 203,
-    "claims": 403,
+    "claims": 476,
     "model_decisions": 105,
     "geometry_counts": {
-      "point": 223,
+      "point": 254,
       "polygon": 12,
       "line": 9
     },

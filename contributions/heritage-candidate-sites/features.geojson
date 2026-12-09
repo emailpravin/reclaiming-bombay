@@ -1,0 +1,935 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.81858,
+     19.04177
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:castella-de-aguada",
+    "feature_type": "coastal_battery_and_watch_tower",
+    "canonical_name": "Bandra Fort (Castella de Aguada)",
+    "external_id": "HCS-G001",
+    "source_id": "HCS-S002",
+    "claim_id": "HCS-C003",
+    "wikidata_qid": "Q5049681",
+    "official_ids": "S-MH-79",
+    "geometry_role": "modern_listed_site_point",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 2026,
+    "attested_to": 2026,
+    "horizontal_uncertainty_m": 100.0,
+    "uncertainty_basis": "Single Wikidata point for a site that may cover a large area (caves, forts, ensembles)",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "candidate: modern location only; dates and form need their own evidence before the site enters any snapshot"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.840228,
+     19.055062
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:bandra-railway-station-building",
+    "feature_type": "landmark",
+    "canonical_name": "Bandra railway station building",
+    "external_id": "HCS-G002",
+    "source_id": "HCS-S002",
+    "claim_id": "HCS-C005",
+    "wikidata_qid": "Q98828607",
+    "official_ids": "",
+    "geometry_role": "modern_listed_site_point",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 2026,
+    "attested_to": 2026,
+    "horizontal_uncertainty_m": 100.0,
+    "uncertainty_basis": "Single Wikidata point for a site that may cover a large area (caves, forts, ensembles)",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "candidate: modern location only; dates and form need their own evidence before the site enters any snapshot"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.793592,
+     18.946883
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:banganga-tank",
+    "feature_type": "sacred_tank",
+    "canonical_name": "Banganga Tank",
+    "external_id": "HCS-G003",
+    "source_id": "HCS-S002",
+    "claim_id": "HCS-C007",
+    "wikidata_qid": "Q4855094",
+    "official_ids": "S-MH-82",
+    "geometry_role": "modern_listed_site_point",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 2026,
+    "attested_to": 2026,
+    "horizontal_uncertainty_m": 100.0,
+    "uncertainty_basis": "Single Wikidata point for a site that may cover a large area (caves, forts, ensembles)",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "candidate: modern location only; dates and form need their own evidence before the site enters any snapshot"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8355,
+     18.9398
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:chhatrapati-shivaji-maharaj-terminus",
+    "feature_type": "landmark",
+    "canonical_name": "Chhatrapati Shivaji Maharaj Terminus",
+    "external_id": "HCS-G004",
+    "source_id": "HCS-S002",
+    "claim_id": "HCS-C010",
+    "wikidata_qid": "Q235884",
+    "official_ids": "",
+    "geometry_role": "modern_listed_site_point",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 2026,
+    "attested_to": 2026,
+    "horizontal_uncertainty_m": 100.0,
+    "uncertainty_basis": "Single Wikidata point for a site that may cover a large area (caves, forts, ensembles)",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "candidate: modern location only; dates and form need their own evidence before the site enters any snapshot"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.801353,
+     19.291536
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:church-of-our-lady-of-bethlehem",
+    "feature_type": "landmark",
+    "canonical_name": "Church of Our Lady of Bethlehem",
+    "external_id": "HCS-G005",
+    "source_id": "HCS-S002",
+    "claim_id": "HCS-C012",
+    "wikidata_qid": "Q20059455",
+    "official_ids": "",
+    "geometry_role": "modern_listed_site_point",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 2026,
+    "attested_to": 2026,
+    "horizontal_uncertainty_m": 100.0,
+    "uncertainty_basis": "Single Wikidata point for a site that may cover a large area (caves, forts, ensembles)",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "candidate: modern location only; dates and form need their own evidence before the site enters any snapshot"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.7922,
+     19.309281
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:dongri-fort",
+    "feature_type": "landmark",
+    "canonical_name": "Dongri Fort",
+    "external_id": "HCS-G006",
+    "source_id": "HCS-S002",
+    "claim_id": "HCS-C014",
+    "wikidata_qid": "Q5296013",
+    "official_ids": "",
+    "geometry_role": "modern_listed_site_point",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 2026,
+    "attested_to": 2026,
+    "horizontal_uncertainty_m": 100.0,
+    "uncertainty_basis": "Single Wikidata point for a site that may cover a large area (caves, forts, ensembles)",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "candidate: modern location only; dates and form need their own evidence before the site enters any snapshot"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.931389,
+     18.963333
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:elephanta-caves-gharapuri",
+    "feature_type": "rock_cut_temple",
+    "canonical_name": "Elephanta Caves",
+    "external_id": "HCS-G007",
+    "source_id": "HCS-S002",
+    "claim_id": "HCS-C017",
+    "wikidata_qid": "Q649384",
+    "official_ids": "N-MH-M64",
+    "geometry_role": "modern_listed_site_point",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 2026,
+    "attested_to": 2026,
+    "horizontal_uncertainty_m": 100.0,
+    "uncertainty_basis": "Single Wikidata point for a site that may cover a large area (caves, forts, ensembles)",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "candidate: modern location only; dates and form need their own evidence before the site enters any snapshot"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.93621,
+     18.967285
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:elephanta-brick-stupa",
+    "feature_type": "landmark",
+    "canonical_name": "Elephanta brick stupa",
+    "external_id": "HCS-G008",
+    "source_id": "HCS-S002",
+    "claim_id": "HCS-C019",
+    "wikidata_qid": "Q97308996",
+    "official_ids": "N-MH-M65",
+    "geometry_role": "modern_listed_site_point",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 2026,
+    "attested_to": 2026,
+    "horizontal_uncertainty_m": 100.0,
+    "uncertainty_basis": "Single Wikidata point for a site that may cover a large area (caves, forts, ensembles)",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "candidate: modern location only; dates and form need their own evidence before the site enters any snapshot"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.83759,
+     18.9409
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:fort-george",
+    "feature_type": "landmark",
+    "canonical_name": "Fort George",
+    "external_id": "HCS-G009",
+    "source_id": "HCS-S002",
+    "claim_id": "HCS-C021",
+    "wikidata_qid": "Q5471207",
+    "official_ids": "S-MH-77",
+    "geometry_role": "modern_listed_site_point",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 2026,
+    "attested_to": 2026,
+    "horizontal_uncertainty_m": 100.0,
+    "uncertainty_basis": "Single Wikidata point for a site that may cover a large area (caves, forts, ensembles)",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "candidate: modern location only; dates and form need their own evidence before the site enters any snapshot"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.834705,
+     18.921836
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:gateway-of-india",
+    "feature_type": "landmark",
+    "canonical_name": "Gateway of India",
+    "external_id": "HCS-G010",
+    "source_id": "HCS-S002",
+    "claim_id": "HCS-C023",
+    "wikidata_qid": "Q864862",
+    "official_ids": "S-MH-81",
+    "geometry_role": "modern_listed_site_point",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 2026,
+    "attested_to": 2026,
+    "horizontal_uncertainty_m": 100.0,
+    "uncertainty_basis": "Single Wikidata point for a site that may cover a large area (caves, forts, ensembles)",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "candidate: modern location only; dates and form need their own evidence before the site enters any snapshot"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8097,
+     18.9625
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:gowalia-tank",
+    "feature_type": "landmark",
+    "canonical_name": "Gowalia Tank",
+    "external_id": "HCS-G011",
+    "source_id": "HCS-S002",
+    "claim_id": "HCS-C025",
+    "wikidata_qid": "Q5589979",
+    "official_ids": "S-MH-83",
+    "geometry_role": "modern_listed_site_point",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 2026,
+    "attested_to": 2026,
+    "horizontal_uncertainty_m": 100.0,
+    "uncertainty_basis": "Single Wikidata point for a site that may cover a large area (caves, forts, ensembles)",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "candidate: modern location only; dates and form need their own evidence before the site enters any snapshot"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.857086,
+     19.138842
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:jogeshwari-caves",
+    "feature_type": "rock_cut_temple",
+    "canonical_name": "Jogeshwari Caves",
+    "external_id": "HCS-G012",
+    "source_id": "HCS-S002",
+    "claim_id": "HCS-C027",
+    "wikidata_qid": "Q6214734",
+    "official_ids": "N-MH-M9",
+    "geometry_role": "modern_listed_site_point",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 2026,
+    "attested_to": 2026,
+    "horizontal_uncertainty_m": 100.0,
+    "uncertainty_basis": "Single Wikidata point for a site that may cover a large area (caves, forts, ensembles)",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "candidate: modern location only; dates and form need their own evidence before the site enters any snapshot"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9064,
+     19.2083
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:kanheri-caves",
+    "feature_type": "rock_cut_monastery",
+    "canonical_name": "Kanheri Caves",
+    "external_id": "HCS-G013",
+    "source_id": "HCS-S002",
+    "claim_id": "HCS-C029",
+    "wikidata_qid": "Q1356198",
+    "official_ids": "N-MH-M7",
+    "geometry_role": "modern_listed_site_point",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 2026,
+    "attested_to": 2026,
+    "horizontal_uncertainty_m": 100.0,
+    "uncertainty_basis": "Single Wikidata point for a site that may cover a large area (caves, forts, ensembles)",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "candidate: modern location only; dates and form need their own evidence before the site enters any snapshot"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.794786,
+     19.132283
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:madh-fort",
+    "feature_type": "landmark",
+    "canonical_name": "Madh Fort",
+    "external_id": "HCS-G014",
+    "source_id": "HCS-S002",
+    "claim_id": "HCS-C031",
+    "wikidata_qid": "Q1883317",
+    "official_ids": "",
+    "geometry_role": "modern_listed_site_point",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 2026,
+    "attested_to": 2026,
+    "horizontal_uncertainty_m": 100.0,
+    "uncertainty_basis": "Single Wikidata point for a site that may cover a large area (caves, forts, ensembles)",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "candidate: modern location only; dates and form need their own evidence before the site enters any snapshot"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.874133,
+     19.130436
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:mahakali-caves-kondivite",
+    "feature_type": "landmark",
+    "canonical_name": "Mahakali Caves (Kondivite)",
+    "external_id": "HCS-G015",
+    "source_id": "HCS-S002",
+    "claim_id": "HCS-C033",
+    "wikidata_qid": "Q6732862",
+    "official_ids": "N-MH-M8",
+    "geometry_role": "modern_listed_site_point",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 2026,
+    "attested_to": 2026,
+    "horizontal_uncertainty_m": 100.0,
+    "uncertainty_basis": "Single Wikidata point for a site that may cover a large area (caves, forts, ensembles)",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "candidate: modern location only; dates and form need their own evidence before the site enters any snapshot"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.837768,
+     19.039848
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:mahim-earlier-fortified-site",
+    "feature_type": "fort",
+    "canonical_name": "Mahim Fort",
+    "external_id": "HCS-G016",
+    "source_id": "HCS-S002",
+    "claim_id": "HCS-C035",
+    "wikidata_qid": "Q3633207",
+    "official_ids": "S-MH-78",
+    "geometry_role": "modern_listed_site_point",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 2026,
+    "attested_to": 2026,
+    "horizontal_uncertainty_m": 100.0,
+    "uncertainty_basis": "Single Wikidata point for a site that may cover a large area (caves, forts, ensembles)",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "candidate: modern location only; dates and form need their own evidence before the site enters any snapshot"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.853225,
+     19.245111
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:mandapeshwar-caves",
+    "feature_type": "landmark",
+    "canonical_name": "Mandapeshwar Caves",
+    "external_id": "HCS-G017",
+    "source_id": "HCS-S002",
+    "claim_id": "HCS-C037",
+    "wikidata_qid": "Q12444660",
+    "official_ids": "N-MH-M11",
+    "geometry_role": "modern_listed_site_point",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 2026,
+    "attested_to": 2026,
+    "horizontal_uncertainty_m": 100.0,
+    "uncertainty_basis": "Single Wikidata point for a site that may cover a large area (caves, forts, ensembles)",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "candidate: modern location only; dates and form need their own evidence before the site enters any snapshot"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.852852,
+     19.243033
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:mandapeshwar-portuguese-churches-and-watch-tower",
+    "feature_type": "landmark",
+    "canonical_name": "Mandapeshwar Portuguese churches and watch tower",
+    "external_id": "HCS-G018",
+    "source_id": "HCS-S002",
+    "claim_id": "HCS-C039",
+    "wikidata_qid": "Q97308683",
+    "official_ids": "N-MH-M10",
+    "geometry_role": "modern_listed_site_point",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 2026,
+    "attested_to": 2026,
+    "horizontal_uncertainty_m": 100.0,
+    "uncertainty_basis": "Single Wikidata point for a site that may cover a large area (caves, forts, ensembles)",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "candidate: modern location only; dates and form need their own evidence before the site enters any snapshot"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.853361,
+     19.245101
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:mandapeshwar-portuguese-monastery-and-watch-tower",
+    "feature_type": "landmark",
+    "canonical_name": "Mandapeshwar Portuguese monastery and watch tower",
+    "external_id": "HCS-G019",
+    "source_id": "HCS-S002",
+    "claim_id": "HCS-C041",
+    "wikidata_qid": "Q97308686",
+    "official_ids": "N-MH-M12",
+    "geometry_role": "modern_listed_site_point",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 2026,
+    "attested_to": 2026,
+    "horizontal_uncertainty_m": 100.0,
+    "uncertainty_basis": "Single Wikidata point for a site that may cover a large area (caves, forts, ensembles)",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "candidate: modern location only; dates and form need their own evidence before the site enters any snapshot"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.81137,
+     18.95993
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:mani-bhavan",
+    "feature_type": "landmark",
+    "canonical_name": "Mani Bhavan",
+    "external_id": "HCS-G020",
+    "source_id": "HCS-S002",
+    "claim_id": "HCS-C043",
+    "wikidata_qid": "Q3634413",
+    "official_ids": "",
+    "geometry_role": "modern_listed_site_point",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 2026,
+    "attested_to": 2026,
+    "horizontal_uncertainty_m": 100.0,
+    "uncertainty_basis": "Single Wikidata point for a site that may cover a large area (caves, forts, ensembles)",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "candidate: modern location only; dates and form need their own evidence before the site enters any snapshot"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.84736,
+     19.000669
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:parel-relief-baradeva",
+    "feature_type": "landmark",
+    "canonical_name": "Parel relief (Baradeva)",
+    "external_id": "HCS-G021",
+    "source_id": "HCS-S002",
+    "claim_id": "HCS-C045",
+    "wikidata_qid": "Q84135942",
+    "official_ids": "N-MH-M5",
+    "geometry_role": "modern_listed_site_point",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 2026,
+    "attested_to": 2026,
+    "horizontal_uncertainty_m": 100.0,
+    "uncertainty_basis": "Single Wikidata point for a site that may cover a large area (caves, forts, ensembles)",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "candidate: modern location only; dates and form need their own evidence before the site enters any snapshot"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.865729,
+     19.31211
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:railway-hospital-building",
+    "feature_type": "landmark",
+    "canonical_name": "Railway hospital building",
+    "external_id": "HCS-G022",
+    "source_id": "HCS-S002",
+    "claim_id": "HCS-C047",
+    "wikidata_qid": "Q98790306",
+    "official_ids": "",
+    "geometry_role": "modern_listed_site_point",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 2026,
+    "attested_to": 2026,
+    "horizontal_uncertainty_m": 100.0,
+    "uncertainty_basis": "Single Wikidata point for a site that may cover a large area (caves, forts, ensembles)",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "candidate: modern location only; dates and form need their own evidence before the site enters any snapshot"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.82999,
+     18.92964
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:rajabai-clock-tower",
+    "feature_type": "landmark",
+    "canonical_name": "Rajabai Clock Tower",
+    "external_id": "HCS-G023",
+    "source_id": "HCS-S002",
+    "claim_id": "HCS-C049",
+    "wikidata_qid": "Q7285587",
+    "official_ids": "",
+    "geometry_role": "modern_listed_site_point",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 2026,
+    "attested_to": 2026,
+    "horizontal_uncertainty_m": 100.0,
+    "uncertainty_basis": "Single Wikidata point for a site that may cover a large area (caves, forts, ensembles)",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "candidate: modern location only; dates and form need their own evidence before the site enters any snapshot"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.859982,
+     19.051108
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:riwa-fort",
+    "feature_type": "landmark",
+    "canonical_name": "Riwa Fort",
+    "external_id": "HCS-G024",
+    "source_id": "HCS-S002",
+    "claim_id": "HCS-C051",
+    "wikidata_qid": "Q7338999",
+    "official_ids": "S-MH-76",
+    "geometry_role": "modern_listed_site_point",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 2026,
+    "attested_to": 2026,
+    "horizontal_uncertainty_m": 100.0,
+    "uncertainty_basis": "Single Wikidata point for a site that may cover a large area (caves, forts, ensembles)",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "candidate: modern location only; dates and form need their own evidence before the site enters any snapshot"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.860363,
+     19.000635
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:sewri-fort",
+    "feature_type": "fort",
+    "canonical_name": "Sewri Fort",
+    "external_id": "HCS-G025",
+    "source_id": "HCS-S002",
+    "claim_id": "HCS-C053",
+    "wikidata_qid": "Q7458299",
+    "official_ids": "S-MH-80",
+    "geometry_role": "modern_listed_site_point",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 2026,
+    "attested_to": 2026,
+    "horizontal_uncertainty_m": 100.0,
+    "uncertainty_basis": "Single Wikidata point for a site that may cover a large area (caves, forts, ensembles)",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "candidate: modern location only; dates and form need their own evidence before the site enters any snapshot"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.86773,
+     19.04666
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:sion-fort",
+    "feature_type": "fort",
+    "canonical_name": "Sion Fort",
+    "external_id": "HCS-G026",
+    "source_id": "HCS-S002",
+    "claim_id": "HCS-C055",
+    "wikidata_qid": "Q7525357",
+    "official_ids": "N-MH-M6",
+    "geometry_role": "modern_listed_site_point",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 2026,
+    "attested_to": 2026,
+    "horizontal_uncertainty_m": 100.0,
+    "uncertainty_basis": "Single Wikidata point for a site that may cover a large area (caves, forts, ensembles)",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "candidate: modern location only; dates and form need their own evidence before the site enters any snapshot"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8244,
+     19.055
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:st-andrews-church-bandra",
+    "feature_type": "parish_church",
+    "canonical_name": "St Andrew's Church",
+    "external_id": "HCS-G027",
+    "source_id": "HCS-S002",
+    "claim_id": "HCS-C057",
+    "wikidata_qid": "Q7586832",
+    "official_ids": "",
+    "geometry_role": "modern_listed_site_point",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 2026,
+    "attested_to": 2026,
+    "horizontal_uncertainty_m": 100.0,
+    "uncertainty_basis": "Single Wikidata point for a site that may cover a large area (caves, forts, ensembles)",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "candidate: modern location only; dates and form need their own evidence before the site enters any snapshot"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.975816,
+     19.194967
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:st-john-the-baptist-church",
+    "feature_type": "landmark",
+    "canonical_name": "St John the Baptist Church",
+    "external_id": "HCS-G028",
+    "source_id": "HCS-S002",
+    "claim_id": "HCS-C059",
+    "wikidata_qid": "Q7588954",
+    "official_ids": "",
+    "geometry_role": "modern_listed_site_point",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 2026,
+    "attested_to": 2026,
+    "horizontal_uncertainty_m": 100.0,
+    "uncertainty_basis": "Single Wikidata point for a site that may cover a large area (caves, forts, ensembles)",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "candidate: modern location only; dates and form need their own evidence before the site enters any snapshot"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8406,
+     19.0425
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:st-michaels-church-mahim",
+    "feature_type": "church",
+    "canonical_name": "St Michael's Church",
+    "external_id": "HCS-G029",
+    "source_id": "HCS-S002",
+    "claim_id": "HCS-C061",
+    "wikidata_qid": "Q7590663",
+    "official_ids": "",
+    "geometry_role": "modern_listed_site_point",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 2026,
+    "attested_to": 2026,
+    "horizontal_uncertainty_m": 100.0,
+    "uncertainty_basis": "Single Wikidata point for a site that may cover a large area (caves, forts, ensembles)",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "candidate: modern location only; dates and form need their own evidence before the site enters any snapshot"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.830083,
+     18.929806
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:victorian-gothic-and-art-deco-ensembles-of-mumbai",
+    "feature_type": "landmark",
+    "canonical_name": "Victorian Gothic and Art Deco Ensembles of Mumbai",
+    "external_id": "HCS-G030",
+    "source_id": "HCS-S002",
+    "claim_id": "HCS-C063",
+    "wikidata_qid": "Q16942531",
+    "official_ids": "",
+    "geometry_role": "modern_listed_site_point",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 2026,
+    "attested_to": 2026,
+    "horizontal_uncertainty_m": 100.0,
+    "uncertainty_basis": "Single Wikidata point for a site that may cover a large area (caves, forts, ensembles)",
+    "confidence": "medium",
+    "preferred_for_model": false,
+    "model_use": "candidate: modern location only; dates and form need their own evidence before the site enters any snapshot"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8297305,
+     18.9375285
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:our-lady-of-hope-esperanca",
+    "feature_type": "church",
+    "canonical_name": "Church of Our Lady of Hope (Nossa Senhora da Esperança)",
+    "external_id": "HCS-G031",
+    "source_id": "HCS-S002",
+    "claim_id": "HCS-C064",
+    "wikidata_qid": "",
+    "official_ids": "",
+    "geometry_role": "site_marker_proxy",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 2026,
+    "attested_to": 2026,
+    "horizontal_uncertainty_m": 250.0,
+    "uncertainty_basis": "OSM way 49002056 centroid: Cross Maidan; the old cross marks the original site",
+    "confidence": "low",
+    "preferred_for_model": false,
+    "model_use": "candidate: approximate site of a lost structure"
+   }
+  }
+ ]
+}

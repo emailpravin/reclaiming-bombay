@@ -19,16 +19,24 @@ Checkpoint date: 2026-12-08
    (eyewitness accounts, landmarks, Gazetteer histories, and Teixeira's
    1535-1550 revenue tables and concordance); 61 places with only later
    records stay out of 1640.
+6. Imported heritage and archaeological candidate sites
+   (`heritage-candidate-sites`): 30 listed sites that exist today (10 ASI
+   national monuments checked against the April 2025 ASI list, 8 state
+   protected, plus Portuguese-heritage, railway, Gandhi and World Heritage
+   designations) and 9 lost or altered sites from the registered Gazetteer
+   narratives. Candidates carry modern locations only and enter no snapshot
+   until their dates have evidence.
 
 ## Resume here
 
-Next task: import official archaeological and heritage lists as candidate
-sites.
+Next task: derive major transport links from the dated maps.
 
-After that:
+After that: generate the first theme-by-period research-coverage map.
 
-1. derive major transport links from the dated maps; and
-2. generate the first theme-by-period research-coverage map.
+Open heritage items: import the MCGM graded heritage list (about 948 entries)
+once a current official copy is found; check state-protected IDs against the
+Maharashtra Directorate of Archaeology list; locate the eight lost sites that
+have no point; register construction and loss dates for all candidates.
 
 Open settlement questions: whether Trombay village and Trombay Koliwada are one
 core; which column (date) each of the 34 Teixeira concordance names comes from;

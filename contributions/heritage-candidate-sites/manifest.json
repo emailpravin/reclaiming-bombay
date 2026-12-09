@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0",
+  "contribution_id": "heritage-candidate-sites",
+  "title": "Heritage and archaeological candidate sites",
+  "description": "Candidate landmarks for the regional model: sites on official heritage lists that exist today (ASI national monuments, state-protected monuments, Portuguese-heritage, railway and World Heritage designations), and lost or altered sites recorded in narrative sources already registered. Each is matched to an existing landmark where one exists. Candidates carry a modern location only; dates and form need their own evidence before a site enters any snapshot.",
+  "status": "reviewed",
+  "contributors": [
+    {
+      "name": "project creator",
+      "role": "project owner and historical reviewer"
+    },
+    {
+      "name": "Claude (Anthropic)",
+      "role": "AI-assisted compilation; requires owner review"
+    }
+  ],
+  "created_at": "2026-12-08",
+  "represented_period": {
+    "valid_from": 100,
+    "valid_to": 2026,
+    "label": "Sites from the early Buddhist caves to present-day listings",
+    "precision": "range"
+  },
+  "geographic_scope": {
+    "description": "Bombay island, Salsette, Elephanta and the facing Thane shore; one continuous geography",
+    "bbox_wgs84": [
+      72.75,
+      18.88,
+      73.05,
+      19.32
+    ]
+  },
+  "licence": {
+    "status": "Original structured interpretation released under CC BY 4.0; Wikidata-derived values CC0; official lists' reuse terms not reviewed",
+    "uri": "https://creativecommons.org/licenses/by/4.0/",
+    "redistribution_allowed": true
+  },
+  "files": [
+    {
+      "path": "sources.csv",
+      "role": "sources",
+      "format": "text/csv"
+    },
+    {
+      "path": "claims.csv",
+      "role": "claims",
+      "format": "text/csv"
+    },
+    {
+      "path": "features.geojson",
+      "role": "features",
+      "format": "application/geo+json",
+      "crs": "EPSG:4326",
+      "description": "Modern site points for listed sites and one approximate marker for a lost site"
+    },
+    {
+      "path": "feature_identities.csv",
+      "role": "other",
+      "format": "text/csv",
+      "description": "Modern names and areas"
+    },
+    {
+      "path": "feature_aliases.csv",
+      "role": "other",
+      "format": "text/csv",
+      "description": "Duplicate landmark IDs from the pilot import"
+    },
+    {
+      "path": "candidate_sites.csv",
+      "role": "other",
+      "format": "text/csv",
+      "description": "Review table: one row per candidate"
+    },
+    {
+      "path": "README.md",
+      "role": "document",
+      "format": "text/markdown"
+    }
+  ],
+  "limitations": "The ASI list was checked directly; state-protected IDs and other designations come from Wikidata and still need checking against the issuing bodies. The MCGM graded heritage list (about 948 entries in 2012) is registered as a lead but not imported. The 96 other component buildings of the Victorian Gothic and Art Deco World Heritage ensemble are not imported individually. Lost sites come only from the Greater Bombay and Thana Gazetteer passages already registered.",
+  "review_notes": "Reviewed by the project owner on 2026-12-08. Candidates carry modern locations only; dates and form need their own evidence before any site enters a snapshot.",
+  "updated_at": "2026-12-08"
+}

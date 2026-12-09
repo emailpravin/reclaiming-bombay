@@ -139,17 +139,17 @@
     },
     "canonical_catalog": {
       "counts": {
-        "source": 94,
-        "feature": 165,
-        "feature_external_id": 244,
+        "source": 97,
+        "feature": 188,
+        "feature_external_id": 275,
         "feature_state": 203,
-        "claim": 403,
-        "claim_source": 423,
+        "claim": 476,
+        "claim_source": 496,
         "model_decision": 105,
-        "geometry_registry": 244
+        "geometry_registry": 275
       },
-      "expected_external_id_count": 244,
-      "expected_claim_count": 403,
+      "expected_external_id_count": 275,
+      "expected_claim_count": 476,
       "additional_contributions": {
         "bandra-1640-1700-deep-research": {
           "features": 0,
@@ -158,6 +158,10 @@
         "foundational-geology-soils": {
           "features": 0,
           "claims": 8
+        },
+        "heritage-candidate-sites": {
+          "features": 31,
+          "claims": 73
         },
         "mahim-causeway-era-c1850": {
           "features": 11,
