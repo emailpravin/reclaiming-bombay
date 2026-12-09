@@ -35,7 +35,14 @@ Checkpoint date: 2026-12-08
 
 ## Resume here
 
-Next task: generate the first theme-by-period research-coverage map.
+Reviewed 2026-12-09: the first theme-by-period research-coverage map
+(`scripts/build_research_coverage.py`, report and grids in
+`docs/research_coverage/`). It scores 152 modern localities (OpenStreetMap
+suburb, quarter, village and town points, frozen 2026-12-09 by
+`scripts/50_get_modern_localities.py`) for six themes across eight periods,
+from the claims in the canonical model. It also lists features drawn in the
+1640 and 1850 snapshots whose locality has no documented evidence for that
+period.
 
 Open heritage items: import the MCGM graded heritage list (about 948 entries)
 once a current official copy is found; check state-protected IDs against the
