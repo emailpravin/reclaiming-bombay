@@ -36,6 +36,9 @@ contributions/<contribution-id>/
 ├── features.geojson       # optional
 ├── states.csv              # optional reviewed time-varying model states
 ├── model_decisions.csv     # optional reviewed reconstruction decisions
+├── feature_identities.csv  # optional label, modern/historical area, part_of
+├── names.csv               # optional alternate, source and historical names
+├── feature_aliases.csv     # optional retired ID -> replacement ID
 ├── rasters/               # optional
 ├── assets/                # optional documents or images
 └── README.md              # optional explanation

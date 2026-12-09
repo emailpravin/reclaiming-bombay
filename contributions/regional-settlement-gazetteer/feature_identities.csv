@@ -1,0 +1,105 @@
+feature_id,modern_name,area,historical_area,part_of,point_records,notes
+settlement-zone:bandra-east-central-c1850,"East and central Bandra villages, c.1850 (model envelope)",Bandra West,Bandra,,,Defined in an existing package; geometry lives there.
+settlement-zone:lands-end-garrison-cluster,Land's End (Bandra Fort) garrison cluster,Bandra West,Bandra,,,Defined in an existing package; geometry lives there.
+settlement-zone:mahim-west-north-c1850,"Mahim west and north settlement, c.1850 (model envelope)",Mahim,,,,Defined in an existing package; geometry lives there.
+settlement-zone:mount-mary-chapel-cluster,Mount Mary chapel cluster,Bandra West,Bandra,,,Defined in an existing package; geometry lives there.
+settlement-zone:santa-ana-bandra-landing,Santa Ana / Bandra landing,Bandra West,Bandra,,,Defined in an existing package; geometry lives there.
+settlement-zone:st-andrew-chimbai,St Andrew–Chimbai shore cluster,Bandra West,Bandra,,,Defined in an existing package; geometry lives there.
+settlement:agarwadi,Agarwadi,Govandi,,,RSG-G071,
+settlement:agripada,Agripada,Byculla,,,RSG-G013,
+settlement:airoli,Airoli,"Airoli, Navi Mumbai",,,RSG-G027,
+settlement:anik,Anik,Chembur,,,RSG-G054,
+settlement:bandra,Bandra,Bandra West,,,,"Broad area: Santa Ana college and landing with surrounding hamlets, and the villages Pali, Chimbai, Mala, Sherly Rajan, Chuim and Danda; landmarks located in it include Bandra Fort (landmark:castella-de-aguada, with landmark:bandra-upper-lookout-tower), St Andrew's Church (landmark:st-andrews-church-bandra), Mount Mary (landmark:mount-mary-chapel) and Santa Ana (landmark:santa-ana-fortified-residence). Other churches are added only as each gets its own source and date."
+settlement:bhandup,Bhandup,Bhandup,,,RSG-G074,
+settlement:bombay-town,Bombay town,Fort,,,,Defined in an existing package; geometry lives there.
+settlement:bunder-pakhadi,Bunder Pakhadi,Kandivali West,,,RSG-G084,
+settlement:cavel-koli-hamlet,Cavel,Kalbadevi,,,RSG-G014,
+settlement:chakala,Chakala,Andheri East,,,RSG-G066,
+settlement:charkop,Charkop,Kandivali West,,,RSG-G045,
+settlement:chembur,Chembur,Chembur,,,RSG-G052,
+settlement:chena,Chena,"Ghodbunder, Thane district",,,RSG-G041,
+settlement:chendani,Chendani,"Kopri, Thane",,,,Parent of Chendani Koliwada; OSM names only the Koliwada.
+settlement:chendani-koliwada,Chendani Koliwada,"Kopri, Thane",,settlement:chendani,RSG-G073,
+settlement:chimbai,Chimbai,Bandra West,Bandra,,RSG-G053,"Village within the broad Bandra area (owner review, 2026-12-08)."
+settlement:chuim,Chuim,Khar West,Bandra,,RSG-G036,"Village within the broad Bandra area (owner review, 2026-12-08)."
+settlement:colaba,Colaba,Colaba,,,RSG-G015,"Kolbhat (Kola-bhat) is the historical name, linked to the Koli settlements and estates on the southern islands, anglicised to Colaba; Sheppard notes the Portuguese form Koluan. The only point is Sheppard's project-assigned one (1 km). Koli Nagar is a Koli settlement within it."
+settlement:dadar,Dadar,Dadar,,,RSG-G016,
+settlement:danda,Danda,Khar West,Bandra,,RSG-G085,Village; Khar Danda Koliwada is its fishermen's quarter.
+settlement:deonar,Deonar,Deonar,,,RSG-G055,
+settlement:dharavi,Dharavi,Dharavi,,,RSG-G005,
+settlement:digha,Digha,"Digha, Navi Mumbai",,,RSG-G057,
+settlement:diva,Diva (Airoli),"Airoli, Navi Mumbai",,,RSG-G040,Diva Gaon in Airoli; not Diva near Thane.
+settlement:dongri-south-mumbai,Dongri (South Mumbai),Dongri,,,RSG-G091,Bombay-island Dongri; Teixeira's concordance lead 'Gory (pacaria)'. Distinct from Dongri near Uttan.
+settlement:dongri-uttan,Dongri (Uttan),"Uttan, Mira-Bhayandar",,,RSG-G022,"Pilot point named 'Dongri'; a village near Uttan. Distinct from Dongri, South Mumbai."
+settlement:gaumukh,Gaimukh,"Ghodbunder Road, Thane",,,RSG-G042,
+settlement:gavan-pada-koliwada,Gavanpada Koliwada,Mulund East,,settlement:gavanpada,RSG-G059,
+settlement:gavanpada,Gavanpada,Mulund East,,,,Parent of Gavanpada Koliwada; OSM names only roads and the Koliwada.
+settlement:ghansoli,Ghansoli,"Ghansoli, Navi Mumbai",,,RSG-G024,
+settlement:ghatla,Ghatla,Chembur,,,RSG-G070,
+settlement:ghodbunder,Ghodbunder,"Ghodbunder, Thane district",,,RSG-G030,
+settlement:girgaon,Girgaon,Girgaon,,,RSG-G011,
+settlement:gorai,Gorai,Gorai,,,RSG-G023,
+settlement:gothivali,Gothivali,"Rabale, Navi Mumbai",,,RSG-G026,
+settlement:govandi,Govandi,Govandi,,,RSG-G072,
+settlement:irla,Irla,Vile Parle West,,,RSG-G081,
+settlement:juhu,Juhu,Juhu,,,RSG-G082,
+settlement:kaju-pada,Kaju Pada,Mira-Bhayandar,,,RSG-G043,
+settlement:kalina,Kalina,Santacruz East,,,RSG-G063,
+settlement:kanjur,Kanjur,Kanjurmarg,,,RSG-G049,
+settlement:khar-danda-koliwada,Khar Danda Koliwada,Khar West,Bandra,settlement:danda,RSG-G037,
+settlement:koli-nagar,Koli Nagar,Colaba,,settlement:colaba,RSG-G028,"Koli settlement in Colaba near Cusrow Baug (owner review, 2026-12-08)."
+settlement:kolivery,Kolivery,Santacruz East,,,RSG-G064,
+settlement:koliwada,Koliwada (Sion),Sion,,settlement:sion,RSG-G033,"The Koliwada in Sion (owner review, 2026-12-08)."
+settlement:kondivita,Kondivita,Andheri East,,,RSG-G075,
+settlement:kurla,Kurla,Kurla,,,RSG-G062,
+settlement:mahim,Mahim,Mahim,,,RSG-G002,
+settlement:mahim-koliwada,Mahim Koliwada,Mahim,,settlement:mahim,RSG-G001,
+settlement:mahul,Mahul,Mahul,,,RSG-G089,Village with Mahul Koliwada as its quarter.
+settlement:mahul-koliwada,Mahul Koliwada,Mahul,,settlement:mahul,RSG-G050,
+settlement:majiwada,Majiwada,Thane,,,RSG-G079,
+settlement:mala,Mala,Bandra West,Bandra,,RSG-G086,Survives in Pali Mala Road; OSM records the neighbourhood as 'Malla'. Possibly a larger area in earlier periods.
+settlement:malvani,Malvani,"Malvani, Malad West",,,RSG-G090,Village with Malvani Koliwada as its quarter.
+settlement:malvani-koliwada,Malvani Koliwada,"Malvani, Malad West",,settlement:malvani,RSG-G046,
+settlement:mankhurd,Mankhurd,Mankhurd,,,RSG-G039,
+settlement:manori,Manori,Manori,,,RSG-G029,
+settlement:maraoli,Maravli,Chembur,,,RSG-G061,
+settlement:marol,Marol,Andheri East,,,RSG-G077,
+settlement:matunga,Matunga,Matunga,,,RSG-G003,
+settlement:mazagaon,Mazagaon,Mazagaon,,,RSG-G010,
+settlement:mohli,Mohili,Chandivali,,,RSG-G047,
+settlement:mora,Mora Gaon,Juhu,,settlement:juhu,RSG-G083,
+settlement:nahur,Nahur,Mulund West,,,RSG-G035,
+settlement:naigaon,Naigaon,Naigaon (Dadar East),,,RSG-G007,
+settlement:pali,Pali,Bandra West,Bandra,,RSG-G051,"Village within the broad Bandra area (owner review, 2026-12-08)."
+settlement:parel,Parel,Parel,,,RSG-G008,
+settlement:paspoli,Paspoli,Powai,,,RSG-G018,
+settlement:ranwar,Ranwar,Bandra West,Bandra,,RSG-G080,"Village within the broad Bandra area (owner review, 2026-12-08)."
+settlement:sahar,Sahar,Andheri East,,,RSG-G038,
+settlement:sai-bangoda-adivasi,Sai Bangoda Adivasi Pada,Goregaon East (Film City),,,RSG-G076,
+settlement:sewri,Sewri,Sewri,,,RSG-G088,Village with Sewri Koliwada as its quarter.
+settlement:sewri-koliwada,Sewri Koliwada,Sewri,,settlement:sewri,RSG-G031,
+settlement:sherly-rajan,Sherly Rajan,Bandra West,Bandra,,RSG-G087,Gazetteer 'Sherli Rajan'; the area survives today and is placed here by Sherly Rajan Road.
+settlement:sion,Sion,Sion,,,RSG-G004,
+settlement:sion-koliwada,Sion Koliwada,Sion,,settlement:sion,RSG-G067,
+settlement:sunder-wadi,Sunder Wadi,Andheri West,,,RSG-G019,
+settlement:talavali,Talavali,"Ghansoli, Navi Mumbai",,,RSG-G025,
+settlement:tara,Tara,Santacruz West,,,RSG-G065,
+settlement:thakur,Thakur Village,Kandivali East,,,RSG-G020,
+settlement:tirandaz,Tirandaz,Powai,,,RSG-G078,
+settlement:trombay,Trombay,Trombay,,,,Village; the owner notes the Trombay village core may be the Koliwada itself. No separate point.
+settlement:trombay-koliwada,Trombay Koliwada,Trombay,,settlement:trombay,RSG-G017,
+settlement:tunga,Tunga,Powai,,,RSG-G048,
+settlement:uttan,Uttan,"Uttan, Mira-Bhayandar",,,RSG-G032,
+settlement:vakola,Vakola,Santacruz East,,,RSG-G069,
+settlement:varsova-ghodbunder,Varsova (Ghodbunder),"Kashimira, Mira-Bhayandar",,,RSG-G044,"Pilot point named 'Versova'; OSM village 'Versova' in Kashimira. Distinct from Versova, Andheri West. Teixeira lists a separate 'Versavem/Varssavem' with no modern name (lead, unchecked)."
+settlement:vashi,Vashi (Mahul),Mahul,,,RSG-G060,Vashi Village in Mahul; not Vashi in Navi Mumbai.
+settlement:versova-andheri-west,Versova (Andheri West),"Versova, Andheri West",,,,Former fishing village with Versova Beach and Versova Fort; Versova Koliwada is its fishermen's quarter. No separate village point in OSM; Versova Fort was not found under that name in the OSM search.
+settlement:versova-koliwada,Versova Koliwada,"Versova, Andheri West",,settlement:versova-andheri-west,RSG-G034,
+settlement:vikhroli,Vikhroli,Vikhroli,,,RSG-G056,
+settlement:vitawa,Vitawa,"Kalwa, Thane",,,,Parent of Vitawa Koliwada; OSM names only the Koliwada.
+settlement:vitawa-koliwada,Vitawa Koliwada,"Kalwa, Thane",,settlement:vitawa,RSG-G058,
+settlement:wadala,Wadala,Wadala,,,RSG-G006,
+settlement:wadavli,Wadavli,Chembur,,,RSG-G068,
+settlement:walkeshwar,Walkeshwar,Malabar Hill,,,RSG-G012,
+settlement:worli,Worli,Worli,,,RSG-G009,
+settlement:worli-koliwada,Worli Koliwada,Worli,,settlement:worli,RSG-G021,

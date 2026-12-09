@@ -139,17 +139,17 @@
     },
     "canonical_catalog": {
       "counts": {
-        "source": 87,
-        "feature": 154,
-        "feature_external_id": 153,
+        "source": 93,
+        "feature": 165,
+        "feature_external_id": 244,
         "feature_state": 174,
-        "claim": 242,
-        "claim_source": 262,
-        "model_decision": 70,
-        "geometry_registry": 153
+        "claim": 382,
+        "claim_source": 402,
+        "model_decision": 76,
+        "geometry_registry": 244
       },
-      "expected_external_id_count": 153,
-      "expected_claim_count": 242,
+      "expected_external_id_count": 244,
+      "expected_claim_count": 382,
       "additional_contributions": {
         "bandra-1640-1700-deep-research": {
           "features": 0,
@@ -166,6 +166,10 @@
         "marine-drive-back-bay-1640-1700": {
           "features": 15,
           "claims": 37
+        },
+        "regional-settlement-gazetteer": {
+          "features": 91,
+          "claims": 140
         }
       },
       "foreign_key_errors": [],
@@ -173,13 +177,13 @@
       "passed": true
     },
     "feature_identity_map": {
-      "registered_matches": 17,
+      "registered_matches": 20,
       "mismatches": {},
       "passed": true
     },
     "snapshot_temporal_filter": {
       "layer_counts": {
-        "historical_feature_points": 109,
+        "historical_feature_points": 32,
         "historical_feature_lines": 7,
         "historical_feature_polygons": 8
       },

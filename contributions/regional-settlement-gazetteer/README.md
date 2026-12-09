@@ -10,8 +10,9 @@ continuous regional gazetteer of 104 identities. It keeps three things apart:
 - **the interpretation**: matches, quarters, same-name places, and the rule that
   later coordinates are not historical positions.
 
-Status is `validated`. The canonical builder imports only `reviewed` or
-`accepted` packages, so nothing here changes the current model or any snapshot.
+Status is `reviewed` (project owner, 2026-12-08), so the canonical builder
+imports it: claims, attestation points, identity labels and areas, part_of
+relations, names, and the Bandra ID aliases.
 
 ## Rules applied (owner review, 2026-12-08)
 
@@ -48,11 +49,12 @@ Status is `validated`. The canonical builder imports only `reviewed` or
 
 | File | Contents |
 |---|---|
-| `settlements.csv` | One row per identity: modern name, area, historical area, `part_of`, linked points, notes |
+| `feature_identities.csv` | One row per identity: modern name, area, historical area, `part_of`, linked points, notes |
 | `features.geojson` | 91 attestation points: 84 pilot records with original EPSG:32643 coordinates, and 7 modern OSM points with element IDs |
 | `sources.csv` | The three pilot sources, Teixeira's concordance (lead), the owner's review, and the December 2026 OSM lookups |
 | `claims.csv` | Name-and-location attestations, concordance leads, the owner's statements and OSM checks of the same-name points |
 | `names.csv` | Modern names, source spellings, alternate names and historical-form leads |
+| `feature_aliases.csv` | Retired IDs and their replacement (the two Bandra groupings to `settlement:bandra`) |
 | `identity_crosswalk.csv` | Every existing record mapped from its current canonical ID to its proposed identity |
 | `candidate_matches.csv` | Matches with their status: resolved by review, still proposed, or a concordance lead |
 | `population_evidence_index.csv` | Existing population, household and density records by kind; no new values |
@@ -67,18 +69,21 @@ Status is `validated`. The canonical builder imports only `reviewed` or
 | Sheppard 1917 | `project_assigned_approximate_point` | 1917 | 1,000 m |
 | OSM lookups, 2026 | locality, neighbourhood, street-name or area-label proxy | 2026 | 150-300 m |
 
-None of these points is evidence of where a settlement stood, or how large it
-was, before its source date. All have `preferred_for_model: false`.
+The attestation interval is kept as `attested_from`/`attested_to`; the
+geometry itself is undated. A point can therefore place a settlement in a view
+for any year in which a dated state makes the settlement present. It is never
+evidence of presence, historical position or extent. All points have
+`preferred_for_model: false`.
 
-## Proposed identity changes
+## Identity changes applied
 
-When this package is reviewed, these canonical IDs change:
+- `settlement:versova` became `settlement:varsova-ghodbunder` (pilot ST0044);
+- `settlement:dongri` became `settlement:dongri-uttan` (pilot ST0022);
+- `settlement:kolbhat-colaba-koli-hamlet` became `settlement:colaba` (pilot ST0015);
+- `settlement:bandra-settlement-system` and `settlement:bandra-villages` became
+  `settlement:bandra` through `feature_aliases.csv`.
 
-- `settlement:versova` becomes `settlement:varsova-ghodbunder`;
-- `settlement:dongri` becomes `settlement:dongri-uttan`;
-- `settlement:kolbhat-colaba-koli-hamlet` becomes `settlement:colaba`;
-- `settlement:bandra-settlement-system` and `settlement:bandra-villages` both
-  become `settlement:bandra`.
+The pilot changes are recorded in `migration/feature_identity_map.csv`.
 
 New identities: Bandra, Danda, Mala, Sherly Rajan, Trombay, Versova (Andheri
 West), Sewri, Mahul, Malvani, Vitawa, Gavanpada, Chendani and Dongri (South
@@ -91,12 +96,17 @@ Mumbai).
   images.
 - Historical presence before each attestation date for most places.
 
-## Canonical-model issues found, not changed here
+## Builder changes made with this review
 
-1. `scripts/build_canonical_model.py` passes `settlement_id` as the type field
-   for `settlement_model_1640`, so 81 settlements have `feature_type` values
-   such as `ST0001`. Chuim, Pali and Ranwar carry Stage-2 pattern text instead.
-2. All 84 pilot points get a default validity of 1600-1700 and enter
-   `bombay_1640.gpkg`, although their sources date from 1812 to 2026.
-3. The builder does not yet read `settlements.csv`, `names.csv`,
-   `identity_crosswalk.csv` or `candidate_matches.csv`.
+1. Settlement feature types now come from the canonical ID prefix (`settlement`
+   or `settlement_zone`) instead of the pilot record ID or pattern text.
+2. Pilot settlement states start at the date their source attests them (1812,
+   1917, or the OSM extract's 2025), not a default 1600-1700. A settlement is
+   present in an earlier snapshot only through another dated, evidence-backed
+   state; its point remains usable as a location proxy. The 1640 snapshot now
+   holds 8 settlement points (Bombay town, Cavel, Chimbai, Chuim, Girgaon,
+   Pali, Ranwar, Walkeshwar) instead of 84. Rendered landmarks and settlement
+   zones are unchanged.
+3. The builder reads three optional package files: `feature_identities.csv`,
+   `names.csv` and `feature_aliases.csv`. The feature table gains
+   `modern_area` and `historical_area`.

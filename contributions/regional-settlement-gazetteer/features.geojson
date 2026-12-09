@@ -31,17 +31,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "survey_label_point_1812_16",
-    "valid_from": 1812,
-    "valid_to": 1816,
     "horizontal_uncertainty_m": 150.0,
     "uncertainty_basis": "74 m RMS affine georeference plus allowance for label placement",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Mahim",
     "historical_area": "",
     "part_of": "settlement:mahim",
-    "osm_area_at_point": "Mahim Parsi Colony, Mahim"
+    "osm_area_at_point": "Mahim Parsi Colony, Mahim",
+    "attested_from": 1812,
+    "attested_to": 1816,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -67,17 +69,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "survey_label_point_1812_16",
-    "valid_from": 1812,
-    "valid_to": 1816,
     "horizontal_uncertainty_m": 150.0,
     "uncertainty_basis": "74 m RMS affine georeference plus allowance for label placement",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Mahim",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": "Kapad Bazar, Mahim"
+    "osm_area_at_point": "Kapad Bazar, Mahim",
+    "attested_from": 1812,
+    "attested_to": 1816,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -103,17 +107,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "survey_label_point_1812_16",
-    "valid_from": 1812,
-    "valid_to": 1816,
     "horizontal_uncertainty_m": 150.0,
     "uncertainty_basis": "74 m RMS affine georeference plus allowance for label placement",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Matunga",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": "Nadkarni Park, Matunga East"
+    "osm_area_at_point": "Nadkarni Park, Matunga East",
+    "attested_from": 1812,
+    "attested_to": 1816,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -139,17 +145,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "survey_label_point_1812_16",
-    "valid_from": 1812,
-    "valid_to": 1816,
     "horizontal_uncertainty_m": 150.0,
     "uncertainty_basis": "74 m RMS affine georeference plus allowance for label placement",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Sion",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": "Sindhi Colony, Sion East"
+    "osm_area_at_point": "Sindhi Colony, Sion East",
+    "attested_from": 1812,
+    "attested_to": 1816,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -175,17 +183,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "survey_label_point_1812_16",
-    "valid_from": 1812,
-    "valid_to": 1816,
     "horizontal_uncertainty_m": 150.0,
     "uncertainty_basis": "74 m RMS affine georeference plus allowance for label placement",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Dharavi",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": "Navjivan Society, Mahim"
+    "osm_area_at_point": "Navjivan Society, Mahim",
+    "attested_from": 1812,
+    "attested_to": 1816,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -211,17 +221,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "survey_label_point_1812_16",
-    "valid_from": 1812,
-    "valid_to": 1816,
     "horizontal_uncertainty_m": 150.0,
     "uncertainty_basis": "74 m RMS affine georeference plus allowance for label placement",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Wadala",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": "Wadala Village, Matunga East"
+    "osm_area_at_point": "Wadala Village, Matunga East",
+    "attested_from": 1812,
+    "attested_to": 1816,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -247,17 +259,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "survey_label_point_1812_16",
-    "valid_from": 1812,
-    "valid_to": 1816,
     "horizontal_uncertainty_m": 150.0,
     "uncertainty_basis": "74 m RMS affine georeference plus allowance for label placement",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Naigaon (Dadar East)",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": "Shindewadi, Parel"
+    "osm_area_at_point": "Shindewadi, Parel",
+    "attested_from": 1812,
+    "attested_to": 1816,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -283,17 +297,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "survey_label_point_1812_16",
-    "valid_from": 1812,
-    "valid_to": 1816,
     "horizontal_uncertainty_m": 150.0,
     "uncertainty_basis": "74 m RMS affine georeference plus allowance for label placement",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Parel",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": "Railway Colony, Lalbaug"
+    "osm_area_at_point": "Railway Colony, Lalbaug",
+    "attested_from": 1812,
+    "attested_to": 1816,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -319,17 +335,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "survey_label_point_1812_16",
-    "valid_from": 1812,
-    "valid_to": 1816,
     "horizontal_uncertainty_m": 150.0,
     "uncertainty_basis": "74 m RMS affine georeference plus allowance for label placement",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Worli",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": "Worli Koliwada, Worli"
+    "osm_area_at_point": "Worli Koliwada, Worli",
+    "attested_from": 1812,
+    "attested_to": 1816,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -355,17 +373,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "survey_label_point_1812_16",
-    "valid_from": 1812,
-    "valid_to": 1816,
     "horizontal_uncertainty_m": 150.0,
     "uncertainty_basis": "74 m RMS affine georeference plus allowance for label placement",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Mazagaon",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": "Umerkhadi, Dongri"
+    "osm_area_at_point": "Umerkhadi, Dongri",
+    "attested_from": 1812,
+    "attested_to": 1816,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -391,17 +411,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "survey_label_point_1812_16",
-    "valid_from": 1812,
-    "valid_to": 1816,
     "horizontal_uncertainty_m": 150.0,
     "uncertainty_basis": "74 m RMS affine georeference plus allowance for label placement",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Girgaon",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": "Gamdevi"
+    "osm_area_at_point": "Gamdevi",
+    "attested_from": 1812,
+    "attested_to": 1816,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -427,17 +449,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "survey_label_point_1812_16",
-    "valid_from": 1812,
-    "valid_to": 1816,
     "horizontal_uncertainty_m": 150.0,
     "uncertainty_basis": "74 m RMS affine georeference plus allowance for label placement",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Malabar Hill",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": "Malabar Hill"
+    "osm_area_at_point": "Malabar Hill",
+    "attested_from": 1812,
+    "attested_to": 1816,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -463,17 +487,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "project_assigned_approximate_point",
-    "valid_from": 1917,
-    "valid_to": 1917,
     "horizontal_uncertainty_m": 1000.0,
     "uncertainty_basis": "Source gives no coordinates; project-assigned position, method unrecorded",
     "confidence": "low",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Byculla",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": "Agripada, Byculla West"
+    "osm_area_at_point": "Agripada, Byculla West",
+    "attested_from": 1917,
+    "attested_to": 1917,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -499,17 +525,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "project_assigned_approximate_point",
-    "valid_from": 1917,
-    "valid_to": 1917,
     "horizontal_uncertainty_m": 1000.0,
     "uncertainty_basis": "Source gives no coordinates; project-assigned position, method unrecorded",
     "confidence": "low",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Kalbadevi",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": "Navi Wadi, Kalbadevi"
+    "osm_area_at_point": "Navi Wadi, Kalbadevi",
+    "attested_from": 1917,
+    "attested_to": 1917,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -535,17 +563,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "project_assigned_approximate_point",
-    "valid_from": 1917,
-    "valid_to": 1917,
     "horizontal_uncertainty_m": 1000.0,
     "uncertainty_basis": "Source gives no coordinates; project-assigned position, method unrecorded",
     "confidence": "low",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Colaba",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": "Dhobi Ghat, Colaba"
+    "osm_area_at_point": "Dhobi Ghat, Colaba",
+    "attested_from": 1917,
+    "attested_to": 1917,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -571,17 +601,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "project_assigned_approximate_point",
-    "valid_from": 1917,
-    "valid_to": 1917,
     "horizontal_uncertainty_m": 1000.0,
     "uncertainty_basis": "Source gives no coordinates; project-assigned position, method unrecorded",
     "confidence": "low",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Dadar",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": "Dadar West"
+    "osm_area_at_point": "Dadar West",
+    "attested_from": 1917,
+    "attested_to": 1917,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -607,17 +639,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Trombay",
     "historical_area": "",
     "part_of": "settlement:trombay",
-    "osm_area_at_point": "Cheeta Camp"
+    "osm_area_at_point": "Cheeta Camp",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -643,17 +677,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Powai",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": "Paspoli Village, Powai"
+    "osm_area_at_point": "Paspoli Village, Powai",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -679,17 +715,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Andheri West",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": "K/W Ward"
+    "osm_area_at_point": "K/W Ward",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -715,17 +753,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Kandivali East",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": "Dattani Park, Thakur Village"
+    "osm_area_at_point": "Dattani Park, Thakur Village",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -751,17 +791,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Worli",
     "historical_area": "",
     "part_of": "settlement:worli",
-    "osm_area_at_point": "Worli Koliwada, Worli"
+    "osm_area_at_point": "Worli Koliwada, Worli",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -787,17 +829,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Uttan, Mira-Bhayandar",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": ""
+    "osm_area_at_point": "",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -823,17 +867,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Gorai",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": "Kajori Wadi, R/C Ward"
+    "osm_area_at_point": "Kajori Wadi, R/C Ward",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -859,17 +905,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Ghansoli, Navi Mumbai",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": "Ghansoli Village, Ghansoli"
+    "osm_area_at_point": "Ghansoli Village, Ghansoli",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -895,17 +943,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Ghansoli, Navi Mumbai",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": "Sector 23, Ghansoli"
+    "osm_area_at_point": "Sector 23, Ghansoli",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -931,17 +981,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Rabale, Navi Mumbai",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": "Gothivali Gaon, MIDC - Rabale"
+    "osm_area_at_point": "Gothivali Gaon, MIDC - Rabale",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -967,17 +1019,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Airoli, Navi Mumbai",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": "Airoli Gaon, Airoli"
+    "osm_area_at_point": "Airoli Gaon, Airoli",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -1003,17 +1057,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Colaba",
     "historical_area": "",
     "part_of": "settlement:colaba",
-    "osm_area_at_point": "Machimar Nagar, A Ward"
+    "osm_area_at_point": "Machimar Nagar, A Ward",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -1039,17 +1095,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Manori",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": "Marve"
+    "osm_area_at_point": "Marve",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -1075,17 +1133,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Ghodbunder, Thane district",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": "Kashimira"
+    "osm_area_at_point": "Kashimira",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -1111,17 +1171,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Sewri",
     "historical_area": "",
     "part_of": "settlement:sewri",
-    "osm_area_at_point": "Sewri Koliwada, Sewri"
+    "osm_area_at_point": "Sewri Koliwada, Sewri",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -1147,17 +1209,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Uttan, Mira-Bhayandar",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": ""
+    "osm_area_at_point": "",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -1183,17 +1247,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Sion",
     "historical_area": "",
     "part_of": "settlement:sion",
-    "osm_area_at_point": "Koliwada, G/N Ward"
+    "osm_area_at_point": "Koliwada, G/N Ward",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -1219,17 +1285,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Versova, Andheri West",
     "historical_area": "",
     "part_of": "settlement:versova-andheri-west",
-    "osm_area_at_point": "Versova Koliwada, Madh"
+    "osm_area_at_point": "Versova Koliwada, Madh",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -1255,17 +1323,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Mulund West",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": "Mulund West"
+    "osm_area_at_point": "Mulund West",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -1291,17 +1361,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Khar West",
     "historical_area": "Bandra",
     "part_of": "",
-    "osm_area_at_point": "Khar"
+    "osm_area_at_point": "Khar",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -1327,17 +1399,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Khar West",
     "historical_area": "Bandra",
     "part_of": "settlement:danda",
-    "osm_area_at_point": "Khar Danda Koliwada, Bandra West"
+    "osm_area_at_point": "Khar Danda Koliwada, Bandra West",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -1363,17 +1437,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Andheri East",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": "Sahar Village, K/E Ward"
+    "osm_area_at_point": "Sahar Village, K/E Ward",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -1399,17 +1475,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Mankhurd",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": "Mankhurd"
+    "osm_area_at_point": "Mankhurd",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -1435,17 +1513,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Airoli, Navi Mumbai",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": "Diva Gaon, Airoli"
+    "osm_area_at_point": "Diva Gaon, Airoli",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -1471,17 +1551,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Ghodbunder, Thane district",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": ""
+    "osm_area_at_point": "",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -1507,17 +1589,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Ghodbunder Road, Thane",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": "Bhayander Pada"
+    "osm_area_at_point": "Bhayander Pada",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -1543,17 +1627,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Mira-Bhayandar",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": ""
+    "osm_area_at_point": "",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -1579,17 +1665,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Kashimira, Mira-Bhayandar",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": "Kashimira"
+    "osm_area_at_point": "Kashimira",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -1615,17 +1703,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Kandivali West",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": "Charkop Village, Charkop"
+    "osm_area_at_point": "Charkop Village, Charkop",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -1651,17 +1741,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Malvani, Malad West",
     "historical_area": "",
     "part_of": "settlement:malvani",
-    "osm_area_at_point": "Malvani Koliwada, Marve"
+    "osm_area_at_point": "Malvani Koliwada, Marve",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -1687,17 +1779,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Chandivali",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": "Mohli Village, Chandivali"
+    "osm_area_at_point": "Mohli Village, Chandivali",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -1723,17 +1817,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Powai",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": "Tunga Village, Chandivali"
+    "osm_area_at_point": "Tunga Village, Chandivali",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -1759,17 +1855,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Kanjurmarg",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": "Kanjur Gaon, Bhandup East"
+    "osm_area_at_point": "Kanjur Gaon, Bhandup East",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -1795,17 +1893,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Mahul",
     "historical_area": "",
     "part_of": "settlement:mahul",
-    "osm_area_at_point": "Mahul Koliwada, Mahul"
+    "osm_area_at_point": "Mahul Koliwada, Mahul",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -1831,17 +1931,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Bandra West",
     "historical_area": "Bandra",
     "part_of": "",
-    "osm_area_at_point": "Pali Village, Khar"
+    "osm_area_at_point": "Pali Village, Khar",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -1867,17 +1969,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Chembur",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": "Chembur Gaothan, Chembur"
+    "osm_area_at_point": "Chembur Gaothan, Chembur",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -1903,17 +2007,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Bandra West",
     "historical_area": "Bandra",
     "part_of": "",
-    "osm_area_at_point": "Chimbai Village, Khar"
+    "osm_area_at_point": "Chimbai Village, Khar",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -1939,17 +2045,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Chembur",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": "Anik Gaon, Fertilizer Colony"
+    "osm_area_at_point": "Anik Gaon, Fertilizer Colony",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -1975,17 +2083,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Deonar",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": "Deonar Village, Govandi West"
+    "osm_area_at_point": "Deonar Village, Govandi West",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -2011,17 +2121,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Vikhroli",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": "Vikhroli Gaon, Pirojsha Godrej Nagar"
+    "osm_area_at_point": "Vikhroli Gaon, Pirojsha Godrej Nagar",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -2047,17 +2159,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Digha, Navi Mumbai",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": "Digha Gaon, Digha"
+    "osm_area_at_point": "Digha Gaon, Digha",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -2083,17 +2197,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Kalwa, Thane",
     "historical_area": "",
     "part_of": "settlement:vitawa",
-    "osm_area_at_point": "Vitawa Koliwada, Jambli Naka"
+    "osm_area_at_point": "Vitawa Koliwada, Jambli Naka",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -2119,17 +2235,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Mulund East",
     "historical_area": "",
     "part_of": "settlement:gavanpada",
-    "osm_area_at_point": "Gavan Pada Koliwada, Mulund East"
+    "osm_area_at_point": "Gavan Pada Koliwada, Mulund East",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -2155,17 +2273,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Mahul",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": "Vashi Village, Mahul"
+    "osm_area_at_point": "Vashi Village, Mahul",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -2191,17 +2311,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Chembur",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": "Maraoli Village, Deonar"
+    "osm_area_at_point": "Maraoli Village, Deonar",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -2227,17 +2349,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Kurla",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": "Kurla Christian Village, Kurla West"
+    "osm_area_at_point": "Kurla Christian Village, Kurla West",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -2263,17 +2387,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Santacruz East",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": "Kalina Village, Kalina"
+    "osm_area_at_point": "Kalina Village, Kalina",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -2299,17 +2425,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Santacruz East",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": "Kolivery Village, Kalina"
+    "osm_area_at_point": "Kolivery Village, Kalina",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -2335,17 +2463,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Santacruz West",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": "Tara Village, K/W Ward"
+    "osm_area_at_point": "Tara Village, K/W Ward",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -2371,17 +2501,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Andheri East",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": "Chakala Village, Andheri East"
+    "osm_area_at_point": "Chakala Village, Andheri East",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -2407,17 +2539,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Sion",
     "historical_area": "",
     "part_of": "settlement:sion",
-    "osm_area_at_point": "Agarwada Colony, Sion East"
+    "osm_area_at_point": "Agarwada Colony, Sion East",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -2443,17 +2577,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Chembur",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": "Fertilizer Colony"
+    "osm_area_at_point": "Fertilizer Colony",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -2479,17 +2615,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Santacruz East",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": "Vakola Village, Kalina"
+    "osm_area_at_point": "Vakola Village, Kalina",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -2515,17 +2653,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Chembur",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": "Ghatla Village, Deonar"
+    "osm_area_at_point": "Ghatla Village, Deonar",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -2551,17 +2691,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Govandi",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": "Agarwadi Gaon, Govandi East"
+    "osm_area_at_point": "Agarwadi Gaon, Govandi East",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -2587,17 +2729,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Govandi",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": "Govandi West"
+    "osm_area_at_point": "Govandi West",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -2623,17 +2767,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Kopri, Thane",
     "historical_area": "",
     "part_of": "settlement:chendani",
-    "osm_area_at_point": "Chendani Koliwada, Jambli Naka"
+    "osm_area_at_point": "Chendani Koliwada, Jambli Naka",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -2659,17 +2805,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Bhandup",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": "Bhandup Village West, Nahur"
+    "osm_area_at_point": "Bhandup Village West, Nahur",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -2695,17 +2843,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Andheri East",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": "Kondivita Village, MIDC"
+    "osm_area_at_point": "Kondivita Village, MIDC",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -2731,17 +2881,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Goregaon East (Film City)",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": "Sai Bangoda Adivasi Gaothan, Film City"
+    "osm_area_at_point": "Sai Bangoda Adivasi Gaothan, Film City",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -2767,17 +2919,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Andheri East",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": "Marol Village, Saki Naka"
+    "osm_area_at_point": "Marol Village, Saki Naka",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -2803,17 +2957,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Powai",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": "Kanjur West"
+    "osm_area_at_point": "Kanjur West",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -2839,17 +2995,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Thane",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": "Majiwada Gaon, Majiwada"
+    "osm_area_at_point": "Majiwada Gaon, Majiwada",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -2875,17 +3033,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Bandra West",
     "historical_area": "Bandra",
     "part_of": "",
-    "osm_area_at_point": "Ranwar Village Square, H/W Ward"
+    "osm_area_at_point": "Ranwar Village Square, H/W Ward",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -2911,17 +3071,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Vile Parle West",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": "Irla Gaon, Vile Parle West"
+    "osm_area_at_point": "Irla Gaon, Vile Parle West",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -2947,17 +3109,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Juhu",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": "Juhu Market, Juhu"
+    "osm_area_at_point": "Juhu Market, Juhu",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -2983,17 +3147,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Juhu",
     "historical_area": "",
     "part_of": "settlement:juhu",
-    "osm_area_at_point": "Mora Gaon, Juhu"
+    "osm_area_at_point": "Mora Gaon, Juhu",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -3019,17 +3185,19 @@
     "original_crs": "EPSG:32643",
     "transformation": "EPSG:32643 to EPSG:4326 with GDAL/PROJ (no datum shift beyond WGS 84)",
     "geometry_role": "modern_village_core_proxy",
-    "valid_from": 2025,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 50.0,
     "uncertainty_basis": "Modern node placement only; says nothing about historical extent",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: not a historical location or extent for any year before the observation interval",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Kandivali West",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": "Bunder Pakhadi Gaon, Charkop"
+    "osm_area_at_point": "Bunder Pakhadi Gaon, Charkop",
+    "attested_from": 2025,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -3055,17 +3223,19 @@
     "original_crs": "EPSG:4326",
     "transformation": "none (WGS 84 from Nominatim; way positions are Nominatim centroids)",
     "geometry_role": "modern_locality_proxy",
-    "valid_from": 2026,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 150.0,
     "uncertainty_basis": "Position of a modern OSM label or way centroid; areas and roads are larger than a point",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: modern location proxy; not a historical location or extent",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Khar West",
     "historical_area": "Bandra",
     "part_of": "",
-    "osm_area_at_point": "Khar West"
+    "osm_area_at_point": "Khar West",
+    "attested_from": 2026,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -3091,17 +3261,19 @@
     "original_crs": "EPSG:4326",
     "transformation": "none (WGS 84 from Nominatim; way positions are Nominatim centroids)",
     "geometry_role": "modern_neighbourhood_proxy",
-    "valid_from": 2026,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 300.0,
     "uncertainty_basis": "Position of a modern OSM label or way centroid; areas and roads are larger than a point",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: modern location proxy; not a historical location or extent",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Bandra West",
     "historical_area": "Bandra",
     "part_of": "",
-    "osm_area_at_point": "Bandra West"
+    "osm_area_at_point": "Bandra West",
+    "attested_from": 2026,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -3127,17 +3299,19 @@
     "original_crs": "EPSG:4326",
     "transformation": "none (WGS 84 from Nominatim; way positions are Nominatim centroids)",
     "geometry_role": "modern_street_name_proxy",
-    "valid_from": 2026,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 300.0,
     "uncertainty_basis": "Position of a modern OSM label or way centroid; areas and roads are larger than a point",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: modern location proxy; not a historical location or extent",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Bandra West",
     "historical_area": "Bandra",
     "part_of": "",
-    "osm_area_at_point": "Bandra West"
+    "osm_area_at_point": "Bandra West",
+    "attested_from": 2026,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -3163,17 +3337,19 @@
     "original_crs": "EPSG:4326",
     "transformation": "none (WGS 84 from Nominatim; way positions are Nominatim centroids)",
     "geometry_role": "modern_area_label_proxy",
-    "valid_from": 2026,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 300.0,
     "uncertainty_basis": "Position of a modern OSM label or way centroid; areas and roads are larger than a point",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: modern location proxy; not a historical location or extent",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Sewri",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": "Sewri"
+    "osm_area_at_point": "Sewri",
+    "attested_from": 2026,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -3199,17 +3375,19 @@
     "original_crs": "EPSG:4326",
     "transformation": "none (WGS 84 from Nominatim; way positions are Nominatim centroids)",
     "geometry_role": "modern_area_label_proxy",
-    "valid_from": 2026,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 300.0,
     "uncertainty_basis": "Position of a modern OSM label or way centroid; areas and roads are larger than a point",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: modern location proxy; not a historical location or extent",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Mahul",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": "Mahul"
+    "osm_area_at_point": "Mahul",
+    "attested_from": 2026,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -3235,17 +3413,19 @@
     "original_crs": "EPSG:4326",
     "transformation": "none (WGS 84 from Nominatim; way positions are Nominatim centroids)",
     "geometry_role": "modern_area_label_proxy",
-    "valid_from": 2026,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 300.0,
     "uncertainty_basis": "Position of a modern OSM label or way centroid; areas and roads are larger than a point",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: modern location proxy; not a historical location or extent",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Malvani, Malad West",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": "Malvani, Malad West"
+    "osm_area_at_point": "Malvani, Malad West",
+    "attested_from": 2026,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   },
   {
@@ -3271,17 +3451,19 @@
     "original_crs": "EPSG:4326",
     "transformation": "none (WGS 84 from Nominatim; way positions are Nominatim centroids)",
     "geometry_role": "modern_area_label_proxy",
-    "valid_from": 2026,
-    "valid_to": 2026,
     "horizontal_uncertainty_m": 300.0,
     "uncertainty_basis": "Position of a modern OSM label or way centroid; areas and roads are larger than a point",
     "confidence": "medium",
     "preferred_for_model": false,
-    "model_use": "attestation_only: modern location proxy; not a historical location or extent",
+    "model_use": "location_proxy: may place the settlement in a view for any year in which a dated state makes it present; never evidence of presence, historical position or extent",
     "area": "Dongri",
     "historical_area": "",
     "part_of": "",
-    "osm_area_at_point": "Dongri"
+    "osm_area_at_point": "Dongri",
+    "attested_from": 2026,
+    "attested_to": 2026,
+    "valid_from": null,
+    "valid_to": null
    }
   }
  ]

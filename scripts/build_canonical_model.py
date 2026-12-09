@@ -203,6 +203,16 @@ def default_feature_id(dataset: str, name: str, feature_type: str) -> str:
     return f"{prefix}:{slug(name)}"
 
 
+def type_from_feature_id(feature_id: str) -> str:
+    """Derive a feature type from a canonical ID prefix, e.g. 'settlement-zone:x' -> 'settlement_zone'."""
+    return feature_id.split(":", 1)[0].replace("-", "_")
+
+
+def first_year(value: Any) -> int | None:
+    match = re.search(r"\d{4}", str(value or ""))
+    return int(match.group()) if match else None
+
+
 def read_layer(path: Path, layer: str) -> gpd.GeoDataFrame:
     return gpd.read_file(path, layer=layer, engine="pyogrio")
 
@@ -225,6 +235,7 @@ def build_model(output: Path) -> dict[str, Any]:
     decision_claims: list[tuple[str, str, str]] = []
     geometry_rows: dict[str, list[dict[str, Any]]] = defaultdict(list)
     relations: list[dict[str, Any]] = []
+    feature_aliases: dict[str, str] = {}
     evidence_vector_layers: dict[str, gpd.GeoDataFrame] = {}
     contribution_records: dict[str, dict[str, Any]] = {
         CONTRIBUTION_ID: {
@@ -310,15 +321,25 @@ def build_model(output: Path) -> dict[str, Any]:
         evidence_field: str,
         confidence_field: str,
         uncertainty_field: str | None = None,
+        state_valid_by_id: dict[str, tuple[int | None, int | None]] | None = None,
+        geometry_valid_open: bool = False,
     ) -> None:
+        # type_field may be a column name, or None to derive the type from the
+        # canonical ID prefix (e.g. settlement / settlement_zone).
+        # state_valid_by_id overrides the default state interval per record,
+        # e.g. from the date a source attests the record. geometry_valid_open
+        # keeps a point usable as a location proxy whenever a dated state
+        # makes the feature present; presence itself comes from states only.
         frame = read_layer(path, layer)
         geometry_kind = frame.geometry.geom_type.iloc[0].lower()
         target_kind = "point" if "point" in geometry_kind else "line" if "line" in geometry_kind else "polygon"
         for _, row in frame.iterrows():
             external_id = str(row[external_field])
             name = str(row[name_field])
-            feature_type = str(row[type_field])
+            feature_type = str(row[type_field]) if type_field else dataset
             feature_id, match_basis, review_status = feature_id_for(dataset, external_id, name, feature_type)
+            if not type_field:
+                feature_type = type_from_feature_id(feature_id)
             add_feature(feature_id, feature_type, name, priority)
             external_ids.append({
                 "feature_id": feature_id,
@@ -341,6 +362,9 @@ def build_model(output: Path) -> dict[str, Any]:
             valid_to = clean(row.get("valid_to")) if "valid_to" in row else None
             valid_from = int(valid_from) if valid_from not in (None, "") and str(valid_from).replace(".0", "").isdigit() else default_valid[0]
             valid_to = int(valid_to) if valid_to not in (None, "") and str(valid_to).replace(".0", "").isdigit() else default_valid[1]
+            if state_valid_by_id is not None and external_id in state_valid_by_id:
+                valid_from, valid_to = state_valid_by_id[external_id]
+            geometry_valid_from, geometry_valid_to = (None, None) if geometry_valid_open else (valid_from, valid_to)
             evidence = normalize_evidence(row.get(evidence_field))
             confidence = normalize_confidence(row.get(confidence_field))
             status = text(row.get(state_status_field)) if state_status_field else "modelled"
@@ -367,8 +391,8 @@ def build_model(output: Path) -> dict[str, Any]:
                 "source_dataset": dataset,
                 "external_id": external_id,
                 "geometry_role": geometry_role,
-                "valid_from": valid_from,
-                "valid_to": valid_to,
+                "valid_from": geometry_valid_from,
+                "valid_to": geometry_valid_to,
                 "horizontal_uncertainty_m": float(uncertainty) if uncertainty is not None else None,
                 "confidence": confidence,
                 "preferred_for_model": 1 if preferred else 0,
@@ -379,16 +403,30 @@ def build_model(output: Path) -> dict[str, Any]:
         STAGE1, "landmark_model_1640", "stage1_landmarks", "landmark_id", "name", "landmark_type",
         "site_point", (1600, 1700), 10, "status_in_1640", "evidence_class", "confidence",
     )
+    # Stage-1 settlement points come from sources dated 1812 onwards and their
+    # 1640 presence is unresearched. A record's state therefore starts at the
+    # date its source attests it (the evidence year, else the source's
+    # publication year); earlier presence must come from other dated states.
+    # The point stays available as a location proxy for any year in which a
+    # dated state makes the settlement present.
+    settlement_attestation: dict[str, tuple[int | None, int | None]] = {}
+    for _, evidence_row in read_layer(STAGE1, "settlement_evidence").iterrows():
+        attested = first_year(clean(evidence_row.earliest_record_in_package))
+        if attested is None:
+            source_ids = [part for part in (text(evidence_row.source_id) or "").split(";") if part]
+            attested = next((first_year(sources[sid]["publication_date"]) for sid in source_ids if sid in sources), None)
+        settlement_attestation[str(evidence_row.settlement_id)] = (attested, None)
     add_spatial_records(
-        STAGE1, "settlement_model_1640", "stage1_settlements", "settlement_id", "name", "settlement_id",
+        STAGE1, "settlement_model_1640", "stage1_settlements", "settlement_id", "name", None,
         "settlement_reference_point", (1600, 1700), 10, "model_status", "evidence_class", "confidence",
+        state_valid_by_id=settlement_attestation, geometry_valid_open=True,
     )
     add_spatial_records(
         STAGE2, "landmarks_stage2", "stage2_landmarks", "landmark_id", "name", "landmark_type",
         "site_point", (1600, 1700), 20, "status_in_1640", "evidence_class", "confidence", "coordinate_uncertainty_m",
     )
     add_spatial_records(
-        STAGE2, "settlement_zones_stage2", "stage2_settlements", "settlement_id", "name", "settlement_pattern",
+        STAGE2, "settlement_zones_stage2", "stage2_settlements", "settlement_id", "name", None,
         "settlement_uncertainty_envelope", (1600, 1700), 20, "boundary_status", "evidence_class", "confidence",
     )
     add_spatial_records(
@@ -686,6 +724,79 @@ def build_model(output: Path) -> dict[str, Any]:
                         if claim_id.strip():
                             decision_claims.append((decision_id, claim_id.strip(), "supports"))
 
+        # Optional gazetteer files. feature_identities.csv sets a feature's
+        # current label and modern/historical area and records part_of
+        # relations; names.csv adds alternate, source and historical names;
+        # feature_aliases.csv retires an ID in favour of another.
+        identities_path = package / "feature_identities.csv"
+        if identities_path.exists():
+            with identities_path.open(newline="", encoding="utf-8-sig") as handle:
+                for row in csv.DictReader(handle):
+                    feature_id = row["feature_id"]
+                    label = text(row.get("modern_name")) or feature_id
+                    if feature_id not in features:
+                        add_feature(feature_id, type_from_feature_id(feature_id), label, 30, package_id)
+                    features[feature_id]["canonical_name"] = label
+                    if features[feature_id]["feature_type"] == "concept":
+                        # Claims can register a placeholder before the identity row is read.
+                        features[feature_id]["feature_type"] = type_from_feature_id(feature_id)
+                    features[feature_id]["modern_area"] = text(row.get("area"))
+                    features[feature_id]["historical_area"] = text(row.get("historical_area"))
+                    parent = text(row.get("part_of"))
+                    if parent:
+                        relations.append({
+                            "subject_feature_id": feature_id,
+                            "relationship": "part_of",
+                            "object_feature_id": parent,
+                            "valid_from": None,
+                            "valid_to": None,
+                            "confidence": "medium",
+                            "notes": f"{package_id}: {text(row.get('notes')) or 'part_of from feature_identities.csv'}",
+                        })
+        names_path = package / "names.csv"
+        if names_path.exists():
+            with names_path.open(newline="", encoding="utf-8-sig") as handle:
+                for row in csv.DictReader(handle):
+                    if not text(row.get("feature_id")):
+                        continue
+                    names.append({
+                        "feature_name_id": f"name:{package_id}:{row['name_id']}",
+                        "feature_id": row["feature_id"],
+                        "name": row["name"],
+                        "language": text(row.get("language")),
+                        "name_type": text(row.get("name_type")) or "alternate_name",
+                        "valid_from": integer_or_none(row.get("valid_from")),
+                        "valid_to": integer_or_none(row.get("valid_to")),
+                        "source_id": text(row.get("source_id")),
+                    })
+        aliases_path = package / "feature_aliases.csv"
+        if aliases_path.exists():
+            with aliases_path.open(newline="", encoding="utf-8-sig") as handle:
+                for row in csv.DictReader(handle):
+                    feature_aliases[row["from_feature_id"]] = row["to_feature_id"]
+
+    # Resolve retired feature IDs to their replacements everywhere, so claims
+    # and states written against an old ID attach to the reviewed identity.
+    if feature_aliases:
+        def resolve(feature_id: str | None) -> str | None:
+            seen = set()
+            while feature_id in feature_aliases and feature_id not in seen:
+                seen.add(feature_id)
+                feature_id = feature_aliases[feature_id]
+            return feature_id
+        for old_id in list(features):
+            new_id = resolve(old_id)
+            if new_id != old_id:
+                retired = features.pop(old_id)
+                if new_id not in features:
+                    features[new_id] = dict(retired, feature_id=new_id, feature_type=type_from_feature_id(new_id))
+        for collection in (external_ids, names, states, claims, decisions, *geometry_rows.values()):
+            for item in collection:
+                item["feature_id"] = resolve(item.get("feature_id"))
+        for item in relations:
+            item["subject_feature_id"] = resolve(item["subject_feature_id"])
+            item["object_feature_id"] = resolve(item["object_feature_id"])
+
     # Write spatial geometry tables first so the output is a valid GeoPackage.
     layer_names = {
         "point": "feature_point_geometry",
@@ -722,9 +833,11 @@ def build_model(output: Path) -> dict[str, Any]:
         )
         database.executemany(
             """INSERT INTO feature
-            (feature_id, feature_type, canonical_name, contribution_id, recorded_at, superseded_at)
-            VALUES (:feature_id, :feature_type, :canonical_name, :contribution_id, :recorded_at, NULL)""",
-            [dict(item, recorded_at=RECORDED_AT) for item in features.values()],
+            (feature_id, feature_type, canonical_name, modern_area, historical_area,
+             contribution_id, recorded_at, superseded_at)
+            VALUES (:feature_id, :feature_type, :canonical_name, :modern_area,
+                    :historical_area, :contribution_id, :recorded_at, NULL)""",
+            [dict({"modern_area": None, "historical_area": None}, **item, recorded_at=RECORDED_AT) for item in features.values()],
         )
         database.executemany(
             """INSERT INTO feature_external_id

@@ -16,3 +16,6 @@ stage2_landmarks,BM_LM01,landmark:santa-ana-fortified-residence,Detailed pilot l
 stage2_settlements,BM_ST03,settlement:pali,Settlement-zone model for Stage-1 Pali point,reviewed
 stage2_settlements,BM_ST04,settlement:ranwar,Settlement-zone model for Stage-1 Ranwar point,reviewed
 stage2_settlements,BM_ST05,settlement:chuim,Settlement-zone model for Stage-1 Chuim point,reviewed
+stage1_settlements,ST0044,settlement:varsova-ghodbunder,"Pilot point is the OSM village Versova in Kashimira near Ghodbunder; distinct from Versova, Andheri West (regional-settlement-gazetteer RSG-D002)",reviewed
+stage1_settlements,ST0022,settlement:dongri-uttan,"Pilot point is Dongri near Uttan, Mira-Bhayandar; distinct from Dongri, South Mumbai (regional-settlement-gazetteer RSG-D002)",reviewed
+stage1_settlements,ST0015,settlement:colaba,"Kolbhat is the historical name of Colaba (owner review, regional-settlement-gazetteer)",reviewed

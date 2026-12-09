@@ -1,0 +1,3 @@
+from_feature_id,to_feature_id,basis
+settlement:bandra-settlement-system,settlement:bandra,RSG-D006: one Bandra area identity (owner review 2026-12-08)
+settlement:bandra-villages,settlement:bandra,RSG-D006: one Bandra area identity (owner review 2026-12-08)

@@ -31,6 +31,8 @@ CREATE TABLE IF NOT EXISTS feature (
     feature_id TEXT PRIMARY KEY,
     feature_type TEXT NOT NULL,
     canonical_name TEXT,
+    modern_area TEXT,
+    historical_area TEXT,
     contribution_id TEXT REFERENCES contribution(contribution_id),
     recorded_at TEXT NOT NULL,
     superseded_at TEXT
