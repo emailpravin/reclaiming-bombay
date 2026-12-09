@@ -1,0 +1,29 @@
+feature_id,map_id,attestation_year,observation,note
+route:fort-byculla-parel-road,MAP-DICKINSON-1812-16,1816,observed,Road leaving the Fort northwards through Byculla to Parel.
+route:fort-byculla-parel-road,MAP-ADMIRALTY-2621-1879,1879,observed,Road north from Byculla past Chinchpokli to Parel.
+route:parel-matunga-sion-road,MAP-DICKINSON-1812-16,1816,observed,"Road from Sion south-south-west through Matunga towards Wadala, Naigaon and Parel."
+route:parel-matunga-sion-road,MAP-ADMIRALTY-2621-1879,1879,observed,Road from Sion curving south past Matunga and Gowarie to Wadala and Naigaon.
+route:mahim-dharavi-sion-road,MAP-DICKINSON-1812-16,1816,observed,Road from Mahim Koliwada (Mahim Colewarra) by Dharavi to Sion.
+route:mahim-dharavi-sion-road,MAP-ADMIRALTY-2621-1879,1879,observed,Road along the creek shore from Mahim Koliwada past the Dharavi windmill to Sion.
+route:parel-dadar-mahim-road,MAP-DICKINSON-1812-16,1816,not_checked,Not yet checked on the 1812-16 survey.
+route:parel-dadar-mahim-road,MAP-ADMIRALTY-2621-1879,1879,observed,"Road running north from the Dadar area to Mahim, west of the railways."
+route:girgaon-walkeshwar-road,MAP-DICKINSON-1812-16,1816,observed,Road from Girgaon along the Back Bay shore and up Malabar Hill to Walkeshwar.
+route:sion-causeway,MAP-DICKINSON-1812-16,1816,observed,"Labelled ""Duncan's Causeway"", running north-north-east from Sion; continues past the map edge."
+route:sion-causeway,MAP-ADMIRALTY-2621-1879,1879,observed,"Labelled ""Sion Causeway"", running north-north-east from below Sion Fort towards Kurla."
+route:hornby-vellard,MAP-DICKINSON-1812-16,1816,observed,"Labelled ""Hornby's Vellard"", closing the breach north of Breach Candy and Mahalakshmi."
+route:hornby-vellard,MAP-ADMIRALTY-2621-1879,1879,observed,"Embankment labelled ""Causeway"" at the same breach."
+route:hornby-vellard,MAP-AMS-NE43-1-1954,1954,observed,"Road labelled ""Hornby Vellard""."
+route:colaba-causeway,MAP-DICKINSON-1812-16,1816,partial,"A short black segment labelled ""New Causeway"" joins the Fort shore to Old Woman's Island only. The red overprint marks later reclamation; the black linework is read as survey content but the label needs checking against the original survey."
+route:colaba-causeway,MAP-ADMIRALTY-2621-1879,1879,observed,Continuous road from the Fort shore across Old Woman's Island to Colaba.
+route:gipr-main-line,MAP-DICKINSON-1812-16,1816,not_shown,Map predates the railway.
+route:gipr-main-line,MAP-ADMIRALTY-2621-1879,1879,observed,"Railway from the harbour terminus north past Byculla and Chinchpokli, then straight north-east past Matunga to Sion and Salsette."
+route:gipr-main-line,MAP-BOMBAY-GUIDE-1933,1933,observed,Double railway corridor up the centre of the island to Sion and Kurla.
+route:gipr-main-line,MAP-AMS-NE43-1-1954,1954,observed,"Labelled ""Central Railway""."
+route:bbci-line,MAP-DICKINSON-1812-16,1816,not_shown,Map predates the railway.
+route:bbci-line,MAP-ADMIRALTY-2621-1879,1879,observed,"Railway along the Back Bay shore from Colaba, north-east across the flats to Parel (B.B.&C.I.R. workshops), then north past Mahim and across the creek to Bandra."
+route:bbci-line,MAP-BOMBAY-GUIDE-1933,1933,observed,Western railway corridor from Churchgate to Bandra.
+route:bbci-line,MAP-AMS-NE43-1-1954,1954,observed,"Labelled ""Western Railway""."
+route:mahim-causeway,MAP-DICKINSON-1812-16,1816,not_shown,"No causeway; ""Custom House and Ferry"" at Mahim instead."
+route:mahim-causeway,MAP-ADMIRALTY-2621-1879,1879,observed,"Labelled ""Lady Jamsetjee's Causeway"" from Mahim to Bandra."
+route:mahim-causeway,MAP-AMS-NE43-1-1954,1954,observed,Causeway road crossing from Mahim to Bandra.
+route:bandra-mahim-ferry,MAP-DICKINSON-1812-16,1816,observed,"""Custom House and Ferry"" at the Mahim shore facing Bandra."

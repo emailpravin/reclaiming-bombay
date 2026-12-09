@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.0",
+  "contribution_id": "dated-map-transport-links",
+  "title": "Major transport links from the dated maps",
+  "description": "Roads, causeways, a vellard, railways and a ferry on Bombay island, each dated only by the georeferenced maps that show it (1812-16, 1879, 1933, 1954). Roads are schematic links between named places; engineered structures are traced from the maps.",
+  "status": "reviewed",
+  "contributors": [
+    {
+      "name": "project creator",
+      "role": "project owner and historical reviewer"
+    },
+    {
+      "name": "Claude (Anthropic)",
+      "role": "AI-assisted map reading and data structuring; requires owner review"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "represented_period": {
+    "valid_from": 1812,
+    "valid_to": 1954,
+    "label": "Dated map spine, 1812-16 to 1954",
+    "precision": "range"
+  },
+  "geographic_scope": {
+    "description": "Bombay island and the crossings to Salsette",
+    "bbox_wgs84": [
+      72.79,
+      18.9,
+      72.88,
+      19.06
+    ]
+  },
+  "licence": {
+    "status": "Original structured interpretation released under CC BY 4.0; map scan rights vary (the 1933 guide map may not be redistributed)",
+    "uri": "https://creativecommons.org/licenses/by/4.0/",
+    "redistribution_allowed": true
+  },
+  "files": [
+    {
+      "path": "sources.csv",
+      "role": "sources",
+      "format": "text/csv"
+    },
+    {
+      "path": "claims.csv",
+      "role": "claims",
+      "format": "text/csv"
+    },
+    {
+      "path": "features.geojson",
+      "role": "features",
+      "format": "application/geo+json",
+      "crs": "EPSG:4326"
+    },
+    {
+      "path": "states.csv",
+      "role": "other",
+      "format": "text/csv"
+    },
+    {
+      "path": "model_decisions.csv",
+      "role": "other",
+      "format": "text/csv"
+    },
+    {
+      "path": "map_observations.csv",
+      "role": "other",
+      "format": "text/csv"
+    },
+    {
+      "path": "README.md",
+      "role": "document",
+      "format": "text/markdown"
+    }
+  ],
+  "limitations": "Map dates give 'present by' evidence only. Schematic links are straight lines between node points, not road alignments. Traced vertices carry the map's georeferencing error plus reading error (about 200 m). The Dickinson scan is an 1893 reprint whose red overprint (1816-1890 reclamation) is excluded. Several map-link pairs are not yet checked.",
+  "review_notes": "Reviewed by the project owner on 2026-12-09 and imported. Open items (1812-16 'New Causeway', written construction dates, roads on 1933/1954) remain listed in the README. No generated image was used as evidence.",
+  "updated_at": "2026-12-09"
+}

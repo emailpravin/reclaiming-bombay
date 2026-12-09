@@ -1,0 +1,427 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      72.8355,
+      18.9345
+     ],
+     [
+      72.83459,
+      19.00037
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "route:fort-byculla-parel-road",
+    "feature_type": "road",
+    "canonical_name": "Fort–Byculla–Parel road",
+    "external_id": "TML-G001",
+    "source_id": "TML-S001",
+    "geometry_role": "schematic_map_link",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1816,
+    "attested_to": 1879,
+    "via_nodes": "settlement:bombay-town;settlement:parel",
+    "traced_on": "",
+    "horizontal_uncertainty_m": 250.0,
+    "confidence": "low",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      72.83459,
+      19.00037
+     ],
+     [
+      72.84516,
+      19.01228
+     ],
+     [
+      72.85995,
+      19.02693
+     ],
+     [
+      72.86328,
+      19.04381
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "route:parel-matunga-sion-road",
+    "feature_type": "road",
+    "canonical_name": "Parel–Naigaon–Matunga–Sion road",
+    "external_id": "TML-G002",
+    "source_id": "TML-S001",
+    "geometry_role": "schematic_map_link",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1816,
+    "attested_to": 1879,
+    "via_nodes": "settlement:parel;settlement:naigaon;settlement:matunga;settlement:sion",
+    "traced_on": "",
+    "horizontal_uncertainty_m": 250.0,
+    "confidence": "low",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      72.83747,
+      19.03813
+     ],
+     [
+      72.84556,
+      19.04597
+     ],
+     [
+      72.86328,
+      19.04381
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "route:mahim-dharavi-sion-road",
+    "feature_type": "road",
+    "canonical_name": "Mahim–Dharavi–Sion road",
+    "external_id": "TML-G003",
+    "source_id": "TML-S001",
+    "geometry_role": "schematic_map_link",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1816,
+    "attested_to": 1879,
+    "via_nodes": "settlement:mahim;settlement:dharavi;settlement:sion",
+    "traced_on": "",
+    "horizontal_uncertainty_m": 250.0,
+    "confidence": "low",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      72.83459,
+      19.00037
+     ],
+     [
+      72.843,
+      19.019
+     ],
+     [
+      72.83747,
+      19.03813
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "route:parel-dadar-mahim-road",
+    "feature_type": "road",
+    "canonical_name": "Parel–Dadar–Mahim road",
+    "external_id": "TML-G004",
+    "source_id": "TML-S002",
+    "geometry_role": "schematic_map_link",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1879,
+    "attested_to": 1879,
+    "via_nodes": "settlement:parel;settlement:dadar;settlement:mahim",
+    "traced_on": "",
+    "horizontal_uncertainty_m": 250.0,
+    "confidence": "low",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      72.80897,
+      18.9519
+     ],
+     [
+      72.79318,
+      18.94562
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "route:girgaon-walkeshwar-road",
+    "feature_type": "road",
+    "canonical_name": "Girgaon–Walkeshwar road",
+    "external_id": "TML-G005",
+    "source_id": "TML-S001",
+    "geometry_role": "schematic_map_link",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1816,
+    "attested_to": 1816,
+    "via_nodes": "settlement:girgaon;landmark:walkeshwar-temple",
+    "traced_on": "",
+    "horizontal_uncertainty_m": 250.0,
+    "confidence": "low",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      72.8643,
+      19.0467
+     ],
+     [
+      72.8688,
+      19.0546
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "route:sion-causeway",
+    "feature_type": "causeway",
+    "canonical_name": "Sion Causeway (Duncan's Causeway)",
+    "external_id": "TML-G006",
+    "source_id": "TML-S002",
+    "geometry_role": "map_traced_alignment",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1816,
+    "attested_to": 1879,
+    "via_nodes": "",
+    "traced_on": "MAP-ADMIRALTY-2621-1879",
+    "horizontal_uncertainty_m": 200.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      72.8085,
+      18.979
+     ],
+     [
+      72.8125,
+      18.984
+     ],
+     [
+      72.815,
+      18.988
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "route:hornby-vellard",
+    "feature_type": "causeway",
+    "canonical_name": "Hornby Vellard",
+    "external_id": "TML-G007",
+    "source_id": "TML-S001",
+    "geometry_role": "map_traced_alignment",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1816,
+    "attested_to": 1954,
+    "via_nodes": "",
+    "traced_on": "MAP-DICKINSON-1812-16",
+    "horizontal_uncertainty_m": 200.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      72.8271,
+      18.9198
+     ],
+     [
+      72.8214,
+      18.9137
+     ],
+     [
+      72.8171,
+      18.909
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "route:colaba-causeway",
+    "feature_type": "causeway",
+    "canonical_name": "Colaba Causeway",
+    "external_id": "TML-G008",
+    "source_id": "TML-S002",
+    "geometry_role": "map_traced_alignment",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1879,
+    "attested_to": 1879,
+    "via_nodes": "",
+    "traced_on": "MAP-ADMIRALTY-2621-1879",
+    "horizontal_uncertainty_m": 200.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      72.834,
+      18.944
+     ],
+     [
+      72.832,
+      18.9607
+     ],
+     [
+      72.8329,
+      18.9728
+     ],
+     [
+      72.8336,
+      18.9842
+     ],
+     [
+      72.8345,
+      19.0042
+     ],
+     [
+      72.8506,
+      19.0264
+     ],
+     [
+      72.8618,
+      19.0479
+     ],
+     [
+      72.8659,
+      19.0546
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "route:gipr-main-line",
+    "feature_type": "railway",
+    "canonical_name": "Central Railway main line (Great Indian Peninsula Railway)",
+    "external_id": "TML-G009",
+    "source_id": "TML-S002",
+    "geometry_role": "map_traced_alignment",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1879,
+    "attested_to": 1954,
+    "via_nodes": "",
+    "traced_on": "MAP-ADMIRALTY-2621-1879",
+    "horizontal_uncertainty_m": 200.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      72.8186,
+      18.9104
+     ],
+     [
+      72.825,
+      18.9178
+     ],
+     [
+      72.8264,
+      18.9339
+     ],
+     [
+      72.825,
+      18.9453
+     ],
+     [
+      72.8207,
+      18.9527
+     ],
+     [
+      72.8154,
+      18.9607
+     ],
+     [
+      72.815,
+      18.966
+     ],
+     [
+      72.835,
+      19.0063
+     ],
+     [
+      72.837,
+      19.007
+     ],
+     [
+      72.844,
+      19.0268
+     ],
+     [
+      72.8444,
+      19.0383
+     ],
+     [
+      72.8424,
+      19.0498
+     ],
+     [
+      72.8411,
+      19.055
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "route:bbci-line",
+    "feature_type": "railway",
+    "canonical_name": "Western Railway line (Bombay, Baroda and Central India Railway)",
+    "external_id": "TML-G010",
+    "source_id": "TML-S002",
+    "geometry_role": "map_traced_alignment",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1879,
+    "attested_to": 1954,
+    "via_nodes": "",
+    "traced_on": "MAP-ADMIRALTY-2621-1879",
+    "horizontal_uncertainty_m": 200.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  }
+ ]
+}

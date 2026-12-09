@@ -139,21 +139,25 @@
     },
     "canonical_catalog": {
       "counts": {
-        "source": 97,
-        "feature": 188,
-        "feature_external_id": 275,
-        "feature_state": 203,
-        "claim": 476,
-        "claim_source": 496,
-        "model_decision": 105,
-        "geometry_registry": 275
+        "source": 101,
+        "feature": 198,
+        "feature_external_id": 285,
+        "feature_state": 214,
+        "claim": 503,
+        "claim_source": 523,
+        "model_decision": 117,
+        "geometry_registry": 285
       },
-      "expected_external_id_count": 275,
-      "expected_claim_count": 476,
+      "expected_external_id_count": 285,
+      "expected_claim_count": 503,
       "additional_contributions": {
         "bandra-1640-1700-deep-research": {
           "features": 0,
           "claims": 35
+        },
+        "dated-map-transport-links": {
+          "features": 10,
+          "claims": 27
         },
         "foundational-geology-soils": {
           "features": 0,

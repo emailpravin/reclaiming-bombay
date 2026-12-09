@@ -26,17 +26,26 @@ Checkpoint date: 2026-12-08
    designations) and 9 lost or altered sites from the registered Gazetteer
    narratives. Candidates carry modern locations only and enter no snapshot
    until their dates have evidence.
+7. Imported major transport links (`dated-map-transport-links`, reviewed
+   2026-12-09): five roads as schematic node-to-node links; the Sion
+   Causeway, Hornby Vellard and Colaba Causeway traced; the Central and
+   Western Railway lines traced on the 1879 chart; plus map attestations for
+   the Mahim causeway and the Bandra-Mahim ferry. Each link is present only
+   between the first and last dated map that shows it.
 
 ## Resume here
 
-Next task: derive major transport links from the dated maps.
-
-After that: generate the first theme-by-period research-coverage map.
+Next task: generate the first theme-by-period research-coverage map.
 
 Open heritage items: import the MCGM graded heritage list (about 948 entries)
 once a current official copy is found; check state-protected IDs against the
 Maharashtra Directorate of Archaeology list; locate the eight lost sites that
 have no point; register construction and loss dates for all candidates.
+
+Open transport items: the "New Causeway" segment on the 1812-16 survey
+(predates the cited 1838 Colaba Causeway); written construction dates for
+the causeways, vellard and railways; checking the roads on the 1933 and 1954
+maps.
 
 Open settlement questions: whether Trombay village and Trombay Koliwada are one
 core; which column (date) each of the 34 Teixeira concordance names comes from;
