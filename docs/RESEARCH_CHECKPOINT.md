@@ -1,10 +1,16 @@
 # Research checkpoint
 
-Checkpoint date: 2026-12-08
+Checkpoint date: 2026-12-09
 
 ## Completed foundation work
 
 1. Registered the dated historical-map spine and its georeferencing metadata.
+   Reviewed and imported as sources on 2026-12-09 after an independent check
+   against stable sites (`contributions/historical-map-spine/check_points.csv`):
+   Dickinson 1812-16 about 100 m south of Worli-Parel and about 400 m at Sion
+   and Riwa; Admiralty 1879 60-270 m; Survey of India 1933 30-60 m (the
+   geometric reference); AMS 1954 failed (450-700 m, misplaced controls), so
+   its labels may be read but its positions must not be used.
 2. Added a reproducible GSI/NGDR 1:50,000 geology subset for Bombay-Salsette.
 3. Registered official ICAR-NBSS&LUP Maharashtra and Konkan soil evidence without
    inventing local polygons where the official vector service is unavailable.
@@ -35,6 +41,15 @@ Checkpoint date: 2026-12-08
 
 ## Resume here
 
+Next phase: read every theme (settlements, landmarks, coast and water, land
+use, terrain) against each dated map, starting with the 1812-16 survey, and
+record each map-feature check as a dated claim.
+
+Open map items: re-georeference AMS 1954 with controls on named features;
+re-point the transport package's duplicate map sources (TML-S001 to S004) to
+the spine's HMAP-S001 to S004; correct the pilot's Haji Ali Dargah point
+(LM12), which lies about 570 m south of the dargah.
+
 Reviewed 2026-12-09: the first theme-by-period research-coverage map
 (`scripts/build_research_coverage.py`, report and grids in
 `docs/research_coverage/`). It scores 152 modern localities (OpenStreetMap
@@ -62,5 +77,6 @@ identities for villages named in the 1548 tables, such as Malad and Borivali.
 The geology/soil contribution is reviewed and active locally: its CC0 geology
 layer enters the canonical model, the dated snapshot, and scene prompts as
 substrate context. Its NBSS soil claims remain broad non-spatial constraints.
-The historical-map-spine contribution remains a draft until its dated surface
-derivatives are reviewed.
+The historical-map-spine contribution is reviewed and imported as sources; it
+adds no claims, so it does not change the coverage map until the maps are read
+theme by theme.

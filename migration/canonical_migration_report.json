@@ -139,7 +139,7 @@
     },
     "canonical_catalog": {
       "counts": {
-        "source": 101,
+        "source": 111,
         "feature": 198,
         "feature_external_id": 285,
         "feature_state": 214,
@@ -166,6 +166,10 @@
         "heritage-candidate-sites": {
           "features": 31,
           "claims": 73
+        },
+        "historical-map-spine": {
+          "features": 0,
+          "claims": 0
         },
         "mahim-causeway-era-c1850": {
           "features": 11,

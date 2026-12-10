@@ -1,0 +1,33 @@
+map_id,check_site,feature_id,modern_lon,modern_lat,offset_m,offset_direction,independent_of_controls,reading_confidence,note
+MAP-DICKINSON-1812-16,Sion Fort,landmark:sion-fort,72.86774,19.04658,360,south-west,yes,low,"Fort hill drawn south-west of the true site; north of the four controls."
+MAP-DICKINSON-1812-16,Sewri Fort,landmark:sewri-fort,72.86036,19.00063,100,west,yes,medium,
+MAP-DICKINSON-1812-16,Worli Fort,landmark:worli-fort,72.81684,19.02376,50,,no,medium,"About 300 m from control CP03, so not a fully independent check."
+MAP-DICKINSON-1812-16,Mahim Fort,landmark:mahim-earlier-fortified-site,72.83813,19.04201,130,west,yes,low,"Fort symbol not distinct; label position used."
+MAP-DICKINSON-1812-16,Riwa Fort,landmark:riwa-fort,72.85998,19.05111,400,south-south-west,yes,medium,"At the northern edge of the survey."
+MAP-DICKINSON-1812-16,Banganga Tank,landmark:banganga-tank,72.79364,18.94549,100,,yes,low,"Tank not drawn distinctly; Walkeshwar ridge position used."
+MAP-DICKINSON-1812-16,St Thomas Cathedral,landmark:st-thomas-cathedral,72.83372,18.93192,60,,yes,medium,
+MAP-DICKINSON-1812-16,Bandra Fort; Mount Mary; St Andrew's Church,,,,,,yes,,"Outside the survey: Bandra is not mapped."
+MAP-ADMIRALTY-2621-1879,Sion Fort,landmark:sion-fort,72.86774,19.04658,160,west,yes,high,Fort symbol.
+MAP-ADMIRALTY-2621-1879,Sewri Fort,landmark:sewri-fort,72.86036,19.00063,110,west,yes,high,Fort symbol.
+MAP-ADMIRALTY-2621-1879,Worli Fort,landmark:worli-fort,72.81684,19.02376,175,north-west,yes,high,Fort symbol.
+MAP-ADMIRALTY-2621-1879,Mahim Fort,landmark:mahim-earlier-fortified-site,72.83813,19.04201,260,north-west,yes,high,Fort symbol.
+MAP-ADMIRALTY-2621-1879,Riwa Fort,landmark:riwa-fort,72.85998,19.05111,270,west,yes,medium,Promontory with fort label.
+MAP-ADMIRALTY-2621-1879,Bandra Fort (Land's End),landmark:castella-de-aguada,72.81845,19.04189,130,north-west,yes,medium,Tip of Land's End.
+MAP-ADMIRALTY-2621-1879,Banganga Tank,landmark:banganga-tank,72.79364,18.94549,70,east,yes,medium,Tank drawn as a dark rectangle.
+MAP-ADMIRALTY-2621-1879,St Thomas Cathedral,landmark:st-thomas-cathedral,72.83372,18.93192,60,,yes,medium,Cathedral label.
+MAP-BOMBAY-GUIDE-1933,Sion Fort,landmark:sion-fort,72.86774,19.04658,30,,yes,high,Contoured fort hill.
+MAP-BOMBAY-GUIDE-1933,Sewri Fort,landmark:sewri-fort,72.86036,19.00063,50,,yes,high,Labelled.
+MAP-BOMBAY-GUIDE-1933,Worli Fort,landmark:worli-fort,72.81684,19.02376,50,,yes,medium,
+MAP-BOMBAY-GUIDE-1933,Mahim Fort,landmark:mahim-earlier-fortified-site,72.83813,19.04201,60,west,yes,high,Labelled.
+MAP-BOMBAY-GUIDE-1933,Riwa Fort,landmark:riwa-fort,72.85998,19.05111,50,,yes,high,Labelled.
+MAP-BOMBAY-GUIDE-1933,Bandra Fort (Bandra Point),landmark:castella-de-aguada,72.81845,19.04189,50,,yes,high,Labelled headland.
+MAP-BOMBAY-GUIDE-1933,Mount Mary,landmark:mount-mary-chapel,72.8226,19.0466,50,,yes,medium,Hilltop.
+MAP-BOMBAY-GUIDE-1933,Banganga Tank,landmark:banganga-tank,72.79364,18.94549,50,,yes,medium,
+MAP-BOMBAY-GUIDE-1933,St Thomas Cathedral,landmark:st-thomas-cathedral,72.83372,18.93192,50,,yes,medium,
+MAP-AMS-NE43-1-1954,Worli Fort,landmark:worli-fort,72.81684,19.02376,450,east (site falls in Worli Bay),yes,medium,
+MAP-AMS-NE43-1-1954,Sewri Fort,landmark:sewri-fort,72.86036,19.00063,500,east (site falls in the harbour),yes,medium,
+MAP-AMS-NE43-1-1954,Bandra Fort (Bandra Point),landmark:castella-de-aguada,72.81845,19.04189,700,south-east (site falls in Mahim Bay),no,high,"This is the 'Bandra Point' control itself; the control pixel was not placed on the headland."
+MAP-AMS-NE43-1-1954,Banganga Tank,landmark:banganga-tank,72.79364,18.94549,580,east (site falls in Back Bay),yes,high,Malabar Hill and Government House drawn west of the site.
+MAP-AMS-NE43-1-1954,Gateway of India,,72.8347,18.9219,500,north-east (falls in the harbour),no,high,"A control point; the monument label is about 500 m away."
+MAP-AMS-NE43-1-1954,Colaba Point,,72.8165,18.8756,,,no,high,"A control point; it falls on the map's border line, not on Colaba."
+MAP-AMS-NE43-1-1954,Santa Cruz railway crossing,,72.8412,19.0810,20,,no,high,"A control point; correctly placed."

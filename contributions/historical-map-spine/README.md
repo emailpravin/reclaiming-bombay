@@ -1,6 +1,6 @@
 # Dated historical map spine
 
-This draft contribution registers the principal maps selected to anchor changes
+This reviewed contribution (2026-12-09) registers the principal maps selected to anchor changes
 in Bombay and Salsette between the early nineteenth century and the present.
 
 The source scans are research inputs, not automatically trusted geometry. Each
@@ -29,8 +29,19 @@ Git. Project-created metadata and control points live in this contribution.
   Vicinity inset. NE 43-1 is the primary colour copy (76 m internal RMS) and
   NE 43-5 is a duplicate check, not a second half of a mosaic.
 - Modern Sentinel-2: STAC item and preview frozen on 2026-12-07.
-- Modern OSM coastline: source and extraction recipe registered. A local
-  snapshot remains pending when the public Overpass service is unavailable.
+- Modern OSM coastline: frozen on 2026-12-07 (VK Maps Overpass, 102 ways).
+
+## Independent check (2026-12-09)
+
+Stable sites not used in the fits were measured on each warped map
+(`check_points.csv`, `georeferencing/independent-check-2026-12-09.md`):
+
+- Dickinson 1812-16: 50-130 m south of Worli-Parel; about 400 m at Sion and Riwa.
+- Admiralty 1879: 60-270 m, with northern features drawn west of their sites.
+- Survey of India 1933: 30-60 m; the best-aligned map.
+- AMS 1954: 450-700 m. Four of its seven control points are misplaced, so the
+  georeference fails. Its labels can still be read; its positions cannot be
+  used until it is redone.
 
 ## Coverage conclusion
 
