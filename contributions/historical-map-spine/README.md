@@ -22,8 +22,9 @@ Git. Project-created metadata and control points live in this contribution.
   useful for topology; the later printed reproduction is not cadastral truth.
 - Admiralty 2621: provisional affine alignment, 96 m internal RMS. Record the
   chart as surveyed by 1864 and corrected through the 1879 issue.
-- Survey of India 1933 / 1945 reprint: provisional alignment obtained from the
-  public MapWarper service. The scan is used for research and cited, but source
+- Survey of India guide map (1923 base, additions to 1932, printed 1933): the
+  Princeton high-resolution scan, georeferenced by the project on 2026-12-09 (21
+  controls, affine, about 44 m RMS). It replaced the earlier MapWarper research copy. The scan is used for research and cited, but source
   pixels are not redistributed.
 - AMS 1954: the two sheet versos contain substantially the same Bombay and
   Vicinity inset. NE 43-1 is the primary colour copy (76 m internal RMS) and
@@ -38,7 +39,7 @@ Stable sites not used in the fits were measured on each warped map
 
 - Dickinson 1812-16: 50-130 m south of Worli-Parel; about 400 m at Sion and Riwa.
 - Admiralty 1879: 60-270 m, with northern features drawn west of their sites.
-- Survey of India 1933: 30-60 m; the best-aligned map.
+- Survey of India guide map: 12-66 m leave-one-out at nine sites, 32 m at a held-out check (Princeton scan); the best-aligned map.
 - AMS 1954: 450-700 m. Four of its seven control points are misplaced, so the
   georeference fails. Its labels can still be read; its positions cannot be
   used until it is redone.

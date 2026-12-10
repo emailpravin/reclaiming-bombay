@@ -1,0 +1,220 @@
+feature_id,observation,note,claim_id
+settlement:colaba,observed,"built-up Colaba along the spine road with barracks, hospital and observatory labelled",GMR-C001
+landmark:afghan-church,observed,"label ""St John's Church"" (the Afghan Church)",GMR-C002
+landmark:colaba-observatory,observed,"label ""Observatory""",GMR-C003
+landmark:colaba-lighthouse,observed,"label ""Light-house"" near the south tip",GMR-C004
+settlement:koil-poora-colaba,not_legible,no Koli quarter labelled at the south end,GMR-C005
+shore:colaba-point,new_observed,"label ""Colaba Point""",GMR-C006
+landmark:colaba-old-english-cemetery,new_observed,"label ""Old English Cemetery""",GMR-C007
+landmark:colaba-battery,new_observed,"label ""Colaba Battery""",GMR-C008
+landmark:colaba-agiary,new_observed,"label ""Parsi Temple"" on the Colaba road",GMR-C009
+shore:back-bay-reclamation,new_observed,"large reclaimed ground (pale yellow, unbuilt) along the east side of Back Bay from Churchgate to Colaba",GMR-C010
+,skip,"consulates (Portuguese, Belgian, French and Italian), Parsi Sanatorium, Baptist Church, Colaba and Connaught Barracks, Hospital, Pilot Pier",
+shore:oyster-rock,observed,"label ""Oyster Rock""",GMR-C011
+landmark:sassoon-dock,new_observed,"label ""Sassoon Dock""",GMR-C012
+shore:middle-ground,new_observed,"label ""Middle Ground"" (harbour shoal)",GMR-C013
+,skip,"Arthur Basin, Gun Carriage Basin, Jamsetji Bunder, Fire Brigade Station, Dolphin Light, Beacon",
+landmark:banganga-tank,observed,"label ""Banganga Tank"" with the tank drawn",GMR-C014
+landmark:walkeshwar-temple,observed,"label ""Walkeshwar"" with a temple symbol beside the tank",GMR-C015
+settlement:walkeshwar,observed,built-up Walkeshwar at the head of Malabar Point,GMR-C016
+shore:malabar-point,observed,"label ""Malabar Point""",GMR-C017
+hill:malabar-hill,observed,"ridge lettered ""MALABAR HILL""",GMR-C018
+water:back-bay,observed,"label ""BACK BAY""",GMR-C019
+landmark:back-bay-english-burial-ground,observed,"label ""Old English Cemetery"" at Sonapur",GMR-C020
+landmark:back-bay-muslim-burial-ground,observed,"label ""Muhammadan Cemetery"" beside it",GMR-C021
+landmark:raj-bhavan,new_observed,"label ""GOVERNMENT HOUSE"" on Malabar Point (now Raj Bhavan)",GMR-C022
+landcover:marine-lines-gymkhana-grounds,new_observed,"row of gymkhana grounds on the reclaimed sea face (Catholic, YMCA, Grant Medical College, Wilson College, Hindu, Islam and Parsi gymkhanas)",GMR-C023
+,skip,"Afghan Consulate, Govt Printing Press, stations (transport), Riding School, Indian Station Hospital",
+landmark:mumbadevi-shrine,observed,"label ""MUMBADEVI"" with the tank beside it",GMR-C024
+landmark:chhatrapati-shivaji-maharaj-terminus,observed,"label ""VICTORIA TERMINUS""",GMR-C025
+landcover:esplanade,observed,"label ""ESPLANADE MAIDAN"" (green)",GMR-C026
+landmark:carnac-bunder,observed,"label ""Carnac Basin""",GMR-C027
+water:mody-bay,observed_site,"the bay is now ""Mody Bunder"" between the docks",GMR-C028
+shore:cross-island,observed,"label ""Cross Island""",GMR-C029
+landmark:mint-fort,observed,"label ""Mint""",GMR-C030
+landmark:bombay-castle-british-fortification,observed,"label ""THE CASTLE""",GMR-C031
+landmark:bombay-manor-house-castle,observed_site,"site within ""THE CASTLE""",GMR-C032
+landmark:garcia-da-ortas-manor-house-portuguese-manor-of-bombaim,observed_site,"site within ""THE CASTLE""",GMR-C033
+landmark:fort-george,observed,"label ""FORT GEORGE"" by the Castle; the 1812-16 survey and the 1879 chart place Fort George about 1 km north, at the St George's Hospital site",GMR-C034
+landmark:custom-house-fort,observed,"label ""Custom-house"" (a ""New Custom-house"" is labelled separately to the north)",GMR-C035
+landmark:bombay-dockyard,observed,"label ""GOVERNMENT DOCKYARD""",GMR-C036
+landmark:rajabai-clock-tower,observed_site,"label ""University"" on the building group that holds the tower",GMR-C037
+landmark:gateway-of-india,observed,"label ""GATEWAY OF INDIA""",GMR-C038
+landmark:apollo-bunder,observed,"label ""APOLLO BUNDER""",GMR-C039
+landmark:masjid-bunder,observed_site,"""MASJID RS"" station at the bunder",GMR-C040
+landmark:st-thomas-cathedral,not_legible,church symbol near Flora Fountain but no label,GMR-C041
+landmark:bori-bunder,not_legible,area occupied by Victoria Terminus; no bunder label,GMR-C042
+landmark:jama-masjid-mumbai,new_observed,"label ""Jama Masjid""",GMR-C043
+landmark:crawford-market,new_observed,"label ""CRAWFORD MARKET""",GMR-C044
+landmark:victoria-dock,new_observed,"label ""VICTORIA DOCK""",GMR-C045
+landmark:alexandra-dock,new_observed,"label ""ALEXANDRA DOCK"" (now Indira Dock)",GMR-C046
+landmark:town-hall-asiatic-society,new_observed,"label ""TOWN HALL""",GMR-C047
+landmark:flora-fountain,new_observed,"label ""Flora Fountain""",GMR-C048
+landmark:prince-of-wales-museum,new_observed,"label ""Museum (Prince of Wales)""",GMR-C049
+landmark:taj-mahal-hotel,new_observed,"label ""Taj Mahal Hotel""",GMR-C050
+landmark:ballard-pier,new_observed,"label ""BALLARD PIER"" (point at the pier root)",GMR-C051
+,skip,"Mulji Jetha Market, Morarji Gokuldas Market, St Xavier's College and School, Elphinstone School, Cama Hospital, St George's Hospital, Gokaldas Tejpal Hospital, School of Art, GPO, Port Trust Office, Currency Office, Imperial Bank, High Court, Secretariat, Institute of Science, Council Hall, Yacht Club, Majestic Hotel, YMCA, YWCA, Bombay Gymkhana, Brigade Office, B B & C I Ry Office, Queen's Statue, Fire Brigade Station, Breakwater Pier, RIM Dockyard, Bandstand, stations (transport)",
+landmark:haji-ali-dargah,observed,"label ""Haji Ali's Tomb"" on the islet",GMR-C052
+landmark:mahalakshmi-temple,observed,"label ""Mahalakshmi Temples"" on the shore",GMR-C053
+shore:breach-candy,observed,"label ""Breach Candy Baths""",GMR-C054
+hill:cumballa-hill,observed,"ridge lettered ""CUMBALLA HILL""",GMR-C055
+landmark:first-parsi-dakhma-malabar-hill,observed_site,"label ""Towers of Silence""",GMR-C056
+landmark:babulnath-temple,observed,"label ""BABULNATH"" with a temple symbol",GMR-C057
+landmark:gowalia-tank,observed_site,"the tank site is drawn as a ""Playground"" (the tank had been filled)",GMR-C058
+landmark:mahalaxmi-race-course,new_observed,"label ""RACE COURSE""",GMR-C059
+landmark:hanging-gardens,new_observed,"label ""HANGING GARDENS""",GMR-C060
+settlement:tardeo,new_observed,"area lettered ""TARDEO""",GMR-C061
+,skip,"Parsi Hospital, Parsi Sanatorium, Willingdon Sports Club, New Body Guard Lines, Manockji Petit Mills and Victoria Mills (mills recorded as land use later), People's Free Hospital, Byculla Club, Medical Store Depot, Tramway Depot, Robert Money School, Orient Club, Wilson College, the map's list-of-names panel",
+settlement:chinchpokli,observed,"area lettered ""CHINCHPOKLI""",GMR-C062
+settlement:byculla,observed,"area lettered ""BYCULLA""",GMR-C063
+settlement:ghorupdeo,observed,"area lettered ""GHORUPDEO""",GMR-C064
+settlement:mazagaon,observed,"area lettered ""MAZAGAON""",GMR-C065
+settlement:kamathipura,observed,"area lettered ""KAMATHIPURA"" (partly legible)",GMR-C066
+landmark:mazagaon-docks,observed_site,"labels ""P & O DOCKYARD"" and ""B I DOCKYARD"" on the Mazagaon front",GMR-C067
+landmark:princes-dock,observed,"label ""PRINCE'S"" (Prince's Dock)",GMR-C068
+landmark:tank-bunder,not_legible,"Coal Bunder, Akri Bunder and Kerosene Wharf are labelled on this front, not Tank Bunder",GMR-C069
+landmark:jijamata-udyan,new_observed,"label ""VICTORIA GARDENS"" (now Jijamata Udyan)",GMR-C070
+landmark:bhau-daji-lad-museum,new_observed,"label ""Museum (Prince Albert)"" (now Dr Bhau Daji Lad Museum)",GMR-C071
+water:bhandarwada-reservoir,new_observed,"label ""Bhandarwada Tank""",GMR-C072
+settlement:umarkhadi,new_observed,"area lettered ""UMARKHADI""",GMR-C073
+landcover:central-mill-district,new_observed,"textile mills drawn and labelled across Chinchpokli, Byculla, Tardeo and Ghorupdeo (E D Sassoon, New Kaisar-i-Hind, New Great Eastern, Sassoon Silk, Emperor Edward, Western India, Empress, Bradbury, Manockji Petit and Victoria Mills)",GMR-C074
+,skip,"Victoria Technical Institute, R C Cathedral, Masina Hospital, St Mary's Church, Jewish and Muhammadan cemeteries, Hindu Burning Ground (Mazagaon), Police Court, House of Correction, Salvation Army Home, Convent, Jail, Grant Medical College, J J Hospital, Northbrook Garden, Grain and Cotton depots, Electric Power Station, Port Trust Workshops, Clerk and Frere basins, Coal and Akri bunders, Kerosene Wharf",
+shore:butcher-island,observed,"label ""BUTCHER ISLAND (Dia Deva)"" with a mud fringe",GMR-C075
+shore:elephanta-island,observed,"label ""ELEPHANTA ISLAND (Gharapuri)"" with contours and a mud fringe",GMR-C076
+landmark:elephanta-caves-gharapuri,observed,"label ""Elephanta Caves"" with the cave entrances marked",GMR-C077
+,skip,"Wireless Station; the ""Bombay & Environs"" 1:200,000 inset (different scale, not read)",
+landmark:shet-bunder-elephanta,new_observed,"label ""SHET BUNDER"" (Elephanta landing with a pier and beacon)",GMR-C078
+settlement:gharapuri,new_observed,"label ""Gharapuri"" (village on Elephanta)",GMR-C079
+landmark:worli-fort,observed,"label ""WORLI FORT"" at the north tip",GMR-C080
+settlement:worli,observed,"label ""Worli"" on the spit; the peninsula lettered ""WORLI""",GMR-C081
+water:worli-sluice,observed_site,"the old sluice inlet is drawn as the head of the ""Drainage Channel""",GMR-C082
+shore:love-grove,observed_site,"""Sewage Outfall Works"" on the Love Grove shore",GMR-C083
+settlement:worli-koliwada,not_legible,houses on the spit but no Koliwada label,GMR-C084
+,skip,"R C Chapel, Chawls, Dye Works, S S Maternity Hospital, two Hindu burning grounds, Jewish and R C cemeteries, Edward Sassoon Mills (mill district)",
+settlement:dadar,observed,"area lettered ""DADAR"" with ""DADAR R S""",GMR-C085
+settlement:wadala,observed,"label ""Wadala""",GMR-C086
+settlement:naigaon,observed,"area lettered ""NAIGAUM""",GMR-C087
+settlement:parel,observed,"label ""Parel""; area lettered ""PAREL""",GMR-C088
+settlement:sewri,observed,"label ""Sewri""",GMR-C089
+landmark:sewri-english-burial-ground,observed,"label ""Sewri Cemetery""",GMR-C090
+landmark:government-house-parel,observed,"the former Government House is labelled ""Bacteriological Laboratory""",GMR-C091
+landmark:parel-relief-baradeva,not_legible,,GMR-C092
+hill:golanji-hill,not_legible,a hachured hill east of Bhoiwada is drawn but not named,GMR-C093
+settlement:gowari-wadala,new_observed,"label ""Gowari"" with ""GOWARI R S"" (likely the 1879 ""Gowane"")",GMR-C094
+settlement:bhoiwada,new_observed,"label ""Bhoiwada""",GMR-C095
+,skip,"King George School, Leper Asylum, R C Church, Police Court, Tramway Depot, Fire Brigade Station, Vaccine Depot, Convent, Chawls, hospitals and medical college, Veterinary College, Lowji Castle, Petit Orphanage, Power Station, Salvation Army and St Francis churches, Mackenzie Saw Mills, G I P R and B B & C I R workshops, Tulsi pipe line, stations (transport)",
+landmark:sewri-fort,observed,"label ""SEWRI FORT""",GMR-C096
+landcover:salt-pans-matunga,observed,"salt-pan grid labelled ""Salt pans"", with named pans (Motha Paigambari, Lahan Paigambari, Lakshman Govind, Sakri, Madhla Antop, Sulemansha, Dadkhudai, Hormaz, Nagdya, Dhulia)",GMR-C097
+shore:sewri-mudflats,observed,tidal mud (stipple) along the shore from Sewri to the Mahul creek,GMR-C098
+settlement:mahul,observed,"label ""Mahul""",GMR-C099
+settlement:mahul-koliwada,not_legible,,GMR-C100
+hill:antop-hill,new_observed,"label ""Antop Hill""",GMR-C101
+water:mahul-creek,new_observed,"label ""MAHUL CREEK""",GMR-C102
+settlement:ambapada-mahul,new_observed,"label ""Ambada"" south of Mahul (modern name not confirmed)",GMR-C103
+,skip,"Cemeteries, Korbao, Bulk Oil Installation, Timber Ponds, Port Trust Railway (transport)",
+settlement:gavanpada,observed,"label ""Gawan""",GMR-C104
+hill:trombay-hill,observed,wooded hills drawn with contours and a spot height of 368 ft,GMR-C105
+landmark:pir-pau-dargah,new_observed,"label ""PIR PAU'S DARGAH"" on the south shore",GMR-C106
+landcover:trombay-quarries,new_observed,"label ""Quarry land"" on the northern slope",GMR-C107
+landcover:trombay-hill-woodland,new_observed,green woodland with tree symbols over the Trombay hills,GMR-C108
+shore:trombay-mudflats,new_observed,tidal mud (stipple) along the south and south-east shore of Trombay,GMR-C109
+,unresolved,"labels ""Pancharaton"" (a salt pan west of Gawan) and ""Nanole"" (north-east edge of this tile)",
+,skip,"B P T Dispensary, Sandow Castle, Pir Pau Pier and oil pipeline (transport)",
+landmark:castella-de-aguada,observed_site,"headland labelled ""Bandra Point"", with a small building at its tip; no fort label",GMR-C110
+settlement:bandra,observed,"label ""BANDRA""",GMR-C111
+landmark:mount-mary-chapel,observed,"label ""Church of Mount St Mary""",GMR-C112
+settlement:naupada-bandra,observed,"label ""Naupada""",GMR-C113
+landscape:mahim-river-c1850,observed_site,"creek lettered ""MAHIM RIVER"", with marsh along both banks",GMR-C114
+landmark:mahim-earlier-fortified-site,observed,"label ""MAHIM FORT"" with the fort outline on the shore",GMR-C115
+landmark:st-michaels-church-mahim,observed,"label ""CHURCH"" at the St Michael's site",GMR-C116
+settlement:mahim,observed,"area lettered ""MAHIM"" along the main road",GMR-C117
+settlement:dharavi,observed,"label ""Dharavi""",GMR-C118
+settlement:matunga,observed,"area lettered ""MATUNGA"" with Matunga stations",GMR-C119
+landmark:makhdoom-ali-mahimi-shrine,not_legible,a Muhammadan cemetery is labelled near the site but no shrine label,GMR-C120
+settlement:mahim-koliwada,not_legible,,GMR-C121
+settlement:waroda-bandra,new_observed,"label ""Waroda"" in Bandra (modern name not confirmed)",GMR-C122
+landmark:mount-carmel-church-bandra,new_observed,"label ""MOUNT CARMEL CHURCH""",GMR-C123
+water:gopi-tank-mahim,new_observed,"label ""Gopi Tank""",GMR-C124
+landmark:shivaji-park,new_observed,"label ""SHIVAJI PARK""",GMR-C125
+landcover:dharavi-tanneries,new_observed,"label ""Tanneries"" south of Dharavi",GMR-C126
+landcover:mahim-dadar-palm-groves,new_observed,"palm-grove ground (palm symbols on green) across Mahim, Matunga West and Dadar",GMR-C127
+landcover:mahim-creek-marshes,new_observed,marsh symbols along the Mahim creek and in the bay below Bandra,GMR-C128
+,skip,"St Joseph's Convent, Hospital, Slaughter Yard, Muhammadan cemeteries, Scottish Orphanage, Reformatory, Andhra Valley Power Station, R C Cemetery, King's Circle, Bombay Woollen Mills, G I P R Workshops, Mahim Causeway and stations (transport)",
+landmark:riwa-fort,observed,"label ""REWAH FORT"" with fort symbol",GMR-C129
+landmark:sion-fort,observed,"label ""SION FORT"" with fort symbol on the hill",GMR-C130
+settlement:sion,observed,"area lettered ""SION"" with ""SION R S""",GMR-C131
+settlement:sion-koliwada,observed,"label ""Koliwada"" south of Sion",GMR-C132
+settlement:maraoli,observed,"label ""Maraoli"" with a church",GMR-C133
+settlement:vashi,observed,"label ""Wasi""",GMR-C134
+settlement:chembur,observed,"label ""Chembur"" (partly legible at the tile edge)",GMR-C135
+landcover:mangrove-sion-trombay-creek,observed,marsh symbols across the creek and channels between Sion and Trombay,GMR-C136
+settlement:koliwada,not_legible,no label at this record's point west of Sion,GMR-C137
+settlement:agarwada-sion,new_observed,"label ""Agarwada"" with ""AGARWADA R S"" (likely the 1812-16 ""Agarwadee"")",GMR-C138
+hill:rowli-hill,new_observed,"label ""Rowli Hill""",GMR-C139
+settlement:chunabhatti,new_observed,"label ""Chuna Bhatti""",GMR-C140
+landcover:salt-pans-sion-chunabhatti,new_observed,"salt-pan grid labelled ""Salt pans"", with named pans (Wadia Mahal, Salamati, Narayenrao, Nathamba, Khokri, Bharpur, Rustam, Marza Devi, Sheik Mishri, Chandni, Jehangir Mahal, Dhananjai)",GMR-C141
+,skip,"Hindu Sanatorium, Excise Outpost, Slaughter House, Tata hydro-electric power line, Duncan Causeway and railways (transport)",
+settlement:ghatla,observed,"label ""Ghatla""",GMR-C142
+settlement:govandi,observed,"labels ""Govindi Borle"" and ""Govindi Devnar""",GMR-C143
+settlement:deonar,observed,"label ""Devnar""",GMR-C144
+settlement:agarwadi,observed,"label ""Agarvadi""",GMR-C145
+settlement:wadavli,observed,"label ""Wadhavli""",GMR-C146
+settlement:borla,new_observed,"label ""Borle"" (modern Borla)",GMR-C147
+settlement:charai-chembur,new_observed,"label ""Charai"" west of Ghatla (likely the 1879 ""Cheeria"")",GMR-C148
+settlement:man-budruk-trombay,new_observed,"label ""Man Budruk"" (distinct from Mankhurd, ""Man Khurd"")",GMR-C149
+,skip,"Police Lines, Pinjrapol, Military encampment, works, Kurla-Trombay Railway and Katchra line (transport)",
+settlement:trombay,observed,"label ""TROMBAY"" on the village by the pier",GMR-C150
+settlement:mankhurd,observed,"label ""Man Khurd""",GMR-C151
+landmark:trombay-ruined-church,not_legible,small religious symbols in the village but no church-ruin label,GMR-C152
+landmark:trombay-custom-house,not_legible,"a ""Salt Office"" and a pier are labelled, not a custom house",GMR-C153
+settlement:trombay-koliwada,not_legible,"the village is labelled only ""TROMBAY""",GMR-C154
+landcover:trombay-hill-woodland,new_repeat,"label ""RESERVED FOREST"" over the wooded Trombay hills",
+settlement:mandala-trombay,new_observed,"label ""Mandala""",GMR-C155
+shore:trombay-mudflats,new_repeat,tidal mud (stipple) along the south-east shore,
+,skip,"Leper Asylum, Salt Office, Pier and Beacon",
+,note,"dating: the title block reads ""... Map of Bombay and Salsette, 1923, prepared by the Development Department with additions & alterations up to 1932 from various extra-departmental sources"", printed 1933 with magnetic variation for 1942",
+settlement:danda,observed,"label ""Danda"" on the north-west shore",GMR-C156
+settlement:tara,observed,"label ""Tara""",GMR-C157
+settlement:vakola,observed,"label ""Vakola""",GMR-C158
+settlement:pali,observed,"label ""Pali""",GMR-C159
+settlement:mala,observed,"label ""Mala""",GMR-C160
+settlement:sherly-rajan,observed,"labels ""Sherli"" and ""Ranjan""",GMR-C161
+settlement:chuim,observed,"label ""Chuim""",GMR-C162
+settlement:santacruz,new_observed,"label ""SANTA CRUZ"" with ""SANTA CRUZ R S""",GMR-C163
+settlement:khar,new_observed,"label ""Khar""",GMR-C164
+hill:pali-hill,new_observed,"label ""Pali Hill""",GMR-C165
+landcover:juhu-marshes,new_observed,marsh symbols and creeks across the low ground behind Juhu and Tara,GMR-C166
+landcover:bandra-khar-palm-groves,new_observed,"gardens and palm groves (light green with palm symbols) across Pali, Khar and Santacruz",GMR-C167
+,skip,"Wireless Station, Jackal Club, Khar Market, Dargah (unnamed), Rifle ranges, Tannery, pipe and telephone lines, railway (transport)",
+settlement:kalina,observed,"labels ""Kole Kalyan"" and, to the south, ""Kalina"" (Kole Kalyan is the older name of Kalina)",GMR-C168
+settlement:kurla,observed,"labels ""KURLA"" and ""Old Kurla""",GMR-C169
+settlement:mohli,observed,"label ""Mohili""",GMR-C170
+settlement:kurmuri-kurla,new_observed,"label ""Kurmuri"" north of Old Kurla, with a church (modern name not confirmed)",GMR-C171
+settlement:halpada-kurla,new_observed,"label ""Halpada"" east of Kurla (modern name not confirmed)",GMR-C172
+hill:big-hogs-back,new_observed,"label ""Big Hog's Back""",GMR-C173
+hill:calvary-hill,new_observed,"label ""Calvary Hill""",GMR-C174
+,skip,"Santa Cruz Cantonment, Hospital, Tanneries and Tannery (Kurla), Kurla Marshalling Yard and railways (transport), Vehar, Tansa and Tulsi pipe lines, power lines",
+settlement:ghatkopar,new_observed,"label ""GHATKOPAR"" with ""GHATKOPAR R S""",GMR-C175
+settlement:kirol-ghatkopar,new_observed,"label ""Kirol"" west of Ghatkopar",GMR-C176
+landcover:salt-pans-ghatkopar-chembur,new_observed,"salt-pan grid labelled ""Salt pans"", with named pans (Bharpur, Pestamsagar)",GMR-C177
+landcover:thane-creek-marshes,new_observed,marsh symbols across the wide low ground of the Thane creek east of Ghatkopar and Chembur,GMR-C178
+,skip,"Doc's Gap, Police Lines, Municipal Workshops, railways and stations (transport)",
+water:thane-creek,new_observed,"creek lettered ""THANA CREEK""",GMR-C179
+landcover:salt-pans-mandala,new_observed,"salt pans with named pans (Khus Nazar, Hiragar, Mhaska) north-east of Mandala",GMR-C180
+,skip,"Explosives Depot, Mandala R S (transport), ""Mani"" (village mark by Mandala station)",
+settlement:juhu,observed,"labels ""Juhu"" and ""JUHU SANDS"" on the beach ridge, with a church",GMR-C181
+settlement:irla,observed,"label ""Irla""",GMR-C182
+settlement:vile-parle,new_observed,"label ""VILLE PARLE"" with ""VILLE PARLE R S""",GMR-C183
+settlement:brahmanwada-vile-parle,new_observed,"label ""Brahmanvada"" east of Vile Parle",GMR-C184
+landmark:juhu-aerodrome,new_observed,"label ""LANDING GROUND (Civil)"" behind Juhu",GMR-C185
+landcover:juhu-marshes,new_repeat,marsh symbols across the low ground between Juhu and Irla,
+,skip,"Theosophical Society, Church (Juhu), Pond, Ghod Bandar road sign (transport)",
+settlement:marol,observed,"label ""Marol""",GMR-C186
+settlement:chakala,observed,"label ""Chakla""",GMR-C187
+settlement:sahar,observed,"label ""Shahar"" (Sahar)",GMR-C188
+settlement:vikhroli,observed,"label ""VIKHR[OLI]"" at the north-east edge",GMR-C189
+settlement:bamanpuri-chakala,new_observed,"label ""Brahmanpuri"" east of Chakala",GMR-C190
+settlement:saki,new_observed,"label ""Saki"" (modern Saki Naka)",GMR-C191
+hill:little-hogs-back,new_observed,"label ""Little Hog's Back""",GMR-C192
+hill:powai-valley-hill,new_observed,"label ""Pawai Valley Hill""",GMR-C193
+,skip,"Vehar Lake road sign, Tannery, Horse Shoe Valley, Terminal Chamber (water supply), Rifle ranges, the Mithi (""Mahim R"") channel",

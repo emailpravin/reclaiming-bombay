@@ -17,11 +17,11 @@ route:colaba-causeway,MAP-DICKINSON-1812-16,1816,partial,"A short black segment 
 route:colaba-causeway,MAP-ADMIRALTY-2621-1879,1879,observed,Continuous road from the Fort shore across Old Woman's Island to Colaba.
 route:gipr-main-line,MAP-DICKINSON-1812-16,1816,not_shown,Map predates the railway.
 route:gipr-main-line,MAP-ADMIRALTY-2621-1879,1879,observed,"Railway from the harbour terminus north past Byculla and Chinchpokli, then straight north-east past Matunga to Sion and Salsette."
-route:gipr-main-line,MAP-BOMBAY-GUIDE-1933,1933,observed,Double railway corridor up the centre of the island to Sion and Kurla.
+route:gipr-main-line,MAP-BOMBAY-GUIDE-1933,1932,observed,Double railway corridor up the centre of the island to Sion and Kurla.
 route:gipr-main-line,MAP-AMS-NE43-1-1954,1954,observed,"Labelled ""Central Railway""."
 route:bbci-line,MAP-DICKINSON-1812-16,1816,not_shown,Map predates the railway.
 route:bbci-line,MAP-ADMIRALTY-2621-1879,1879,observed,"Railway along the Back Bay shore from Colaba, north-east across the flats to Parel (B.B.&C.I.R. workshops), then north past Mahim and across the creek to Bandra."
-route:bbci-line,MAP-BOMBAY-GUIDE-1933,1933,observed,Western railway corridor from Churchgate to Bandra.
+route:bbci-line,MAP-BOMBAY-GUIDE-1933,1932,observed,Western railway corridor from Churchgate to Bandra.
 route:bbci-line,MAP-AMS-NE43-1-1954,1954,observed,"Labelled ""Western Railway""."
 route:mahim-causeway,MAP-DICKINSON-1812-16,1816,not_shown,"No causeway; ""Custom House and Ferry"" at Mahim instead."
 route:mahim-causeway,MAP-ADMIRALTY-2621-1879,1879,observed,"Labelled ""Lady Jamsetjee's Causeway"" from Mahim to Bandra."

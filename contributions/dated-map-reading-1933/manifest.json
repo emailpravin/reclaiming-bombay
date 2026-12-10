@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0",
+  "contribution_id": "dated-map-reading-1933",
+  "title": "Reading of the Survey of India Bombay guide map (1933), all themes",
+  "description": "Every model feature on the Survey of India Bombay guide map checked against it, and every legible named place, landmark, shore feature and land-use area recorded, read on the high-resolution Princeton scan. Each check is a claim dated 1932 (the sheet's content date) citing HMAP-S003.",
+  "status": "reviewed",
+  "contributors": [
+    {
+      "name": "project creator",
+      "role": "project owner and historical reviewer"
+    },
+    {
+      "name": "Claude (Anthropic)",
+      "role": "AI-assisted map reading and data structuring; requires owner review"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "represented_period": {
+    "valid_from": 1923,
+    "valid_to": 1932,
+    "label": "Survey of India Bombay guide map: 1923 base with additions to 1932, printed 1933",
+    "precision": "range"
+  },
+  "geographic_scope": {
+    "description": "Bombay island, Bandra to Juhu and Vile Parle, Santacruz, Kurla, Ghatkopar, Chembur, Trombay and the harbour islands",
+    "bbox_wgs84": [
+      72.79,
+      18.88,
+      72.96,
+      19.115
+    ]
+  },
+  "licence": {
+    "status": "Original structured interpretation released under CC BY 4.0. The source scan is in copyright and is not redistributed; only the project's readings are published.",
+    "uri": "https://creativecommons.org/licenses/by/4.0/",
+    "redistribution_allowed": true
+  },
+  "files": [
+    {
+      "path": "claims.csv",
+      "role": "claims",
+      "format": "text/csv"
+    },
+    {
+      "path": "features.geojson",
+      "role": "features",
+      "format": "application/geo+json",
+      "crs": "EPSG:4326"
+    },
+    {
+      "path": "states.csv",
+      "role": "other",
+      "format": "text/csv"
+    },
+    {
+      "path": "names.csv",
+      "role": "other",
+      "format": "text/csv"
+    },
+    {
+      "path": "feature_identities.csv",
+      "role": "other",
+      "format": "text/csv"
+    },
+    {
+      "path": "model_decisions.csv",
+      "role": "other",
+      "format": "text/csv"
+    },
+    {
+      "path": "map_observations.csv",
+      "role": "other",
+      "format": "text/csv"
+    },
+    {
+      "path": "README.md",
+      "role": "document",
+      "format": "text/markdown"
+    }
+  ],
+  "limitations": "Readings are by eye from the Princeton scan, georeferenced by the project (affine, about 44 m RMS; 42 m median leave-one-out). New features sit at label or symbol positions with about 100 m uncertainty. Land-use areas are recorded as representative points, not traced polygons. Street, office, school and mill-by-mill labels were skipped (listed in map_observations.csv).",
+  "review_notes": "Reviewed by the project owner on 2026-12-09 and imported. Decisions: claims dated 1932 (content date); 'Kole Kalyan' is the older name of Kalina; the 1932 'FORT GEORGE' label is recorded as an observation, with the conflicting earlier map positions kept; Man Budruk and Mankhurd stay as two records. The Princeton scan replaces the MapWarper copy as the spine's 1933 copy. No generated image was used as evidence.",
+  "updated_at": "2026-12-09"
+}

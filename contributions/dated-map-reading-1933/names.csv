@@ -1,0 +1,64 @@
+name_id,feature_id,name,name_type,language,source_id,valid_from,valid_to
+GMR-N001,shore:colaba-point,Colaba Point,historical_map_label,en,HMAP-S003,1932,1932
+GMR-N002,landmark:colaba-old-english-cemetery,Old English Cemetery,historical_map_label,en,HMAP-S003,1932,1932
+GMR-N003,landmark:colaba-battery,Colaba Battery,historical_map_label,en,HMAP-S003,1932,1932
+GMR-N004,landmark:colaba-agiary,Parsi Temple,historical_map_label,en,HMAP-S003,1932,1932
+GMR-N005,landmark:sassoon-dock,Sassoon Dock,historical_map_label,en,HMAP-S003,1932,1932
+GMR-N006,shore:middle-ground,Middle Ground,historical_map_label,en,HMAP-S003,1932,1932
+GMR-N007,landmark:raj-bhavan,GOVERNMENT HOUSE,historical_map_label,en,HMAP-S003,1932,1932
+GMR-N008,landmark:jama-masjid-mumbai,Jama Masjid,historical_map_label,en,HMAP-S003,1932,1932
+GMR-N009,landmark:crawford-market,CRAWFORD MARKET,historical_map_label,en,HMAP-S003,1932,1932
+GMR-N010,landmark:victoria-dock,VICTORIA DOCK,historical_map_label,en,HMAP-S003,1932,1932
+GMR-N011,landmark:alexandra-dock,ALEXANDRA DOCK,historical_map_label,en,HMAP-S003,1932,1932
+GMR-N012,landmark:town-hall-asiatic-society,TOWN HALL,historical_map_label,en,HMAP-S003,1932,1932
+GMR-N013,landmark:flora-fountain,Flora Fountain,historical_map_label,en,HMAP-S003,1932,1932
+GMR-N014,landmark:prince-of-wales-museum,Museum (Prince of Wales),historical_map_label,en,HMAP-S003,1932,1932
+GMR-N015,landmark:taj-mahal-hotel,Taj Mahal Hotel,historical_map_label,en,HMAP-S003,1932,1932
+GMR-N016,landmark:ballard-pier,BALLARD PIER,historical_map_label,en,HMAP-S003,1932,1932
+GMR-N017,landmark:mahalaxmi-race-course,RACE COURSE,historical_map_label,en,HMAP-S003,1932,1932
+GMR-N018,landmark:hanging-gardens,HANGING GARDENS,historical_map_label,en,HMAP-S003,1932,1932
+GMR-N019,settlement:tardeo,TARDEO,historical_map_label,en,HMAP-S003,1932,1932
+GMR-N020,landmark:jijamata-udyan,VICTORIA GARDENS,historical_map_label,en,HMAP-S003,1932,1932
+GMR-N021,landmark:bhau-daji-lad-museum,Museum (Prince Albert),historical_map_label,en,HMAP-S003,1932,1932
+GMR-N022,water:bhandarwada-reservoir,Bhandarwada Tank,historical_map_label,en,HMAP-S003,1932,1932
+GMR-N023,settlement:umarkhadi,UMARKHADI,historical_map_label,en,HMAP-S003,1932,1932
+GMR-N024,landmark:shet-bunder-elephanta,SHET BUNDER,historical_map_label,en,HMAP-S003,1932,1932
+GMR-N025,settlement:gharapuri,Gharapuri,historical_map_label,en,HMAP-S003,1932,1932
+GMR-N026,settlement:gowari-wadala,Gowari,historical_map_label,en,HMAP-S003,1932,1932
+GMR-N027,settlement:bhoiwada,Bhoiwada,historical_map_label,en,HMAP-S003,1932,1932
+GMR-N028,hill:antop-hill,Antop Hill,historical_map_label,en,HMAP-S003,1932,1932
+GMR-N029,water:mahul-creek,MAHUL CREEK,historical_map_label,en,HMAP-S003,1932,1932
+GMR-N030,settlement:ambapada-mahul,Ambada,historical_map_label,en,HMAP-S003,1932,1932
+GMR-N031,landmark:pir-pau-dargah,PIR PAU'S DARGAH,historical_map_label,en,HMAP-S003,1932,1932
+GMR-N032,landcover:trombay-quarries,Quarry land,historical_map_label,en,HMAP-S003,1932,1932
+GMR-N033,settlement:waroda-bandra,Waroda,historical_map_label,en,HMAP-S003,1932,1932
+GMR-N034,landmark:mount-carmel-church-bandra,MOUNT CARMEL CHURCH,historical_map_label,en,HMAP-S003,1932,1932
+GMR-N035,water:gopi-tank-mahim,Gopi Tank,historical_map_label,en,HMAP-S003,1932,1932
+GMR-N036,landmark:shivaji-park,SHIVAJI PARK,historical_map_label,en,HMAP-S003,1932,1932
+GMR-N037,landcover:dharavi-tanneries,Tanneries,historical_map_label,en,HMAP-S003,1932,1932
+GMR-N038,settlement:agarwada-sion,Agarwada,historical_map_label,en,HMAP-S003,1932,1932
+GMR-N039,hill:rowli-hill,Rowli Hill,historical_map_label,en,HMAP-S003,1932,1932
+GMR-N040,settlement:chunabhatti,Chuna Bhatti,historical_map_label,en,HMAP-S003,1932,1932
+GMR-N041,landcover:salt-pans-sion-chunabhatti,Salt pans,historical_map_label,en,HMAP-S003,1932,1932
+GMR-N042,settlement:borla,Borle,historical_map_label,en,HMAP-S003,1932,1932
+GMR-N043,settlement:charai-chembur,Charai,historical_map_label,en,HMAP-S003,1932,1932
+GMR-N044,settlement:man-budruk-trombay,Man Budruk,historical_map_label,en,HMAP-S003,1932,1932
+GMR-N045,settlement:mandala-trombay,Mandala,historical_map_label,en,HMAP-S003,1932,1932
+GMR-N046,settlement:santacruz,SANTA CRUZ,historical_map_label,en,HMAP-S003,1932,1932
+GMR-N047,settlement:khar,Khar,historical_map_label,en,HMAP-S003,1932,1932
+GMR-N048,hill:pali-hill,Pali Hill,historical_map_label,en,HMAP-S003,1932,1932
+GMR-N049,settlement:kurmuri-kurla,Kurmuri,historical_map_label,en,HMAP-S003,1932,1932
+GMR-N050,settlement:halpada-kurla,Halpada,historical_map_label,en,HMAP-S003,1932,1932
+GMR-N051,hill:big-hogs-back,Big Hog's Back,historical_map_label,en,HMAP-S003,1932,1932
+GMR-N052,hill:calvary-hill,Calvary Hill,historical_map_label,en,HMAP-S003,1932,1932
+GMR-N053,settlement:ghatkopar,GHATKOPAR,historical_map_label,en,HMAP-S003,1932,1932
+GMR-N054,settlement:kirol-ghatkopar,Kirol,historical_map_label,en,HMAP-S003,1932,1932
+GMR-N055,landcover:salt-pans-ghatkopar-chembur,Salt pans,historical_map_label,en,HMAP-S003,1932,1932
+GMR-N056,water:thane-creek,THANA CREEK,historical_map_label,en,HMAP-S003,1932,1932
+GMR-N057,settlement:vile-parle,VILLE PARLE,historical_map_label,en,HMAP-S003,1932,1932
+GMR-N058,settlement:brahmanwada-vile-parle,Brahmanvada,historical_map_label,en,HMAP-S003,1932,1932
+GMR-N059,landmark:juhu-aerodrome,LANDING GROUND (Civil),historical_map_label,en,HMAP-S003,1932,1932
+GMR-N060,settlement:bamanpuri-chakala,Brahmanpuri,historical_map_label,en,HMAP-S003,1932,1932
+GMR-N061,settlement:saki,Saki,historical_map_label,en,HMAP-S003,1932,1932
+GMR-N062,hill:little-hogs-back,Little Hog's Back,historical_map_label,en,HMAP-S003,1932,1932
+GMR-N063,hill:powai-valley-hill,Pawai Valley Hill,historical_map_label,en,HMAP-S003,1932,1932

@@ -1,0 +1,1929 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8074,
+     18.8881
+    ]
+   },
+   "properties": {
+    "feature_id": "shore:colaba-point",
+    "feature_type": "headland",
+    "canonical_name": "Colaba Point",
+    "external_id": "GMR-G001",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C006",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8068,
+     18.8951
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:colaba-old-english-cemetery",
+    "feature_type": "burial_ground",
+    "canonical_name": "Old English Cemetery, Colaba",
+    "external_id": "GMR-G002",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C007",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8099,
+     18.8937
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:colaba-battery",
+    "feature_type": "battery",
+    "canonical_name": "Colaba Battery",
+    "external_id": "GMR-G003",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C008",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8183,
+     18.9042
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:colaba-agiary",
+    "feature_type": "fire_temple",
+    "canonical_name": "Parsi fire temple (agiary), Colaba",
+    "external_id": "GMR-G004",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C009",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.806,
+     18.907
+    ]
+   },
+   "properties": {
+    "feature_id": "shore:back-bay-reclamation",
+    "feature_type": "reclamation",
+    "canonical_name": "Back Bay reclamation (Churchgate to Colaba)",
+    "external_id": "GMR-G005",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C010",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8283,
+     18.9107
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:sassoon-dock",
+    "feature_type": "dock",
+    "canonical_name": "Sassoon Dock",
+    "external_id": "GMR-G006",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C012",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8504,
+     18.9181
+    ]
+   },
+   "properties": {
+    "feature_id": "shore:middle-ground",
+    "feature_type": "harbour_shoal",
+    "canonical_name": "Middle Ground",
+    "external_id": "GMR-G007",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C013",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.7937,
+     18.9403
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:raj-bhavan",
+    "feature_type": "government_house",
+    "canonical_name": "Raj Bhavan (Government House, Malabar Point)",
+    "external_id": "GMR-G008",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C022",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.82,
+     18.947
+    ]
+   },
+   "properties": {
+    "feature_id": "landcover:marine-lines-gymkhana-grounds",
+    "feature_type": "recreation_grounds",
+    "canonical_name": "Gymkhana grounds on the Marine Lines sea face",
+    "external_id": "GMR-G009",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C023",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8311,
+     18.9486
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:jama-masjid-mumbai",
+    "feature_type": "mosque",
+    "canonical_name": "Jama Masjid",
+    "external_id": "GMR-G010",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C043",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8356,
+     18.9475
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:crawford-market",
+    "feature_type": "market",
+    "canonical_name": "Crawford Market (Mahatma Jyotiba Phule Mandai)",
+    "external_id": "GMR-G011",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C044",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.845,
+     18.9512
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:victoria-dock",
+    "feature_type": "dock",
+    "canonical_name": "Victoria Dock",
+    "external_id": "GMR-G012",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C045",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8421,
+     18.9402
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:alexandra-dock",
+    "feature_type": "dock",
+    "canonical_name": "Alexandra Dock (Indira Dock)",
+    "external_id": "GMR-G013",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C046",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8375,
+     18.9319
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:town-hall-asiatic-society",
+    "feature_type": "public_building",
+    "canonical_name": "Town Hall (Asiatic Society)",
+    "external_id": "GMR-G014",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C047",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8336,
+     18.9327
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:flora-fountain",
+    "feature_type": "fountain",
+    "canonical_name": "Flora Fountain (Hutatma Chowk)",
+    "external_id": "GMR-G015",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C048",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8328,
+     18.9271
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:prince-of-wales-museum",
+    "feature_type": "museum",
+    "canonical_name": "Chhatrapati Shivaji Maharaj Vastu Sangrahalaya (Prince of Wales Museum)",
+    "external_id": "GMR-G016",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C049",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8333,
+     18.922
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:taj-mahal-hotel",
+    "feature_type": "hotel",
+    "canonical_name": "Taj Mahal Hotel",
+    "external_id": "GMR-G017",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C050",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8432,
+     18.932
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:ballard-pier",
+    "feature_type": "pier",
+    "canonical_name": "Ballard Pier",
+    "external_id": "GMR-G018",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C051",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8202,
+     18.9843
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:mahalaxmi-race-course",
+    "feature_type": "race_course",
+    "canonical_name": "Mahalaxmi Race Course",
+    "external_id": "GMR-G019",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C059",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8039,
+     18.9571
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:hanging-gardens",
+    "feature_type": "garden",
+    "canonical_name": "Hanging Gardens (Pherozeshah Mehta Gardens)",
+    "external_id": "GMR-G020",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C060",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.816,
+     18.9671
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:tardeo",
+    "feature_type": "locality",
+    "canonical_name": "Tardeo",
+    "external_id": "GMR-G021",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C061",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8365,
+     18.9783
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:jijamata-udyan",
+    "feature_type": "garden",
+    "canonical_name": "Jijamata Udyan (Victoria Gardens)",
+    "external_id": "GMR-G022",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C070",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8352,
+     18.9795
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:bhau-daji-lad-museum",
+    "feature_type": "museum",
+    "canonical_name": "Dr Bhau Daji Lad Museum (Victoria and Albert Museum)",
+    "external_id": "GMR-G023",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C071",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8421,
+     18.9658
+    ]
+   },
+   "properties": {
+    "feature_id": "water:bhandarwada-reservoir",
+    "feature_type": "reservoir",
+    "canonical_name": "Bhandarwada reservoir",
+    "external_id": "GMR-G024",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C072",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8373,
+     18.9589
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:umarkhadi",
+    "feature_type": "locality",
+    "canonical_name": "Umarkhadi",
+    "external_id": "GMR-G025",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C073",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.836,
+     18.984
+    ]
+   },
+   "properties": {
+    "feature_id": "landcover:central-mill-district",
+    "feature_type": "industrial_district",
+    "canonical_name": "Textile mill district of Byculla, Tardeo, Chinchpokli and Parel",
+    "external_id": "GMR-G026",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C074",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9294,
+     18.9661
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:shet-bunder-elephanta",
+    "feature_type": "landing_place",
+    "canonical_name": "Shet Bunder (Elephanta landing)",
+    "external_id": "GMR-G027",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C078",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9347,
+     18.9582
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:gharapuri",
+    "feature_type": "village",
+    "canonical_name": "Gharapuri",
+    "external_id": "GMR-G028",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C079",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8593,
+     19.0236
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:gowari-wadala",
+    "feature_type": "hamlet",
+    "canonical_name": "Gowari (Wadala)",
+    "external_id": "GMR-G029",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C094",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8477,
+     19.0042
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:bhoiwada",
+    "feature_type": "locality",
+    "canonical_name": "Bhoiwada",
+    "external_id": "GMR-G030",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C095",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8675,
+     19.0207
+    ]
+   },
+   "properties": {
+    "feature_id": "hill:antop-hill",
+    "feature_type": "hill",
+    "canonical_name": "Antop Hill",
+    "external_id": "GMR-G031",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C101",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8829,
+     19.0156
+    ]
+   },
+   "properties": {
+    "feature_id": "water:mahul-creek",
+    "feature_type": "creek",
+    "canonical_name": "Mahul Creek",
+    "external_id": "GMR-G032",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C102",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8913,
+     19.0115
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:ambapada-mahul",
+    "feature_type": "hamlet",
+    "canonical_name": "Ambapada (Mahul)",
+    "external_id": "GMR-G033",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C103",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9157,
+     18.9993
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:pir-pau-dargah",
+    "feature_type": "dargah",
+    "canonical_name": "Pir Pau Dargah",
+    "external_id": "GMR-G034",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C106",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9115,
+     19.0217
+    ]
+   },
+   "properties": {
+    "feature_id": "landcover:trombay-quarries",
+    "feature_type": "quarry",
+    "canonical_name": "Quarries on the Trombay hills",
+    "external_id": "GMR-G035",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C107",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.912,
+     19.012
+    ]
+   },
+   "properties": {
+    "feature_id": "landcover:trombay-hill-woodland",
+    "feature_type": "woodland",
+    "canonical_name": "Woodland and reserved forest on the Trombay hills",
+    "external_id": "GMR-G036",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C108",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.92,
+     19.003
+    ]
+   },
+   "properties": {
+    "feature_id": "shore:trombay-mudflats",
+    "feature_type": "mudflat",
+    "canonical_name": "Mudflats on the south and south-east shore of Trombay",
+    "external_id": "GMR-G037",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C109",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8261,
+     19.0541
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:waroda-bandra",
+    "feature_type": "hamlet",
+    "canonical_name": "Waroda (Waroda Road, Bandra West)",
+    "external_id": "GMR-G038",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C122",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8301,
+     19.0505
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:mount-carmel-church-bandra",
+    "feature_type": "church",
+    "canonical_name": "Mount Carmel Church, Bandra",
+    "external_id": "GMR-G039",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C123",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8403,
+     19.0311
+    ]
+   },
+   "properties": {
+    "feature_id": "water:gopi-tank-mahim",
+    "feature_type": "tank",
+    "canonical_name": "Gopi Tank, Mahim",
+    "external_id": "GMR-G040",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C124",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8375,
+     19.027
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:shivaji-park",
+    "feature_type": "park",
+    "canonical_name": "Shivaji Park",
+    "external_id": "GMR-G041",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C125",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8507,
+     19.0415
+    ]
+   },
+   "properties": {
+    "feature_id": "landcover:dharavi-tanneries",
+    "feature_type": "industrial_area",
+    "canonical_name": "Tanneries of Dharavi",
+    "external_id": "GMR-G042",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C126",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.841,
+     19.035
+    ]
+   },
+   "properties": {
+    "feature_id": "landcover:mahim-dadar-palm-groves",
+    "feature_type": "palm_grove",
+    "canonical_name": "Palm groves of Mahim, Matunga West and Dadar",
+    "external_id": "GMR-G043",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C127",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.846,
+     19.056
+    ]
+   },
+   "properties": {
+    "feature_id": "landcover:mahim-creek-marshes",
+    "feature_type": "marsh",
+    "canonical_name": "Marshes along the Mahim creek",
+    "external_id": "GMR-G044",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C128",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8628,
+     19.0384
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:agarwada-sion",
+    "feature_type": "hamlet",
+    "canonical_name": "Agarwada (Sion)",
+    "external_id": "GMR-G045",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C138",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8699,
+     19.035
+    ]
+   },
+   "properties": {
+    "feature_id": "hill:rowli-hill",
+    "feature_type": "hill",
+    "canonical_name": "Rowli Hill (Raoli)",
+    "external_id": "GMR-G046",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C139",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8765,
+     19.0519
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:chunabhatti",
+    "feature_type": "locality",
+    "canonical_name": "Chunabhatti",
+    "external_id": "GMR-G047",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C140",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.875,
+     19.038
+    ]
+   },
+   "properties": {
+    "feature_id": "landcover:salt-pans-sion-chunabhatti",
+    "feature_type": "salt_pans",
+    "canonical_name": "Salt pans between Sion, Chunabhatti and Trombay",
+    "external_id": "GMR-G048",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C141",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9076,
+     19.0484
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:borla",
+    "feature_type": "village",
+    "canonical_name": "Borla",
+    "external_id": "GMR-G049",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C147",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.896,
+     19.052
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:charai-chembur",
+    "feature_type": "hamlet",
+    "canonical_name": "Charai (Chembur)",
+    "external_id": "GMR-G050",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C148",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9259,
+     19.0392
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:man-budruk-trombay",
+    "feature_type": "village",
+    "canonical_name": "Man Budruk (Trombay)",
+    "external_id": "GMR-G051",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C149",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9376,
+     19.0424
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:mandala-trombay",
+    "feature_type": "village",
+    "canonical_name": "Mandala",
+    "external_id": "GMR-G052",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C155",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8446,
+     19.082
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:santacruz",
+    "feature_type": "locality",
+    "canonical_name": "Santacruz",
+    "external_id": "GMR-G053",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C163",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8382,
+     19.0665
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:khar",
+    "feature_type": "locality",
+    "canonical_name": "Khar",
+    "external_id": "GMR-G054",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C164",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8295,
+     19.067
+    ]
+   },
+   "properties": {
+    "feature_id": "hill:pali-hill",
+    "feature_type": "hill",
+    "canonical_name": "Pali Hill",
+    "external_id": "GMR-G055",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C165",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.832,
+     19.088
+    ]
+   },
+   "properties": {
+    "feature_id": "landcover:juhu-marshes",
+    "feature_type": "marsh",
+    "canonical_name": "Marshes behind Juhu",
+    "external_id": "GMR-G056",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C166",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.835,
+     19.07
+    ]
+   },
+   "properties": {
+    "feature_id": "landcover:bandra-khar-palm-groves",
+    "feature_type": "palm_grove",
+    "canonical_name": "Gardens and palm groves of Pali, Khar and Santacruz",
+    "external_id": "GMR-G057",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C167",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8856,
+     19.0838
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:kurmuri-kurla",
+    "feature_type": "hamlet",
+    "canonical_name": "Kurmuri (Kurla; modern name not found)",
+    "external_id": "GMR-G058",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C171",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8848,
+     19.0778
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:halpada-kurla",
+    "feature_type": "hamlet",
+    "canonical_name": "Halpada (Kurla; modern name not found, possibly Halav Pool)",
+    "external_id": "GMR-G059",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C172",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8879,
+     19.0926
+    ]
+   },
+   "properties": {
+    "feature_id": "hill:big-hogs-back",
+    "feature_type": "hill",
+    "canonical_name": "Big Hog's Back",
+    "external_id": "GMR-G060",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C173",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8935,
+     19.0879
+    ]
+   },
+   "properties": {
+    "feature_id": "hill:calvary-hill",
+    "feature_type": "hill",
+    "canonical_name": "Calvary Hill",
+    "external_id": "GMR-G061",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C174",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.901,
+     19.0843
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:ghatkopar",
+    "feature_type": "locality",
+    "canonical_name": "Ghatkopar",
+    "external_id": "GMR-G062",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C175",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.896,
+     19.0811
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:kirol-ghatkopar",
+    "feature_type": "village",
+    "canonical_name": "Kirol (Ghatkopar)",
+    "external_id": "GMR-G063",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C176",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.912,
+     19.07
+    ]
+   },
+   "properties": {
+    "feature_id": "landcover:salt-pans-ghatkopar-chembur",
+    "feature_type": "salt_pans",
+    "canonical_name": "Salt pans between Ghatkopar and Chembur",
+    "external_id": "GMR-G064",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C177",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.92,
+     19.08
+    ]
+   },
+   "properties": {
+    "feature_id": "landcover:thane-creek-marshes",
+    "feature_type": "marsh",
+    "canonical_name": "Marshes along the Thane creek",
+    "external_id": "GMR-G065",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C178",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.939,
+     19.067
+    ]
+   },
+   "properties": {
+    "feature_id": "water:thane-creek",
+    "feature_type": "creek",
+    "canonical_name": "Thane Creek",
+    "external_id": "GMR-G066",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C179",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.947,
+     19.053
+    ]
+   },
+   "properties": {
+    "feature_id": "landcover:salt-pans-mandala",
+    "feature_type": "salt_pans",
+    "canonical_name": "Salt pans north-east of Mandala",
+    "external_id": "GMR-G067",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C180",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8463,
+     19.0997
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:vile-parle",
+    "feature_type": "locality",
+    "canonical_name": "Vile Parle",
+    "external_id": "GMR-G068",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C183",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8565,
+     19.1031
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:brahmanwada-vile-parle",
+    "feature_type": "hamlet",
+    "canonical_name": "Brahmanwada (Vile Parle; possibly modern Bamanwada)",
+    "external_id": "GMR-G069",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C184",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8325,
+     19.097
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:juhu-aerodrome",
+    "feature_type": "aerodrome",
+    "canonical_name": "Juhu Aerodrome",
+    "external_id": "GMR-G070",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C185",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8662,
+     19.1084
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:bamanpuri-chakala",
+    "feature_type": "hamlet",
+    "canonical_name": "Bamanpuri (Chakala; probable modern name)",
+    "external_id": "GMR-G071",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C190",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8884,
+     19.1052
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:saki",
+    "feature_type": "village",
+    "canonical_name": "Saki (Saki Naka)",
+    "external_id": "GMR-G072",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C191",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.893,
+     19.0997
+    ]
+   },
+   "properties": {
+    "feature_id": "hill:little-hogs-back",
+    "feature_type": "hill",
+    "canonical_name": "Little Hog's Back",
+    "external_id": "GMR-G073",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C192",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8976,
+     19.1085
+    ]
+   },
+   "properties": {
+    "feature_id": "hill:powai-valley-hill",
+    "feature_type": "hill",
+    "canonical_name": "Powai Valley Hill",
+    "external_id": "GMR-G074",
+    "source_id": "HMAP-S003",
+    "claim_id": "GMR-C193",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1932,
+    "attested_to": 1932,
+    "horizontal_uncertainty_m": 100.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  }
+ ]
+}

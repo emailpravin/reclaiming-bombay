@@ -11,7 +11,7 @@ were not used to fit them, which the internal RMS figures do not.
 |---|---|---|---|
 | Dickinson 1812-16 | 31 m (4 unnamed controls) | 50-130 m south of Worli and Parel; 360-400 m at Sion and Riwa | Usable south of about Worli-Parel. North of that, positions need about 400 m uncertainty. Bandra is not on the map. |
 | Admiralty 2621, 1879 | 96 m (5 controls) | 60-270 m; features in the north drawn consistently west of their true site | Usable with about 300 m uncertainty. |
-| Survey of India guide, 1933 | not available (MapWarper) | 30-60 m at nine sites | Best-aligned map in the spine. Use as the geometric reference between the maps. |
+| Survey of India guide, 1923-1932 | 43.6 m (21 controls, Princeton scan) | 12-66 m leave-one-out; 32 m at a held-out check | Best-aligned map in the spine. Use as the geometric reference between the maps. (Revised 2026-12-09: the MapWarper copy first checked here at 30-60 m was replaced by the Princeton scan.) |
 | AMS NE 43-1, 1954 | 75.5 m (7 controls) | 450-700 m; four of seven control pixels were not on the named features | Georeference fails. Labels can be read for presence; positions must not be used until it is redone. |
 
 Consequences for existing work:

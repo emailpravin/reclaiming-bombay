@@ -20,7 +20,7 @@ It does not claim metre-scale historical coastlines.
 | 1764 Bellin | Early island identity, separation and broad regional relationships | Schematic and distorted; do not measure shoreline, bearing or distance |
 | 1812-16 Dickinson | Bombay Island land/water form after early causeway works | Later printed reproduction; limited Salsette coverage |
 | 1864-79 Admiralty | Harbour, shoals, creek mouths, islands and the Mahim causeway era | Hydrographic purpose; mixed survey/correction dates |
-| 1933 guide map | Roads, railways, urban footprint and interwar reclamation | 1945 reprint; research-use scan is not redistributed |
+| 1933 guide map | Roads, railways, urban footprint and interwar reclamation | 1923 base with additions to 1932; Princeton high-resolution scan, not redistributed |
 | 1954 AMS inset | Mid-century shoreline and regional transport topology | Duplicate versos; approximate 1:50,000 scale |
 | 2026 Sentinel/OSM | Present shoreline check and modern change mask | Tide and ongoing reclamation; not historical evidence |
 

@@ -12,7 +12,7 @@ The Bombay island grid is framed on the extent of the georeferenced 1812-16 surv
 ## How it is computed
 
 - **Localities:** 152 modern localities: Voronoi cells around OpenStreetMap `place=suburb|quarter|village|town` points (frozen `data/raw/modern/osm_localities_2026-12-09.json`), clipped to modern land derived from the frozen OSM coastline and the project's selectable area. Same-name places far apart are qualified by their nearest other locality.
-- **Placing a claim:** a claim counts in every locality its feature is placed in, and in every period its dates overlap. A feature is placed by its geometry; a point just off modern land goes to the nearest locality within its own position uncertainty; a feature without geometry is placed through its part-of links, then its recorded modern area, then the evidence map layer of its contribution. Placement counts: geometry 215, nearest_within_uncertainty 17, modern_area_name 9, part_of_relation 5, contribution_evidence_layer 3. A claim without dates takes the span of its feature's states from the same contribution; otherwise it is undated.
+- **Placing a claim:** a claim counts in every locality its feature is placed in, and in every period its dates overlap. A feature is placed by its geometry; a point just off modern land goes to the nearest locality within its own position uncertainty; a feature without geometry is placed through its part-of links, then its recorded modern area, then the evidence map layer of its contribution. Placement counts: geometry 282, nearest_within_uncertainty 21, modern_area_name 11, part_of_relation 5, contribution_evidence_layer 3. A claim without dates takes the span of its feature's states from the same contribution; otherwise it is undated.
 - **Scoring a cell:** `none` = no claims; `speculative` = speculative or lead only; `plausible` = plausible reconstruction; `single_source` = documented, one source; `corroborated` = documented, two or more sources. 'Documented' includes strongly inferred. Sources are counted by source record, which is not the same as independence.
 - **Caveats:** a region-wide feature (such as the soil map) touches every locality, so broad themes look better covered than local detail. Voronoi cells only approximate locality extents: a place can land in a neighbouring cell (for example the gazetteer's Wadala point falls in Matunga East). Long lines, such as railways and schematic roads, count in every locality they cross.
 
@@ -22,12 +22,12 @@ Each cell: localities with documented evidence (corroborated) / localities with 
 
 | Theme | before 1534 | 1534-1660 | 1661-1799 | 1800-1849 | 1850-1899 | 1900-1954 | 1955-now | undated |
 |---|---|---|---|---|---|---|---|---|
-| Settlements | 0 (0) / 0 | 14 (3) / 31 | 10 (4) / 31 | 22 (9) / 24 | 26 (2) / 26 | 0 (0) / 6 | 50 (8) / 50 | 7 (0) / 8 |
-| Landmarks and heritage | 6 (1) / 6 | 12 (4) / 15 | 12 (5) / 16 | 20 (5) / 21 | 18 (5) / 18 | 1 (0) / 1 | 23 (9) / 23 | 0 (0) / 0 |
+| Settlements | 0 (0) / 0 | 14 (3) / 31 | 10 (4) / 31 | 22 (9) / 24 | 26 (2) / 26 | 43 (0) / 45 | 50 (8) / 50 | 7 (0) / 8 |
+| Landmarks and heritage | 6 (1) / 6 | 12 (4) / 15 | 12 (5) / 16 | 20 (5) / 21 | 18 (5) / 18 | 28 (1) / 28 | 23 (9) / 23 | 0 (0) / 0 |
 | Transport | 0 (0) / 0 | 0 (0) / 0 | 1 (1) / 1 | 31 (1) / 31 | 30 (1) / 30 | 25 (25) / 25 | 0 (0) / 0 | 0 (0) / 0 |
-| Coast and water | 0 (0) / 0 | 0 (0) / 0 | 1 (0) / 1 | 10 (4) / 10 | 15 (4) / 15 | 3 (0) / 3 | 0 (0) / 0 | 0 (0) / 0 |
-| Land use and livelihood | 0 (0) / 0 | 2 (0) / 2 | 2 (2) / 2 | 5 (0) / 5 | 9 (0) / 9 | 0 (0) / 0 | 0 (0) / 0 | 0 (0) / 0 |
-| Geology, soils and terrain | 0 (0) / 0 | 0 (0) / 0 | 1 (0) / 1 | 3 (1) / 3 | 3 (1) / 3 | 0 (0) / 0 | 0 (0) / 0 | 152 (152) / 152 |
+| Coast and water | 0 (0) / 0 | 0 (0) / 0 | 1 (0) / 1 | 10 (4) / 10 | 15 (4) / 15 | 16 (0) / 16 | 0 (0) / 0 | 0 (0) / 0 |
+| Land use and livelihood | 0 (0) / 0 | 2 (0) / 2 | 2 (2) / 2 | 5 (0) / 5 | 9 (0) / 9 | 14 (0) / 14 | 0 (0) / 0 | 0 (0) / 0 |
+| Geology, soils and terrain | 0 (0) / 0 | 0 (0) / 0 | 1 (0) / 1 | 3 (1) / 3 | 3 (1) / 3 | 9 (0) / 9 | 0 (0) / 0 | 152 (152) / 152 |
 
 ## Best-covered localities
 
@@ -35,27 +35,27 @@ Localities ranked by the number of theme-period cells with documented evidence.
 
 | Locality | Documented cells | Corroborated cells | Claims |
 |---|---|---|---|
-| Mahim | 18 | 14 | 105 |
-| Bandra West | 16 | 10 | 115 |
-| Fort | 16 | 9 | 68 |
-| Colaba | 15 | 2 | 41 |
-| Malabar Hill | 14 | 9 | 44 |
-| Sion East | 14 | 7 | 41 |
-| Girgaon | 12 | 4 | 26 |
-| Worli | 12 | 2 | 29 |
-| Sewri | 11 | 3 | 28 |
-| Kherwadi | 10 | 5 | 23 |
-| Matunga West | 10 | 4 | 24 |
-| Lower Parel | 10 | 3 | 31 |
-| Dharavi | 10 | 2 | 22 |
-| Gamdevi | 9 | 4 | 22 |
-| Kalbadevi | 9 | 3 | 24 |
+| Mahim | 20 | 14 | 111 |
+| Bandra West | 18 | 10 | 124 |
+| Malabar Hill | 18 | 9 | 52 |
+| Colaba | 18 | 2 | 56 |
+| Fort | 17 | 10 | 83 |
+| Sion East | 17 | 7 | 46 |
+| Worli | 15 | 2 | 33 |
+| Sewri | 14 | 3 | 32 |
+| Girgaon | 13 | 4 | 27 |
+| Matunga West | 13 | 4 | 27 |
+| Dharavi | 13 | 2 | 25 |
+| Kherwadi | 11 | 5 | 24 |
+| Lower Parel | 11 | 3 | 32 |
+| Tulsi Wadi | 11 | 2 | 24 |
+| Gamdevi | 10 | 4 | 24 |
 
-## Localities with no claims outside geology (63 of 152)
+## Localities with no claims outside geology (56 of 152)
 
 The geology and soil maps cover every locality, so they are left out here.
 
-Anand Nagar, Anushakti Nagar, Asalpha, Bandra East, Bandra Kurla Complex, Bangur Nagar, Bhandup West, Bhayander Pada, Bhayander West, Borivali East, Chheda Nagar, Dadabhai Naoroji Nagar, Dahisar East, Dindoshi, Dongaripada, Ghatkopar, Ghatkopar East, Ghatkopar West, Golibar, Gorai (Charkop), Govandi East, Kandivali East, Kandivali West, Kashimira, Kokanipada, Kopri, Kurla East, Kurla West, Lokmanya Nagar, Mahavir Nagar, Malad East, Malad West, Manpada, Mira, Mogharpada, Morva, Mulund Colony, Mulund West, Murdha, Naupada, Orlem, Oshiwara, Owale, Panch Pakadi, Pawar Nagar, Poisar, Prabhadevi, Rai, Sai Baba Nagar, Shimpoli, Shivai Nagar, Shree Nagar, Sonapur, Uran, Uthalsar, Vartak Nagar, Vasant Vihar, Vidya Vihar East, Vikhroli East, Vikhroli West, Wadala, Wagle Industrial Estate, Yeoor
+Anand Nagar, Asalpha, Bandra East, Bandra Kurla Complex, Bangur Nagar, Bhandup West, Bhayander Pada, Bhayander West, Borivali East, Dadabhai Naoroji Nagar, Dahisar East, Dindoshi, Dongaripada, Ghatkopar East, Gorai (Charkop), Govandi East, Kandivali East, Kandivali West, Kashimira, Kokanipada, Kopri, Kurla West, Lokmanya Nagar, Mahavir Nagar, Malad East, Malad West, Manpada, Mira, Mogharpada, Morva, Mulund Colony, Mulund West, Murdha, Naupada, Orlem, Oshiwara, Owale, Panch Pakadi, Pawar Nagar, Poisar, Prabhadevi, Rai, Sai Baba Nagar, Shimpoli, Shivai Nagar, Shree Nagar, Sonapur, Uran, Uthalsar, Vartak Nagar, Vasant Vihar, Vidya Vihar East, Vikhroli East, Vikhroli West, Wagle Industrial Estate, Yeoor
 
 ## Modelled but thinly evidenced
 
@@ -121,21 +121,21 @@ Features present in a dated snapshot whose locality-theme-period cell has no doc
 
 ## Claims not placed on the map
 
-Unplaced features: `architecture:bandra-domestic-roofs`, `landcover:bandra-agriculture`, `landcover:bandra-lowlands`, `landcover:mahim-tidal-margin`, `landmark:esplanade-juma-mosque`, `landmark:kondivite-portuguese-church-ruins`, `landmark:original-juma-mosque-dongri`, `landmark:raghunathrao-tower-malabar-point`, `landscape:mahim-river-c1850`, `route:bandra-mahim-crossing`, `route:lands-end-mount-mary-connection`, `settlement:pali-mount-mary-chimbai-sector`, `water:back-bay`
+Unplaced features: `architecture:bandra-domestic-roofs`, `landcover:bandra-agriculture`, `landcover:bandra-lowlands`, `landcover:mahim-tidal-margin`, `landmark:esplanade-juma-mosque`, `landmark:kondivite-portuguese-church-ruins`, `landmark:original-juma-mosque-dongri`, `landmark:raghunathrao-tower-malabar-point`, `landscape:mahim-river-c1850`, `route:bandra-mahim-crossing`, `route:lands-end-mount-mary-connection`, `settlement:pali-mount-mary-chimbai-sector`, `shore:middle-ground`, `water:back-bay`
 
 | Reason | Theme | Claims |
 |---|---|---|
-| no geometry | coast_water | 1 |
+| no geometry | coast_water | 2 |
 | no geometry | land_use | 6 |
 | no geometry | landmarks | 7 |
 | no geometry | settlements | 1 |
 | no geometry | transport | 2 |
 | no geometry | unassigned | 2 |
-| outside scope | coast_water | 2 |
+| outside scope | coast_water | 4 |
 
 ## Dating basis of claims
 
-Own dates: 590; from feature states: 89; undated: 22.
+Own dates: 783; from feature states: 89; undated: 22.
 
 ## Inputs
 

@@ -26,7 +26,7 @@ Ten new links on Bombay island, plus map attestations for two existing routes.
 ## Rules used
 
 - **A map dates a link only to the map's own date.** A link is present between the first and last map that shows it. Earlier or later presence needs other evidence. So the 1640 snapshot gets none of these links, and the 1850 snapshot gets the roads, the Sion Causeway and Hornby Vellard, but not the railways or the Colaba Causeway.
-- **Map dates:** Dickinson survey = 1816 (survey 1812–16), Admiralty 2621 = 1879 (corrected issue), Survey of India guide = 1933, AMS NE 43-1 = 1954.
+- **Map dates:** Dickinson survey = 1816 (survey 1812–16), Admiralty 2621 = 1879 (corrected issue), Survey of India guide = 1932 (1923 base with additions to 1932; revised 2026-12-09), AMS NE 43-1 = 1954.
 - **Roads are schematic.** Each is a straight line through the model's own point for each named node (`via_nodes`), read from the canonical model at build time. Tracing roads off the scans would carry 100–250 m of error and add nothing to a view.
 - **Engineered structures are traced.** Causeways, the vellard and the railways have vertices read off the georeferenced map crops. The map used is in `traced_on`; uncertainty is set at 200 m (georeferencing RMS plus reading error).
 - **The Dickinson scan's red overprint is excluded.** It marks 1816–1890 reclamations added to the 1893 reprint.

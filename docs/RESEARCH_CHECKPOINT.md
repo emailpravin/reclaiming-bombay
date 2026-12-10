@@ -47,8 +47,14 @@ existing features and 36 new labelled features (localities, landmarks, shore
 features, land use, hills), each with a 1816-only state. Also done: the Admiralty
 1879 chart (`dated-map-reading-1879`, reviewed 2026-12-09): 111 claims dated
 1879, 28 new labelled features, and first dated checks for Bandra, Khar,
-Santacruz, Kalina, Kurla, Chembur and Trombay. Next: the 1933 guide map, then
-the 1954 map (labels only).
+Santacruz, Kalina, Kurla, Chembur and Trombay. Also done: the Survey of India
+guide map (`dated-map-reading-1933`, reviewed 2026-12-09), read on the
+high-resolution Princeton scan j9602243j, which the project georeferenced (21
+controls, affine, about 44 m RMS) and which replaced the MapWarper copy in the
+spine. The sheet is the 1923 Development Department map with additions to 1932,
+so its claims are dated 1932 (spine and transport package updated): 193 claims
+and 74 new features. Next: the 1954 map (labels only, until it is
+re-georeferenced).
 
 Open map-reading items: the 1893 reprint of the 1812-16 survey carries later
 black-ink additions (the Mint, c.1824-29; possibly the "New Causeway" and a
@@ -58,6 +64,10 @@ three illegible labels near Sion; modern names for the Worli pakhadis. From
 the 1879 chart: "Panzua" between Chuim and Mala, "Cheeria", "Gowane",
 "Mingoot" and "Mandly" unresolved; modern names for Jambual (Trombay) and
 Naupada (Bandra); whether Hog Island (Nhava) stays in the project area.
+From the 1932 map: whether the gazetteer's Kolivery record is a separate place,
+now that Kole Kalyan is identified as Kalina; modern names for Kurmuri and
+Halpada (Kurla); Fort George's 1932 label by the Castle conflicts with the
+1812-16 and 1879 positions at the St George's Hospital site (both kept).
 
 Open map items: re-georeference AMS 1954 with controls on named features;
 re-point the transport package's duplicate map sources (TML-S001 to S004) to

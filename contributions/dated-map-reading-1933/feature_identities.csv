@@ -1,0 +1,75 @@
+feature_id,modern_name,area,historical_area,part_of,notes
+shore:colaba-point,Colaba Point,Colaba,,,Added from the 1933 guide map reading.
+landmark:colaba-old-english-cemetery,"Old English Cemetery, Colaba",Colaba,,,Added from the 1933 guide map reading.
+landmark:colaba-battery,Colaba Battery,Colaba,,,Added from the 1933 guide map reading.
+landmark:colaba-agiary,"Parsi fire temple (agiary), Colaba",Colaba,,,Added from the 1933 guide map reading.
+shore:back-bay-reclamation,Back Bay reclamation (Churchgate to Colaba),Churchgate and Cuffe Parade,,,Added from the 1933 guide map reading.
+landmark:sassoon-dock,Sassoon Dock,Colaba,,,Added from the 1933 guide map reading.
+shore:middle-ground,Middle Ground,Bombay Harbour,,,Added from the 1933 guide map reading.
+landmark:raj-bhavan,"Raj Bhavan (Government House, Malabar Point)",Malabar Hill,,,Added from the 1933 guide map reading.
+landcover:marine-lines-gymkhana-grounds,Gymkhana grounds on the Marine Lines sea face,Marine Lines,,,Added from the 1933 guide map reading.
+landmark:jama-masjid-mumbai,Jama Masjid,Kalbadevi,,,Added from the 1933 guide map reading.
+landmark:crawford-market,Crawford Market (Mahatma Jyotiba Phule Mandai),Fort,,,Added from the 1933 guide map reading.
+landmark:victoria-dock,Victoria Dock,Masjid Bunder,,,Added from the 1933 guide map reading.
+landmark:alexandra-dock,Alexandra Dock (Indira Dock),Ballard Estate,,,Added from the 1933 guide map reading.
+landmark:town-hall-asiatic-society,Town Hall (Asiatic Society),Fort,,,Added from the 1933 guide map reading.
+landmark:flora-fountain,Flora Fountain (Hutatma Chowk),Fort,,,Added from the 1933 guide map reading.
+landmark:prince-of-wales-museum,Chhatrapati Shivaji Maharaj Vastu Sangrahalaya (Prince of Wales Museum),Fort,,,Added from the 1933 guide map reading.
+landmark:taj-mahal-hotel,Taj Mahal Hotel,Colaba,,,Added from the 1933 guide map reading.
+landmark:ballard-pier,Ballard Pier,Ballard Estate,,,Added from the 1933 guide map reading.
+landmark:mahalaxmi-race-course,Mahalaxmi Race Course,Mahalaxmi,,,Added from the 1933 guide map reading.
+landmark:hanging-gardens,Hanging Gardens (Pherozeshah Mehta Gardens),Malabar Hill,,,Added from the 1933 guide map reading.
+settlement:tardeo,Tardeo,Tardeo,,,Added from the 1933 guide map reading.
+landmark:jijamata-udyan,Jijamata Udyan (Victoria Gardens),Byculla,,,Added from the 1933 guide map reading.
+landmark:bhau-daji-lad-museum,Dr Bhau Daji Lad Museum (Victoria and Albert Museum),Byculla,,,Added from the 1933 guide map reading.
+water:bhandarwada-reservoir,Bhandarwada reservoir,Dongri,,,Added from the 1933 guide map reading.
+settlement:umarkhadi,Umarkhadi,Dongri,,,Added from the 1933 guide map reading.
+landcover:central-mill-district,"Textile mill district of Byculla, Tardeo, Chinchpokli and Parel",Byculla to Parel,,,Added from the 1933 guide map reading.
+landmark:shet-bunder-elephanta,Shet Bunder (Elephanta landing),Elephanta,,,Added from the 1933 guide map reading.
+settlement:gharapuri,Gharapuri,Elephanta,,,Added from the 1933 guide map reading.
+settlement:gowari-wadala,Gowari (Wadala),Wadala,,,Added from the 1933 guide map reading.
+settlement:bhoiwada,Bhoiwada,Parel,,,Added from the 1933 guide map reading.
+hill:antop-hill,Antop Hill,Antop Hill,,,Added from the 1933 guide map reading.
+water:mahul-creek,Mahul Creek,Mahul,,,Added from the 1933 guide map reading.
+settlement:ambapada-mahul,Ambapada (Mahul),Mahul,,,Added from the 1933 guide map reading.
+landmark:pir-pau-dargah,Pir Pau Dargah,Trombay,,,Added from the 1933 guide map reading.
+landcover:trombay-quarries,Quarries on the Trombay hills,Trombay,,,Added from the 1933 guide map reading.
+landcover:trombay-hill-woodland,Woodland and reserved forest on the Trombay hills,Trombay,,,Added from the 1933 guide map reading.
+shore:trombay-mudflats,Mudflats on the south and south-east shore of Trombay,Trombay,,,Added from the 1933 guide map reading.
+settlement:waroda-bandra,"Waroda (Waroda Road, Bandra West)",Bandra West,,,Added from the 1933 guide map reading.
+landmark:mount-carmel-church-bandra,"Mount Carmel Church, Bandra",Bandra West,,,Added from the 1933 guide map reading.
+water:gopi-tank-mahim,"Gopi Tank, Mahim",Mahim,,,Added from the 1933 guide map reading.
+landmark:shivaji-park,Shivaji Park,Dadar West,,,Added from the 1933 guide map reading.
+landcover:dharavi-tanneries,Tanneries of Dharavi,Dharavi,,,Added from the 1933 guide map reading.
+landcover:mahim-dadar-palm-groves,"Palm groves of Mahim, Matunga West and Dadar",Mahim and Dadar,,,Added from the 1933 guide map reading.
+landcover:mahim-creek-marshes,Marshes along the Mahim creek,Bandra East and Dharavi,,,Added from the 1933 guide map reading.
+settlement:agarwada-sion,Agarwada (Sion),Sion,,,Added from the 1933 guide map reading.
+hill:rowli-hill,Rowli Hill (Raoli),Antop Hill and Sion,,,Added from the 1933 guide map reading.
+settlement:chunabhatti,Chunabhatti,Chunabhatti,,,Added from the 1933 guide map reading.
+landcover:salt-pans-sion-chunabhatti,"Salt pans between Sion, Chunabhatti and Trombay",Sion and Chunabhatti,,,Added from the 1933 guide map reading.
+settlement:borla,Borla,Chembur,,,Added from the 1933 guide map reading.
+settlement:charai-chembur,Charai (Chembur),Chembur,,,Added from the 1933 guide map reading.
+settlement:man-budruk-trombay,Man Budruk (Trombay),Mankhurd,,,Added from the 1933 guide map reading.
+settlement:mandala-trombay,Mandala,Mankhurd,,,Added from the 1933 guide map reading.
+settlement:santacruz,Santacruz,Santacruz,,,Added from the 1933 guide map reading.
+settlement:khar,Khar,Khar,,,Added from the 1933 guide map reading.
+hill:pali-hill,Pali Hill,Bandra West,,,Added from the 1933 guide map reading.
+landcover:juhu-marshes,Marshes behind Juhu,Juhu and Santacruz West,,,Added from the 1933 guide map reading.
+landcover:bandra-khar-palm-groves,"Gardens and palm groves of Pali, Khar and Santacruz",Bandra and Khar,,,Added from the 1933 guide map reading.
+settlement:kurmuri-kurla,Kurmuri (Kurla; modern name not found),Kurla,,,Added from the 1933 guide map reading.
+settlement:halpada-kurla,"Halpada (Kurla; modern name not found, possibly Halav Pool)",Kurla,,,Added from the 1933 guide map reading.
+hill:big-hogs-back,Big Hog's Back,Ghatkopar and Kurla,,,Added from the 1933 guide map reading.
+hill:calvary-hill,Calvary Hill,Kurla,,,Added from the 1933 guide map reading.
+settlement:ghatkopar,Ghatkopar,Ghatkopar,,,Added from the 1933 guide map reading.
+settlement:kirol-ghatkopar,Kirol (Ghatkopar),Ghatkopar West,,,Added from the 1933 guide map reading.
+landcover:salt-pans-ghatkopar-chembur,Salt pans between Ghatkopar and Chembur,Chembur,,,Added from the 1933 guide map reading.
+landcover:thane-creek-marshes,Marshes along the Thane creek,Chembur and Mankhurd,,,Added from the 1933 guide map reading.
+water:thane-creek,Thane Creek,Thane Creek,,,Added from the 1933 guide map reading.
+landcover:salt-pans-mandala,Salt pans north-east of Mandala,Mankhurd,,,Added from the 1933 guide map reading.
+settlement:vile-parle,Vile Parle,Vile Parle,,,Added from the 1933 guide map reading.
+settlement:brahmanwada-vile-parle,Brahmanwada (Vile Parle; possibly modern Bamanwada),Vile Parle East,,,Added from the 1933 guide map reading.
+landmark:juhu-aerodrome,Juhu Aerodrome,Juhu,,,Added from the 1933 guide map reading.
+settlement:bamanpuri-chakala,Bamanpuri (Chakala; probable modern name),"J B Nagar, Andheri East",,,Added from the 1933 guide map reading.
+settlement:saki,Saki (Saki Naka),Saki Naka,,,Added from the 1933 guide map reading.
+hill:little-hogs-back,Little Hog's Back,Kurla,,,Added from the 1933 guide map reading.
+hill:powai-valley-hill,Powai Valley Hill,Powai,,,Added from the 1933 guide map reading.
