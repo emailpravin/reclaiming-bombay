@@ -140,16 +140,16 @@
     "canonical_catalog": {
       "counts": {
         "source": 113,
-        "feature": 377,
-        "feature_external_id": 443,
-        "feature_state": 530,
-        "claim": 1019,
-        "claim_source": 1039,
-        "model_decision": 254,
-        "geometry_registry": 443
+        "feature": 378,
+        "feature_external_id": 444,
+        "feature_state": 531,
+        "claim": 1020,
+        "claim_source": 1040,
+        "model_decision": 255,
+        "geometry_registry": 444
       },
-      "expected_external_id_count": 443,
-      "expected_claim_count": 1019,
+      "expected_external_id_count": 444,
+      "expected_claim_count": 1020,
       "additional_contributions": {
         "bandra-1640-1700-deep-research": {
           "features": 0,
@@ -186,6 +186,10 @@
         "dated-shorelines": {
           "features": 3,
           "claims": 2
+        },
+        "dated-shorelines-1816": {
+          "features": 1,
+          "claims": 1
         },
         "foundational-geology-soils": {
           "features": 0,

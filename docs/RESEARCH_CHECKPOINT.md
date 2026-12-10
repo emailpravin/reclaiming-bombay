@@ -82,9 +82,14 @@ Also done (reviewed 2026-12-10): dated shorelines from the colour maps
 guide map (40.9 km2 over 1640 water, tidal ground or creek, from 1932) and the
 1954 inset (34.7 km2, from 1954; the 1932 land continues outside the inset).
 Marsh stays marsh; the 1954 inset converts marsh or salt pans only where 1932
-shows land. Open: hand tracing of the 1816 and 1879 coastlines (colour
-extraction and sea flood-fill both failed on them), so 1816-1931 snapshots
-still use the 1640 shoreline apart from local overrides. The canonical
+shows land.
+Also done (reviewed 2026-12-10): the 1816 coastline (`dated-shorelines-1816`),
+hand traced on the raw scan (145 vertices) and placed by its own ten-point
+affine fit (81 m RMS, leave-one-out median 106 m; the spine raster is
+unchanged). Traced island 49.3 km² against the survey's stated 20 sq mi
+(51.8 km²). Adds 17.0 km² of land from 1816 to 1931, mostly the Flats
+("Rice Grounds", land cover rice field). Open: hand trace of the 1879 chart
+(sea flood-fill failed), so 1816 land holds unchanged to 1931. The canonical
 validator now unwraps single-part multi-geometries, because one multi-part
 polygon promotes the whole GeoPackage layer.
 

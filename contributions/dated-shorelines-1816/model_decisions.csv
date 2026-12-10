@@ -1,0 +1,2 @@
+decision_id,feature_id,decision_type,decision_text,valid_from,valid_to,confidence,rationale,model_version,supporting_claim_ids
+DSL16-D001,shoreline:mapped-land-1816,surface_model,"From 1816, treat the land shown on the 1812-16 Dickinson survey of the Island of Bombay as dry land where the 1640 base has water, tidal ground or creek.",1816,,low,Hand trace of the georeferenced map (error about 110 m); filtered to ground that is land today and touches base land.,dated-shorelines-1816-0.1,DSL16-C001

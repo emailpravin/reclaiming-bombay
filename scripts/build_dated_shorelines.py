@@ -95,7 +95,7 @@ def modern_water(shape_, transform, crs):
     return marks[iy, ix] == 2
 
 
-def active_overrides(year: int, crs):
+def active_overrides(year: int, crs, exclude: str = PACKAGE.name):
     """Geometries other packages already convert in this year."""
     con = sqlite3.connect(MODEL)
     rows = con.execute(
@@ -106,7 +106,7 @@ def active_overrides(year: int, crs):
     ).fetchall()
     geoms = []
     for feature_id, attrs_json, contribution in rows:
-        if contribution == PACKAGE.name:
+        if contribution == exclude:
             continue
         attrs = json.loads(attrs_json)
         buffer_m = float(attrs.get("surface_override_buffer_m", 0.0) or 0.0)
@@ -120,29 +120,58 @@ def active_overrides(year: int, crs):
     return geoms
 
 
-def extract(row: dict, masks: gpd.GeoDataFrame, base: gpd.GeoDataFrame):
-    res = float(row["resolution_m"])
-    rgb, transform, crs = load_rgb(ROOT / row["raster"], res)
-    shp = rgb.shape[:2]
-    water = colour_rule(rgb, json.loads(row["water_rule"]))
-    water = ndi.uniform_filter(water.astype(float), int(row["water_window_px"])) > float(row["water_fraction"])
-    marsh = np.zeros(shp, bool)
-    if row.get("marsh_rule"):
-        symbols = colour_rule(rgb, json.loads(row["marsh_rule"]))
-        marsh = ndi.uniform_filter(symbols.astype(float), int(row["marsh_window_px"])) > float(row["marsh_fraction"])
-        marsh = ndi.binary_closing(marsh, iterations=3) & ~water
-        # Marshes are broad areas; thin lines of blue ink (pipes, boundaries) are not.
-        marsh = ndi.binary_opening(marsh, iterations=int(round(60 / res)))
-        labels, count = ndi.label(marsh)
-        sizes = ndi.sum(marsh, labels, range(1, count + 1)) * res * res
-        marsh = np.isin(labels, np.where(sizes >= 100000)[0] + 1)
+def traced_polygon(row: dict, package: Path):
+    """Land polygon from a hand trace in raw-scan pixels, placed by an affine
+    fit to the row's identified control points (least squares)."""
+    from pyproj import Transformer
+    from shapely.geometry import Polygon
 
-    own = masks[masks.map_id == row["map_id"]].to_crs(crs)
-    frame = own[own.kind == "frame"]
-    panels = own[own.kind == "panel"]
-    outside = ~features.rasterize([(g, 1) for g in frame.geometry], out_shape=shp, transform=transform).astype(bool)
-    if not panels.empty:
-        outside |= features.rasterize([(g, 1) for g in panels.geometry], out_shape=shp, transform=transform).astype(bool)
+    controls = list(csv.DictReader((package / row["controls"]).open()))
+    to_utm = Transformer.from_crs(4326, 32643, always_xy=True)
+    px = np.array([[float(c["px"]), float(c["py"])] for c in controls])
+    en = np.array([to_utm.transform(float(c["lon"]), float(c["lat"])) for c in controls])
+    design = np.column_stack([np.ones(len(px)), px])
+    cx = np.linalg.lstsq(design, en[:, 0], rcond=None)[0]
+    cy = np.linalg.lstsq(design, en[:, 1], rcond=None)[0]
+    vertices = [(float(v["px"]), float(v["py"])) for v in csv.DictReader((package / row["trace"]).open())]
+    ring = [(cx @ [1, x, y], cy @ [1, x, y]) for x, y in vertices]
+    return Polygon(ring).buffer(0), rasterio.crs.CRS.from_epsg(32643)
+
+
+def extract(row: dict, masks: gpd.GeoDataFrame, base: gpd.GeoDataFrame, package: Path = PACKAGE):
+    res = float(row["resolution_m"])
+    if row.get("method") == "traced":
+        land_poly, crs = traced_polygon(row, package)
+        minx, miny, maxx, maxy = land_poly.buffer(1000).bounds
+        transform = Affine(res, 0, minx, 0, -res, maxy)
+        shp = (int((maxy - miny) / res), int((maxx - minx) / res))
+        water = ~features.rasterize([(land_poly, 1)], out_shape=shp, transform=transform).astype(bool)
+        marsh = np.zeros(shp, bool)
+        # A survey of the island alone: beyond a 300 m band round the traced
+        # coast it says nothing, so that ground is outside the map.
+        outside = ~features.rasterize([(land_poly.buffer(300), 1)], out_shape=shp, transform=transform).astype(bool)
+    else:
+        rgb, transform, crs = load_rgb(ROOT / row["raster"], res)
+        shp = rgb.shape[:2]
+        water = colour_rule(rgb, json.loads(row["water_rule"]))
+        water = ndi.uniform_filter(water.astype(float), int(row["water_window_px"])) > float(row["water_fraction"])
+        marsh = np.zeros(shp, bool)
+        if row.get("marsh_rule"):
+            symbols = colour_rule(rgb, json.loads(row["marsh_rule"]))
+            marsh = ndi.uniform_filter(symbols.astype(float), int(row["marsh_window_px"])) > float(row["marsh_fraction"])
+            marsh = ndi.binary_closing(marsh, iterations=3) & ~water
+            # Marshes are broad areas; thin lines of blue ink (pipes, boundaries) are not.
+            marsh = ndi.binary_opening(marsh, iterations=int(round(60 / res)))
+            labels, count = ndi.label(marsh)
+            sizes = ndi.sum(marsh, labels, range(1, count + 1)) * res * res
+            marsh = np.isin(labels, np.where(sizes >= 100000)[0] + 1)
+
+        own = masks[masks.map_id == row["map_id"]].to_crs(crs)
+        frame = own[own.kind == "frame"]
+        panels = own[own.kind == "panel"]
+        outside = ~features.rasterize([(g, 1) for g in frame.geometry], out_shape=shp, transform=transform).astype(bool)
+        if not panels.empty:
+            outside |= features.rasterize([(g, 1) for g in panels.geometry], out_shape=shp, transform=transform).astype(bool)
 
     base_codes = features.rasterize(
         [(g, BASE_CLASSES[c]) for g, c in zip(base.to_crs(crs).geometry, base.surface_class) if c in BASE_CLASSES],
@@ -174,7 +203,7 @@ def extract(row: dict, masks: gpd.GeoDataFrame, base: gpd.GeoDataFrame):
         hit = base[base.surface_class == name].to_crs(crs).union_all()
         gains[f"over_{name}_m2"] = gains.geometry.intersection(hit).area.round(0)
     gains = gains.reset_index(drop=True)
-    overrides = active_overrides(int(row["valid_from"]), crs)
+    overrides = active_overrides(int(row["valid_from"]), crs, package.name)
     if overrides:
         cut = gpd.GeoSeries(overrides, crs=crs).union_all()
         gains["geometry"] = gains.geometry.difference(cut)
@@ -203,17 +232,20 @@ MARSH_SHORE_TYPES = {"mangrove_edge", "salt_marsh"}
 def main():
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--package", type=Path, default=PACKAGE)
+    parser.add_argument("--prefix", default="DSL", help="identifier prefix; one per package")
     args = parser.parse_args()
     package = args.package
     sources = list(csv.DictReader((package / "shoreline_sources.csv").open()))
-    sources.sort(key=lambda r: int(r["valid_from"]))
-    masks = gpd.read_file(package / "sheet_masks.geojson")
+    # Identifiers follow row order, so append new maps at the end of the file.
+    masks = (gpd.read_file(package / "sheet_masks.geojson") if (package / "sheet_masks.geojson").exists()
+             else gpd.GeoDataFrame(columns=["map_id", "kind", "geometry"], geometry="geometry", crs=4326))
+    prefix = args.prefix
     base = gpd.read_file(BASE_SNAPSHOT, layer="surface_1640")
     base = base[~base.surface_id.astype(str).str.startswith("OVERRIDE")]
 
     extracted, not_land_by_map = {}, {}
     for row in sources:
-        gains, loss, crs, not_land = extract(row, masks, base)
+        gains, loss, crs, not_land = extract(row, masks, base, package)
         extracted[row["map_id"]] = (gains, loss, crs)
         not_land_by_map[row["map_id"]] = not_land
 
@@ -240,12 +272,13 @@ def main():
     for n, row in enumerate(sources, start=1):
         gains, loss, crs = extracted[row["map_id"]]
         feature_id = f"shoreline:mapped-land-{row['map_id']}"
-        claim = f"DSL-C{n:03d}"
+        claim = f"{prefix}-C{n:03d}"
         claims.append({
             "claim_id": claim, "source_id": row["source_id"], "feature_id": feature_id,
             "property_name": "mapped_land_extent",
             "claimed_value": f"The {row['label']} shows land (not sea, creek or marsh symbol) over the extracted areas.",
-            "source_locator": f"{row['raster']}, colour extraction by scripts/build_dated_shorelines.py",
+            "source_locator": (f"{row['raster']}, colour extraction by scripts/build_dated_shorelines.py" if row.get("method") != "traced"
+                               else f"{row['raster']}, hand trace {row['trace']} placed by {row['controls']}"),
             "valid_from": row["valid_from"], "valid_to": row["valid_from"], "temporal_precision": "year",
             "evidence_class": "documented", "confidence": row["confidence"],
             "interpretation_notes": f"Georeferencing error about {row['georef_error_m']} m; edges are approximate at that scale.",
@@ -259,7 +292,7 @@ def main():
                 periods.append((int(row["valid_to"]) + 1, None, rest, " outside the frames of later maps"))
         for start_year, end_year, geom, note in periods:
             geometry_n += 1
-            external_id = f"DSL-G{geometry_n:03d}"
+            external_id = f"{prefix}-G{geometry_n:03d}"
             geom4326 = gpd.GeoSeries([geom], crs=crs).to_crs(4326).iloc[0]
             feature_rows.append({
                 "feature_id": feature_id, "feature_type": "historical_surface_zone",
@@ -286,20 +319,20 @@ def main():
                 "confidence": row["confidence"],
             }
             states.append({
-                "state_id": f"DSL-ST{geometry_n:03d}", "feature_id": feature_id,
+                "state_id": f"{prefix}-ST{geometry_n:03d}", "feature_id": feature_id,
                 "valid_from": start_year, "valid_to": end_year or "",
                 "description": f"Ground shown as land on the {row['label']}{note}, where the 1640 base has water, tidal ground or creek.",
                 "status": "present_mapped", "attributes_json": json.dumps(attrs),
                 "evidence_class": "documented" if not note else "strongly_inferred", "confidence": row["confidence"] if not note else "low",
-                "model_priority": 40, "model_version": "dated-shorelines-0.1",
+                "model_priority": 40, "model_version": f"{package.name}-0.1",
             })
         decisions.append({
-            "decision_id": f"DSL-D{n:03d}", "feature_id": feature_id, "decision_type": "surface_model",
+            "decision_id": f"{prefix}-D{n:03d}", "feature_id": feature_id, "decision_type": "surface_model",
             "decision_text": f"From {row['valid_from']}, treat the land shown on the {row['label']} as dry land where the 1640 base has water, tidal ground or creek."
             + (" After the next map, keep it only outside that map's frame." if len(periods) > 1 else ""),
             "valid_from": row["valid_from"], "valid_to": "", "confidence": row["confidence"],
-            "rationale": f"Colour extraction of the georeferenced map (error about {row['georef_error_m']} m); filtered to ground that is land today and touches base land.",
-            "model_version": "dated-shorelines-0.1", "supporting_claim_ids": claim,
+            "rationale": f"{'Hand trace' if row.get('method') == 'traced' else 'Colour extraction'} of the georeferenced map (error about {row['georef_error_m']} m); filtered to ground that is land today and touches base land.",
+            "model_version": f"{package.name}-0.1", "supporting_claim_ids": claim,
         })
         g4326 = gains.to_crs(4326)
         for i, (g, area) in enumerate(zip(g4326.itertuples(), gains.area), start=1):
