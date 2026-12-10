@@ -23,7 +23,7 @@ Each cell: localities with documented evidence (corroborated) / localities with 
 | Theme | before 1534 | 1534-1660 | 1661-1799 | 1800-1849 | 1850-1899 | 1900-1954 | 1955-now | undated |
 |---|---|---|---|---|---|---|---|---|
 | Settlements | 0 (0) / 0 | 14 (3) / 31 | 10 (4) / 31 | 9 (9) / 11 | 2 (1) / 3 | 0 (0) / 6 | 50 (8) / 50 | 7 (0) / 8 |
-| Landmarks and heritage | 6 (1) / 6 | 12 (4) / 14 | 12 (5) / 15 | 6 (2) / 6 | 5 (2) / 5 | 1 (0) / 1 | 21 (9) / 21 | 0 (0) / 0 |
+| Landmarks and heritage | 6 (1) / 6 | 12 (4) / 15 | 12 (5) / 16 | 6 (2) / 6 | 5 (2) / 5 | 1 (0) / 1 | 23 (9) / 23 | 0 (0) / 0 |
 | Transport | 0 (0) / 0 | 0 (0) / 0 | 1 (1) / 1 | 31 (1) / 31 | 30 (1) / 30 | 25 (25) / 25 | 0 (0) / 0 | 0 (0) / 0 |
 | Coast and water | 0 (0) / 0 | 0 (0) / 0 | 1 (0) / 1 | 5 (3) / 5 | 5 (3) / 5 | 3 (0) / 3 | 0 (0) / 0 | 0 (0) / 0 |
 | Land use and livelihood | 0 (0) / 0 | 2 (0) / 2 | 2 (2) / 2 | 0 (0) / 0 | 0 (0) / 0 | 0 (0) / 0 | 0 (0) / 0 | 0 (0) / 0 |
@@ -70,6 +70,7 @@ Features present in a dated snapshot whose locality-theme-period cell has no doc
 | 1640 | geology_terrain | Malabar Hill | Malabar Hill | none |
 | 1640 | landmarks | Bhuleshwar | Mumbadevi shrine | plausible |
 | 1640 | landmarks | Cumballa Hill | Haji Ali Dargah | plausible |
+| 1640 | landmarks | Tulsi Wadi | Haji Ali Dargah | plausible |
 | 1640 | settlements | Chandivali | Tunga | speculative |
 | 1640 | settlements | Charkop | Charkop | speculative |
 | 1640 | settlements | Chena | Chena | speculative |
@@ -151,7 +152,7 @@ Unplaced features: `architecture:bandra-domestic-roofs`, `landcover:bandra-agric
 
 ## Dating basis of claims
 
-Own dates: 392; from feature states: 89; undated: 22.
+Own dates: 393; from feature states: 89; undated: 22.
 
 ## Inputs
 

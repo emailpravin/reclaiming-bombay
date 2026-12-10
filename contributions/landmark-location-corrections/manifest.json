@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0",
+  "contribution_id": "landmark-location-corrections",
+  "title": "Landmark location corrections",
+  "description": "Corrected site points for landmarks whose earlier points were found to be misplaced. Each correction keeps the earlier record's external ID so the dated state that names it now resolves to the corrected point.",
+  "status": "reviewed",
+  "contributors": [
+    {"name": "project creator", "role": "project owner and historical reviewer"},
+    {"name": "Claude (Anthropic)", "role": "AI-assisted location check and data structuring"}
+  ],
+  "created_at": "2026-12-09",
+  "represented_period": {"valid_from": 1600, "valid_to": 2026, "label": "Persistent site locations", "precision": "range"},
+  "geographic_scope": {"description": "Bombay island", "bbox_wgs84": [72.80, 18.97, 72.82, 18.99]},
+  "licence": {"status": "Original structured interpretation released under CC BY 4.0; OpenStreetMap data ODbL", "uri": "https://creativecommons.org/licenses/by/4.0/", "redistribution_allowed": true},
+  "files": [
+    {"path": "sources.csv", "role": "sources", "format": "text/csv"},
+    {"path": "claims.csv", "role": "claims", "format": "text/csv"},
+    {"path": "features.geojson", "role": "features", "format": "application/geo+json", "crs": "EPSG:4326"},
+    {"path": "model_decisions.csv", "role": "other", "format": "text/csv"},
+    {"path": "README.md", "role": "document", "format": "text/markdown"}
+  ],
+  "limitations": "Modern site points only. They correct where a persistent site is, not its historical form or date.",
+  "review_notes": "Haji Ali correction made on the project owner's instruction on 2026-12-09, after the map-spine check found the pilot point 570 m off. No generated image was used as evidence."
+}

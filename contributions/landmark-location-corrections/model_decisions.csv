@@ -1,0 +1,2 @@
+decision_id,feature_id,decision_type,decision_text,valid_from,valid_to,confidence,rationale,model_version,supporting_claim_ids
+LLC-D001,landmark:haji-ali-dargah,location_correction,"Use the islet point as the preferred location for landmark record LM12. The pilot's 1640 state, its dates and its uncertain 1640 status are unchanged.",,,high,"The site is a persistent islet; the pilot point was misplaced on land. Owner instruction 2026-12-09.",landmark-location-corrections-0.1,LLC-C001

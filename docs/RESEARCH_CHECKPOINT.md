@@ -47,8 +47,9 @@ record each map-feature check as a dated claim.
 
 Open map items: re-georeference AMS 1954 with controls on named features;
 re-point the transport package's duplicate map sources (TML-S001 to S004) to
-the spine's HMAP-S001 to S004; correct the pilot's Haji Ali Dargah point
-(LM12), which lies about 570 m south of the dargah.
+the spine's HMAP-S001 to S004; the pilot's Haji Ali Dargah point (LM12) was
+corrected to the islet on 2026-12-09 (`landmark-location-corrections`); its
+1640 state still records a 10.3 m base elevation read at the old point.
 
 Reviewed 2026-12-09: the first theme-by-period research-coverage map
 (`scripts/build_research_coverage.py`, report and grids in

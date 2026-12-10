@@ -1,0 +1,23 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {"type": "Point", "coordinates": [72.8089926, 18.9828229]},
+   "properties": {
+    "feature_id": "landmark:haji-ali-dargah",
+    "feature_type": "dargah",
+    "canonical_name": "Haji Ali Dargah",
+    "external_id": "LM12",
+    "source_id": "LLC-S001",
+    "claim_id": "LLC-C001",
+    "geometry_role": "persistent_islet_site_point",
+    "valid_from": null,
+    "valid_to": null,
+    "horizontal_uncertainty_m": 30.0,
+    "confidence": "high",
+    "preferred_for_model": true
+   }
+  }
+ ]
+}

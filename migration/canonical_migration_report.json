@@ -139,17 +139,17 @@
     },
     "canonical_catalog": {
       "counts": {
-        "source": 111,
+        "source": 112,
         "feature": 198,
-        "feature_external_id": 285,
+        "feature_external_id": 286,
         "feature_state": 214,
-        "claim": 503,
-        "claim_source": 523,
-        "model_decision": 117,
-        "geometry_registry": 285
+        "claim": 504,
+        "claim_source": 524,
+        "model_decision": 118,
+        "geometry_registry": 286
       },
-      "expected_external_id_count": 285,
-      "expected_claim_count": 503,
+      "expected_external_id_count": 286,
+      "expected_claim_count": 504,
       "additional_contributions": {
         "bandra-1640-1700-deep-research": {
           "features": 0,
@@ -170,6 +170,10 @@
         "historical-map-spine": {
           "features": 0,
           "claims": 0
+        },
+        "landmark-location-corrections": {
+          "features": 1,
+          "claims": 1
         },
         "mahim-causeway-era-c1850": {
           "features": 11,

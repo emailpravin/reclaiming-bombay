@@ -1,0 +1,2 @@
+source_id,source_type,author_or_creator,title,publication_date,archive_or_publisher,locator,citation,licence_status,redistribution_allowed,limitations
+LLC-S001,structured open data,OpenStreetMap contributors,OpenStreetMap node 674769829: Haji Ali Dargah,2026-12-09,OpenStreetMap Foundation,"https://www.openstreetmap.org/node/674769829 (via Nominatim search, accessed 2026-12-09; tagged wikidata Q542756)","OpenStreetMap contributors, node 674769829, ODbL. Accessed 9 December 2026.",ODbL 1.0,true,"Modern site point for the present dargah. Gives location only, not date or form."
