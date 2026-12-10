@@ -1,0 +1,101 @@
+feature_id,observation,note,claim_id
+settlement:walkeshwar,observed,"label ""Walkeshwur""",DMR-C001
+hill:malabar-hill,observed,ridge drawn; note gives height of highest point in feet (figure not clearly legible),DMR-C002
+shore:chowpatty-sands,observed,"label ""Chowpatee""",DMR-C003
+settlement:girgaon,observed,"label ""Girgaon""",DMR-C004
+water:back-bay,observed,"label ""Back Bay""",DMR-C005
+activity:back-bay-hindu-cremation-shore,observed,"label ""Hindu Burning Ground""",DMR-C006
+landmark:walkeshwar-temple,not_legible,no temple or tank symbol distinguishable,DMR-C007
+landmark:banganga-tank,not_legible,no tank symbol distinguishable,DMR-C008
+landmark:babulnath-temple,not_legible,,DMR-C009
+landmark:first-parsi-dakhma-malabar-hill,not_legible,,DMR-C010
+shore:malabar-point,new_observed,"label ""Malabar Pt or Shirgundi""",DMR-C011
+landmark:back-bay-english-burial-ground,new_observed,"label ""English Burial Ground"" (label written over the bay; point on the shore strip it names)",DMR-C012
+landmark:back-bay-muslim-burial-ground,new_observed,"label ""Mahometan Burial Ground"" (label written over the bay; point on the shore strip it names)",DMR-C013
+,skip,"The Beehive, The Retreat (named bungalows)",
+settlement:bombay-town,observed,walled town drawn with bastions,DMR-C014
+landmark:bombay-castle-british-fortification,observed,"label ""Castle""",DMR-C015
+landmark:bombay-manor-house-castle,observed_site,"site shown as the ""Castle""; the earlier manor house lies within it",DMR-C016
+landmark:garcia-da-ortas-manor-house-portuguese-manor-of-bombaim,observed_site,"site shown as the ""Castle""",DMR-C017
+landmark:st-thomas-cathedral,observed,"label ""Cathedral""",DMR-C018
+landmark:fort-george,observed,"label ""Fort George"" with bastioned outwork",DMR-C019
+landmark:our-lady-of-hope-esperanca,not_shown,site lies in the open Esplanade; consistent with the church's removal,DMR-C020
+settlement:sonapur,new_observed,"label ""Sonapur""",DMR-C021
+landcover:esplanade,new_observed,"label ""Esplanade"" across open ground west and north of the Fort",DMR-C022
+hill:nowroji-hill,new_observed,"label ""Nowrojee Hill""",DMR-C023
+shore:cross-island,new_observed,"label ""Cr[oss Island]"" islet in the harbour",DMR-C024
+landmark:bombay-dockyard,new_observed,"label ""Docks""",DMR-C025
+landmark:custom-house-fort,new_observed,"label ""Custom House and Pier""",DMR-C026
+landmark:carnac-bunder,new_observed,"label ""Carnacs Bunder or Pier""",DMR-C027
+landmark:mint-fort,new_lead,"label ""New Mint"" (FLAG: Mint built c.1824-29; later addition in black ink)",DMR-C028
+,skip,"Barracks No.1/No.2, Town Barracks, Barracks Eur. Tr., Racket Court, Slaughter House, New Slips",
+settlement:colaba,observed,"island labelled ""Colabah"" with buildings along the spine road",DMR-C029
+settlement:koli-nagar,not_legible,area shown as warehouses and buildings on Old Woman's Island; no Koli label,DMR-C030
+landmark:afghan-church,not_shown,"a ""Church"" label lies about 500 m west; consistent with the Afghan Church being later (1847-58)",DMR-C031
+shore:old-womans-island,new_observed,"label ""Old Woman's Island""",DMR-C032
+settlement:koil-poora-colaba,new_observed,"label ""Koil Poora"" at the south end of Colaba (possibly the Kolis' quarter; identity for owner review)",DMR-C033
+landmark:colaba-lighthouse,new_observed,"label ""Light House"" near the south tip",DMR-C034
+,skip,"Lunatic Asylum, Hospital, Dock, Church x2, Barracks Eur. Tr., Burial Ground, Gun-carriage Manufactory, Warehouses",
+landmark:haji-ali-dargah,not_shown,"no islet or structure drawn at the site, which lies in open water off the Vellard",DMR-C035
+settlement:agripada,not_legible,"no label at the site, which lies near the race course",DMR-C036
+landmark:mahalakshmi-temple,new_observed,"label ""Maha Lakshmi"" on the shore south of the Vellard",DMR-C037
+shore:breach-candy,new_observed,"label ""Breach Candy""",DMR-C038
+shore:love-grove,new_observed,"label ""Love Grove"" on the Worli shore",DMR-C039
+landcover:central-flats-monsoon-inundation,new_observed,"label ""Inundated in the Monsoon"" across the central flats",DMR-C040
+landmark:byculla-race-course,new_observed,"label ""Race Course""",DMR-C041
+settlement:kamathipura,new_observed,"label ""Kamatee Poora""",DMR-C042
+,skip,"Stand and Club House, Schools, Church (Byculla; FLAG possibly Christ Church, 1833-35, another later addition), Mussulman Burial Ground, Brick Kilns",
+settlement:mazagaon,observed,"label ""Mazagaon""",DMR-C043
+settlement:dongri-south-mumbai,not_legible,"no ""Dongri"" label; the area is labelled ""Nowrojee Hill""",DMR-C044
+settlement:ghorupdeo,new_observed,"label ""Gorpudevi""",DMR-C045
+settlement:chinchpokli,new_observed,"label ""Chinchpogly""",DMR-C046
+settlement:byculla,new_observed,"label ""Byculla"" (partly legible)",DMR-C047
+landmark:tank-bunder,new_observed,"label ""Tank Bunder"" landing with ""Old Battery""",DMR-C048
+landmark:mazagaon-docks,new_observed,"label ""Mazagaon Docks""",DMR-C049
+,skip,"Magazine, Powder Works, Belvedere, Old Battery",
+landmark:worli-fort,observed,"label ""Worlee Fort"" at the north tip",DMR-C050
+settlement:worli,observed,"label ""Worlee""",DMR-C051
+settlement:worli-koliwada,not_legible,no separate Koliwada label; houses drawn along the spit,DMR-C052
+water:worli-sluice,new_observed,"label ""Worlee Sluice""",DMR-C053
+water:new-sluice-worli,new_observed,"label ""New Sluice"" on the west shore south of Worli",DMR-C054
+settlement:nowa-pada-worli,new_observed,"label ""Nowa Para""",DMR-C055
+settlement:mhatar-pakhadi,new_observed,"label ""Mhatara Pakhadee""",DMR-C056
+settlement:madli-pakhadi,new_observed,"label ""Mudlee Pakhadee""",DMR-C057
+settlement:shambhu-mahadev-pakhadi,new_observed,"label ""Sumbhoo Mhadeo Pakhadee""",DMR-C058
+landcover:rice-grounds-central,new_observed,"label ""Rice Grounds"" on the central flats",DMR-C059
+settlement:parel,observed,"label ""Parel""",DMR-C060
+settlement:naigaon,observed,"label ""Naigaum""",DMR-C061
+settlement:wadala,observed,"label ""Wadalla""",DMR-C062
+landmark:sewri-fort,observed,"label ""Sewree Fort"" with battery and garden",DMR-C063
+settlement:sewri,observed,"place named in ""Sewree Fort""; buildings drawn at the fort's foot (no separate village label)",DMR-C064
+settlement:sewri-koliwada,not_legible,,DMR-C065
+settlement:dadar,not_legible,"no ""Dadar"" label at the site",DMR-C066
+landmark:parel-relief-baradeva,not_legible,,DMR-C067
+hill:golanji-hill,new_observed,"label ""Golanji Hill"" (read as ""Golap Hill"")",DMR-C068
+landmark:sewri-english-burial-ground,new_lead,"label ""English Bur. Gd."" (FLAG: possibly a later addition)",DMR-C069
+,skip,"partly legible names near Parel (read as ""B...wades"", ""Parrul""); Garden; Battery",
+landmark:mahim-earlier-fortified-site,observed,"label ""Mahim Fort"" with fort symbol",DMR-C070
+settlement:mahim,observed,"label ""Mahim""",DMR-C071
+settlement:mahim-koliwada,observed,"label ""Mahim Colewarra""",DMR-C072
+landmark:st-michaels-church-mahim,not_legible,no church label or symbol distinguishable,DMR-C073
+landmark:makhdoom-ali-mahimi-shrine,not_legible,no shrine label or symbol distinguishable,DMR-C074
+landmark:castella-de-aguada,not_covered,Bandra is outside the surveyed area (blank),
+landmark:mount-mary-chapel,not_covered,Bandra is outside the surveyed area,
+landmark:st-andrews-church-bandra,not_covered,Bandra is outside the surveyed area,
+landmark:bandra-upper-lookout-tower,not_covered,Bandra is outside the surveyed area,
+landmark:santa-ana-fortified-residence,not_covered,Bandra is outside the surveyed area,
+landmark:mahim-custom-house,new_observed,"label ""Custom House and Ferry"" on the Mahim shore",DMR-C075
+landmark:riwa-fort,observed,"label ""Riva Fort""",DMR-C076
+landmark:sion-fort,observed,"label ""Sion or Sewa Fort""",DMR-C077
+settlement:sion,observed,"label ""Sion""",DMR-C078
+settlement:sion-koliwada,observed,"label read as ""Koliwree"" south-east of Sion",DMR-C079
+settlement:dharavi,observed,"label ""Dharavee""",DMR-C080
+settlement:matunga,observed,"label ""Matoonga""",DMR-C081
+settlement:koliwada,not_legible,no label at the site west of Sion,DMR-C082
+landcover:salt-pans-matunga,new_observed,"label ""Salt Pans"" east of Matunga",DMR-C083
+,unresolved,"labels near Sion read as ""Brahmanwadee"", ""Agarwadee"", ""Mussulmaun Dongree""; ""Church"" near Sion; ""Wind Mill""",
+landmark:mumbadevi-shrine,not_legible,dense town; no temple label,DMR-C084
+settlement:cavel-koli-hamlet,not_legible,dense town; no Cavel label,DMR-C085
+landcover:girgaum-coconut-oarts,observed,Girgaon drawn densely with tree symbols (groves),DMR-C086
+settlement:vashi,not_covered,Trombay is outside the surveyed area,
+settlement:mahul-koliwada,not_covered,Trombay is outside the surveyed area,

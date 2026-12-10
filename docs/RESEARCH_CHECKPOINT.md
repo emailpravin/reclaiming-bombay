@@ -41,9 +41,17 @@ Checkpoint date: 2026-12-09
 
 ## Resume here
 
-Next phase: read every theme (settlements, landmarks, coast and water, land
-use, terrain) against each dated map, starting with the 1812-16 survey, and
-record each map-feature check as a dated claim.
+Map-by-theme phase, in progress. Done: the 1812-16 survey
+(`dated-map-reading-1812-16`, reviewed 2026-12-09): 86 claims dated 1816 on
+existing features and 36 new labelled features (localities, landmarks, shore
+features, land use, hills), each with a 1816-only state. Next: the Admiralty
+1879 chart, then the 1933 guide map, then the 1954 map (labels only).
+
+Open map-reading items: the 1893 reprint of the 1812-16 survey carries later
+black-ink additions (the Mint, c.1824-29; possibly the "New Causeway" and a
+Byculla church), so its content date may need widening to about 1840, which
+would also affect the transport package; Koil Poora (Colaba) and Koli Nagar;
+three illegible labels near Sion; modern names for the Worli pakhadis.
 
 Open map items: re-georeference AMS 1954 with controls on named features;
 re-point the transport package's duplicate map sources (TML-S001 to S004) to

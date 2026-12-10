@@ -1,0 +1,37 @@
+name_id,feature_id,name,name_type,language,source_id,valid_from,valid_to
+DMR-N001,shore:malabar-point,Malabar Pt or Shirgundi,historical_map_label,en,HMAP-S001,1816,1816
+DMR-N002,landmark:back-bay-english-burial-ground,English Burial Ground,historical_map_label,en,HMAP-S001,1816,1816
+DMR-N003,landmark:back-bay-muslim-burial-ground,Mahometan Burial Ground,historical_map_label,en,HMAP-S001,1816,1816
+DMR-N004,settlement:sonapur,Sonapur,historical_map_label,en,HMAP-S001,1816,1816
+DMR-N005,landcover:esplanade,Esplanade,historical_map_label,en,HMAP-S001,1816,1816
+DMR-N006,hill:nowroji-hill,Nowrojee Hill,historical_map_label,en,HMAP-S001,1816,1816
+DMR-N007,shore:cross-island,Cr[oss Island],historical_map_label,en,HMAP-S001,1816,1816
+DMR-N008,landmark:bombay-dockyard,Docks,historical_map_label,en,HMAP-S001,1816,1816
+DMR-N009,landmark:custom-house-fort,Custom House and Pier,historical_map_label,en,HMAP-S001,1816,1816
+DMR-N010,landmark:carnac-bunder,Carnacs Bunder or Pier,historical_map_label,en,HMAP-S001,1816,1816
+DMR-N011,landmark:mint-fort,New Mint,historical_map_label,en,HMAP-S001,1816,1816
+DMR-N012,shore:old-womans-island,Old Woman's Island,historical_map_label,en,HMAP-S001,1816,1816
+DMR-N013,settlement:koil-poora-colaba,Koil Poora,historical_map_label,en,HMAP-S001,1816,1816
+DMR-N014,landmark:colaba-lighthouse,Light House,historical_map_label,en,HMAP-S001,1816,1816
+DMR-N015,landmark:mahalakshmi-temple,Maha Lakshmi,historical_map_label,en,HMAP-S001,1816,1816
+DMR-N016,shore:breach-candy,Breach Candy,historical_map_label,en,HMAP-S001,1816,1816
+DMR-N017,shore:love-grove,Love Grove,historical_map_label,en,HMAP-S001,1816,1816
+DMR-N018,landcover:central-flats-monsoon-inundation,Inundated in the Monsoon,historical_map_label,en,HMAP-S001,1816,1816
+DMR-N019,landmark:byculla-race-course,Race Course,historical_map_label,en,HMAP-S001,1816,1816
+DMR-N020,settlement:kamathipura,Kamatee Poora,historical_map_label,en,HMAP-S001,1816,1816
+DMR-N021,settlement:ghorupdeo,Gorpudevi,historical_map_label,en,HMAP-S001,1816,1816
+DMR-N022,settlement:chinchpokli,Chinchpogly,historical_map_label,en,HMAP-S001,1816,1816
+DMR-N023,settlement:byculla,Byculla,historical_map_label,en,HMAP-S001,1816,1816
+DMR-N024,landmark:tank-bunder,Tank Bunder,historical_map_label,en,HMAP-S001,1816,1816
+DMR-N025,landmark:mazagaon-docks,Mazagaon Docks,historical_map_label,en,HMAP-S001,1816,1816
+DMR-N026,water:worli-sluice,Worlee Sluice,historical_map_label,en,HMAP-S001,1816,1816
+DMR-N027,water:new-sluice-worli,New Sluice,historical_map_label,en,HMAP-S001,1816,1816
+DMR-N028,settlement:nowa-pada-worli,Nowa Para,historical_map_label,en,HMAP-S001,1816,1816
+DMR-N029,settlement:mhatar-pakhadi,Mhatara Pakhadee,historical_map_label,en,HMAP-S001,1816,1816
+DMR-N030,settlement:madli-pakhadi,Mudlee Pakhadee,historical_map_label,en,HMAP-S001,1816,1816
+DMR-N031,settlement:shambhu-mahadev-pakhadi,Sumbhoo Mhadeo Pakhadee,historical_map_label,en,HMAP-S001,1816,1816
+DMR-N032,landcover:rice-grounds-central,Rice Grounds,historical_map_label,en,HMAP-S001,1816,1816
+DMR-N033,hill:golanji-hill,Golanji Hill,historical_map_label,en,HMAP-S001,1816,1816
+DMR-N034,landmark:sewri-english-burial-ground,English Bur. Gd.,historical_map_label,en,HMAP-S001,1816,1816
+DMR-N035,landmark:mahim-custom-house,Custom House and Ferry,historical_map_label,en,HMAP-S001,1816,1816
+DMR-N036,landcover:salt-pans-matunga,Salt Pans,historical_map_label,en,HMAP-S001,1816,1816

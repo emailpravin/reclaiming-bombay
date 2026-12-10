@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0",
+  "contribution_id": "dated-map-reading-1812-16",
+  "title": "Reading of the 1812-16 survey of the Island of Bombay, all themes",
+  "description": "Every model feature inside the Dickinson survey checked against the map, and every legible named place, landmark, shore feature and land-use label recorded. Each check is a claim dated 1816 citing HMAP-S001.",
+  "status": "reviewed",
+  "contributors": [
+    {
+      "name": "project creator",
+      "role": "project owner and historical reviewer"
+    },
+    {
+      "name": "Claude (Anthropic)",
+      "role": "AI-assisted map reading and data structuring; requires owner review"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "represented_period": {
+    "valid_from": 1812,
+    "valid_to": 1816,
+    "label": "Survey of the Island of Bombay, 1812-16",
+    "precision": "range"
+  },
+  "geographic_scope": {
+    "description": "Island of Bombay as surveyed (Bandra and Trombay not covered)",
+    "bbox_wgs84": [
+      72.78,
+      18.885,
+      72.89,
+      19.06
+    ]
+  },
+  "licence": {
+    "status": "Original structured interpretation released under CC BY 4.0; the map scan is public domain",
+    "uri": "https://creativecommons.org/licenses/by/4.0/",
+    "redistribution_allowed": true
+  },
+  "files": [
+    {
+      "path": "claims.csv",
+      "role": "claims",
+      "format": "text/csv"
+    },
+    {
+      "path": "features.geojson",
+      "role": "features",
+      "format": "application/geo+json",
+      "crs": "EPSG:4326"
+    },
+    {
+      "path": "states.csv",
+      "role": "other",
+      "format": "text/csv"
+    },
+    {
+      "path": "names.csv",
+      "role": "other",
+      "format": "text/csv"
+    },
+    {
+      "path": "feature_identities.csv",
+      "role": "other",
+      "format": "text/csv"
+    },
+    {
+      "path": "model_decisions.csv",
+      "role": "other",
+      "format": "text/csv"
+    },
+    {
+      "path": "map_observations.csv",
+      "role": "other",
+      "format": "text/csv"
+    },
+    {
+      "path": "README.md",
+      "role": "document",
+      "format": "text/markdown"
+    }
+  ],
+  "limitations": "Readings are by eye from the georeferenced reprint. New features sit at label positions (about 150 m uncertainty in the south, 400 m north of about Dadar, where the warp is weakest). The 1893 reprint contains some later black-ink additions, so a label is not on its own proof of presence in 1816.",
+  "review_notes": "Reviewed by the project owner on 2026-12-09 and imported. The map stays dated 1816; items that look like later additions to the 1893 reprint remain lead claims with no state. Open questions in the README remain open. No generated image was used as evidence.",
+  "updated_at": "2026-12-09"
+}

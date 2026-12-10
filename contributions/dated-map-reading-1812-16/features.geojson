@@ -1,0 +1,941 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.797,
+     18.9399
+    ]
+   },
+   "properties": {
+    "feature_id": "shore:malabar-point",
+    "feature_type": "headland",
+    "canonical_name": "Malabar Point",
+    "external_id": "DMR-G001",
+    "source_id": "HMAP-S001",
+    "claim_id": "DMR-C011",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1816,
+    "attested_to": 1816,
+    "horizontal_uncertainty_m": 150.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8225,
+     18.9488
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:back-bay-english-burial-ground",
+    "feature_type": "burial_ground",
+    "canonical_name": "English burial ground, Back Bay (Sonapur)",
+    "external_id": "DMR-G002",
+    "source_id": "HMAP-S001",
+    "claim_id": "DMR-C012",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1816,
+    "attested_to": 1816,
+    "horizontal_uncertainty_m": 150.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8225,
+     18.9475
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:back-bay-muslim-burial-ground",
+    "feature_type": "burial_ground",
+    "canonical_name": "Muslim burial ground, Back Bay (Bada Kabrastan)",
+    "external_id": "DMR-G003",
+    "source_id": "HMAP-S001",
+    "claim_id": "DMR-C013",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1816,
+    "attested_to": 1816,
+    "horizontal_uncertainty_m": 150.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8296,
+     18.9437
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:sonapur",
+    "feature_type": "locality",
+    "canonical_name": "Sonapur",
+    "external_id": "DMR-G004",
+    "source_id": "HMAP-S001",
+    "claim_id": "DMR-C021",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1816,
+    "attested_to": 1816,
+    "horizontal_uncertainty_m": 150.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8325,
+     18.9395
+    ]
+   },
+   "properties": {
+    "feature_id": "landcover:esplanade",
+    "feature_type": "open_ground",
+    "canonical_name": "Esplanade (now the Azad, Cross and Oval maidans)",
+    "external_id": "DMR-G005",
+    "source_id": "HMAP-S001",
+    "claim_id": "DMR-C022",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1816,
+    "attested_to": 1816,
+    "horizontal_uncertainty_m": 150.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8423,
+     18.9589
+    ]
+   },
+   "properties": {
+    "feature_id": "hill:nowroji-hill",
+    "feature_type": "hill",
+    "canonical_name": "Nowroji Hill",
+    "external_id": "DMR-G006",
+    "source_id": "HMAP-S001",
+    "claim_id": "DMR-C023",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1816,
+    "attested_to": 1816,
+    "horizontal_uncertainty_m": 150.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8528,
+     18.9481
+    ]
+   },
+   "properties": {
+    "feature_id": "shore:cross-island",
+    "feature_type": "harbour_islet",
+    "canonical_name": "Cross Island",
+    "external_id": "DMR-G007",
+    "source_id": "HMAP-S001",
+    "claim_id": "DMR-C024",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1816,
+    "attested_to": 1816,
+    "horizontal_uncertainty_m": 150.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8378,
+     18.9285
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:bombay-dockyard",
+    "feature_type": "dockyard",
+    "canonical_name": "Bombay Dockyard (Naval Dockyard)",
+    "external_id": "DMR-G008",
+    "source_id": "HMAP-S001",
+    "claim_id": "DMR-C025",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1816,
+    "attested_to": 1816,
+    "horizontal_uncertainty_m": 150.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8395,
+     18.93
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:custom-house-fort",
+    "feature_type": "custom_house",
+    "canonical_name": "Old Custom House",
+    "external_id": "DMR-G009",
+    "source_id": "HMAP-S001",
+    "claim_id": "DMR-C026",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1816,
+    "attested_to": 1816,
+    "horizontal_uncertainty_m": 150.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8427,
+     18.952
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:carnac-bunder",
+    "feature_type": "landing_place",
+    "canonical_name": "Carnac Bunder",
+    "external_id": "DMR-G010",
+    "source_id": "HMAP-S001",
+    "claim_id": "DMR-C027",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1816,
+    "attested_to": 1816,
+    "horizontal_uncertainty_m": 150.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8395,
+     18.934
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:mint-fort",
+    "feature_type": "mint",
+    "canonical_name": "Mint",
+    "external_id": "DMR-G011",
+    "source_id": "HMAP-S001",
+    "claim_id": "DMR-C028",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1816,
+    "attested_to": 1816,
+    "horizontal_uncertainty_m": 150.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8324,
+     18.9148
+    ]
+   },
+   "properties": {
+    "feature_id": "shore:old-womans-island",
+    "feature_type": "island",
+    "canonical_name": "Old Woman's Island",
+    "external_id": "DMR-G012",
+    "source_id": "HMAP-S001",
+    "claim_id": "DMR-C032",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1816,
+    "attested_to": 1816,
+    "horizontal_uncertainty_m": 150.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8063,
+     18.8972
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:koil-poora-colaba",
+    "feature_type": "settlement_quarter",
+    "canonical_name": "Koil Poora (Colaba)",
+    "external_id": "DMR-G013",
+    "source_id": "HMAP-S001",
+    "claim_id": "DMR-C033",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1816,
+    "attested_to": 1816,
+    "horizontal_uncertainty_m": 150.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8153,
+     18.8942
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:colaba-lighthouse",
+    "feature_type": "lighthouse",
+    "canonical_name": "Colaba lighthouse (old)",
+    "external_id": "DMR-G014",
+    "source_id": "HMAP-S001",
+    "claim_id": "DMR-C034",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1816,
+    "attested_to": 1816,
+    "horizontal_uncertainty_m": 150.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8065,
+     18.9805
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:mahalakshmi-temple",
+    "feature_type": "temple",
+    "canonical_name": "Mahalakshmi Temple",
+    "external_id": "DMR-G015",
+    "source_id": "HMAP-S001",
+    "claim_id": "DMR-C037",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1816,
+    "attested_to": 1816,
+    "horizontal_uncertainty_m": 150.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8145,
+     18.9793
+    ]
+   },
+   "properties": {
+    "feature_id": "shore:breach-candy",
+    "feature_type": "shore_locality",
+    "canonical_name": "Breach Candy",
+    "external_id": "DMR-G016",
+    "source_id": "HMAP-S001",
+    "claim_id": "DMR-C038",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1816,
+    "attested_to": 1816,
+    "horizontal_uncertainty_m": 150.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8083,
+     18.9884
+    ]
+   },
+   "properties": {
+    "feature_id": "shore:love-grove",
+    "feature_type": "shore_locality",
+    "canonical_name": "Love Grove",
+    "external_id": "DMR-G017",
+    "source_id": "HMAP-S001",
+    "claim_id": "DMR-C039",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1816,
+    "attested_to": 1816,
+    "horizontal_uncertainty_m": 150.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8213,
+     18.979
+    ]
+   },
+   "properties": {
+    "feature_id": "landcover:central-flats-monsoon-inundation",
+    "feature_type": "seasonal_flooded_flats",
+    "canonical_name": "Central flats flooded in the monsoon",
+    "external_id": "DMR-G018",
+    "source_id": "HMAP-S001",
+    "claim_id": "DMR-C040",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1816,
+    "attested_to": 1816,
+    "horizontal_uncertainty_m": 150.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8266,
+     18.9741
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:byculla-race-course",
+    "feature_type": "race_course",
+    "canonical_name": "Byculla race course (old)",
+    "external_id": "DMR-G019",
+    "source_id": "HMAP-S001",
+    "claim_id": "DMR-C041",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1816,
+    "attested_to": 1816,
+    "horizontal_uncertainty_m": 150.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8246,
+     18.9683
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:kamathipura",
+    "feature_type": "locality",
+    "canonical_name": "Kamathipura",
+    "external_id": "DMR-G020",
+    "source_id": "HMAP-S001",
+    "claim_id": "DMR-C042",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1816,
+    "attested_to": 1816,
+    "horizontal_uncertainty_m": 150.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8442,
+     18.9811
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:ghorupdeo",
+    "feature_type": "locality",
+    "canonical_name": "Ghodapdeo",
+    "external_id": "DMR-G021",
+    "source_id": "HMAP-S001",
+    "claim_id": "DMR-C045",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1816,
+    "attested_to": 1816,
+    "horizontal_uncertainty_m": 150.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8424,
+     18.9868
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:chinchpokli",
+    "feature_type": "locality",
+    "canonical_name": "Chinchpokli",
+    "external_id": "DMR-G022",
+    "source_id": "HMAP-S001",
+    "claim_id": "DMR-C046",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1816,
+    "attested_to": 1816,
+    "horizontal_uncertainty_m": 150.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8335,
+     18.9722
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:byculla",
+    "feature_type": "locality",
+    "canonical_name": "Byculla",
+    "external_id": "DMR-G023",
+    "source_id": "HMAP-S001",
+    "claim_id": "DMR-C047",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1816,
+    "attested_to": 1816,
+    "horizontal_uncertainty_m": 150.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8521,
+     18.9813
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:tank-bunder",
+    "feature_type": "landing_place",
+    "canonical_name": "Tank Bunder",
+    "external_id": "DMR-G024",
+    "source_id": "HMAP-S001",
+    "claim_id": "DMR-C048",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1816,
+    "attested_to": 1816,
+    "horizontal_uncertainty_m": 150.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8511,
+     18.9674
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:mazagaon-docks",
+    "feature_type": "dockyard",
+    "canonical_name": "Mazagaon Docks",
+    "external_id": "DMR-G025",
+    "source_id": "HMAP-S001",
+    "claim_id": "DMR-C049",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1816,
+    "attested_to": 1816,
+    "horizontal_uncertainty_m": 150.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8212,
+     19.0155
+    ]
+   },
+   "properties": {
+    "feature_id": "water:worli-sluice",
+    "feature_type": "sluice",
+    "canonical_name": "Worli sluice",
+    "external_id": "DMR-G026",
+    "source_id": "HMAP-S001",
+    "claim_id": "DMR-C053",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1816,
+    "attested_to": 1816,
+    "horizontal_uncertainty_m": 150.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8107,
+     18.9955
+    ]
+   },
+   "properties": {
+    "feature_id": "water:new-sluice-worli",
+    "feature_type": "sluice",
+    "canonical_name": "New Sluice, Worli shore",
+    "external_id": "DMR-G027",
+    "source_id": "HMAP-S001",
+    "claim_id": "DMR-C054",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1816,
+    "attested_to": 1816,
+    "horizontal_uncertainty_m": 150.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8163,
+     19.0123
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:nowa-pada-worli",
+    "feature_type": "hamlet",
+    "canonical_name": "Nowa Pada (Worli)",
+    "external_id": "DMR-G028",
+    "source_id": "HMAP-S001",
+    "claim_id": "DMR-C055",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1816,
+    "attested_to": 1816,
+    "horizontal_uncertainty_m": 150.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8232,
+     19.0078
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:mhatar-pakhadi",
+    "feature_type": "hamlet",
+    "canonical_name": "Mhatar Pakhadi (Worli)",
+    "external_id": "DMR-G029",
+    "source_id": "HMAP-S001",
+    "claim_id": "DMR-C056",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1816,
+    "attested_to": 1816,
+    "horizontal_uncertainty_m": 150.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8229,
+     19.0056
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:madli-pakhadi",
+    "feature_type": "hamlet",
+    "canonical_name": "Madli Pakhadi (Worli)",
+    "external_id": "DMR-G030",
+    "source_id": "HMAP-S001",
+    "claim_id": "DMR-C057",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1816,
+    "attested_to": 1816,
+    "horizontal_uncertainty_m": 150.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8209,
+     19.0026
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:shambhu-mahadev-pakhadi",
+    "feature_type": "hamlet",
+    "canonical_name": "Shambhu Mahadev Pakhadi (Worli)",
+    "external_id": "DMR-G031",
+    "source_id": "HMAP-S001",
+    "claim_id": "DMR-C058",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1816,
+    "attested_to": 1816,
+    "horizontal_uncertainty_m": 150.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8285,
+     18.997
+    ]
+   },
+   "properties": {
+    "feature_id": "landcover:rice-grounds-central",
+    "feature_type": "rice_field",
+    "canonical_name": "Rice grounds of the central flats",
+    "external_id": "DMR-G032",
+    "source_id": "HMAP-S001",
+    "claim_id": "DMR-C059",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1816,
+    "attested_to": 1816,
+    "horizontal_uncertainty_m": 150.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8665,
+     19.0188
+    ]
+   },
+   "properties": {
+    "feature_id": "hill:golanji-hill",
+    "feature_type": "hill",
+    "canonical_name": "Golanji Hill",
+    "external_id": "DMR-G033",
+    "source_id": "HMAP-S001",
+    "claim_id": "DMR-C068",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1816,
+    "attested_to": 1816,
+    "horizontal_uncertainty_m": 150.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8616,
+     19.0188
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:sewri-english-burial-ground",
+    "feature_type": "burial_ground",
+    "canonical_name": "Sewri Christian cemetery",
+    "external_id": "DMR-G034",
+    "source_id": "HMAP-S001",
+    "claim_id": "DMR-C069",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1816,
+    "attested_to": 1816,
+    "horizontal_uncertainty_m": 150.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.836,
+     19.0432
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:mahim-custom-house",
+    "feature_type": "custom_house",
+    "canonical_name": "Mahim custom house and ferry",
+    "external_id": "DMR-G035",
+    "source_id": "HMAP-S001",
+    "claim_id": "DMR-C075",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1816,
+    "attested_to": 1816,
+    "horizontal_uncertainty_m": 400.0,
+    "confidence": "low",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8673,
+     19.0254
+    ]
+   },
+   "properties": {
+    "feature_id": "landcover:salt-pans-matunga",
+    "feature_type": "salt_pans",
+    "canonical_name": "Salt pans east of Matunga",
+    "external_id": "DMR-G036",
+    "source_id": "HMAP-S001",
+    "claim_id": "DMR-C083",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1816,
+    "attested_to": 1816,
+    "horizontal_uncertainty_m": 150.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  }
+ ]
+}
