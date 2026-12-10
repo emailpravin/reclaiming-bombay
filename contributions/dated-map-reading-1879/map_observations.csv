@@ -1,0 +1,124 @@
+feature_id,observation,note,claim_id
+shore:old-womans-island,observed,"label ""Old Woman's I.""",AMR-C001
+settlement:colaba,observed,"label ""Kolaba"" with buildings along the island",AMR-C002
+landmark:colaba-lighthouse,observed,"label ""Old Lighthouse"" near the south tip",AMR-C003
+water:back-bay,observed,"label ""Back Bay"" with soundings",AMR-C004
+landmark:bombay-dockyard,observed,"labels ""Govt. Docks"" and ""Arsenal""",AMR-C005
+landmark:afghan-church,not_legible,no church symbol distinguishable at the site,AMR-C006
+settlement:koil-poora-colaba,not_legible,no label at the south end of Colaba,AMR-C007
+settlement:koli-nagar,not_legible,,AMR-C008
+landmark:apollo-bunder,new_observed,"label ""Apollo Bunder""",AMR-C009
+landmark:colaba-observatory,new_observed,"label ""Observatory"" on Colaba",AMR-C010
+shore:oyster-rock,new_observed,"label ""Oyster Rock Battery"" on the rock in the harbour",AMR-C011
+,skip,"Lunatic Asylum, Life-boat, Prong Gun, Pilots Bunder, Dolphin Beacon, Dry Docks",
+hill:malabar-hill,observed,"label ""Malabar Hill"" with bungalows",AMR-C012
+shore:malabar-point,observed,"label ""Malabar Pt."" with flagstaff",AMR-C013
+settlement:walkeshwar,observed,"label ""Walkeshwar"" (partly legible)",AMR-C014
+settlement:byculla,observed,"label ""Byculla""",AMR-C015
+landmark:byculla-race-course,observed,"label ""Race Course""",AMR-C016
+settlement:chinchpokli,observed,"label ""Chinchpokly""",AMR-C017
+settlement:bombay-town,observed,"label ""BOMBAY"" over the dense town",AMR-C018
+landmark:fort-george,observed,"label ""Fort George""",AMR-C019
+landmark:mahalakshmi-temple,not_legible,a building at the Mahalakshmi shore but no label,AMR-C020
+shore:chowpatty-sands,not_legible,shore drawn but not labelled,AMR-C021
+settlement:girgaon,not_legible,"area covered by the ""BOMBAY"" label; no Girgaon label",AMR-C022
+activity:back-bay-hindu-cremation-shore,not_legible,,AMR-C023
+landmark:back-bay-english-burial-ground,not_legible,,AMR-C024
+landmark:back-bay-muslim-burial-ground,not_legible,,AMR-C025
+hill:cumballa-hill,new_observed,"label ""Kumballa Hill"" with a flagstaff marked 270 ft",AMR-C026
+water:mahalakshmi-bay,new_observed,"label ""Mahalakshmi Bay""",AMR-C027
+,skip,"Vaucluse, Bungalows, Flagstaff, Drain, Terminus (transport)",
+settlement:mazagaon,observed,"label ""Mazagon""",AMR-C028
+landmark:carnac-bunder,observed,"label ""Carnac B.""",AMR-C029
+shore:cross-island,observed,"label ""Cross I."" with battery",AMR-C030
+landmark:bombay-castle-british-fortification,observed,"label ""Castle""",AMR-C031
+landmark:mint-fort,observed,"label ""Mint""",AMR-C032
+landmark:custom-house-fort,observed,"label ""Custom Ho.""",AMR-C033
+landmark:st-thomas-cathedral,observed,"named in the leading-line note ""Cathedral on with ... Cross I. Battery"" (used as a sea mark)",AMR-C034
+landmark:princes-dock,new_observed,"label ""Prince's Dock"" (dock basin drawn; opened 1880)",AMR-C035
+landmark:masjid-bunder,new_observed,"label ""Musjid B.""",AMR-C036
+landmark:bori-bunder,new_observed,"label read as ""Boree B."" beside the railway terminus",AMR-C037
+water:mody-bay,new_observed,"label ""Mody Bay""",AMR-C038
+,skip,"Terminus (transport), Arsenal, Flagstaff, Flagstaff Shoal, Tucker's Patch, beacons, leading lines",
+landmark:worli-fort,observed,"label ""Worlee Ft.""",AMR-C039
+settlement:worli,observed,"label ""Worlee"" with houses along the spit",AMR-C040
+water:worli-sluice,observed,"label ""Worlee Sluice""",AMR-C041
+settlement:nowa-pada-worli,observed,"label ""Nowa Parah""",AMR-C042
+settlement:mhatar-pakhadi,observed,"label ""Mhatar Pakhadee""",AMR-C043
+settlement:madli-pakhadi,observed,"label ""Mudlee Pakhadee""",AMR-C044
+settlement:shambhu-mahadev-pakhadi,observed,"label ""Sumbhu Mhadeo Pakhadee""",AMR-C045
+landcover:central-flats-monsoon-inundation,observed,"central flats labelled ""Swamp"" south of Bellasis Drain",AMR-C046
+water:new-sluice-worli,observed_site,drain outlet with a small structure on the west shore at the end of Bellasis Drain,AMR-C047
+settlement:parel,observed,"label ""Parell""",AMR-C048
+settlement:naigaon,observed,"label ""Nagaum""",AMR-C049
+landcover:rice-grounds-central,not_legible,flats drawn but not labelled as rice grounds,AMR-C050
+water:bellasis-drain,new_observed,"label ""Bellasis Drain"" across the central flats",AMR-C051
+landmark:government-house-parel,new_observed,"label ""Gov. Ho."" at Parel",AMR-C052
+,unresolved,"area names in spaced capitals across the central flats: ""Mingoot"" and ""Mandly""",
+,skip,"Bluff 60 feet, B.B.&C.I.R. Workshops (transport), Causeway (transport), Flagstaff",
+landmark:sewri-fort,observed,"label ""Sewree Fort & Powder Magazine""",AMR-C053
+settlement:sewri,observed,"named in ""Sewree Fort""; buildings at the fort's foot",AMR-C054
+landmark:tank-bunder,observed,"labels ""Tank"" and ""Bunder""",AMR-C055
+settlement:mahul,observed,"label ""Mhoul"" on the Trombay shore",AMR-C056
+landcover:salt-pans-sewri,new_observed,"label ""Salt Pans"" north of Sewri Fort",AMR-C057
+landcover:paddy-sewri,new_observed,"label ""Paddy"" between the salt pans and Sewri Fort",AMR-C058
+shore:sewri-mudflats,new_observed,"label ""Mud, dry at L.W. Spring tides"" across the bay east of Sewri and Mazagaon",AMR-C059
+shore:green-island,new_observed,"label ""Green I.""",AMR-C060
+,skip,"Powder Magazine, Flag Staff, Rock dry at H.W., soundings",
+settlement:bandra,observed,"label ""Bandora""",AMR-C061
+settlement:mala,observed,"label ""Mulla"" (Mala)",AMR-C062
+landmark:mahim-earlier-fortified-site,observed,"label ""Mahim Fort"" with fort symbol",AMR-C063
+settlement:mahim,observed,"label ""Mahim""",AMR-C064
+settlement:mahim-koliwada,observed,"label ""Mahim Colewarra""",AMR-C065
+settlement:dharavi,observed,"label ""Dharavi""",AMR-C066
+landmark:riwa-fort,observed,"label ""Riva Fort""",AMR-C067
+settlement:matunga,observed,"label ""Matoonga""",AMR-C068
+landmark:castella-de-aguada,not_legible,Land's End drawn but no fort symbol or label,AMR-C069
+landmark:mount-mary-chapel,not_legible,,AMR-C070
+landmark:st-andrews-church-bandra,not_legible,,AMR-C071
+landmark:st-michaels-church-mahim,not_legible,,AMR-C072
+landmark:makhdoom-ali-mahimi-shrine,not_legible,,AMR-C073
+landmark:mahim-custom-house,not_legible,the Mahim end of the causeway carries no custom-house label,AMR-C074
+settlement:chimbai,not_legible,,AMR-C075
+settlement:naupada-bandra,new_observed,"label ""Nowpara"" on the east side of Bandra",AMR-C076
+,unresolved,"label ""Panzua"" (village mark north of Mala, about 72.826 E 19.069 N); Wind Mill",
+landmark:sion-fort,observed,"label ""Sion Fort"" with fort symbol",AMR-C077
+settlement:sion,observed,"label ""Sion""",AMR-C078
+settlement:wadala,observed,"label ""Wadalla""",AMR-C079
+landcover:salt-pans-matunga,observed,"label ""Salt Pans"" with the pan grid east of Wadala and Matunga",AMR-C080
+settlement:chembur,observed,"label ""Chimbooar""",AMR-C081
+settlement:maraoli,observed,"label ""Maroole""",AMR-C082
+settlement:anik,observed,"label ""Haneck""",AMR-C083
+landcover:paddy-matunga,new_observed,"label ""Paddy"" between Matunga and Wadala",AMR-C084
+landcover:mangrove-sion-trombay-creek,new_observed,mangrove symbols drawn across the tidal creek between Sion and Trombay (no text label),AMR-C085
+,unresolved,"labels ""Gowane"" (hamlet south of Matunga) and ""Cheeria"" (village west of Chembur); ""Chimbooar Ferry"" (a crossing to Kurla, transport)",
+settlement:danda,observed,"label ""Dunda""",AMR-C086
+settlement:chuim,observed,"label ""Chuwi""",AMR-C087
+settlement:vakola,observed,"label ""Wankole""",AMR-C088
+settlement:kalina,observed,"label ""Koley Kullian"" (Kole Kalyan)",AMR-C089
+settlement:kurla,observed,"label ""Koorla""",AMR-C090
+settlement:khar-danda-koliwada,not_legible,"only ""Dunda"" is labelled",AMR-C091
+,unresolved,"label ""Panzua"" also appears here between Chuim and Mala (about 72.823 E 19.070 N)",
+settlement:trombay,observed,"label read as ""Trombah"" by the custom house, under the island name ""TROMBAY""",AMR-C092
+settlement:agarwadi,observed,"label ""Angurwarwa""",AMR-C093
+settlement:govandi,observed,"label ""Govindee""",AMR-C094
+settlement:trombay-koliwada,not_legible,houses by the custom house but no Koliwada label,AMR-C095
+settlement:deonar,not_legible,,AMR-C096
+settlement:ghatla,not_legible,,AMR-C097
+settlement:wadavli,not_legible,,AMR-C098
+settlement:mankhurd,not_legible,,AMR-C099
+settlement:vashi,not_legible,,AMR-C100
+landmark:trombay-ruined-church,new_observed,"label ""Church in ruin"" on the hill above the village (spot height 224)",AMR-C101
+landmark:trombay-custom-house,new_observed,"label ""Custom Ho."" at the Trombay landing",AMR-C102
+hill:trombay-hill,new_observed,"label ""Salsette Hill 1000"" with ""Ruin on summit"" (modern Trombay Hill)",AMR-C103
+settlement:jambual-trombay,new_observed,"label ""Jambual"" (modern name not confirmed)",AMR-C104
+water:ghat-river-trombay,new_observed,"label ""Ghat River"" (creek north of Trombay)",AMR-C105
+landcover:mangrove-swamp-trombay,new_observed,"label ""Mangrove Swamp"" on the north-east shore of Trombay",AMR-C106
+landcover:paddy-salt-pans-mahul,new_observed,"labels ""Salt pans"" and ""Paddy"" south of Mahul",AMR-C107
+,unresolved,"label ""Cheeria"" west of Chembur",
+,skip,"mud and small stones, soft mud, Redoubt, beacon and light",
+landmark:elephanta-caves-gharapuri,observed_site,"island labelled ""Elephanta I."" (spot height 568 ft); the caves themselves are not labelled",AMR-C108
+shore:elephanta-island,new_observed,"label ""Elephanta I.""",AMR-C109
+shore:butcher-island,new_observed,"label ""Butcher's I.""",AMR-C110
+shore:hog-island,new_observed,"label ""Hog I."" (modern Nhava island)",AMR-C111
+,skip,"Entrance of Panwell River, Mud swamp with dwarf Mangroves (mainland), Jetty, Shewa Rock, Ooran Patch, beacons",

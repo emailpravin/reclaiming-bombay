@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0",
+  "contribution_id": "dated-map-reading-1879",
+  "title": "Reading of Admiralty chart 2621 (corrected to 1879), all themes",
+  "description": "Every model feature on the chart checked against it, and every legible named place, landmark, shore feature and land-use label recorded. Each check is a claim dated 1879 citing HMAP-S002.",
+  "status": "reviewed",
+  "contributors": [
+    {
+      "name": "project creator",
+      "role": "project owner and historical reviewer"
+    },
+    {
+      "name": "Claude (Anthropic)",
+      "role": "AI-assisted map reading and data structuring; requires owner review"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "represented_period": {
+    "valid_from": 1864,
+    "valid_to": 1879,
+    "label": "Admiralty chart 2621, surveyed by 1864 and corrected to 1879",
+    "precision": "range"
+  },
+  "geographic_scope": {
+    "description": "Bombay island, Bandra to Kurla, Trombay and the harbour islands",
+    "bbox_wgs84": [
+      72.78,
+      18.89,
+      72.98,
+      19.1
+    ]
+  },
+  "licence": {
+    "status": "Original structured interpretation released under CC BY 4.0; the chart is public domain",
+    "uri": "https://creativecommons.org/licenses/by/4.0/",
+    "redistribution_allowed": true
+  },
+  "files": [
+    {
+      "path": "claims.csv",
+      "role": "claims",
+      "format": "text/csv"
+    },
+    {
+      "path": "features.geojson",
+      "role": "features",
+      "format": "application/geo+json",
+      "crs": "EPSG:4326"
+    },
+    {
+      "path": "states.csv",
+      "role": "other",
+      "format": "text/csv"
+    },
+    {
+      "path": "names.csv",
+      "role": "other",
+      "format": "text/csv"
+    },
+    {
+      "path": "feature_identities.csv",
+      "role": "other",
+      "format": "text/csv"
+    },
+    {
+      "path": "model_decisions.csv",
+      "role": "other",
+      "format": "text/csv"
+    },
+    {
+      "path": "map_observations.csv",
+      "role": "other",
+      "format": "text/csv"
+    },
+    {
+      "path": "README.md",
+      "role": "document",
+      "format": "text/markdown"
+    }
+  ],
+  "limitations": "Readings are by eye from the georeferenced chart. New features sit at label positions with about 300 m uncertainty (the chart checks at 60-270 m, with northern features drawn west of their sites). A navigation chart labels the shore and sea marks well and inland detail sparsely, so absence inland means little.",
+  "review_notes": "Reviewed by the project owner on 2026-12-09 and imported. Open questions in the README remain open. No generated image was used as evidence.",
+  "updated_at": "2026-12-09"
+}

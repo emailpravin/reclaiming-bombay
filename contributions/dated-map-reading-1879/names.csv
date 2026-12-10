@@ -1,0 +1,28 @@
+name_id,feature_id,name,name_type,language,source_id,valid_from,valid_to
+AMR-N001,landmark:apollo-bunder,Apollo Bunder,historical_map_label,en,HMAP-S002,1879,1879
+AMR-N002,landmark:colaba-observatory,Observatory,historical_map_label,en,HMAP-S002,1879,1879
+AMR-N003,shore:oyster-rock,Oyster Rock Battery,historical_map_label,en,HMAP-S002,1879,1879
+AMR-N004,hill:cumballa-hill,Kumballa Hill,historical_map_label,en,HMAP-S002,1879,1879
+AMR-N005,water:mahalakshmi-bay,Mahalakshmi Bay,historical_map_label,en,HMAP-S002,1879,1879
+AMR-N006,landmark:princes-dock,Prince's Dock,historical_map_label,en,HMAP-S002,1879,1879
+AMR-N007,landmark:masjid-bunder,Musjid B.,historical_map_label,en,HMAP-S002,1879,1879
+AMR-N008,landmark:bori-bunder,Boree B.,historical_map_label,en,HMAP-S002,1879,1879
+AMR-N009,water:mody-bay,Mody Bay,historical_map_label,en,HMAP-S002,1879,1879
+AMR-N010,water:bellasis-drain,Bellasis Drain,historical_map_label,en,HMAP-S002,1879,1879
+AMR-N011,landmark:government-house-parel,Gov. Ho.,historical_map_label,en,HMAP-S002,1879,1879
+AMR-N012,landcover:salt-pans-sewri,Salt Pans,historical_map_label,en,HMAP-S002,1879,1879
+AMR-N013,landcover:paddy-sewri,Paddy,historical_map_label,en,HMAP-S002,1879,1879
+AMR-N014,shore:sewri-mudflats,"Mud, dry at L.W. Spring tides",historical_map_label,en,HMAP-S002,1879,1879
+AMR-N015,shore:green-island,Green I.,historical_map_label,en,HMAP-S002,1879,1879
+AMR-N016,settlement:naupada-bandra,Nowpara,historical_map_label,en,HMAP-S002,1879,1879
+AMR-N017,landcover:paddy-matunga,Paddy,historical_map_label,en,HMAP-S002,1879,1879
+AMR-N018,landmark:trombay-ruined-church,Church in ruin,historical_map_label,en,HMAP-S002,1879,1879
+AMR-N019,landmark:trombay-custom-house,Custom Ho.,historical_map_label,en,HMAP-S002,1879,1879
+AMR-N020,hill:trombay-hill,Salsette Hill 1000,historical_map_label,en,HMAP-S002,1879,1879
+AMR-N021,settlement:jambual-trombay,Jambual,historical_map_label,en,HMAP-S002,1879,1879
+AMR-N022,water:ghat-river-trombay,Ghat River,historical_map_label,en,HMAP-S002,1879,1879
+AMR-N023,landcover:mangrove-swamp-trombay,Mangrove Swamp,historical_map_label,en,HMAP-S002,1879,1879
+AMR-N024,landcover:paddy-salt-pans-mahul,Salt pans,historical_map_label,en,HMAP-S002,1879,1879
+AMR-N025,shore:elephanta-island,Elephanta I.,historical_map_label,en,HMAP-S002,1879,1879
+AMR-N026,shore:butcher-island,Butcher's I.,historical_map_label,en,HMAP-S002,1879,1879
+AMR-N027,shore:hog-island,Hog I.,historical_map_label,en,HMAP-S002,1879,1879

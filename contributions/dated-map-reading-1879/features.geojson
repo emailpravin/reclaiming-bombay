@@ -1,0 +1,733 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8353,
+     18.9223
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:apollo-bunder",
+    "feature_type": "landing_place",
+    "canonical_name": "Apollo Bunder",
+    "external_id": "AMR-G001",
+    "source_id": "HMAP-S002",
+    "claim_id": "AMR-C009",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1879,
+    "attested_to": 1879,
+    "horizontal_uncertainty_m": 300.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8136,
+     18.8975
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:colaba-observatory",
+    "feature_type": "observatory",
+    "canonical_name": "Colaba Observatory",
+    "external_id": "AMR-G002",
+    "source_id": "HMAP-S002",
+    "claim_id": "AMR-C010",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1879,
+    "attested_to": 1879,
+    "horizontal_uncertainty_m": 300.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8291,
+     18.9024
+    ]
+   },
+   "properties": {
+    "feature_id": "shore:oyster-rock",
+    "feature_type": "harbour_rock",
+    "canonical_name": "Oyster Rock",
+    "external_id": "AMR-G003",
+    "source_id": "HMAP-S002",
+    "claim_id": "AMR-C011",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1879,
+    "attested_to": 1879,
+    "horizontal_uncertainty_m": 300.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8169,
+     18.9738
+    ]
+   },
+   "properties": {
+    "feature_id": "hill:cumballa-hill",
+    "feature_type": "hill",
+    "canonical_name": "Cumballa Hill",
+    "external_id": "AMR-G004",
+    "source_id": "HMAP-S002",
+    "claim_id": "AMR-C026",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1879,
+    "attested_to": 1879,
+    "horizontal_uncertainty_m": 300.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8026,
+     18.9775
+    ]
+   },
+   "properties": {
+    "feature_id": "water:mahalakshmi-bay",
+    "feature_type": "bay",
+    "canonical_name": "Mahalakshmi Bay",
+    "external_id": "AMR-G005",
+    "source_id": "HMAP-S002",
+    "claim_id": "AMR-C027",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1879,
+    "attested_to": 1879,
+    "horizontal_uncertainty_m": 300.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8447,
+     18.955
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:princes-dock",
+    "feature_type": "dock",
+    "canonical_name": "Prince's Dock",
+    "external_id": "AMR-G006",
+    "source_id": "HMAP-S002",
+    "claim_id": "AMR-C035",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1879,
+    "attested_to": 1879,
+    "horizontal_uncertainty_m": 300.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8436,
+     18.9523
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:masjid-bunder",
+    "feature_type": "landing_place",
+    "canonical_name": "Masjid Bunder",
+    "external_id": "AMR-G007",
+    "source_id": "HMAP-S002",
+    "claim_id": "AMR-C036",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1879,
+    "attested_to": 1879,
+    "horizontal_uncertainty_m": 300.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8381,
+     18.9476
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:bori-bunder",
+    "feature_type": "landing_place",
+    "canonical_name": "Bori Bunder",
+    "external_id": "AMR-G008",
+    "source_id": "HMAP-S002",
+    "claim_id": "AMR-C037",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1879,
+    "attested_to": 1879,
+    "horizontal_uncertainty_m": 300.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8412,
+     18.9428
+    ]
+   },
+   "properties": {
+    "feature_id": "water:mody-bay",
+    "feature_type": "bay",
+    "canonical_name": "Mody Bay",
+    "external_id": "AMR-G009",
+    "source_id": "HMAP-S002",
+    "claim_id": "AMR-C038",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1879,
+    "attested_to": 1879,
+    "horizontal_uncertainty_m": 300.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8202,
+     18.9928
+    ]
+   },
+   "properties": {
+    "feature_id": "water:bellasis-drain",
+    "feature_type": "drain",
+    "canonical_name": "Bellasis Drain",
+    "external_id": "AMR-G010",
+    "source_id": "HMAP-S002",
+    "claim_id": "AMR-C051",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1879,
+    "attested_to": 1879,
+    "horizontal_uncertainty_m": 300.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.841,
+     19.0018
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:government-house-parel",
+    "feature_type": "government_house",
+    "canonical_name": "Government House, Parel (now the Haffkine Institute)",
+    "external_id": "AMR-G011",
+    "source_id": "HMAP-S002",
+    "claim_id": "AMR-C052",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1879,
+    "attested_to": 1879,
+    "horizontal_uncertainty_m": 300.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.856,
+     19.0062
+    ]
+   },
+   "properties": {
+    "feature_id": "landcover:salt-pans-sewri",
+    "feature_type": "salt_pans",
+    "canonical_name": "Salt pans north of Sewri Fort",
+    "external_id": "AMR-G012",
+    "source_id": "HMAP-S002",
+    "claim_id": "AMR-C057",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1879,
+    "attested_to": 1879,
+    "horizontal_uncertainty_m": 300.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8555,
+     19.0018
+    ]
+   },
+   "properties": {
+    "feature_id": "landcover:paddy-sewri",
+    "feature_type": "rice_field",
+    "canonical_name": "Paddy fields at Sewri",
+    "external_id": "AMR-G013",
+    "source_id": "HMAP-S002",
+    "claim_id": "AMR-C058",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1879,
+    "attested_to": 1879,
+    "horizontal_uncertainty_m": 300.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.866,
+     18.992
+    ]
+   },
+   "properties": {
+    "feature_id": "shore:sewri-mudflats",
+    "feature_type": "mudflat",
+    "canonical_name": "Mudflats east of Sewri and Mazagaon",
+    "external_id": "AMR-G014",
+    "source_id": "HMAP-S002",
+    "claim_id": "AMR-C059",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1879,
+    "attested_to": 1879,
+    "horizontal_uncertainty_m": 300.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8802,
+     18.993
+    ]
+   },
+   "properties": {
+    "feature_id": "shore:green-island",
+    "feature_type": "harbour_islet",
+    "canonical_name": "Green Island",
+    "external_id": "AMR-G015",
+    "source_id": "HMAP-S002",
+    "claim_id": "AMR-C060",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1879,
+    "attested_to": 1879,
+    "horizontal_uncertainty_m": 300.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8367,
+     19.0611
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:naupada-bandra",
+    "feature_type": "hamlet",
+    "canonical_name": "Naupada (Bandra)",
+    "external_id": "AMR-G016",
+    "source_id": "HMAP-S002",
+    "claim_id": "AMR-C076",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1879,
+    "attested_to": 1879,
+    "horizontal_uncertainty_m": 300.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8586,
+     19.0215
+    ]
+   },
+   "properties": {
+    "feature_id": "landcover:paddy-matunga",
+    "feature_type": "rice_field",
+    "canonical_name": "Paddy fields between Matunga and Wadala",
+    "external_id": "AMR-G017",
+    "source_id": "HMAP-S002",
+    "claim_id": "AMR-C084",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1879,
+    "attested_to": 1879,
+    "horizontal_uncertainty_m": 300.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.872,
+     19.038
+    ]
+   },
+   "properties": {
+    "feature_id": "landcover:mangrove-sion-trombay-creek",
+    "feature_type": "mangrove",
+    "canonical_name": "Mangroves of the Sion-Trombay creek",
+    "external_id": "AMR-G018",
+    "source_id": "HMAP-S002",
+    "claim_id": "AMR-C085",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1879,
+    "attested_to": 1879,
+    "horizontal_uncertainty_m": 300.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.937,
+     19.0361
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:trombay-ruined-church",
+    "feature_type": "church_ruin",
+    "canonical_name": "Ruined church on Trombay hill",
+    "external_id": "AMR-G019",
+    "source_id": "HMAP-S002",
+    "claim_id": "AMR-C101",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1879,
+    "attested_to": 1879,
+    "horizontal_uncertainty_m": 300.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9486,
+     19.0334
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:trombay-custom-house",
+    "feature_type": "custom_house",
+    "canonical_name": "Trombay custom house",
+    "external_id": "AMR-G020",
+    "source_id": "HMAP-S002",
+    "claim_id": "AMR-C102",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1879,
+    "attested_to": 1879,
+    "horizontal_uncertainty_m": 300.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.907,
+     19.0313
+    ]
+   },
+   "properties": {
+    "feature_id": "hill:trombay-hill",
+    "feature_type": "hill",
+    "canonical_name": "Trombay Hill",
+    "external_id": "AMR-G021",
+    "source_id": "HMAP-S002",
+    "claim_id": "AMR-C103",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1879,
+    "attested_to": 1879,
+    "horizontal_uncertainty_m": 300.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.937,
+     19.043
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:jambual-trombay",
+    "feature_type": "hamlet",
+    "canonical_name": "Jambual (Trombay)",
+    "external_id": "AMR-G022",
+    "source_id": "HMAP-S002",
+    "claim_id": "AMR-C104",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1879,
+    "attested_to": 1879,
+    "horizontal_uncertainty_m": 300.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.932,
+     19.0655
+    ]
+   },
+   "properties": {
+    "feature_id": "water:ghat-river-trombay",
+    "feature_type": "creek",
+    "canonical_name": "Ghat River (creek north of Trombay)",
+    "external_id": "AMR-G023",
+    "source_id": "HMAP-S002",
+    "claim_id": "AMR-C105",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1879,
+    "attested_to": 1879,
+    "horizontal_uncertainty_m": 300.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9486,
+     19.0438
+    ]
+   },
+   "properties": {
+    "feature_id": "landcover:mangrove-swamp-trombay",
+    "feature_type": "mangrove",
+    "canonical_name": "Mangrove swamp, north-east Trombay",
+    "external_id": "AMR-G024",
+    "source_id": "HMAP-S002",
+    "claim_id": "AMR-C106",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1879,
+    "attested_to": 1879,
+    "horizontal_uncertainty_m": 300.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.896,
+     19.006
+    ]
+   },
+   "properties": {
+    "feature_id": "landcover:paddy-salt-pans-mahul",
+    "feature_type": "salt_pans_and_rice",
+    "canonical_name": "Paddy and salt pans south of Mahul",
+    "external_id": "AMR-G025",
+    "source_id": "HMAP-S002",
+    "claim_id": "AMR-C107",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1879,
+    "attested_to": 1879,
+    "horizontal_uncertainty_m": 300.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.927,
+     18.962
+    ]
+   },
+   "properties": {
+    "feature_id": "shore:elephanta-island",
+    "feature_type": "island",
+    "canonical_name": "Elephanta Island (Gharapuri)",
+    "external_id": "AMR-G026",
+    "source_id": "HMAP-S002",
+    "claim_id": "AMR-C109",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1879,
+    "attested_to": 1879,
+    "horizontal_uncertainty_m": 300.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9076,
+     18.9583
+    ]
+   },
+   "properties": {
+    "feature_id": "shore:butcher-island",
+    "feature_type": "island",
+    "canonical_name": "Butcher Island",
+    "external_id": "AMR-G027",
+    "source_id": "HMAP-S002",
+    "claim_id": "AMR-C110",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1879,
+    "attested_to": 1879,
+    "horizontal_uncertainty_m": 300.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9633,
+     18.966
+    ]
+   },
+   "properties": {
+    "feature_id": "shore:hog-island",
+    "feature_type": "island",
+    "canonical_name": "Nhava (Hog Island)",
+    "external_id": "AMR-G028",
+    "source_id": "HMAP-S002",
+    "claim_id": "AMR-C111",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1879,
+    "attested_to": 1879,
+    "horizontal_uncertainty_m": 300.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  }
+ ]
+}

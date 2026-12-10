@@ -1,0 +1,2 @@
+decision_id,feature_id,decision_type,decision_text,valid_from,valid_to,confidence,rationale,model_version,supporting_claim_ids
+AMR-D001,,map_reading,Record each feature checked on Admiralty chart 2621 (corrected to 1879) as a dated claim (1879). Existing features keep their states; new labelled features get a state for 1879 only.,1879,1879,medium,Map attestation is present-by evidence for the chart date only. The chart is surveyed by 1864 and corrected to 1879; individual features may reflect different survey dates.,dated-map-reading-1879-0.1,

@@ -1,0 +1,29 @@
+feature_id,modern_name,area,historical_area,part_of,notes
+landmark:apollo-bunder,Apollo Bunder,Colaba,,,Added from the 1879 chart reading.
+landmark:colaba-observatory,Colaba Observatory,Colaba,,,Added from the 1879 chart reading.
+shore:oyster-rock,Oyster Rock,Bombay Harbour,,,Added from the 1879 chart reading.
+hill:cumballa-hill,Cumballa Hill,Cumballa Hill,,,Added from the 1879 chart reading.
+water:mahalakshmi-bay,Mahalakshmi Bay,Mahalakshmi,,,Added from the 1879 chart reading.
+landmark:princes-dock,Prince's Dock,Mazagaon,,,Added from the 1879 chart reading.
+landmark:masjid-bunder,Masjid Bunder,Masjid Bunder,,,Added from the 1879 chart reading.
+landmark:bori-bunder,Bori Bunder,Fort,,,Added from the 1879 chart reading.
+water:mody-bay,Mody Bay,Fort,,,Added from the 1879 chart reading.
+water:bellasis-drain,Bellasis Drain,Mahalakshmi and Tardeo,,,Added from the 1879 chart reading.
+landmark:government-house-parel,"Government House, Parel (now the Haffkine Institute)",Parel,,,Added from the 1879 chart reading.
+landcover:salt-pans-sewri,Salt pans north of Sewri Fort,Sewri,,,Added from the 1879 chart reading.
+landcover:paddy-sewri,Paddy fields at Sewri,Sewri,,,Added from the 1879 chart reading.
+shore:sewri-mudflats,Mudflats east of Sewri and Mazagaon,Sewri,,,Added from the 1879 chart reading.
+shore:green-island,Green Island,Mahul,,,Added from the 1879 chart reading.
+settlement:naupada-bandra,Naupada (Bandra),Bandra East,,,Added from the 1879 chart reading.
+landcover:paddy-matunga,Paddy fields between Matunga and Wadala,Matunga East,,,Added from the 1879 chart reading.
+landcover:mangrove-sion-trombay-creek,Mangroves of the Sion-Trombay creek,Sion and Chunabhatti,,,Added from the 1879 chart reading.
+landmark:trombay-ruined-church,Ruined church on Trombay hill,Trombay,,,Added from the 1879 chart reading.
+landmark:trombay-custom-house,Trombay custom house,Trombay,,,Added from the 1879 chart reading.
+hill:trombay-hill,Trombay Hill,Trombay,,,Added from the 1879 chart reading.
+settlement:jambual-trombay,Jambual (Trombay),Trombay,,,Added from the 1879 chart reading.
+water:ghat-river-trombay,Ghat River (creek north of Trombay),Mankhurd,,,Added from the 1879 chart reading.
+landcover:mangrove-swamp-trombay,"Mangrove swamp, north-east Trombay",Trombay,,,Added from the 1879 chart reading.
+landcover:paddy-salt-pans-mahul,Paddy and salt pans south of Mahul,Mahul,,,Added from the 1879 chart reading.
+shore:elephanta-island,Elephanta Island (Gharapuri),Elephanta,,,Added from the 1879 chart reading.
+shore:butcher-island,Butcher Island,Bombay Harbour,,,Added from the 1879 chart reading.
+shore:hog-island,Nhava (Hog Island),Nhava,,,Added from the 1879 chart reading.

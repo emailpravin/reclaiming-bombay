@@ -44,14 +44,20 @@ Checkpoint date: 2026-12-09
 Map-by-theme phase, in progress. Done: the 1812-16 survey
 (`dated-map-reading-1812-16`, reviewed 2026-12-09): 86 claims dated 1816 on
 existing features and 36 new labelled features (localities, landmarks, shore
-features, land use, hills), each with a 1816-only state. Next: the Admiralty
-1879 chart, then the 1933 guide map, then the 1954 map (labels only).
+features, land use, hills), each with a 1816-only state. Also done: the Admiralty
+1879 chart (`dated-map-reading-1879`, reviewed 2026-12-09): 111 claims dated
+1879, 28 new labelled features, and first dated checks for Bandra, Khar,
+Santacruz, Kalina, Kurla, Chembur and Trombay. Next: the 1933 guide map, then
+the 1954 map (labels only).
 
 Open map-reading items: the 1893 reprint of the 1812-16 survey carries later
 black-ink additions (the Mint, c.1824-29; possibly the "New Causeway" and a
 Byculla church), so its content date may need widening to about 1840, which
 would also affect the transport package; Koil Poora (Colaba) and Koli Nagar;
-three illegible labels near Sion; modern names for the Worli pakhadis.
+three illegible labels near Sion; modern names for the Worli pakhadis. From
+the 1879 chart: "Panzua" between Chuim and Mala, "Cheeria", "Gowane",
+"Mingoot" and "Mandly" unresolved; modern names for Jambual (Trombay) and
+Naupada (Bandra); whether Hog Island (Nhava) stays in the project area.
 
 Open map items: re-georeference AMS 1954 with controls on named features;
 re-point the transport package's duplicate map sources (TML-S001 to S004) to
