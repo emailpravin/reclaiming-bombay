@@ -1,0 +1,2 @@
+decision_id,feature_id,decision_type,decision_text,valid_from,valid_to,confidence,rationale,model_version,supporting_claim_ids
+BSE-D001,,render_model,"Draw bridged villages in dated views as plausible class-level envelopes (150 m circles, low roofs among palms and fields). Urbanising districts and landmarks are not drawn until their form is researched.",,,low,"Presence rests on two dated map sightings; form is not documented, so a class-level village form is used and labelled plausible.",bridged-settlement-envelopes-0.1,

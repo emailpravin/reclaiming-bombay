@@ -84,6 +84,15 @@ def check(condition: bool, name: str, details: dict[str, Any], failures: list[st
         failures.append(name)
 
 
+def single_part(geometry):
+    """A GeoPackage layer holding any multi-part geometry stores every row as
+    multi-part; unwrap one-part collections so storage type is not mistaken
+    for a changed geometry. Coordinates are still compared exactly."""
+    if geometry is not None and geometry.geom_type.startswith("Multi") and len(geometry.geoms) == 1:
+        return geometry.geoms[0]
+    return geometry
+
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--model", type=Path, default=MODEL)
@@ -113,7 +122,7 @@ def main() -> int:
         extra = sorted(set(imported.index) - set(source.index))
         changed = sorted(
             external_id for external_id in set(source.index) & set(imported.index)
-            if not source.loc[external_id].geometry.equals_exact(imported.loc[external_id].geometry, 0)
+            if not single_part(source.loc[external_id].geometry).equals_exact(single_part(imported.loc[external_id].geometry), 0)
         )
         details = {
             "source_count": len(source),

@@ -140,20 +140,24 @@
     "canonical_catalog": {
       "counts": {
         "source": 113,
-        "feature": 375,
-        "feature_external_id": 425,
-        "feature_state": 510,
-        "claim": 1017,
-        "claim_source": 1037,
-        "model_decision": 251,
-        "geometry_registry": 425
+        "feature": 377,
+        "feature_external_id": 443,
+        "feature_state": 530,
+        "claim": 1019,
+        "claim_source": 1039,
+        "model_decision": 254,
+        "geometry_registry": 443
       },
-      "expected_external_id_count": 425,
-      "expected_claim_count": 1017,
+      "expected_external_id_count": 443,
+      "expected_claim_count": 1019,
       "additional_contributions": {
         "bandra-1640-1700-deep-research": {
           "features": 0,
           "claims": 35
+        },
+        "bridged-settlement-envelopes": {
+          "features": 15,
+          "claims": 0
         },
         "dated-map-reading-1812-16": {
           "features": 36,
@@ -178,6 +182,10 @@
         "dated-map-transport-links": {
           "features": 10,
           "claims": 27
+        },
+        "dated-shorelines": {
+          "features": 3,
+          "claims": 2
         },
         "foundational-geology-soils": {
           "features": 0,

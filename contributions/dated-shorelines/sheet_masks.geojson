@@ -1,0 +1,257 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "map_id": "1932",
+    "kind": "panel",
+    "part": "title panel",
+    "reason": "sheet furniture printed over the map; not geography"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.77444426381064,
+       19.109221048446503
+      ],
+      [
+       72.81548579256432,
+       19.10971282459084
+      ],
+      [
+       72.81601664262992,
+       19.06925395963437
+      ],
+      [
+       72.77498506733579,
+       19.06876330294571
+      ],
+      [
+       72.77444426381064,
+       19.109221048446503
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "map_id": "1932",
+    "kind": "panel",
+    "part": "list of names panel",
+    "reason": "sheet furniture printed over the map; not geography"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.77878808568553,
+       19.068520131733344
+      ],
+      [
+       72.8096376687033,
+       19.068889242642314
+      ],
+      [
+       72.81077020002282,
+       18.98248039180217
+      ],
+      [
+       72.77993653611678,
+       18.982113078174823
+      ],
+      [
+       72.77878808568553,
+       19.068520131733344
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "map_id": "1932",
+    "kind": "panel",
+    "part": "Bombay and Environs inset",
+    "reason": "sheet furniture printed over the map; not geography"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.90408347067704,
+       18.955378020826203
+      ],
+      [
+       72.95951946347542,
+       18.955996769405413
+      ],
+      [
+       72.96036138529435,
+       18.886630984042466
+      ],
+      [
+       72.90494822566004,
+       18.88601466656949
+      ],
+      [
+       72.90408347067704,
+       18.955378020826203
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "map_id": "1932",
+    "kind": "panel",
+    "part": "small inset",
+    "reason": "sheet furniture printed over the map; not geography"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.87868464075278,
+       18.921848200221916
+      ],
+      [
+       72.90981293885615,
+       18.922201419660677
+      ],
+      [
+       72.91026172287576,
+       18.886074480440172
+      ],
+      [
+       72.87914009620283,
+       18.88572198504826
+      ],
+      [
+       72.87868464075278,
+       18.921848200221916
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "map_id": "1932",
+    "kind": "panel",
+    "part": "printed note",
+    "reason": "sheet furniture printed over the map; not geography"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.83809604548576,
+       18.88958482288045
+      ],
+      [
+       72.86466314334498,
+       18.88989198271348
+      ],
+      [
+       72.8647272743237,
+       18.88483435055819
+      ],
+      [
+       72.83816097285342,
+       18.884527279015916
+      ],
+      [
+       72.83809604548576,
+       18.88958482288045
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "map_id": "1932",
+    "kind": "frame",
+    "part": "map frame",
+    "reason": "inner neatline fitted from the printed border, 440 m inset; everything outside is sheet margin"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.77428894798948,
+       19.10827695910105
+      ],
+      [
+       72.94936581996059,
+       19.11348838412393
+      ],
+      [
+       72.95962530480006,
+       18.890735708357077
+      ],
+      [
+       72.78467742936472,
+       18.885129801882492
+      ],
+      [
+       72.77428894798948,
+       19.10827695910105
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "map_id": "1954",
+    "kind": "frame",
+    "part": "Bombay and Vicinity inset frame",
+    "reason": "inset border fitted from the printed line, 200 m inset; outside it is the main sheet at another scale"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.75486363969661,
+       19.098994657006173
+      ],
+      [
+       72.89165360534605,
+       19.099771323933748
+      ],
+      [
+       72.88888381997874,
+       18.884857929610288
+      ],
+      [
+       72.75247681759221,
+       18.883858258818982
+      ],
+      [
+       72.75486363969661,
+       19.098994657006173
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+feature_id,render_class,reason
+settlement:borla,village,Trombay village; shown c.1810 and 1932
+settlement:ghatkopar,village,Salsette village; shown c.1810 and 1932
+settlement:juhu,village,Salsette coastal village; shown c.1810 and 1932
+settlement:kalina,village,Salsette village (Kole Kalyan); shown c.1810 and 1879
+settlement:kirol-ghatkopar,village,Salsette village; shown c.1810 and 1932
+settlement:mandala-trombay,village,Trombay village; shown c.1810 and 1932
+settlement:maraoli,village,Trombay village; shown c.1810 and 1879
+settlement:saki,village,Salsette village; shown c.1810 and 1932
+settlement:vile-parle,village,Salsette village; shown c.1810 and 1932
+settlement:wadavli,village,Trombay village; shown c.1810 and 1932
+settlement:sion-koliwada,village,Koli quarter of Sion; shown 1816 and 1932
+settlement:madli-pakhadi,village,Worli hamlet; shown 1816 and 1879
+settlement:mhatar-pakhadi,village,Worli hamlet; shown 1816 and 1879
+settlement:shambhu-mahadev-pakhadi,village,Worli hamlet; shown 1816 and 1879
+settlement:nowa-pada-worli,village,Worli hamlet; shown 1816 and 1879
+settlement:bombay-town,research,The town proper in 1850 was dense and urban; a village envelope would misrepresent it
+settlement:byculla,research,Urbanising suburb of bungalows and mills by 1850; needs its own form research
+settlement:chinchpokli,research,Urbanising fringe by 1850; needs its own form research
+settlement:ghorupdeo,research,Urbanising fringe by 1850; needs its own form research
+settlement:kamathipura,research,Dense working district by 1850; needs its own form research
+settlement:bandra,covered,No point of its own; the c.1850 Bandra envelopes already render it
