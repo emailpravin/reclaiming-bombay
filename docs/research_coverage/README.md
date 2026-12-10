@@ -59,7 +59,7 @@ Anand Nagar, Asalpha, Bandra East, Bandra Kurla Complex, Bangur Nagar, Bhandup W
 
 ## Modelled but thinly evidenced
 
-Features present in a dated snapshot whose locality-theme-period cell has no documented evidence. These are the places a view would draw from reconstruction alone.
+Features present in a dated snapshot whose locality-theme-period cell has no documented evidence. These are the places a view would draw from reconstruction alone. Features bracketed by two dated map sightings (map-bracketed-presence/bridges.csv) are not listed: 0 in 1640, 77 in 1850.
 
 | Snapshot | Theme | Locality | Feature | Cell |
 |---|---|---|---|---|
@@ -115,7 +115,6 @@ Features present in a dated snapshot whose locality-theme-period cell has no doc
 | 1850 | settlements | Manori | Manori | none |
 | 1850 | settlements | Matunga West | Mahim west and north settlement, c.1850 (model envelope) | none |
 | 1850 | settlements | Nahur | Bhandup | none |
-| 1850 | settlements | Pirojsha Godrej Nagar | Vikhroli | none |
 | 1850 | settlements | Saki Naka | Marol | none |
 | 1850 | settlements | Saki Naka | Sahar | none |
 

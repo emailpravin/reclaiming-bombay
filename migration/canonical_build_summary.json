@@ -3,9 +3,9 @@
     "model": "data/build/historical_model.gpkg",
     "sources": 113,
     "features": 375,
-    "feature_states": 386,
+    "feature_states": 510,
     "claims": 1017,
-    "model_decisions": 128,
+    "model_decisions": 251,
     "geometry_counts": {
       "point": 394,
       "polygon": 12,

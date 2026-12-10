@@ -142,10 +142,10 @@
         "source": 113,
         "feature": 375,
         "feature_external_id": 425,
-        "feature_state": 386,
+        "feature_state": 510,
         "claim": 1017,
         "claim_source": 1037,
-        "model_decision": 128,
+        "model_decision": 251,
         "geometry_registry": 425
       },
       "expected_external_id_count": 425,
@@ -198,6 +198,10 @@
         "mahim-causeway-era-c1850": {
           "features": 11,
           "claims": 27
+        },
+        "map-bracketed-presence": {
+          "features": 0,
+          "claims": 0
         },
         "marine-drive-back-bay-1640-1700": {
           "features": 15,

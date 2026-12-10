@@ -293,11 +293,20 @@ def build(args):
 
     # modelled but thinly evidenced: features in a dated snapshot whose cell is below single_source
     weak = []
+    args.bridged = {}
     for year in SNAPSHOT_YEARS:
         pid = periods_of(year, year)[0]
         live = states[(states.valid_from.fillna(-10_000) <= year) & (states.valid_to.fillna(3000) >= year)
                       & ~states.status.fillna("").str.startswith("absent")]
-        for fid in sorted(set(live.feature_id)):
+        # present between two dated map sightings: bridge states, or bracketed spans already covered by other states
+        bridged = set(live[live.status == "present_inferred"].feature_id)
+        bridge_file = ROOT / "contributions" / "map-bracketed-presence" / "bridges.csv"
+        if bridge_file.exists():
+            b = pd.read_csv(bridge_file)
+            b = b[b.result.isin(["bridged", "already covered by existing states"]) & (b.bridge_from <= year) & (b.bridge_to >= year)]
+            bridged |= set(b.feature_id) & set(live.feature_id)
+        args.bridged[year] = len(bridged)
+        for fid in sorted(set(live.feature_id) - bridged):
             theme = theme_of(fid)
             for loc in sorted(feat_locs.get(fid, [])):
                 c = cov[(cov.locality_id == loc) & (cov.theme == theme) & (cov.period == pid)].iloc[0]
@@ -412,7 +421,9 @@ def report(cov, locs, unl, weak, claims, path, args, placement):
               ", ".join(sorted(empty)) or "None.", ""]
     lines += ["## Modelled but thinly evidenced", "",
               "Features present in a dated snapshot whose locality-theme-period cell has no documented evidence. "
-              "These are the places a view would draw from reconstruction alone.", ""]
+              "These are the places a view would draw from reconstruction alone. "
+              "Features bracketed by two dated map sightings (map-bracketed-presence/bridges.csv) are not listed: "
+              + ", ".join(f"{n} in {y}" for y, n in sorted(getattr(args, "bridged", {}).items())) + ".", ""]
     if weak.empty:
         lines.append("None.")
     else:
