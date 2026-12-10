@@ -67,9 +67,9 @@ three illegible labels near Sion; modern names for the Worli pakhadis. From
 the 1879 chart: "Panzua" between Chuim and Mala, "Cheeria", "Gowane",
 "Mingoot" and "Mandly" unresolved; modern names for Jambual (Trombay) and
 Naupada (Bandra); whether Hog Island (Nhava) stays in the project area.
-From the 1932 map: whether the gazetteer's Kolivery record is a separate place,
-now that Kole Kalyan is identified as Kalina; modern names for Kurmuri and
-Halpada (Kurla); Fort George's 1932 label by the Castle conflicts with the
+Resolved 2026-12-09: Kolivery is recorded as part of Kalina; Kurmuri is probably
+Kurla Christian Village and Halpada probably Hall Village, Kurla. From the 1932
+map: Fort George's 1932 label by the Castle conflicts with the
 1812-16 and 1879 positions at the St George's Hospital site (both kept).
 
 Open map items:

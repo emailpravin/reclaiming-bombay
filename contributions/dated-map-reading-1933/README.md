@@ -73,6 +73,6 @@ New features by theme:
 
 ## Still open
 
-- The gazetteer's Kolivery record: if Kole Kalyan is Kalina, is Kolivery a separate
-  place or another form of the same name?
-- Kurmuri and Halpada modern names.
+- Resolved 2026-12-09 by research and owner decision: Kolivery is recorded as part
+  of Kalina (gazetteer decision RSG-D007); Kurmuri is probably Kurla Christian
+  Village and Halpada probably Hall Village, Kurla (GMR-D004, GMR-D005).

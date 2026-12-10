@@ -56,8 +56,8 @@ settlement:khar,Khar,Khar,,,Added from the 1933 guide map reading.
 hill:pali-hill,Pali Hill,Bandra West,,,Added from the 1933 guide map reading.
 landcover:juhu-marshes,Marshes behind Juhu,Juhu and Santacruz West,,,Added from the 1933 guide map reading.
 landcover:bandra-khar-palm-groves,"Gardens and palm groves of Pali, Khar and Santacruz",Bandra and Khar,,,Added from the 1933 guide map reading.
-settlement:kurmuri-kurla,Kurmuri (Kurla; modern name not found),Kurla,,,Added from the 1933 guide map reading.
-settlement:halpada-kurla,"Halpada (Kurla; modern name not found, possibly Halav Pool)",Kurla,,,Added from the 1933 guide map reading.
+settlement:kurmuri-kurla,Kurla Christian Village (Kurmuri; probable identification),Kurla West,,,Probable: 1932 'Kurmuri' (with a church) lies about 180 m from Holy Cross Church and 230 m from Kurla Christian Village (OpenStreetMap); the 1954 AMS inset labels it at the same place. No source uses the name Kurmuri. Owner decision 2026-12-09.
+settlement:halpada-kurla,"Hall Village, Kurla (Halpada; probable identification)",Kurla West,,,Probable: 1932 'Halpada' lies about 240 m from New Hall Road in Kurla Christian Village (OpenStreetMap); 'Hall Village' is named as the Christian village adjoining Kurla's. Owner decision 2026-12-09.
 hill:big-hogs-back,Big Hog's Back,Ghatkopar and Kurla,,,Added from the 1933 guide map reading.
 hill:calvary-hill,Calvary Hill,Kurla,,,Added from the 1933 guide map reading.
 settlement:ghatkopar,Ghatkopar,Ghatkopar,,,Added from the 1933 guide map reading.

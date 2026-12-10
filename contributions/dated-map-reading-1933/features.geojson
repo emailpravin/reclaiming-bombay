@@ -1495,7 +1495,7 @@
    "properties": {
     "feature_id": "settlement:kurmuri-kurla",
     "feature_type": "hamlet",
-    "canonical_name": "Kurmuri (Kurla; modern name not found)",
+    "canonical_name": "Kurla Christian Village (Kurmuri; probable identification)",
     "external_id": "GMR-G058",
     "source_id": "HMAP-S003",
     "claim_id": "GMR-C171",
@@ -1521,7 +1521,7 @@
    "properties": {
     "feature_id": "settlement:halpada-kurla",
     "feature_type": "hamlet",
-    "canonical_name": "Halpada (Kurla; modern name not found, possibly Halav Pool)",
+    "canonical_name": "Hall Village, Kurla (Halpada; probable identification)",
     "external_id": "GMR-G059",
     "source_id": "HMAP-S003",
     "claim_id": "GMR-C172",

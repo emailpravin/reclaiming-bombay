@@ -48,7 +48,7 @@ settlement:kalina,Kalina,Santacruz East,,,RSG-G063,
 settlement:kanjur,Kanjur,Kanjurmarg,,,RSG-G049,
 settlement:khar-danda-koliwada,Khar Danda Koliwada,Khar West,Bandra,settlement:danda,RSG-G037,
 settlement:koli-nagar,Koli Nagar,Colaba,,settlement:colaba,RSG-G028,"Koli settlement in Colaba near Cusrow Baug (owner review, 2026-12-08)."
-settlement:kolivery,Kolivery,Santacruz East,,,RSG-G064,
+settlement:kolivery,Kolivery,Santacruz East,,settlement:kalina,RSG-G064,"Probably the old Kole Kalyan village core within Kalina: the 1932 guide map's 'Kole Kalyan' label sits about 260 m from Kolivery Village, with 'Kalina' labelled about 500 m south-east (owner decision 2026-12-09)."
 settlement:koliwada,Koliwada (Sion),Sion,,settlement:sion,RSG-G033,"The Koliwada in Sion (owner review, 2026-12-08)."
 settlement:kondivita,Kondivita,Andheri East,,,RSG-G075,
 settlement:kurla,Kurla,Kurla,,,RSG-G062,
