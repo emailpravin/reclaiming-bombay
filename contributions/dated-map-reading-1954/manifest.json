@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0",
+  "contribution_id": "dated-map-reading-1954",
+  "title": "Reading of the AMS Bombay and Vicinity inset (1954), all themes",
+  "description": "Every model feature on the US Army Map Service Bombay and Vicinity inset checked against the re-georeferenced map. Each check is a claim dated 1954 citing HMAP-S004. The inset adds one new feature (Mahim Bay as a named water body).",
+  "status": "reviewed",
+  "contributors": [
+    {
+      "name": "project creator",
+      "role": "project owner and historical reviewer"
+    },
+    {
+      "name": "Claude (Anthropic)",
+      "role": "AI-assisted map reading, georeferencing and data structuring; requires owner review"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "represented_period": {
+    "valid_from": 1954,
+    "valid_to": 1954,
+    "label": "AMS NE 43-1 Bombay and Vicinity inset, compiled 1954",
+    "precision": "year"
+  },
+  "geographic_scope": {
+    "description": "Bombay island, Bandra, Santacruz, Kurla and the Mahul creek",
+    "bbox_wgs84": [
+      72.79,
+      18.88,
+      72.9,
+      19.1
+    ]
+  },
+  "licence": {
+    "status": "Original structured interpretation released under CC BY 4.0; the map is a United States government work",
+    "uri": "https://creativecommons.org/licenses/by/4.0/",
+    "redistribution_allowed": true
+  },
+  "files": [
+    {
+      "path": "claims.csv",
+      "role": "claims",
+      "format": "text/csv"
+    },
+    {
+      "path": "features.geojson",
+      "role": "features",
+      "format": "application/geo+json",
+      "crs": "EPSG:4326"
+    },
+    {
+      "path": "states.csv",
+      "role": "other",
+      "format": "text/csv"
+    },
+    {
+      "path": "names.csv",
+      "role": "other",
+      "format": "text/csv"
+    },
+    {
+      "path": "feature_identities.csv",
+      "role": "other",
+      "format": "text/csv"
+    },
+    {
+      "path": "model_decisions.csv",
+      "role": "other",
+      "format": "text/csv"
+    },
+    {
+      "path": "map_observations.csv",
+      "role": "other",
+      "format": "text/csv"
+    },
+    {
+      "path": "README.md",
+      "role": "document",
+      "format": "text/markdown"
+    }
+  ],
+  "limitations": "A generalised inset at about 1:50,000: few names, no religious or minor landmarks, and positions about 150-250 m off after re-georeferencing. The sheet was compiled in 1954 from older surveys (1914-1939) with photographic revision, so some detail may predate 1954.",
+  "review_notes": "Reviewed by the project owner on 2026-12-09 and imported, with the spine's re-georeference of the 1954 inset. Haji Ali and Cross Island recorded as not shown (absence never ends presence on its own). No generated image was used as evidence.",
+  "updated_at": "2026-12-09"
+}

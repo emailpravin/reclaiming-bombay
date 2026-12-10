@@ -1,0 +1,31 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.827,
+     19.033
+    ]
+   },
+   "properties": {
+    "feature_id": "water:mahim-bay",
+    "feature_type": "bay",
+    "canonical_name": "Mahim Bay",
+    "external_id": "UMR-G001",
+    "source_id": "HMAP-S004",
+    "claim_id": "UMR-C032",
+    "geometry_role": "map_label_position",
+    "valid_from": null,
+    "valid_to": null,
+    "attested_from": 1954,
+    "attested_to": 1954,
+    "horizontal_uncertainty_m": 250.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   }
+  }
+ ]
+}

@@ -1,8 +1,12 @@
 px,py,lon,lat,name,note
-3697,1240,72.8185,19.0419,Bandra Point,"Manual point on the labelled headland; primary colour scan."
-3332,2640,72.7940,18.9440,Malabar Point,"Manual point at the labelled headland."
-4020,2853,72.8347,18.9219,Gateway of India,"Manual point at the labelled monument."
-3749,3540,72.8165,18.8756,Colaba Point,"Manual point at the labelled southern tip."
-4315,1740,72.8553,18.9987,Sewri shoreline,"Manual point at Sewri shoreline indentation."
-4020,620,72.8412,19.0810,Santa Cruz railway crossing,"Manual point at railway and military-station road crossing."
-4662,761,72.8790,19.0650,Kurla railway crossing,"Manual point at labelled Kurla rail/road area."
+3587,1181,72.8188053,19.0423891,Bandra Point (fort),"Re-picked 2026-12-09 on full-resolution crops; coordinates from OpenStreetMap (Nominatim, 2026-12-09); leave-one-out error 130 m."
+3550,1410,72.8168362,19.0237486,Worli Fort (headland tip),"Re-picked 2026-12-09 on full-resolution crops; coordinates from OpenStreetMap (Nominatim, 2026-12-09); leave-one-out error 342 m."
+3608,2238,72.8193152,18.9695855,Mumbai Central station,"Re-picked 2026-12-09 on full-resolution crops; coordinates from OpenStreetMap (Nominatim, 2026-12-09); leave-one-out error 13 m."
+3615,2023,72.8205984,18.9852045,Mahalaxmi race course,"Re-picked 2026-12-09 on full-resolution crops; coordinates from OpenStreetMap (Nominatim, 2026-12-09); leave-one-out error 143 m."
+3921,616,72.8412,19.081,Santa Cruz rail crossing,Re-picked 2026-12-09 on full-resolution crops; coordinates from canonical model / OSM; leave-one-out error 214 m.
+3835,2663,72.8355191,18.939856,Victoria Terminus,"Re-picked 2026-12-09 on full-resolution crops; coordinates from OpenStreetMap (Nominatim, 2026-12-09); leave-one-out error 143 m."
+3820,2930,72.8345657,18.9219661,Gateway of India,"Re-picked 2026-12-09 on full-resolution crops; coordinates from OpenStreetMap (Nominatim, 2026-12-09); leave-one-out error 154 m."
+3712,2762,72.8271994,18.9353577,Churchgate station,"Re-picked 2026-12-09 on full-resolution crops; coordinates from OpenStreetMap (Nominatim, 2026-12-09); leave-one-out error 233 m."
+3825,2784,72.8315005,18.9324959,Flora Fountain (circle),"Re-picked 2026-12-09 on full-resolution crops; coordinates from OpenStreetMap (Nominatim, 2026-12-09); leave-one-out error 349 m."
+3251,2660,72.7937,18.9403,Raj Bhavan (Government House),Re-picked 2026-12-09 on full-resolution crops; coordinates from 1932 guide-map reading (Raj Bhavan buildings); leave-one-out error 125 m.
+4455,833,72.8793805,19.0652797,Kurla junction,"Re-picked 2026-12-09 on full-resolution crops; coordinates from OpenStreetMap (Nominatim, 2026-12-09); leave-one-out error 165 m."

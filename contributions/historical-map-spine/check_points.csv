@@ -24,11 +24,14 @@ MAP-BOMBAY-GUIDE-1933,Bandra Fort (Bandra Point),landmark:castella-de-aguada,72.
 MAP-BOMBAY-GUIDE-1933,Mount Mary,landmark:mount-mary-chapel,72.8226,19.0466,18,,leave-one-out,high,Princeton scan: a control point; error when the fit is made without it.
 MAP-BOMBAY-GUIDE-1933,Banganga Tank,landmark:banganga-tank,72.79364,18.94549,39,,leave-one-out,high,Princeton scan: a control point; error when the fit is made without it.
 MAP-BOMBAY-GUIDE-1933,St Thomas Cathedral,landmark:st-thomas-cathedral,72.83372,18.93192,53,,leave-one-out,high,Princeton scan: a control point; error when the fit is made without it.
-MAP-AMS-NE43-1-1954,Worli Fort,landmark:worli-fort,72.81684,19.02376,450,east (site falls in Worli Bay),yes,medium,
-MAP-AMS-NE43-1-1954,Sewri Fort,landmark:sewri-fort,72.86036,19.00063,500,east (site falls in the harbour),yes,medium,
-MAP-AMS-NE43-1-1954,Bandra Fort (Bandra Point),landmark:castella-de-aguada,72.81845,19.04189,700,south-east (site falls in Mahim Bay),no,high,This is the 'Bandra Point' control itself; the control pixel was not placed on the headland.
-MAP-AMS-NE43-1-1954,Banganga Tank,landmark:banganga-tank,72.79364,18.94549,580,east (site falls in Back Bay),yes,high,Malabar Hill and Government House drawn west of the site.
-MAP-AMS-NE43-1-1954,Gateway of India,,72.8347,18.9219,500,north-east (falls in the harbour),no,high,A control point; the monument label is about 500 m away.
-MAP-AMS-NE43-1-1954,Colaba Point,,72.8165,18.8756,,,no,high,"A control point; it falls on the map's border line, not on Colaba."
-MAP-AMS-NE43-1-1954,Santa Cruz railway crossing,,72.8412,19.0810,20,,no,high,A control point; correctly placed.
 MAP-BOMBAY-GUIDE-1933,"St Michael's Church, Mahim",landmark:st-michaels-church-mahim,72.84079,19.04277,32,,yes,high,Princeton scan: held out of the fit.
+MAP-AMS-NE43-1-1954,Bandra Fort (Bandra Point),landmark:castella-de-aguada,72.81845,19.04189,130,,leave-one-out,medium,Re-georeference 2026-12-09: control point; error when fitted without it.
+MAP-AMS-NE43-1-1954,Worli Fort,landmark:worli-fort,72.81684,19.02376,342,,leave-one-out,medium,Control point (headland tip); the headland is drawn longer than it is.
+MAP-AMS-NE43-1-1954,Gateway of India,,72.8347,18.9219,154,,leave-one-out,medium,Control point.
+MAP-AMS-NE43-1-1954,Raj Bhavan (Malabar Point),,72.7937,18.9403,125,,leave-one-out,medium,Control point.
+MAP-AMS-NE43-1-1954,Mahalaxmi race course,,72.8206,18.9852,143,,leave-one-out,medium,Control point.
+MAP-AMS-NE43-1-1954,Victoria Terminus,landmark:chhatrapati-shivaji-maharaj-terminus,72.8355,18.9399,143,,leave-one-out,medium,Control point.
+MAP-AMS-NE43-1-1954,Mahim Fort,landmark:mahim-earlier-fortified-site,72.83813,19.04201,100,,yes,medium,Not a control; the site falls on the Mahim shore by the causeway (visual check).
+MAP-AMS-NE43-1-1954,Banganga Tank,landmark:banganga-tank,72.79364,18.94549,100,,yes,medium,Not a control; the site falls on the Walkeshwar shore (visual check).
+MAP-AMS-NE43-1-1954,Sewri Fort,landmark:sewri-fort,72.86036,19.00063,100,,yes,medium,Not a control; the site falls on the Sewri shore by the pier (visual check).
+MAP-AMS-NE43-1-1954,St Thomas Cathedral,landmark:st-thomas-cathedral,72.83372,18.93192,150,,yes,medium,Not a control; the site falls beside the Flora Fountain circle (visual check).

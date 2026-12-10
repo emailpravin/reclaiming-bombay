@@ -40,9 +40,9 @@ Stable sites not used in the fits were measured on each warped map
 - Dickinson 1812-16: 50-130 m south of Worli-Parel; about 400 m at Sion and Riwa.
 - Admiralty 1879: 60-270 m, with northern features drawn west of their sites.
 - Survey of India guide map: 12-66 m leave-one-out at nine sites, 32 m at a held-out check (Princeton scan); the best-aligned map.
-- AMS 1954: 450-700 m. Four of its seven control points are misplaced, so the
-  georeference fails. Its labels can still be read; its positions cannot be
-  used until it is redone.
+- AMS 1954: the first georeference failed (450-700 m, misplaced controls). Redone
+  on 2026-12-09 with 11 controls on named features: about 150-250 m. The inset is
+  a generalised drawing, so positions carry about 250 m uncertainty.
 
 ## Coverage conclusion
 

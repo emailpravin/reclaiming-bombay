@@ -1,0 +1,49 @@
+feature_id,observation,note,claim_id
+,note,"dating: the sheet's compilation note (main Kalyan sheet, beside the inset) reads approximately ""Edition 1-AMS, First Printing. Prepared by the Army Map Service ... Compiled in 1954 from: ... Survey of India 1925-34; USHO Chart ..., 1939; British Admiralty Charts ..., 1914 ... Planimetric detail revised by photo-planimetric methods""; inset detail may be older than 1954",
+settlement:colaba,observed,"Colaba built up along the Colaba Road with consulates, hospital and observatory labelled",UMR-C001
+landmark:colaba-observatory,observed,"label ""Observatory""",UMR-C002
+shore:colaba-point,observed,"label ""Colaba Point""",UMR-C003
+shore:back-bay-reclamation,observed,"large open ground west of Colaba labelled ""Under Reclamation""",UMR-C004
+landmark:afghan-church,observed_site,a church symbol (cross) on the Colaba Road near the site,UMR-C005
+,skip,"consulates (Portuguese, Belgian, French and Italian), Hospital",
+water:back-bay,observed,"label ""BACK BAY""",UMR-C006
+landmark:raj-bhavan,observed,"label ""Government house"" at Malabar Point",UMR-C007
+shore:malabar-point,observed,"label ""...r Point"" (Malabar Point; partly legible)",UMR-C008
+shore:chowpatty-sands,observed,beach drawn white at the head of Back Bay,UMR-C009
+landcover:esplanade,observed_site,open ground (white) between Queens Road and Hornby Road,UMR-C010
+hill:malabar-hill,not_legible,"ridge roads named (Ridge, Nepean Sea, Walkeshwar) but no hill name",UMR-C011
+settlement:walkeshwar,not_legible,"only ""Walkeshwar Road"" is named",UMR-C012
+,skip,"street names, Medical college, Jail, Secretariat, Institute of Science, Churchgate Railroad Station (transport)",
+landmark:princes-dock,observed,"label ""Princes Dock""",UMR-C013
+landmark:victoria-dock,observed,"label ""Victoria Dock""",UMR-C014
+landmark:alexandra-dock,observed,"label ""Alexandra Dock""",UMR-C015
+landmark:mint-fort,observed,"label ""Mint""",UMR-C016
+landmark:fort-george,observed,"label ""Fort George"" by the Castle buildings",UMR-C017
+landmark:ballard-pier,observed_site,"""Mole Railroad Station"" on the pier",UMR-C018
+shore:cross-island,not_shown,no islet drawn off the docks (likely generalised away or absorbed in the dock works),UMR-C019
+,skip,"Goods yard, Hospital, Medical college, ""BOMBAY HARBOR"" (water name)",
+landmark:mahalaxmi-race-course,observed,"label ""Race track""",UMR-C020
+shore:love-grove,observed_site,"""Lovegrove Road"" along the Worli shore",UMR-C021
+landcover:central-mill-district,observed,"a ""Mill"" labelled by the Mahalaxmi circle; the mills are otherwise generalised into built-up ground",UMR-C022
+landmark:haji-ali-dargah,not_shown,no islet or tomb drawn off the Hornby Vellard,UMR-C023
+landmark:mahalakshmi-temple,not_legible,,UMR-C024
+shore:breach-candy,not_legible,a hospital is labelled at the site but not the name,UMR-C025
+,skip,"street names, Hospital, Central Railroad Station and Hornby Vellard (transport)",
+settlement:sewri,observed,"label ""Sewri"" with piers",UMR-C026
+shore:sewri-mudflats,not_shown,the former tidal mud north-east of Sewri is drawn as reclaimed open ground (white) and dock works,UMR-C027
+landmark:sewri-fort,not_legible,no fort drawn or labelled,UMR-C028
+,skip,"street names (including ""Parel Government House Road""), Central Railway (transport), unnamed docks and piers",
+settlement:worli,observed,"label ""Worli"" on the headland",UMR-C029
+landmark:worli-fort,observed_site,headland tip drawn; no fort label,UMR-C030
+landmark:castella-de-aguada,observed_site,"headland labelled ""Bandra Point""; no fort label",UMR-C031
+water:mahim-bay,new_observed,"label ""MAHIM BAY""",UMR-C032
+settlement:bandra,observed,"label ""Bandra""",UMR-C033
+landscape:mahim-river-c1850,observed_site,"creek lettered ""MAHIM RIVER""",UMR-C034
+settlement:dharavi,observed,"label ""Dharava""",UMR-C035
+water:mahul-creek,observed,"creek lettered ""MAHUL CREEK""",UMR-C036
+,skip,"street names (Lady Jamsetji, Lady Hardinge, Gokhale, Sion and Matunga roads), Mahim Causeway and railways (transport)",
+settlement:santacruz,observed,"label ""Santa Cruz""",UMR-C037
+settlement:kurla,observed,"label ""Kurla""",UMR-C038
+settlement:kurmuri-kurla,observed,"label ""Kurmuri"" north of Kurla",UMR-C039
+settlement:juhu,not_legible,the Juhu shore is drawn but not labelled,UMR-C040
+,skip,"road-destination notes at the inset edge (Andheri, Kasheli, Pachkoli, Ghatkopar, Man Khurd, Chembur), ""Sion Trombay Road"" and railways (transport)",

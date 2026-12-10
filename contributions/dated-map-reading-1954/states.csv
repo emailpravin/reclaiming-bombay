@@ -1,0 +1,2 @@
+state_id,feature_id,valid_from,valid_to,description,status,attributes_json,evidence_class,confidence,model_priority,model_version
+UMR-ST001,water:mahim-bay,1954,1954,Mahim Bay: shown on the 1954 AMS inset.,present,"{""name"": ""Mahim Bay"", ""evidence_ids"": ""UMR-C032"", ""geometry_status"": ""label position"", ""dating_rule"": ""map attestation only; earlier or later presence needs other evidence""}",documented,medium,20,dated-map-reading-1954-0.1

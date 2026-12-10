@@ -53,8 +53,11 @@ high-resolution Princeton scan j9602243j, which the project georeferenced (21
 controls, affine, about 44 m RMS) and which replaced the MapWarper copy in the
 spine. The sheet is the 1923 Development Department map with additions to 1932,
 so its claims are dated 1932 (spine and transport package updated): 193 claims
-and 74 new features. Next: the 1954 map (labels only, until it is
-re-georeferenced).
+and 74 new features. Also done: the AMS 1954 inset
+(`dated-map-reading-1954`, reviewed 2026-12-09), after re-georeferencing it in the
+spine (11 controls, affine, about 150 m typical error; a generalised drawing, so
+positions carry about 250 m): 40 claims dated 1954. The map-by-theme phase is
+complete for all four georeferenced maps.
 
 Open map-reading items: the 1893 reprint of the 1812-16 survey carries later
 black-ink additions (the Mint, c.1824-29; possibly the "New Causeway" and a
@@ -69,7 +72,7 @@ now that Kole Kalyan is identified as Kalina; modern names for Kurmuri and
 Halpada (Kurla); Fort George's 1932 label by the Castle conflicts with the
 1812-16 and 1879 positions at the St George's Hospital site (both kept).
 
-Open map items: re-georeference AMS 1954 with controls on named features;
+Open map items:
 re-point the transport package's duplicate map sources (TML-S001 to S004) to
 the spine's HMAP-S001 to S004; the pilot's Haji Ali Dargah point (LM12) was
 corrected to the islet on 2026-12-09 (`landmark-location-corrections`); its
