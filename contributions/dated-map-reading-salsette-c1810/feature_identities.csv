@@ -1,0 +1,39 @@
+feature_id,modern_name,area,historical_area,part_of,point_records,notes
+settlement:pali-uttan,Pali (Uttan),"Uttan, Mira-Bhayandar",Salsette,,,Added from the Salsette manuscript map (c.1805-1820); no position recorded.
+landmark:dharavi-fort-uttan,Dharavi Fort (Dharavi island),"Uttan, Mira-Bhayandar",Salsette,,,Added from the Salsette manuscript map (c.1805-1820); no position recorded.
+settlement:bhayandar,Bhayandar,Bhayander West,Salsette,,,Added from the Salsette manuscript map (c.1805-1820); no position recorded.
+landmark:ghodbunder-fort,Ghodbunder Fort,"Ghodbunder, Thane district",Salsette,,,Added from the Salsette manuscript map (c.1805-1820); no position recorded.
+settlement:kasarvadavali,Kasarvadavali,"Kasarvadavali, Owale",Salsette,,,Added from the Salsette manuscript map (c.1805-1820); no position recorded.
+settlement:kavesar,Kavesar,"Kavesar, Owale",Salsette,,,Added from the Salsette manuscript map (c.1805-1820); no position recorded.
+settlement:kolshet,Kolshet,"Kolshet, Manpada",Salsette,,,Added from the Salsette manuscript map (c.1805-1820); no position recorded.
+settlement:balkum,Balkum,"Balkum, Majiwada",Salsette,,,Added from the Salsette manuscript map (c.1805-1820); no position recorded.
+settlement:chitalsar,Chitalsar (Manpada),"Chitalsar, Manpada",Salsette,,,Added from the Salsette manuscript map (c.1805-1820); no position recorded.
+settlement:yeoor,Yeoor (probable),Yeoor,Salsette,,,Added from the Salsette manuscript map (c.1805-1820); no position recorded.
+settlement:thane,Thane,"Thane, Uthalsar",Salsette,,,Added from the Salsette manuscript map (c.1805-1820); no position recorded.
+landmark:thane-fort,Thane Fort,"Thane, Uthalsar",Salsette,,,Added from the Salsette manuscript map (c.1805-1820); no position recorded.
+landmark:chiefs-country-house-thane,"Chief's country house, Thane","Thane, Majiwada",Salsette,,,Added from the Salsette manuscript map (c.1805-1820); no position recorded.
+settlement:naupada-thane,Naupada (Thane; probable),Naupada,Salsette,,,Added from the Salsette manuscript map (c.1805-1820); no position recorded.
+settlement:kopri,Kopri,"Kopri, Thane",Salsette,,,Added from the Salsette manuscript map (c.1805-1820); no position recorded.
+settlement:dahisar,Dahisar,Dahisar,Salsette,,,Added from the Salsette manuscript map (c.1805-1820); no position recorded.
+settlement:eksar,Eksar,"Eksar, Shimpoli",Salsette,,,Added from the Salsette manuscript map (c.1805-1820); no position recorded.
+settlement:shimpoli,Shimpoli,Shimpoli,Salsette,,,Added from the Salsette manuscript map (c.1805-1820); no position recorded.
+settlement:kanheri,Kanheri (village),Borivali East,Salsette,,,Added from the Salsette manuscript map (c.1805-1820); no position recorded.
+settlement:magathane,Magathane,Borivali East,Salsette,,,Added from the Salsette manuscript map (c.1805-1820); no position recorded.
+settlement:poisar,Poisar,Kandivali East,Salsette,,,Added from the Salsette manuscript map (c.1805-1820); no position recorded.
+settlement:kandivali,Kandivali,Kandivali,Salsette,,,Added from the Salsette manuscript map (c.1805-1820); no position recorded.
+settlement:malad,Malad,Malad,Salsette,,,Added from the Salsette manuscript map (c.1805-1820); no position recorded.
+settlement:dindoshi,Dindoshi,Dindoshi,Salsette,,,Added from the Salsette manuscript map (c.1805-1820); no position recorded.
+settlement:chincholi,Chincholi,Malad West,Salsette,,,Added from the Salsette manuscript map (c.1805-1820); no position recorded.
+settlement:marve,Marve,Marve,Salsette,,,Added from the Salsette manuscript map (c.1805-1820); no position recorded.
+settlement:aksa,Aksa,Malad West,Salsette,,,Added from the Salsette manuscript map (c.1805-1820); no position recorded.
+settlement:erangal,Erangal,Madh,Salsette,,,Added from the Salsette manuscript map (c.1805-1820); no position recorded.
+settlement:madh,Madh,Madh,Salsette,,,Added from the Salsette manuscript map (c.1805-1820); no position recorded.
+settlement:dharavali-madh,Dharavali (Madh; probable),Madh,Salsette,,,Added from the Salsette manuscript map (c.1805-1820); no position recorded.
+settlement:goregaon,Goregaon,Goregaon,Salsette,,,Added from the Salsette manuscript map (c.1805-1820); no position recorded.
+settlement:aarey,Aarey,Aarey Milk Colony,Salsette,,,Added from the Salsette manuscript map (c.1805-1820); no position recorded.
+settlement:amboli,Amboli,Andheri West,Salsette,,,Added from the Salsette manuscript map (c.1805-1820); no position recorded.
+settlement:vihar,Vihar (Powai),Powai,Salsette,,,Added from the Salsette manuscript map (c.1805-1820); no position recorded.
+settlement:hariyali,Hariyali,Vikhroli,Salsette,,,Added from the Salsette manuscript map (c.1805-1820); no position recorded.
+shore:trombay-island,Trombay island,"Trombay, Chembur",Salsette,,,Island-connectivity record from the Salsette manuscript map; no geometry.
+shore:dharavi-island-uttan,"Dharavi island (Uttan, Gorai, Manori)","Uttan, Gorai",Salsette,,,Island-connectivity record from the Salsette manuscript map; no geometry.
+shore:madh-strip,"Madh strip (Marve, Aksa, Erangal, Madh)",Madh,Salsette,,,Island-connectivity record from the Salsette manuscript map; no geometry.

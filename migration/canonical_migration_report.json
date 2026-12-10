@@ -139,17 +139,17 @@
     },
     "canonical_catalog": {
       "counts": {
-        "source": 112,
-        "feature": 337,
+        "source": 113,
+        "feature": 375,
         "feature_external_id": 425,
-        "feature_state": 351,
-        "claim": 934,
-        "claim_source": 954,
-        "model_decision": 127,
+        "feature_state": 386,
+        "claim": 1017,
+        "claim_source": 1037,
+        "model_decision": 128,
         "geometry_registry": 425
       },
       "expected_external_id_count": 425,
-      "expected_claim_count": 934,
+      "expected_claim_count": 1017,
       "additional_contributions": {
         "bandra-1640-1700-deep-research": {
           "features": 0,
@@ -170,6 +170,10 @@
         "dated-map-reading-1954": {
           "features": 1,
           "claims": 40
+        },
+        "dated-map-reading-salsette-c1810": {
+          "features": 0,
+          "claims": 83
         },
         "dated-map-transport-links": {
           "features": 10,

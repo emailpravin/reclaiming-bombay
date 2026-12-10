@@ -58,6 +58,13 @@ and 74 new features. Also done: the AMS 1954 inset
 spine (11 controls, affine, about 150 m typical error; a generalised drawing, so
 positions carry about 250 m): 40 claims dated 1954. The map-by-theme phase is
 complete for all four georeferenced maps.
+Also done: a schematic manuscript map of Salsette, c.1805-1820
+(`dated-map-reading-salsette-c1810`, reviewed 2026-12-10), used only for names,
+church crosses, forts and island connectivity: 37 existing places, 35 new places
+(mostly north Salsette and Thane, without points) and 6 connectivity claims.
+Open: its provenance, and 11 unresolved labels (Mundy, Cosbey, Boorbol, Gorah
+Hall, Wenda, Werdwan, Wolwa, Funidad, Char, Little Dandar, a church cross
+between Mahim and Sion).
 
 Open map-reading items: the 1893 reprint of the 1812-16 survey carries later
 black-ink additions (the Mint, c.1824-29; possibly the "New Causeway" and a

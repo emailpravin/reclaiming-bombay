@@ -1,0 +1,100 @@
+feature_id,observation,label,note,claim_id
+settlement:uttan,observed,Wootan,,SMR-C001
+settlement:dongri-uttan,observed,Dungaree,,SMR-C002
+settlement:gorai,observed,Giracy or Gorie,,SMR-C003
+settlement:manori,observed,Manuree or Manauree,with a church cross,SMR-C004
+settlement:ghodbunder,observed,Gorah Bunder,with a fort,SMR-C005
+settlement:chena,observed,Chena,,SMR-C006
+settlement:chendani,observed,Chindanee,beside Thane fort,SMR-C007
+settlement:charkop,observed,Charcope,,SMR-C008
+settlement:malvani,observed,Nalwanee,read as Malvani,SMR-C009
+settlement:versova-andheri-west,observed,Versovah,with a tower,SMR-C010
+landmark:madh-fort,observed_site,Versovah Fort,the fort at the tip of the Madh strip is labelled Versova Fort,SMR-C011
+landmark:mandapeshwar-portuguese-churches-and-watch-tower,observed_site,Mr Pesier,church cross at 'Mr Pesier' (Mandapeshwar) north of Eksar,SMR-C012
+landmark:kanheri-caves,not_legible,,the caves are not marked; a village 'Canaree' (Kanheri) is,SMR-C013
+settlement:saki,observed,Saie,probable,SMR-C014
+settlement:paspoli,observed,Poopalee,probable; a church cross stands to its south-east,SMR-C015
+settlement:bhandup,observed,Bandoop,,SMR-C016
+settlement:kanjur,observed,Congura,with a tower and a church cross,SMR-C017
+settlement:vikhroli,observed,Verowly,,SMR-C018
+settlement:ghatkopar,observed,Gaunt Compy,,SMR-C019
+settlement:kirol-ghatkopar,observed,Quirole,,SMR-C020
+settlement:kurla,observed,Coorlem,with a tower and a church cross,SMR-C021
+settlement:kalina,observed,Cooly Callian,"Kole Kalyan, drawn separately from Kurla",SMR-C022
+settlement:juhu,observed,Juen,with a tower,SMR-C023
+settlement:vile-parle,observed,Parlee,,SMR-C024
+settlement:danda,observed,Dandar,with a tower,SMR-C025
+settlement:bandra,observed,Bandara,with a tower,SMR-C026
+landmark:mount-mary-chapel,observed,Sen.r de Mon.,Senhora do Monte,SMR-C027
+settlement:mahim,observed,Mahim,with a fort and a church cross,SMR-C028
+landmark:mahim-earlier-fortified-site,observed,Mahim,fort flying a flag,SMR-C029
+landmark:st-michaels-church-mahim,observed_site,Mahim,church cross beside Mahim fort,SMR-C030
+settlement:sion,observed,Sion,,SMR-C031
+landmark:sion-fort,observed,Sion,"fort flying a flag, marked 'A' for the causeway",SMR-C032
+settlement:borla,observed,Boorlem,probable,SMR-C033
+settlement:chembur,observed,Chamboor,,SMR-C034
+settlement:mandala-trombay,observed,Manwara,probable; with a church cross,SMR-C035
+settlement:deonar,observed,Dunareem,probable,SMR-C036
+settlement:maraoli,observed,Marrowly,,SMR-C037
+settlement:wadavli,observed,Vearowly,probable,SMR-C038
+settlement:anik,observed,Anich,,SMR-C039
+settlement:mahul,observed,Mahool,,SMR-C040
+landmark:trombay-ruined-church,observed_site,,a church cross and a tower on the east shore of Trombay island,SMR-C041
+route:sion-causeway,observed,A Causeway joining Bombay and Salsette,marked 'A' at Sion,SMR-C042
+settlement:pali-uttan,new_identity,Polly,,SMR-C043
+landmark:dharavi-fort-uttan,new_identity,Daravie,fort flying a flag at the north-west tip,SMR-C044
+settlement:bhayandar,new_identity,Boinder,with a tower and a church cross,SMR-C045
+landmark:ghodbunder-fort,new_identity,Gorah Bunder,fort flying a flag,SMR-C046
+settlement:kasarvadavali,new_identity,Canser Varolie,,SMR-C047
+settlement:kavesar,new_identity,Canwaseer,,SMR-C048
+settlement:kolshet,new_identity,Colsett,,SMR-C049
+settlement:balkum,new_identity,Balcoom,,SMR-C050
+settlement:chitalsar,new_identity,Chitlooser,,SMR-C051
+settlement:yeoor,new_identity,Vewer,,SMR-C052
+settlement:thane,new_identity,Tannah,with a fort,SMR-C053
+landmark:thane-fort,new_identity,Tannah,fort flying a flag,SMR-C054
+landmark:chiefs-country-house-thane,new_identity,Chief's County House,walled house near Balkum,SMR-C055
+settlement:naupada-thane,new_identity,Nowar,,SMR-C056
+settlement:kopri,new_identity,Comry,,SMR-C057
+settlement:dahisar,new_identity,Dinescer,with a tower,SMR-C058
+settlement:eksar,new_identity,Exar,,SMR-C059
+settlement:shimpoli,new_identity,Simplee,,SMR-C060
+settlement:kanheri,new_identity,Canaree,,SMR-C061
+settlement:magathane,new_identity,Magolan,,SMR-C062
+settlement:poisar,new_identity,Poinseer,with a tower,SMR-C063
+settlement:kandivali,new_identity,Condolee,,SMR-C064
+settlement:malad,new_identity,Malro,with a church cross,SMR-C065
+settlement:dindoshi,new_identity,Dondosey,,SMR-C066
+settlement:chincholi,new_identity,Chincolee,,SMR-C067
+settlement:marve,new_identity,Murwe,,SMR-C068
+settlement:aksa,new_identity,Axen,,SMR-C069
+settlement:erangal,new_identity,Eringall,,SMR-C070
+settlement:madh,new_identity,Mun,,SMR-C071
+settlement:dharavali-madh,new_identity,Darmoley,,SMR-C072
+settlement:goregaon,new_identity,Gorgina,,SMR-C073
+settlement:aarey,new_identity,Aray,,SMR-C074
+settlement:amboli,new_identity,Ambolee,with a church cross,SMR-C075
+settlement:vihar,new_identity,Vear,with a small tower,SMR-C076
+settlement:hariyali,new_identity,Hurrelly,,SMR-C077
+route:sion-causeway,connectivity,,Bombay island is joined to Salsette by a causeway at Sion ('A Causeway joining Bombay and Salsette').,SMR-C078
+landscape:mahim-river-c1850,connectivity,,Mahim and Bandra are separated by open water; no causeway is drawn (the Mahim causeway is later).,SMR-C079
+shore:trombay-island,connectivity,,"Trombay (Chembur, Mahul, Anik and the other villages) is a separate island, divided from Salsette by a creek with an islet in it.",SMR-C080
+shore:dharavi-island-uttan,connectivity,,"Dharavi island (Uttan, Dongri, Gorai, Manori) is separated from Salsette by a creek, and from Bassein by the Bassein river.",SMR-C081
+water:thane-creek,connectivity,,Salsette is separated from the mainland by the creek at Thane ('Callian River' and the head of Bombay harbour).,SMR-C082
+shore:madh-strip,connectivity,,"The Madh strip (Marve, Aksa, Erangal, Madh, Versova Fort) is separated from Versova by the creek mouth.",SMR-C083
+,unresolved,Mundy (near Bhayandar; possibly Murdha),,
+,unresolved,"Cosbey (near Ghodbunder; possibly Kashi, Kashimira)",,
+,unresolved,Boorbol (near Ghodbunder),,
+,unresolved,Gorah Hall (east of Ghodbunder),,
+,unresolved,Wenda (possibly Owale),,
+,unresolved,Werdwan,,
+,unresolved,Wolwa (possibly Valnai),,
+,unresolved,Funidad or Trinidad,,
+,unresolved,Char (east of Parle),,
+,unresolved,Little Dandar (north of Danda),,
+,unresolved,an unlabelled church cross between Mahim and Sion,,
+,skip,"Basseen fort, Bassein River, Bundy River and Callian River (outside the project area)",,
+,skip,coastline and creek shapes (schematic; not used),,
+,skip,hill and forest symbols,,
+,skip,roads (schematic),,
+,skip,title cartouche and scale,,

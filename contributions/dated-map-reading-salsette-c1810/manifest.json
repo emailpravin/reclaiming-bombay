@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0",
+  "contribution_id": "dated-map-reading-salsette-c1810",
+  "title": "Reading of the manuscript map of Salsette (c.1805-1820): names, churches, forts and island connectivity",
+  "description": "Place names, Portuguese church crosses, forts and island connectivity read from a schematic manuscript map of Salsette, Trombay and northern Bombay island. Its coastline and positions are not used.",
+  "status": "reviewed",
+  "contributors": [
+    {
+      "name": "project creator",
+      "role": "project owner and historical reviewer"
+    },
+    {
+      "name": "Claude (Anthropic)",
+      "role": "AI-assisted transcription and data structuring; requires owner review"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "represented_period": {
+    "valid_from": 1805,
+    "valid_to": 1820,
+    "label": "c.1805-1820 (after the Sion causeway)",
+    "precision": "range"
+  },
+  "geographic_scope": {
+    "description": "Salsette, Trombay, Dharavi island (Uttan-Gorai-Manori) and northern Bombay island",
+    "bbox_wgs84": [
+      72.77,
+      19.0,
+      73.02,
+      19.32
+    ]
+  },
+  "licence": {
+    "status": "Original structured interpretation released under CC BY 4.0; source rights unknown until provenance is recorded",
+    "uri": "https://creativecommons.org/licenses/by/4.0/",
+    "redistribution_allowed": true
+  },
+  "files": [
+    {
+      "path": "sources.csv",
+      "role": "sources",
+      "format": "text/csv"
+    },
+    {
+      "path": "claims.csv",
+      "role": "claims",
+      "format": "text/csv"
+    },
+    {
+      "path": "feature_identities.csv",
+      "role": "other",
+      "format": "text/csv"
+    },
+    {
+      "path": "names.csv",
+      "role": "other",
+      "format": "text/csv"
+    },
+    {
+      "path": "states.csv",
+      "role": "other",
+      "format": "text/csv"
+    },
+    {
+      "path": "model_decisions.csv",
+      "role": "other",
+      "format": "text/csv"
+    },
+    {
+      "path": "map_observations.csv",
+      "role": "other",
+      "format": "text/csv"
+    },
+    {
+      "path": "README.md",
+      "role": "document",
+      "format": "text/markdown"
+    }
+  ],
+  "limitations": "Schematic manuscript map: geometry not used. Identifications are from names; low-confidence ones are marked probable. Provenance (archive, catalogue) not yet recorded; the copy is about 1,500 px.",
+  "review_notes": "Reviewed by the project owner on 2026-12-10 and imported, with the probable identifications as listed. Used only for names, church crosses, forts and island connectivity (owner instruction). The owner's copy is the only one available; provenance to be confirmed. No generated image was used as evidence.",
+  "updated_at": "2026-12-10"
+}
