@@ -304,6 +304,7 @@ L1 done (builder `apply_dated_landcover`, four palette classes); L2 package
     at 4.4 km and the pack is still READY.
   - Not done: re-dating the RSG concordance leads from Annex I's column
     legend, which needs checking against the page image.
+- Next for 1640: the follow-ups listed in the Backlog.
 - Land-use pass L3 (1954) deferred by the owner in favour of this work.
 
 ## Backlog (not started until Step 7 is done)
@@ -330,6 +331,25 @@ L1 done (builder `apply_dated_landcover`, four palette classes); L2 package
   and `landcover` (touches guardrails, tests, validators).
 - Split `build_model` into stages; treat the pilot as an ordinary package.
 - One `rebuild_all` script in dependency order.
+- Generate the research-coverage images only at release, not in every
+  commit (each is about 850 KB and is rewritten by most imports). From the
+  code review of 2026-12-10, item 12; items 1-5 of that review became Steps
+  1-5, and the others are listed above.
+- 1640 evidence follow-ups (found in F4, 2026-12-11):
+  - Re-date the Teixeira concordance leads (RSG-C085 to C118) with the
+    Annex I column legend (ACF 1616, TSB 1554, BP 1935, TOMBO 1727-30,
+    AFORAMENTOS); check each name's column against the page image.
+  - Check the Annex IV line "soldados e condestável do forte de Bombaim"
+    against the page image: if it falls under 1629/35, it contradicts
+    Bocarro's ungarrisoned platform.
+  - Bombay defences 1637-1660: no source read yet; the no-fortress
+    constraint rests on the 1636 decision and the 1665 "four brass guns".
+  - Draw the Mazagaon (1585-95) and Dadar (1603-10) Franciscan churches
+    (class-level form, wide uncertainty), or wait for positions.
+  - Features for Elephanta's 1634 watch tower and the Karanja fort
+    (Bocarro; Teixeira p. 136).
+  - The 1639 map's leads: the walled compound by BANDORA and the BALVARTE
+    DO RIO islet tower.
 - Research: town form (Bombay town, Byculla, Girgaon, Kamathipura), form of
   the 19 bridged landmarks, north Salsette coastline and settlements, dated
   land cover. Priority set by Saturday's findings.
@@ -339,7 +359,8 @@ L1 done (builder `apply_dated_landcover`, four palette classes); L2 package
 New ideas and findings that come up while working. Each is reviewed after
 Step 7, never acted on mid-step.
 
-- Research coverage: the `coast_water` theme does not count `shoreline:`
+- (Resolved 2026-12-10: coverage counts the `shoreline:` prefix as coast
+  evidence) Research coverage: the `coast_water` theme does not count `shoreline:`
   features, so the dated coastlines (1816, 1879, 1932, 1954) do not register
   as coastline evidence; and a feature is placed in one locality, so an
   island-wide shoreline would credit only one cell. (Found in Step 2.)
@@ -366,7 +387,9 @@ Step 7, never acted on mid-step.
 - Bombaim manor proxy point is 190 m from the 1640 shore, but Bocarro and Teixeira put
   the gun platform against the house: either the proxy (Bombay Castle compound) or the
   1640 shore there is misplaced. (Found 2026-12-11.)
-- Land use has no dated claims in any locality, so every view's middle and
+- (Partly resolved 2026-12-11: the 1932 land-use import cut localities with no
+  1900-1954 land-use evidence from 138 to 74; earlier years still have none)
+  Land use has no dated claims in any locality, so every view's middle and
   foreground bands need land-use research or an accepted warning.
   (Found in Step 2.)
 
@@ -402,3 +425,6 @@ Step 7, never acted on mid-step.
   (Thornton 1685 chart downloaded with the owner's permission).
 - 2026-12-10 (owner): open water counts only toward coast evidence in the
   audit; Saturday set fixed by decisions A-F.
+- 2026-12-11 (owner): 1640 foundation F1-F4 and the Teixeira follow-ups
+  done; the plan updated with F4's follow-ups, the missing code-review item,
+  and two Parking-lot items marked resolved.
