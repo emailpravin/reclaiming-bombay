@@ -180,8 +180,17 @@ Build four packs with `make_view.py`:
     (24 rows). Gate: READY (warning).
   - Acceptances apply only to the view they are written for; the same place
     in another view needs its own decision (owner, 2026-12-10).
-  - Malabar Hill 1879, Sewri Fort 1932, Ghatkopar 1850: not yet reviewed;
-    rebuild each at 2:1 at its review.
+  - Malabar Hill across Back Bay: packs built for 1879 and 1640 (owner
+    asked for 1640 too). Review found the 1879 gate blocked by the Mahim
+    causeway's Bandra end, 108 m from dated land. Owner lifted the "no data
+    changes before Saturday" rule for this fix and approved both:
+    (a) each view's topology check covers only its frame; the whole map is
+    audited at snapshot build and reported by the gate as a warning;
+    (b) the 1879 coastline package gains the Bandra shore from the same
+    chart (causeway end now 7 m from land). Open: the camera position
+    (summit view is mostly hilltop; owner to choose) and the research gaps.
+  - Sewri Fort 1932, Ghatkopar 1850: not yet reviewed; rebuild each at 2:1
+    at its review.
 
 ### Step 7. Saturday: generate and judge (owner)
 
@@ -232,13 +241,10 @@ Step 7, never acted on mid-step.
 - Acceptances are one row per locality, band and theme: Mount Mary 1850
   needs 26. Decide at Step 6 whether the owner may accept by theme and band
   (for example all far-band land use) in one row. (Found in Step 3.)
-- 1879 snapshot: the plan-space topology check fails because the Mahim end
-  of the Mahim causeway is 108 m from dated dry land, probably the 1879
-  coastline trace near the causeway landing (within its ~96 m fit error).
-  It fails the Malabar Hill 1879 view's geometric gate although that view
-  does not face Mahim. Decide at Step 6: fix the trace locally, or make the
-  topology check consider only features in or near the frame.
-  (Found in Step 5.)
+- (Resolved at Step 6) The Mahim causeway's Bandra end was off dated land
+  in 1879; fixed by the Bandra shore outline. Still open: nothing places the
+  Bandra shore in 1853-1878, so those snapshots report the causeway in
+  their whole-map audit.
 - Land use has no dated claims in any locality, so every view's middle and
   foreground bands need land-use research or an accepted warning.
   (Found in Step 2.)
@@ -256,7 +262,7 @@ Step 7, never acted on mid-step.
 | 6. View packs (STOP) | in progress | Mount Mary reviewed (see git log) | 2026-12-10 |
 | 7. Saturday test | not started | | |
 
-**Resume here:** Step 6: review Malabar Hill 1879, Sewri Fort 1932, Ghatkopar 1850 (Mount Mary 1850 is ready).
+**Resume here:** Step 6: Malabar Hill camera choice and gaps (1879, 1640); then Sewri Fort 1932, Ghatkopar 1850 (Mount Mary 1850 is ready).
 
 ## Plan changes
 
@@ -267,3 +273,6 @@ Step 7, never acted on mid-step.
 - 2026-12-10: Step 5 ambiguity test uses "Dongri" instead of "Mahim"
   ("Mahim" names one feature; "Dongri" names two places).
 - 2026-12-10 (owner): view packs default to a 2:1 landscape frame.
+- 2026-12-10 (owner): rule 3 lifted for one data fix, the Bandra shore in
+  the 1879 coastline package; topology checks scoped per view with a
+  whole-map audit at snapshot build.

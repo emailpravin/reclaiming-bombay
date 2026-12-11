@@ -33,9 +33,22 @@ ground.
 
 Traced island: 51.5 km² (1816: 49.3 km²).
 
+### Bandra shore at the Mahim causeway (added 2026-12-10)
+
+The island outline left the causeway's Bandra end about 108 m from dated land
+in 1879: the c.1850 Bandra package ends in 1852 and the 1640 base puts the
+Bandra shore further north. A second outline from the same chart
+(`traces/admiralty-2621-1879_bandra.csv`) traces the Bandra shore from Land's
+End along the north side of Mahim Bay, past the causeway landing and up the
+creek bank, closed inland where the base is already dry. It adds a strip about
+100 m wide (0.34 km²) and brings the causeway's Bandra end to 7 m from land.
+Nothing places that shore between 1853 and 1878 (the 1816 survey does not
+cover Bandra), so snapshots in those years still report the causeway in their
+whole-map topology audit.
+
 ## What it adds
 
-25 areas, 18.7 km², where the 1640 base has water, tidal ground or creek,
+27 areas, 19.0 km², where the 1640 base has water, tidal ground or creek,
 as dry land (shore type `mapped_shore`) from 1879 to 1931, with open ground
 as cover. Compared with 1816, 1.6 km² is new, almost all the east-shore
 reclamation; 0.1 km² of 1816 land is not in the 1879 outline (fit
