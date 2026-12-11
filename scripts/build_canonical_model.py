@@ -977,7 +977,9 @@ def build_snapshot(model: Path, output: Path, year: int) -> dict[str, Any]:
               WHERE (valid_from IS NULL OR valid_from <= ?)
                 AND (valid_to IS NULL OR valid_to >= ?)
             )
-            SELECT feature_id, status, attributes_json FROM ranked WHERE rank_number = 1
+            SELECT feature_id, status, attributes_json, state_id, evidence_class,
+                   confidence, contribution_id
+            FROM ranked WHERE rank_number = 1
             """,
             (year, year),
         ).fetchall()
@@ -986,9 +988,37 @@ def build_snapshot(model: Path, output: Path, year: int) -> dict[str, Any]:
                WHERE source_dataset = 'stage2_landmarks'"""
         ).fetchall())
     state_by_feature = {
-        feature_id: {"status": status, "attributes": json.loads(attributes_json)}
-        for feature_id, status, attributes_json in state_rows
+        feature_id: {
+            "status": status,
+            "attributes": json.loads(attributes_json),
+            "state_id": state_id,
+            "evidence_class": evidence_class,
+            "confidence": confidence,
+            "contribution_id": contribution_id,
+        }
+        for feature_id, status, attributes_json, state_id, evidence_class, confidence, contribution_id
+        in state_rows
     }
+
+    def with_state_evidence(feature_id: str) -> dict[str, Any]:
+        """Attributes of the selected state plus that state's identity and evidence.
+
+        The state's own evidence class and confidence win over any copy kept in
+        its attributes; a differing attribute value is kept as
+        attribute_confidence so nothing is lost.
+        """
+        state = state_by_feature[feature_id]
+        attributes = dict(state["attributes"])
+        if attributes.get("confidence") not in (None, state["confidence"]):
+            attributes["attribute_confidence"] = attributes["confidence"]
+        attributes.update({
+            "state_id": state["state_id"],
+            "state_status": state["status"],
+            "evidence_class": state["evidence_class"],
+            "confidence": state["confidence"],
+            "contribution_id": state["contribution_id"],
+        })
+        return attributes
     included_features = {
         feature_id for feature_id, state in state_by_feature.items()
         for status in [state["status"]]
@@ -1080,7 +1110,7 @@ def build_snapshot(model: Path, output: Path, year: int) -> dict[str, Any]:
                 "valid_to": attrs.get("valid_to"),
                 "source_id": attrs.get("evidence_ids"),
                 "evidence_class": state_by_feature[geometry_row.feature_id].get("evidence_class", "plausible"),
-                "confidence": attrs.get("confidence", "medium"),
+                "confidence": state_by_feature[geometry_row.feature_id].get("confidence") or attrs.get("confidence", "medium"),
                 "notes": attrs.get("visual_description", "Dated environmental override from canonical feature state."),
                 "model_class": 90,
                 "terrain_override_method": attrs.get("terrain_override_method"),
@@ -1125,7 +1155,7 @@ def build_snapshot(model: Path, output: Path, year: int) -> dict[str, Any]:
                     "valid_to": attrs.get("valid_to"),
                     "source_id": attrs.get("evidence_ids"),
                     "evidence_class": state_by_feature[geometry_row.feature_id].get("evidence_class", "plausible"),
-                    "confidence": attrs.get("confidence", "medium"),
+                    "confidence": state_by_feature[geometry_row.feature_id].get("confidence") or attrs.get("confidence", "medium"),
                     "visual_notes": attrs.get("visual_description", "Constructed route."),
                     "geometry": cover_geom,
                 })
@@ -1155,7 +1185,7 @@ def build_snapshot(model: Path, output: Path, year: int) -> dict[str, Any]:
     render_landmark_rows = []
     points = selected_geometry["point"]
     for _, geometry_row in points.iterrows():
-        attributes = dict(state_by_feature[geometry_row.feature_id]["attributes"])
+        attributes = with_state_evidence(geometry_row.feature_id)
         legacy_landmark_id = stage2_landmark_ids.get(geometry_row.feature_id)
         if (
             legacy_landmark_id is None
@@ -1182,7 +1212,7 @@ def build_snapshot(model: Path, output: Path, year: int) -> dict[str, Any]:
     render_settlement_rows = []
     polygons = selected_geometry["polygon"]
     for _, geometry_row in polygons.iterrows():
-        attributes = dict(state_by_feature[geometry_row.feature_id]["attributes"])
+        attributes = with_state_evidence(geometry_row.feature_id)
         if (
             geometry_row.source_dataset != "stage2_settlements"
             and attributes.get("render_category") != "settlement_context"
@@ -1202,7 +1232,7 @@ def build_snapshot(model: Path, output: Path, year: int) -> dict[str, Any]:
 
     render_linear_rows = []
     for _, geometry_row in selected_geometry["line"].iterrows():
-        attributes = dict(state_by_feature[geometry_row.feature_id]["attributes"])
+        attributes = with_state_evidence(geometry_row.feature_id)
         if attributes.get("render_category") not in {"route_context", "waterway_context", "linear_context"}:
             continue
         attributes["feature_id"] = geometry_row.feature_id

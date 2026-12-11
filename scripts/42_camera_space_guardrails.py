@@ -1064,6 +1064,7 @@ def target_records(
                 "description": target_description,
                 "negative_constraints": negative_constraints,
                 "evidence_ids": row.evidence_ids,
+                **evidence_fields(row),
             }
             target_row, target_col = ds.index(point.x, point.y)
             if 0 <= target_row < ds.height and 0 <= target_col < ds.width:
@@ -1150,6 +1151,30 @@ def target_records(
     visible.sort(key=lambda r: (r["offset_from_centre_deg"], r["distance_m"]))
     outside_near_frame.sort(key=lambda r: r["offset_deg"])
     return visible, outside_near_frame
+
+
+EVIDENCE_CLASSES = {"documented", "strongly_inferred", "plausible", "speculative", "lead"}
+
+
+def evidence_fields(row) -> dict:
+    """The selected state's evidence, as the dated snapshot records it.
+
+    Missing values stay missing (None) rather than defaulting, so the gate can
+    report a feature whose evidence is unknown instead of hiding it.
+    """
+    def value(name):
+        item = row.get(name) if hasattr(row, "get") else getattr(row, name, None)
+        if item is None or (isinstance(item, float) and math.isnan(item)):
+            return None
+        return item
+
+    return {
+        "evidence_class": value("evidence_class"),
+        "confidence": value("confidence"),
+        "state_id": value("state_id"),
+        "contribution_id": value("contribution_id"),
+        "form_evidence": value("form_evidence"),
+    }
 
 
 def origin_context_records(vp: dict, landmarks: gpd.GeoDataFrame, radius_m: float = 250.0) -> list[dict]:
@@ -1281,6 +1306,7 @@ def linear_feature_records(
             "description": optional_text(row.get("visual_description"), "Dated linear landscape feature."),
             "negative_constraints": optional_text(row.get("negative_constraints"), "Do not modernize or widen."),
             "evidence_ids": optional_text(row.get("evidence_ids")),
+            **evidence_fields(row),
         })
     output.sort(key=lambda item: (item["screen_offset_min_deg"], item["distance_min_m"]))
     return output
@@ -1567,6 +1593,7 @@ def build_contract(
                 {"check": "plan-space topology audit completed before camera projection", "result": plan_topology_audit["status"], "audit": plan_topology_audit},
                 {"check": "dated linear features retain ordered projected paths", "result": "pass" if all(len(x.get("camera_path", [])) >= 2 for x in dated_linear_features) else "fail", "observed": len(dated_linear_features)},
                 {"check": "north-up plan limited to preprocessing and topology QA", "result": "pass"},
+                {"check": "every in-frame feature carries an evidence class", "result": "pass" if all(x.get("evidence_class") in EVIDENCE_CLASSES for x in targets + dated_linear_features) else "fail", "observed": sorted({str(x.get("evidence_class")) for x in targets + dated_linear_features})},
             ],
         },
     }

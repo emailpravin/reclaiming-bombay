@@ -53,7 +53,12 @@ Saturday is spent only on generating and judging images, not on building.
   Mary toward Mahim in 1850 lists an evidence class for every in-frame
   feature; the bridged village envelopes show `plausible`;
   `validate_scene_migration.py` still passes.
-- Status: not started.
+- Status: done 2026-12-10. The evidence comes from the builder: render
+  layers now carry the selected state's `state_id`, `state_status`,
+  `evidence_class`, `confidence` and `contribution_id`. Fixed on the way: the
+  builder's selected-state record held no evidence class, so every dated
+  surface override was labelled `plausible`; overrides now keep their
+  state's class and confidence.
 
 ### Step 2. Research audit for each view (MAKING_IMAGES.md §6)
 
@@ -174,7 +179,7 @@ Step 7, never acted on mid-step.
 | Step | Status | Commit | Date |
 |---|---|---|---|
 | 0. Push branch | done | `c6c8660` on `origin/feat/regional-settlement-gazetteer` | 2026-12-10 |
-| 1. Evidence in manifest | not started | | |
+| 1. Evidence in manifest | done | Step 1 commit (see git log) | 2026-12-10 |
 | 2. Research audit | not started | | |
 | 3. Gate and record | not started | | |
 | 4. Natural-surface plate | not started | | |
@@ -182,7 +187,7 @@ Step 7, never acted on mid-step.
 | 6. View packs (STOP) | not started | | |
 | 7. Saturday test | not started | | |
 
-**Resume here:** Step 1.
+**Resume here:** Step 2.
 
 ## Plan changes
 
