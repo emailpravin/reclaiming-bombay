@@ -140,16 +140,16 @@
     "canonical_catalog": {
       "counts": {
         "source": 114,
-        "feature": 380,
-        "feature_external_id": 445,
-        "feature_state": 534,
-        "claim": 1032,
-        "claim_source": 1052,
-        "model_decision": 258,
-        "geometry_registry": 445
+        "feature": 385,
+        "feature_external_id": 450,
+        "feature_state": 539,
+        "claim": 1037,
+        "claim_source": 1057,
+        "model_decision": 259,
+        "geometry_registry": 450
       },
-      "expected_external_id_count": 445,
-      "expected_claim_count": 1032,
+      "expected_external_id_count": 450,
+      "expected_claim_count": 1037,
       "additional_contributions": {
         "bandra-1640-1700-deep-research": {
           "features": 0,
@@ -162,6 +162,10 @@
         "bridged-settlement-envelopes": {
           "features": 15,
           "claims": 0
+        },
+        "dated-land-use-1932": {
+          "features": 5,
+          "claims": 5
         },
         "dated-map-reading-1812-16": {
           "features": 36,

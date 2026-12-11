@@ -256,7 +256,8 @@ can be closed with evidence.
 
 Each map's result is its own package for owner review before import. Status:
 L1 done (builder `apply_dated_landcover`, four palette classes); L2 package
-`dated-land-use-1932` validated, awaiting owner review.
+`dated-land-use-1932` reviewed and imported 2026-12-11 (localities with no
+1900-1954 land-use evidence: 138 to 74). Next: L3 (1954 built-up extent).
 
 ## Backlog (not started until Step 7 is done)
 

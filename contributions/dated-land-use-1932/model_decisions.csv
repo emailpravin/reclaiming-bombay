@@ -1,0 +1,2 @@
+decision_id,feature_id,decision_type,decision_text,valid_from,valid_to,confidence,rationale,model_version,supporting_claim_ids
+DLU32-D001,,landcover_model,"From 1932 to 1953, land cover on dated dry land follows the 1932 Bombay Guide Map (Survey of India)'s legend classes.",1932,1953,medium,Colour extraction by the map's legend; georeferencing error about 60 m.,dated-land-use-1932-0.1,DLU32-C001;DLU32-C002;DLU32-C003;DLU32-C004;DLU32-C005

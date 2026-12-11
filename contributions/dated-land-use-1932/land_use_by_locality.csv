@@ -1,0 +1,231 @@
+map_id,class,locality,area_ha
+1932,built_up,Byculla West,48.2
+1932,built_up,Gamdevi,40.3
+1932,built_up,Cotton Green,40.1
+1932,built_up,Nagpada,39.9
+1932,built_up,Girgaon,39.1
+1932,built_up,Bhuleshwar,35.5
+1932,built_up,Tardeo,35.1
+1932,built_up,Lalbaug,30.3
+1932,built_up,Parel,29.3
+1932,built_up,Masjid Bunder,28.9
+1932,built_up,Lower Parel,27.6
+1932,built_up,Fort,27.1
+1932,built_up,Kalbadevi,22.3
+1932,built_up,Mazgaon,20.9
+1932,built_up,Byculla East,19.2
+1932,built_up,Dongri (Chinch Bunder),19.2
+1932,built_up,Colaba,18.5
+1932,built_up,Lohar Chawl,18.1
+1932,built_up,Bandra West,16.2
+1932,built_up,Cumballa Hill,12.2
+1932,built_up,Matunga East,10.8
+1932,built_up,Sewri,10.5
+1932,built_up,Darukhana,10.2
+1932,built_up,Chinch Bunder,10.0
+1932,built_up,Prabhadevi,8.3
+1932,built_up,Kurla West,8.1
+1932,built_up,Worli,7.0
+1932,built_up,Tulsi Wadi,6.9
+1932,built_up,Kalina,5.8
+1932,built_up,Nehru Nagar,5.5
+1932,built_up,Dadar West,5.4
+1932,built_up,Malabar Hill,5.3
+1932,built_up,Khar,5.2
+1932,built_up,Mahim,5.0
+1932,built_up,Dharavi,5.0
+1932,built_up,Kurla East,4.6
+1932,built_up,Ghatkopar West,3.6
+1932,built_up,Vidya Vihar West,3.1
+1932,built_up,Vidya Vihar East,3.0
+1932,built_up,Mahalakshmi,2.9
+1932,built_up,Vile Parle West,2.5
+1932,built_up,Kherwadi,2.0
+1932,built_up,Chembur,1.8
+1932,built_up,Mahul,1.7
+1932,built_up,Ghatkopar East,1.6
+1932,built_up,Santacruz West,1.2
+1932,built_up,Antop Hill,1.0
+1932,gardens_and_cultivation,Fertilizer Colony,128.4
+1932,gardens_and_cultivation,Anushakti Nagar,117.1
+1932,gardens_and_cultivation,Chandivali,48.8
+1932,gardens_and_cultivation,Mahul,37.7
+1932,gardens_and_cultivation,Cheeta Camp,31.5
+1932,gardens_and_cultivation,Fort,26.8
+1932,gardens_and_cultivation,Juhu,18.6
+1932,gardens_and_cultivation,Byculla East,17.3
+1932,gardens_and_cultivation,Deonar,14.2
+1932,gardens_and_cultivation,Pirojsha Godrej Nagar,13.4
+1932,gardens_and_cultivation,Vikhroli West,12.8
+1932,gardens_and_cultivation,Lohar Chawl,9.2
+1932,gardens_and_cultivation,Powai,7.5
+1932,gardens_and_cultivation,Sheva,4.5
+1932,gardens_and_cultivation,Nhava,4.5
+1932,gardens_and_cultivation,Asalpha,4.0
+1932,gardens_and_cultivation,Colaba,3.6
+1932,gardens_and_cultivation,Gamdevi,1.7
+1932,gardens_and_cultivation,Saki Naka,1.6
+1932,gardens_and_cultivation,Malabar Hill,1.4
+1932,open_ground,Colaba,441.1
+1932,open_ground,Sewri,308.9
+1932,open_ground,Kalina,275.8
+1932,open_ground,Bandra West,274.2
+1932,open_ground,Matunga East,255.9
+1932,open_ground,Santacruz West,251.1
+1932,open_ground,Fort,234.4
+1932,open_ground,Parel,226.3
+1932,open_ground,Vile Parle West,217.5
+1932,open_ground,Saki Naka,216.7
+1932,open_ground,Malabar Hill,205.5
+1932,open_ground,Mahalakshmi,204.3
+1932,open_ground,Lalbaug,198.2
+1932,open_ground,Darukhana,178.3
+1932,open_ground,Ghatkopar West,175.3
+1932,open_ground,Nehru Nagar,175.1
+1932,open_ground,Cumballa Hill,172.7
+1932,open_ground,Cotton Green,169.7
+1932,open_ground,Mahul,169.5
+1932,open_ground,Chembur,150.7
+1932,open_ground,Antop Hill,145.7
+1932,open_ground,Lower Parel,141.8
+1932,open_ground,Anushakti Nagar,135.4
+1932,open_ground,Tulsi Wadi,135.3
+1932,open_ground,Fertilizer Colony,130.2
+1932,open_ground,Khar,128.8
+1932,open_ground,Masjid Bunder,126.3
+1932,open_ground,Kurla West,124.6
+1932,open_ground,Pirojsha Godrej Nagar,123.3
+1932,open_ground,Dharavi,122.4
+1932,open_ground,Andheri East,119.0
+1932,open_ground,Worli,113.8
+1932,open_ground,Kurla East,103.8
+1932,open_ground,Lohar Chawl,102.6
+1932,open_ground,Chinch Bunder,95.7
+1932,open_ground,Vidya Vihar West,95.7
+1932,open_ground,Golibar,95.4
+1932,open_ground,Sion East,94.7
+1932,open_ground,Matunga West,90.6
+1932,open_ground,Mahim,86.7
+1932,open_ground,Tardeo,80.8
+1932,open_ground,Asalpha,80.5
+1932,open_ground,Nagpada,80.1
+1932,open_ground,Guru Tegh Bahadur Nagar,80.0
+1932,open_ground,Dongri (Chinch Bunder),77.1
+1932,open_ground,Sheva,76.8
+1932,open_ground,Dadar West,76.0
+1932,open_ground,Byculla West,71.2
+1932,open_ground,Bhuleshwar,70.9
+1932,open_ground,Deonar,68.7
+1932,open_ground,Byculla East,68.0
+1932,open_ground,Nhava,67.7
+1932,open_ground,Prabhadevi,67.5
+1932,open_ground,Vidya Vihar East,67.1
+1932,open_ground,Gamdevi,65.6
+1932,open_ground,Kalbadevi,61.2
+1932,open_ground,Chandivali,59.4
+1932,open_ground,Kherwadi,58.1
+1932,open_ground,Indira Nagar,57.2
+1932,open_ground,Mazgaon,57.1
+1932,open_ground,Girgaon,55.3
+1932,open_ground,Govandi West,54.9
+1932,open_ground,Cheeta Camp,50.8
+1932,open_ground,Chheda Nagar,46.4
+1932,open_ground,Ghatkopar,40.5
+1932,open_ground,Ghatkopar East,37.3
+1932,open_ground,Mankhurd,33.0
+1932,open_ground,Juhu,28.3
+1932,open_ground,Bandra Kurla Complex,27.9
+1932,open_ground,Vikhroli West,26.6
+1932,open_ground,Shivaji Nagar,18.1
+1932,open_ground,Powai,16.0
+1932,open_ground,Govandi East,15.4
+1932,open_ground,Wadala,11.0
+1932,open_ground,MIDC,6.9
+1932,open_ground,Bandra East,6.8
+1932,salt_marsh,Shivaji Nagar,134.0
+1932,salt_marsh,Juhu,55.8
+1932,salt_marsh,Chheda Nagar,51.4
+1932,salt_marsh,Kurla East,46.1
+1932,salt_marsh,Vidya Vihar East,36.8
+1932,salt_marsh,Ghatkopar,31.0
+1932,salt_marsh,Vile Parle West,30.6
+1932,salt_marsh,Bandra East,29.0
+1932,salt_marsh,Ghatkopar East,25.2
+1932,salt_marsh,Pirojsha Godrej Nagar,23.0
+1932,salt_marsh,Nhava,22.0
+1932,salt_marsh,Santacruz West,21.3
+1932,salt_marsh,Indira Nagar,17.3
+1932,salt_marsh,Mahul,16.4
+1932,salt_marsh,Bandra West,13.8
+1932,salt_marsh,Chembur,11.7
+1932,salt_marsh,Dharavi,11.1
+1932,salt_marsh,Vikhroli East,10.3
+1932,salt_marsh,Parel,10.0
+1932,salt_marsh,Dadar West,7.6
+1932,salt_marsh,Lower Parel,7.4
+1932,salt_marsh,Sheva,6.8
+1932,salt_marsh,Kurla West,6.5
+1932,salt_marsh,Antop Hill,5.8
+1932,salt_marsh,Mahim,4.3
+1932,salt_marsh,Sion East,3.9
+1932,salt_marsh,Fertilizer Colony,3.9
+1932,salt_marsh,Golibar,3.7
+1932,salt_marsh,Darukhana,3.3
+1932,salt_marsh,Mankhurd,2.3
+1932,salt_marsh,Wadala,2.2
+1932,salt_marsh,Vikhroli West,1.7
+1932,salt_marsh,Kherwadi,1.7
+1932,salt_marsh,Prabhadevi,1.3
+1932,salt_marsh,Khar,1.2
+1932,wooded,Mahul,548.1
+1932,wooded,Anushakti Nagar,451.5
+1932,wooded,Kalina,349.2
+1932,wooded,Asalpha,239.6
+1932,wooded,Vidya Vihar West,197.1
+1932,wooded,Saki Naka,180.1
+1932,wooded,Pirojsha Godrej Nagar,149.8
+1932,wooded,Cheeta Camp,148.5
+1932,wooded,Deonar,136.9
+1932,wooded,Fertilizer Colony,126.6
+1932,wooded,Chembur,122.8
+1932,wooded,Vile Parle West,119.2
+1932,wooded,Govandi West,113.4
+1932,wooded,Khar,99.6
+1932,wooded,Govandi East,97.1
+1932,wooded,Dadar West,75.5
+1932,wooded,Prabhadevi,75.3
+1932,wooded,Bandra Kurla Complex,75.0
+1932,wooded,Chandivali,70.6
+1932,wooded,Kurla West,66.7
+1932,wooded,Mankhurd,65.0
+1932,wooded,Andheri East,62.8
+1932,wooded,Santacruz West,62.6
+1932,wooded,Matunga West,60.5
+1932,wooded,Ghatkopar West,57.2
+1932,wooded,Powai,43.9
+1932,wooded,Ghatkopar East,42.8
+1932,wooded,Golibar,42.8
+1932,wooded,Vidya Vihar East,40.6
+1932,wooded,Vikhroli West,36.1
+1932,wooded,Chheda Nagar,36.1
+1932,wooded,Juhu,32.8
+1932,wooded,Bandra West,31.6
+1932,wooded,MIDC,25.8
+1932,wooded,Kurla East,25.1
+1932,wooded,Mahim,21.7
+1932,wooded,Fort,17.7
+1932,wooded,Ghatkopar,14.5
+1932,wooded,Shivaji Nagar,14.4
+1932,wooded,Nhava,7.9
+1932,wooded,Bandra East,7.4
+1932,wooded,Malabar Hill,5.1
+1932,wooded,Sheva,4.2
+1932,wooded,Lohar Chawl,4.2
+1932,wooded,Kherwadi,4.0
+1932,wooded,Byculla East,2.4
+1932,wooded,Tardeo,2.2
+1932,wooded,Gamdevi,1.9
+1932,wooded,Colaba,1.9
+1932,wooded,Girgaon,1.9
+1932,wooded,Matunga East,1.2
+1932,wooded,Tulsi Wadi,1.1
