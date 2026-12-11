@@ -280,8 +280,16 @@ L1 done (builder `apply_dated_landcover`, four palette classes); L2 package
   Santa Ana 1675 pack is rebuilt (five paths in view; still READY). From Mount
   Mary the garrison track runs beside the camera and reads as a broad
   foreground band.
-- **F4:** period sources for 1640 (1639 Portuguese map of Salsette, Bocarro
-  1635, Teixeira's revenue tables).
+- **F4, period sources:** done 2026-12-11. Package `period-sources-1640`
+  imported, evidence only (no state changes): Bocarro 1634 via da Cunha 1900
+  (11 casados and 70 musketeers; a two-gun shore bastion beside the manor;
+  Candil islet and the 8-fathom channel), the English journals of the 1626
+  raid (Great House as warehouse, priory and fort, burnt; town houses burnt;
+  two frigates building), the 1618 hurricane, Linhares on Jesuit Bandora, and
+  the 1639 Carneiro map (BANDORA; leads for the walled compound and BALVARTE
+  DO RIO). Teixeira's tables not reached (repository bot check, not bypassed);
+  needs the owner's copy of the annex. Open decision: draw the 1634 shore
+  bastion beside the manor in 1640 views.
 - Land-use pass L3 (1954) deferred by the owner in favour of this work.
 
 ## Backlog (not started until Step 7 is done)
@@ -358,7 +366,7 @@ Step 7, never acted on mid-step.
 | 6. View packs (STOP) | done | see git log | 2026-12-10 |
 | 7. Saturday test | not started | | |
 
-**Resume here:** Step 7, Saturday 12 December: the owner pastes the four READY packs in `outputs/views/` into ChatGPT and records the results. Foundation work: F1-F3 done; F4 (period sources for 1640) next.
+**Resume here:** Step 7, Saturday 12 December: the owner pastes the four READY packs in `outputs/views/` into ChatGPT and records the results. Foundation work: F1-F4 done.
 
 ## Plan changes
 

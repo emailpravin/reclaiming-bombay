@@ -139,17 +139,17 @@
     },
     "canonical_catalog": {
       "counts": {
-        "source": 116,
+        "source": 119,
         "feature": 385,
         "feature_external_id": 481,
         "feature_state": 581,
-        "claim": 1049,
-        "claim_source": 1069,
-        "model_decision": 263,
+        "claim": 1060,
+        "claim_source": 1080,
+        "model_decision": 264,
         "geometry_registry": 481
       },
       "expected_external_id_count": 481,
-      "expected_claim_count": 1049,
+      "expected_claim_count": 1060,
       "additional_contributions": {
         "bandra-1640-1700-deep-research": {
           "features": 0,
@@ -234,6 +234,10 @@
         "marine-drive-back-bay-1640-1700": {
           "features": 15,
           "claims": 37
+        },
+        "period-sources-1640": {
+          "features": 0,
+          "claims": 11
         },
         "regional-settlement-gazetteer": {
           "features": 91,

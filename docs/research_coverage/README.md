@@ -22,11 +22,11 @@ Each cell: localities with documented evidence (corroborated) / localities with 
 
 | Theme | before 1534 | 1534-1660 | 1661-1799 | 1800-1849 | 1850-1899 | 1900-1954 | 1955-now | undated |
 |---|---|---|---|---|---|---|---|---|
-| Settlements | 0 (0) / 0 | 15 (3) / 36 | 12 (4) / 36 | 82 (12) / 82 | 30 (3) / 30 | 48 (9) / 50 | 53 (8) / 53 | 7 (0) / 8 |
+| Settlements | 0 (0) / 0 | 16 (3) / 36 | 12 (4) / 36 | 82 (12) / 82 | 30 (3) / 30 | 48 (9) / 50 | 53 (8) / 53 | 7 (0) / 8 |
 | Landmarks and heritage | 6 (1) / 6 | 13 (5) / 16 | 14 (6) / 18 | 29 (6) / 30 | 20 (7) / 20 | 28 (11) / 28 | 23 (9) / 23 | 0 (0) / 0 |
 | Transport | 0 (0) / 0 | 0 (0) / 0 | 1 (1) / 1 | 31 (2) / 31 | 30 (1) / 30 | 25 (25) / 25 | 0 (0) / 0 | 0 (0) / 0 |
 | Coast and water | 0 (0) / 0 | 0 (0) / 0 | 2 (0) / 2 | 44 (5) / 44 | 43 (5) / 43 | 66 (53) / 66 | 0 (0) / 0 | 0 (0) / 0 |
-| Land use and livelihood | 0 (0) / 0 | 4 (2) / 4 | 5 (4) / 5 | 5 (0) / 5 | 9 (0) / 9 | 78 (2) / 78 | 0 (0) / 0 | 0 (0) / 0 |
+| Land use and livelihood | 0 (0) / 0 | 4 (3) / 5 | 5 (4) / 5 | 5 (0) / 5 | 9 (0) / 9 | 78 (2) / 78 | 0 (0) / 0 | 0 (0) / 0 |
 | Geology, soils and terrain | 0 (0) / 0 | 0 (0) / 0 | 1 (0) / 1 | 3 (1) / 3 | 3 (1) / 3 | 9 (1) / 9 | 0 (0) / 0 | 152 (152) / 152 |
 
 ## Best-covered localities
@@ -35,21 +35,21 @@ Localities ranked by the number of theme-period cells with documented evidence.
 
 | Locality | Documented cells | Corroborated cells | Claims |
 |---|---|---|---|
-| Bandra West | 23 | 16 | 146 |
-| Mahim | 21 | 16 | 133 |
+| Bandra West | 23 | 16 | 149 |
+| Mahim | 21 | 16 | 134 |
 | Malabar Hill | 20 | 13 | 70 |
-| Fort | 20 | 12 | 95 |
+| Fort | 20 | 12 | 99 |
 | Sion East | 20 | 9 | 57 |
+| Colaba | 20 | 5 | 70 |
 | Matunga West | 19 | 9 | 53 |
-| Colaba | 19 | 5 | 69 |
 | Dharavi | 18 | 4 | 42 |
 | Sewri | 16 | 6 | 42 |
 | Worli | 16 | 5 | 44 |
 | Lower Parel | 15 | 4 | 43 |
 | Gamdevi | 14 | 5 | 32 |
 | Kalbadevi | 14 | 4 | 32 |
+| Girgaon | 13 | 5 | 30 |
 | Parel | 13 | 4 | 37 |
-| Tulsi Wadi | 13 | 4 | 34 |
 
 ## Localities with no claims outside geology (29 of 152)
 
@@ -78,7 +78,6 @@ Features present in a dated snapshot whose locality-theme-period cell has no doc
 | 1640 | settlements | Chandivali | Tunga | speculative |
 | 1640 | settlements | Charkop | Charkop | speculative |
 | 1640 | settlements | Chena | Chena | speculative |
-| 1640 | settlements | Colaba | Colaba | speculative |
 | 1640 | settlements | Dharavi | Sion | speculative |
 | 1640 | settlements | Dongri (Chinch Bunder) | Dongri (South Mumbai) | speculative |
 | 1640 | settlements | Hariom Nagar | Airoli | speculative |
@@ -140,7 +139,7 @@ Unplaced features: `landcover:bandra-lowlands`, `landcover:mahim-tidal-margin`, 
 
 ## Dating basis of claims
 
-Own dates: 938; from feature states: 89; undated: 22.
+Own dates: 949; from feature states: 89; undated: 22.
 
 ## Inputs
 

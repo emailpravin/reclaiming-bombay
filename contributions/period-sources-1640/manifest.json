@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0",
+  "contribution_id": "period-sources-1640",
+  "title": "Period sources for 1640 (Bocarro 1634, the 1626 raid, the 1639 Salsette map)",
+  "description": "Period evidence for 1618-1639 from Bocarro's 1634 description of Bombay, the English journals of the 1626 raid, the 1618 storm and the 1639 Carneiro map of Salsette, recorded against existing 1640 features. Evidence only: no states change.",
+  "status": "reviewed",
+  "contributors": [
+    {
+      "name": "project creator",
+      "role": "project owner and historical reviewer"
+    },
+    {
+      "name": "Claude (Anthropic)",
+      "role": "AI-assisted rule design and generation; requires owner review"
+    }
+  ],
+  "created_at": "2026-12-11",
+  "represented_period": {
+    "valid_from": 1618,
+    "valid_to": 1639,
+    "label": "1618-1639",
+    "precision": "range"
+  },
+  "geographic_scope": {
+    "description": "Bombay island and Salsette",
+    "bbox_wgs84": [
+      72.77,
+      18.88,
+      73.02,
+      19.32
+    ]
+  },
+  "licence": {
+    "status": "Original structured interpretation released under CC BY 4.0",
+    "uri": "https://creativecommons.org/licenses/by/4.0/",
+    "redistribution_allowed": true
+  },
+  "files": [
+    {
+      "path": "sources.csv",
+      "role": "sources",
+      "format": "text/csv"
+    },
+    {
+      "path": "claims.csv",
+      "role": "claims",
+      "format": "text/csv"
+    },
+    {
+      "path": "model_decisions.csv",
+      "role": "other",
+      "format": "text/csv"
+    },
+    {
+      "path": "README.md",
+      "role": "document",
+      "format": "text/markdown"
+    }
+  ],
+  "limitations": "Period texts read in da Cunha's 1900 English translation, not the Portuguese originals. The 1639 map is pictorial, with three labels. Teixeira's thesis tables were not reached (the repository's bot check blocked the request) and are not used.",
+  "review_notes": "Reviewed by the project owner on 2026-12-11 and imported. No generated image was used as evidence.",
+  "updated_at": "2026-12-11"
+}
