@@ -78,7 +78,18 @@ Saturday is spent only on generating and judging images, not on building.
   written first from the current coverage data for Mount Mary to Mahim 1850
   and Malabar Hill across Back Bay 1879. "Not registered" must never become
   "did not exist".
-- Status: not started.
+- Status: done 2026-12-10. The guardrails now save an occlusion-aware
+  `ground_distance_m.png` (metres per pixel, 0 = sky) in each view's masks;
+  `scripts/audit_view_coverage.py` turns it into ground points, bands and
+  localities. An area is visually significant by share of frame area or of
+  frame width (a distant area is a thin strip but can span the view); both
+  thresholds are in `config/view_audit_rules.csv` and are a first setting for
+  the owner to review at Step 6. Deviation: the second test view is Malabar
+  Hill in 1850, not 1879, because building a 1879 snapshot inside a test
+  would overwrite the tracked `migration/` summaries. First results: Mount
+  Mary to Mahim 1850 and Malabar Hill 1850 are both `research_required`,
+  chiefly because no locality has dated land-use claims and many have no
+  settlement claims for 1850-1899.
 
 ### Step 3. Gate and output record (§9 and "Required output record")
 
@@ -172,7 +183,15 @@ Chosen from the backlog below once the Saturday findings are in.
 New ideas and findings that come up while working. Each is reviewed after
 Step 7, never acted on mid-step.
 
-- (empty)
+- Research coverage: the `coast_water` theme does not count `shoreline:`
+  features, so the dated coastlines (1816, 1879, 1932, 1954) do not register
+  as coastline evidence; and a feature is placed in one locality, so an
+  island-wide shoreline would credit only one cell. (Found in Step 2.)
+- The guardrails already write a `natural_surface_control.png`; Step 4 must
+  first check what it contains before building anything. (Found in Step 2.)
+- Land use has no dated claims in any locality, so every view's middle and
+  foreground bands need land-use research or an accepted warning.
+  (Found in Step 2.)
 
 ## Status
 
@@ -180,14 +199,14 @@ Step 7, never acted on mid-step.
 |---|---|---|---|
 | 0. Push branch | done | `c6c8660` on `origin/feat/regional-settlement-gazetteer` | 2026-12-10 |
 | 1. Evidence in manifest | done | Step 1 commit (see git log) | 2026-12-10 |
-| 2. Research audit | not started | | |
+| 2. Research audit | done | Step 2 commit (see git log) | 2026-12-10 |
 | 3. Gate and record | not started | | |
 | 4. Natural-surface plate | not started | | |
 | 5. One command per view | not started | | |
 | 6. View packs (STOP) | not started | | |
 | 7. Saturday test | not started | | |
 
-**Resume here:** Step 2.
+**Resume here:** Step 3.
 
 ## Plan changes
 

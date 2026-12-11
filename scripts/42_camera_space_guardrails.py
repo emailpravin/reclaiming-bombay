@@ -1898,6 +1898,11 @@ def render_geometry_controls(
 
     canvas = np.empty((height, width, 3), dtype=np.uint8)
     canvas[:, :] = hex_rgb(sky_color)
+    # Ground distance (m) of the surface cell painted in each pixel; 0 = sky.
+    # Painted in the same far-to-near order as the colours, so it is
+    # occlusion-aware. Used by the per-view research audit.
+    projection_distances = projection["distances"]
+    ground_distance = np.zeros((height, width), dtype=np.uint16)
     horizontal_fov = float(contract["viewpoint"]["horizontal_fov_deg"])
     pitch = float(contract["viewpoint"].get("pitch_deg", 0.0))
     focal_pixels = width / (2.0 * math.tan(math.radians(horizontal_fov / 2.0)))
@@ -1922,6 +1927,7 @@ def render_geometry_controls(
             skyline_y = int(math.floor(height / 2.0 - focal_pixels * math.tan(math.radians(skyline_angle - pitch))))
             skyline_y = max(0, min(height - 1, skyline_y))
             canvas[skyline_y:, x0:x1] = hex_rgb(near_color)
+            ground_distance[skyline_y:, x0:x1] = min(65535, max(1, int(round(projection_distances[near_index]))))
         for distance_index in range(len(ray_angles) - 2, 0, -1):
             a0 = float(ray_angles[distance_index])
             a1 = float(ray_angles[distance_index + 1])
@@ -1943,6 +1949,7 @@ def render_geometry_controls(
             else:
                 color = surface_colors.get(surface_class, "#c9c6bd")
             canvas[top:bottom + 1, x0:x1] = hex_rgb(color)
+            ground_distance[top:bottom + 1, x0:x1] = min(65535, max(1, int(round(projection_distances[distance_index]))))
 
     image = Image.fromarray(canvas, mode="RGB")
     image.save(unlabelled_path)
@@ -2074,6 +2081,10 @@ def render_geometry_controls(
     landmass_index_path = mask_directory / "landmass_index.png"
     Image.fromarray(landmass_index).save(landmass_index_path)
     mask_files["landmass_index"] = str(landmass_index_path.relative_to(ROOT))
+    ground_distance[np.all(canvas == hex_rgb(sky_color), axis=2)] = 0
+    ground_distance_path = mask_directory / "ground_distance_m.png"
+    Image.fromarray(ground_distance).save(ground_distance_path)
+    mask_files["ground_distance_m"] = str(ground_distance_path.relative_to(ROOT))
 
     annotated = image.copy()
     draw = ImageDraw.Draw(annotated)
