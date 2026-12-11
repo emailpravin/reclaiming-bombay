@@ -139,17 +139,17 @@
     },
     "canonical_catalog": {
       "counts": {
-        "source": 119,
-        "feature": 385,
-        "feature_external_id": 481,
-        "feature_state": 581,
-        "claim": 1060,
-        "claim_source": 1080,
-        "model_decision": 264,
-        "geometry_registry": 481
+        "source": 123,
+        "feature": 386,
+        "feature_external_id": 482,
+        "feature_state": 583,
+        "claim": 1073,
+        "claim_source": 1093,
+        "model_decision": 267,
+        "geometry_registry": 482
       },
-      "expected_external_id_count": 481,
-      "expected_claim_count": 1060,
+      "expected_external_id_count": 482,
+      "expected_claim_count": 1073,
       "additional_contributions": {
         "bandra-1640-1700-deep-research": {
           "features": 0,
@@ -227,6 +227,14 @@
           "features": 11,
           "claims": 27
         },
+        "manor-constraints-1640": {
+          "features": 0,
+          "claims": 0
+        },
+        "manor-gun-platform-1634": {
+          "features": 1,
+          "claims": 3
+        },
         "map-bracketed-presence": {
           "features": 0,
           "claims": 0
@@ -258,6 +266,10 @@
         "settlement-presence-review": {
           "features": 0,
           "claims": 21
+        },
+        "teixeira-bacaim-1600-1665": {
+          "features": 0,
+          "claims": 10
         }
       },
       "foreign_key_errors": [],
@@ -271,7 +283,7 @@
     },
     "snapshot_temporal_filter": {
       "layer_counts": {
-        "historical_feature_points": 58,
+        "historical_feature_points": 59,
         "historical_feature_lines": 7,
         "historical_feature_polygons": 38
       },

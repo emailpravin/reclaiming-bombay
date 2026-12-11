@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.0",
+  "contribution_id": "manor-gun-platform-1634",
+  "title": "Gun platform of the Bombaim manor (1600-1660)",
+  "description": "Draws the small two-gun shore platform beside the Portuguese manor at Bombaim for 1600-1660, from Bocarro (1634), the 1626 raid journals and Teixeira (2010).",
+  "status": "reviewed",
+  "contributors": [
+    {
+      "name": "project creator",
+      "role": "project owner and historical reviewer"
+    },
+    {
+      "name": "Claude (Anthropic)",
+      "role": "AI-assisted rule design and generation; requires owner review"
+    }
+  ],
+  "created_at": "2026-12-11",
+  "represented_period": {
+    "valid_from": 1600,
+    "valid_to": 1660,
+    "label": "1600-1660",
+    "precision": "range"
+  },
+  "geographic_scope": {
+    "description": "Bombay island and Salsette",
+    "bbox_wgs84": [
+      72.77,
+      18.88,
+      73.02,
+      19.32
+    ]
+  },
+  "licence": {
+    "status": "Original structured interpretation released under CC BY 4.0",
+    "uri": "https://creativecommons.org/licenses/by/4.0/",
+    "redistribution_allowed": true
+  },
+  "files": [
+    {
+      "path": "sources.csv",
+      "role": "sources",
+      "format": "text/csv"
+    },
+    {
+      "path": "claims.csv",
+      "role": "claims",
+      "format": "text/csv"
+    },
+    {
+      "path": "states.csv",
+      "role": "other",
+      "format": "text/csv"
+    },
+    {
+      "path": "model_decisions.csv",
+      "role": "other",
+      "format": "text/csv"
+    },
+    {
+      "path": "features.geojson",
+      "role": "other",
+      "format": "application/geo+json"
+    },
+    {
+      "path": "feature_identities.csv",
+      "role": "other",
+      "format": "text/csv"
+    },
+    {
+      "path": "README.md",
+      "role": "document",
+      "format": "text/markdown"
+    }
+  ],
+  "limitations": "Position is inferred (the shore nearest the manor proxy, uncertainty 150 m); the manor proxy itself lies 190 m from the 1640 shore although the sources put the platform against the house. Parapet and masonry are plausible, not documented.",
+  "review_notes": "Reviewed by the project owner on 2026-12-11 and imported. No generated image was used as evidence.",
+  "updated_at": "2026-12-11"
+}

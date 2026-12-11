@@ -290,6 +290,20 @@ L1 done (builder `apply_dated_landcover`, four palette classes); L2 package
   DO RIO). Teixeira's tables not reached (repository bot check, not bypassed);
   needs the owner's copy of the annex. Open decision: draw the 1634 shore
   bastion beside the manor in 1640 views.
+- **F4 follow-ups:** done 2026-12-11, using the owner's copy of Teixeira (2010).
+  - `teixeira-bacaim-1600-1665` adds 10 claims, evidence only: the 1626 raid
+    from the Portuguese side; the leaseholder manning Bombay's defence; the
+    1632-36 fortification plans abandoned; Bandra's fort (1575-1615); the
+    Mazagaon (1585-95) and Dadar (1603-10) churches; the Mahim custom house in
+    the 1630s.
+  - `manor-gun-platform-1634` draws the two-gun shore platform for 1600-1660,
+    so the 1640 snapshot draws 17 landmarks.
+  - `manor-constraints-1640` adds "no harbour fortress" to the manor's
+    1640-1660 negative constraints.
+  - The Malabar Hill 1640 pack is rebuilt: the platform is a sub-visual trace
+    at 4.4 km and the pack is still READY.
+  - Not done: re-dating the RSG concordance leads from Annex I's column
+    legend, which needs checking against the page image.
 - Land-use pass L3 (1954) deferred by the owner in favour of this work.
 
 ## Backlog (not started until Step 7 is done)
@@ -349,6 +363,9 @@ Step 7, never acted on mid-step.
   Mahim fort and Santa Ana points are not on 1640 dated dry land, and the
   Girgaon, Manori and Walkeshwar envelopes are mostly off it: the 1640 base
   shoreline or the points need checking. (Found in F2.)
+- Bombaim manor proxy point is 190 m from the 1640 shore, but Bocarro and Teixeira put
+  the gun platform against the house: either the proxy (Bombay Castle compound) or the
+  1640 shore there is misplaced. (Found 2026-12-11.)
 - Land use has no dated claims in any locality, so every view's middle and
   foreground bands need land-use research or an accepted warning.
   (Found in Step 2.)

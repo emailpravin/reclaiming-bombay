@@ -1,0 +1,2 @@
+decision_id,feature_id,decision_type,decision_text,valid_from,valid_to,confidence,rationale,model_version,supporting_claim_ids
+TX-D001,,evidence_only,"Record Teixeira's archival synthesis for 1575-1636 against existing features. No state, form or geometry changes; TX-C003 is a negative constraint (no harbour fortress at Bombay in 1640).",1575,1700,medium,"Corroborates the 1640 town, manor defence, Bandra fort and custom house, and dates two Bombay-island churches.",teixeira-bacaim-1600-1665-0.1,TX-C001;TX-C002;TX-C003;TX-C004;TX-C005;TX-C006;TX-C007;TX-C008;TX-C009;TX-C010

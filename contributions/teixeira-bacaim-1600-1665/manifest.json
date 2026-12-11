@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0",
+  "contribution_id": "teixeira-bacaim-1600-1665",
+  "title": "Teixeira's Baçaim thesis: Bombay, Bandra and Mahim evidence 1575-1636",
+  "description": "Archival evidence summarised in Teixeira (2010) for Bombay's defences, the 1626 raid, the abandoned 1632-36 fortification plans, Bandra's fort and Jesuit estate, two Bombay-island churches and the Mahim custom house. Evidence only.",
+  "status": "reviewed",
+  "contributors": [
+    {
+      "name": "project creator",
+      "role": "project owner and historical reviewer"
+    },
+    {
+      "name": "Claude (Anthropic)",
+      "role": "AI-assisted rule design and generation; requires owner review"
+    }
+  ],
+  "created_at": "2026-12-11",
+  "represented_period": {
+    "valid_from": 1575,
+    "valid_to": 1665,
+    "label": "1575-1665",
+    "precision": "range"
+  },
+  "geographic_scope": {
+    "description": "Bombay island and Salsette",
+    "bbox_wgs84": [
+      72.77,
+      18.88,
+      73.02,
+      19.32
+    ]
+  },
+  "licence": {
+    "status": "Original structured interpretation released under CC BY 4.0",
+    "uri": "https://creativecommons.org/licenses/by/4.0/",
+    "redistribution_allowed": true
+  },
+  "files": [
+    {
+      "path": "sources.csv",
+      "role": "sources",
+      "format": "text/csv"
+    },
+    {
+      "path": "claims.csv",
+      "role": "claims",
+      "format": "text/csv"
+    },
+    {
+      "path": "model_decisions.csv",
+      "role": "other",
+      "format": "text/csv"
+    },
+    {
+      "path": "README.md",
+      "role": "document",
+      "format": "text/markdown"
+    }
+  ],
+  "limitations": "A modern synthesis; the archival letters it cites were not read. Thesis rights not reviewed: facts and page references only, PDF not stored. The village inventory's column dating (Anexo I) is not yet applied to the RSG concordance leads.",
+  "review_notes": "Reviewed by the project owner on 2026-12-11 and imported. No generated image was used as evidence.",
+  "updated_at": "2026-12-11"
+}

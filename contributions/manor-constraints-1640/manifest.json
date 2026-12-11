@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0",
+  "contribution_id": "manor-constraints-1640",
+  "title": "No harbour fortress at Bombay, 1640-1660",
+  "description": "Adds the negative constraint that Bombay had no harbour fortress or bar batteries in 1640-1660 to the Portuguese manor's state, so it reaches view prompts.",
+  "status": "reviewed",
+  "contributors": [
+    {
+      "name": "project creator",
+      "role": "project owner and historical reviewer"
+    },
+    {
+      "name": "Claude (Anthropic)",
+      "role": "AI-assisted rule design and generation; requires owner review"
+    }
+  ],
+  "created_at": "2026-12-11",
+  "represented_period": {
+    "valid_from": 1640,
+    "valid_to": 1660,
+    "label": "1640-1660",
+    "precision": "range"
+  },
+  "geographic_scope": {
+    "description": "Bombay island and Salsette",
+    "bbox_wgs84": [
+      72.77,
+      18.88,
+      73.02,
+      19.32
+    ]
+  },
+  "licence": {
+    "status": "Original structured interpretation released under CC BY 4.0",
+    "uri": "https://creativecommons.org/licenses/by/4.0/",
+    "redistribution_allowed": true
+  },
+  "files": [
+    {
+      "path": "states.csv",
+      "role": "other",
+      "format": "text/csv"
+    },
+    {
+      "path": "model_decisions.csv",
+      "role": "other",
+      "format": "text/csv"
+    },
+    {
+      "path": "README.md",
+      "role": "document",
+      "format": "text/markdown"
+    }
+  ],
+  "limitations": "Copies every other attribute of MDBB-ST014 unchanged; a later change to that state must be repeated here or this state retired.",
+  "review_notes": "Requested and approved by the project owner on 2026-12-11 and imported. No generated image was used as evidence.",
+  "updated_at": "2026-12-11"
+}
