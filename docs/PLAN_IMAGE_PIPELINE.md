@@ -187,8 +187,12 @@ Build four packs with `make_view.py`:
     (a) each view's topology check covers only its frame; the whole map is
     audited at snapshot build and reported by the gate as a warning;
     (b) the 1879 coastline package gains the Bandra shore from the same
-    chart (causeway end now 7 m from land). Open: the camera position
-    (summit view is mostly hilltop; owner to choose) and the research gaps.
+    chart (causeway end now 7 m from land). Camera (owner): east edge near
+    Hanging Gardens, toward Fort George. The model's Hanging Gardens point
+    sits behind the crest (the bay is hidden), so the camera is on the brow
+    found from the terrain model along that bearing, 240 m on, at
+    18.95612 N, 72.80593 E (`malabar-hill-brow-across-back-bay-<year>`).
+    Open: the research gaps (28 in 1879, 30 in 1640).
   - Sewri Fort 1932, Ghatkopar 1850: not yet reviewed; rebuild each at 2:1
     at its review.
 
@@ -251,6 +255,10 @@ Step 7, never acted on mid-step.
 - (Resolved at Step 6) The Mahim causeway's Bandra end was off dated land
   in 1879; fixed by the Bandra shore outline. The 1853-1878 gap is now in
   the Backlog (owner chose the inference option for after Saturday).
+- `shore:chowpatty-sands` (marine-drive-back-bay-1640-1700 package) is a
+  shore reference point on Malabar Hill's eastern foot, about 1 km west of
+  today's Chowpatty; check whether it marks the 1640 shore deliberately.
+  (Found in Step 6.)
 - Land use has no dated claims in any locality, so every view's middle and
   foreground bands need land-use research or an accepted warning.
   (Found in Step 2.)
