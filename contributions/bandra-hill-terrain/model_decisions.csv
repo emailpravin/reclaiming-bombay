@@ -1,0 +1,2 @@
+decision_id,feature_id,decision_type,decision_text,valid_from,valid_to,confidence,rationale,model_version,supporting_claim_ids
+BH-D001,surface-correction:bandra-hill-crest,terrain_correction,"Stretch Bandra hill above 10 m so its crest reaches 46 m (150 ft) in every year; ground at or below 10 m is unchanged. Raise the Mount Mary chapel's base with it. The uncited 80 m is recorded, not used.",,,medium,"Owner decision 2026-12-11 to use the higher, recorded height; the 1882 figure is the only cited one.",bandra-hill-terrain-0.1,BV-C015;BH-C001;BH-C002

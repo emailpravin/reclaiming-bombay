@@ -303,7 +303,11 @@ def apply_dated_terrain_overrides(
     Positive historical land restores raw bare-earth elevation where the base
     historical DEM had previously substituted a water level. Engineered
     surfaces may instead supply an explicit constant height. Constants are
-    applied last so a causeway remains above any broader land correction.
+    applied after raw land so a causeway remains above any broader land
+    correction. ``stretch_crest`` raises a hill whose recorded height exceeds
+    the bare-earth model: ground above ``z_low_m`` is stretched linearly so the
+    crest reaches ``z_best_m``; ground at or below the base is not moved and a
+    crest is never lowered.
     """
     result = terrain.copy()
     audit = []
@@ -357,6 +361,26 @@ def apply_dated_terrain_overrides(
             "z_best_m": float(row.z_best_m),
             "cell_count": int(mask.sum()),
         })
+    stretch_rows = overrides.loc[overrides.terrain_override_method == "stretch_crest"]
+    for _, row in stretch_rows.iterrows():
+        base = float(row.get("z_low_m"))
+        target = float(row.get("z_best_m"))
+        mask = rasterize(
+            [(row.geometry, 1)], out_shape=result.shape, transform=ds.transform,
+            fill=0, dtype="uint8",
+        ).astype(bool) & np.isfinite(result)
+        if not mask.any():
+            continue
+        crest = float(result[mask].max())
+        if crest <= base or target <= crest:
+            audit.append({"method": "stretch_crest", "surface_id": row.get("surface_id"),
+                          "applied": False, "crest_before_m": crest, "target_m": target})
+            continue
+        above = mask & (result > base)
+        result[above] = base + (result[above] - base) * (target - base) / (crest - base)
+        audit.append({"method": "stretch_crest", "surface_id": row.get("surface_id"), "applied": True,
+                      "base_m": base, "crest_before_m": crest, "target_m": target,
+                      "cell_count": int(above.sum())})
     return result, audit
 
 
@@ -532,6 +556,22 @@ def visual_scale_budget(width_px: float, height_px: float, terrain_visibility: s
 def compass_name(bearing: float) -> str:
     names = ["north", "north-northeast", "northeast", "east-northeast", "east", "east-southeast", "southeast", "south-southeast", "south", "south-southwest", "southwest", "west-southwest", "west", "west-northwest", "northwest", "north-northwest"]
     return names[int((bearing % 360.0 + 11.25) // 22.5) % 16]
+
+
+DEM_CELL_GROUND_METHOD = "exact 30 m Stage-1 DEM cell; supply --camera-ground-elevation-m for a surveyed or corrected summit height"
+
+
+def ground_on_corrected_terrain(vp: dict, ds: rasterio.DatasetReader, terrain: np.ndarray) -> None:
+    """A camera whose ground came from the base DEM cell stands on the dated, corrected terrain."""
+    if vp.get("ground_method") != DEM_CELL_GROUND_METHOD:
+        return
+    r, c = ds.index(vp["origin"].x, vp["origin"].y)
+    if not (0 <= r < terrain.shape[0] and 0 <= c < terrain.shape[1]):
+        return
+    corrected = float(terrain[r, c])
+    if np.isfinite(corrected) and corrected != vp["ground_z"]:
+        vp["ground_z"] = corrected
+        vp["ground_method"] = DEM_CELL_GROUND_METHOD + "; dated terrain overrides applied"
 
 
 def sample_raster(ds: rasterio.DatasetReader, point: Point) -> float:
@@ -975,7 +1015,7 @@ def load_viewpoints(args: argparse.Namespace, saved: gpd.GeoDataFrame, ds: raste
         method = "water surface (boat camera): mean sea level"
     elif ground is None:
         ground = sample_raster(ds, origin)
-        method = "exact 30 m Stage-1 DEM cell; supply --camera-ground-elevation-m for a surveyed or corrected summit height"
+        method = DEM_CELL_GROUND_METHOD
     return [{
         "id": args.custom_id,
         "name": args.name,
@@ -2426,6 +2466,7 @@ def main() -> None:
         )
         viewpoints = load_viewpoints(args, saved, ds)
         for vp in viewpoints:
+            ground_on_corrected_terrain(vp, ds, terrain)
             vp["snapshot_year"] = args.year
             # Per-view topology: only features this view can show. The whole
             # map is audited when the snapshot is built (snapshot_topology_audit)

@@ -12,7 +12,7 @@ The Bombay island grid is framed on the extent of the georeferenced 1812-16 surv
 ## How it is computed
 
 - **Localities:** 152 modern localities: Voronoi cells around OpenStreetMap `place=suburb|quarter|village|town` points (frozen `data/raw/modern/osm_localities_2026-12-09.json`), clipped to modern land derived from the frozen OSM coastline and the project's selectable area. Same-name places far apart are qualified by their nearest other locality.
-- **Placing a claim:** a claim counts in every locality its feature is placed in, and in every period its dates overlap. A feature is placed by its geometry; a point just off modern land goes to the nearest locality within its own position uncertainty; a feature without geometry is placed through its part-of links, then its recorded modern area, then the evidence map layer of its contribution. Placement counts: geometry 300, modern_area_name 51, nearest_within_uncertainty 20, part_of_relation 5, contribution_evidence_layer 3. A claim without dates takes the span of its feature's states from the same contribution; otherwise it is undated.
+- **Placing a claim:** a claim counts in every locality its feature is placed in, and in every period its dates overlap. A feature is placed by its geometry; a point just off modern land goes to the nearest locality within its own position uncertainty; a feature without geometry is placed through its part-of links, then its recorded modern area, then the evidence map layer of its contribution. Placement counts: geometry 301, modern_area_name 51, nearest_within_uncertainty 20, part_of_relation 5, contribution_evidence_layer 3. A claim without dates takes the span of its feature's states from the same contribution; otherwise it is undated.
 - **Scoring a cell:** `none` = no claims; `speculative` = speculative or lead only; `plausible` = plausible reconstruction; `single_source` = documented, one source; `corroborated` = documented, two or more sources. 'Documented' includes strongly inferred. Sources are counted by source record, which is not the same as independence.
 - **Caveats:** a region-wide feature (such as the soil map) touches every locality, so broad themes look better covered than local detail. Voronoi cells only approximate locality extents: a place can land in a neighbouring cell (for example the gazetteer's Wadala point falls in Matunga East). Long lines, such as railways and schematic roads, count in every locality they cross.
 
@@ -135,7 +135,7 @@ Unplaced features: `landcover:bandra-lowlands`, `landcover:mahim-tidal-margin`, 
 
 ## Dating basis of claims
 
-Own dates: 996; from feature states: 89; undated: 22.
+Own dates: 998; from feature states: 89; undated: 22.
 
 ## Inputs
 

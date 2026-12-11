@@ -57,12 +57,12 @@
     },
     "environmental_compatibility": {
       "surface_1640": {
-        "override_rows": 5,
+        "override_rows": 6,
         "changed_ids": [],
         "missing_ids": [],
         "extra_ids": [],
         "source_count": 2672,
-        "snapshot_count": 2677,
+        "snapshot_count": 2668,
         "same_crs": true,
         "passed": true
       },
@@ -141,17 +141,17 @@
     },
     "canonical_catalog": {
       "counts": {
-        "source": 132,
-        "feature": 391,
-        "feature_external_id": 493,
-        "feature_state": 591,
-        "claim": 1107,
-        "claim_source": 1127,
-        "model_decision": 274,
-        "geometry_registry": 493
+        "source": 135,
+        "feature": 392,
+        "feature_external_id": 494,
+        "feature_state": 594,
+        "claim": 1109,
+        "claim_source": 1129,
+        "model_decision": 275,
+        "geometry_registry": 494
       },
-      "expected_external_id_count": 493,
-      "expected_claim_count": 1107,
+      "expected_external_id_count": 494,
+      "expected_claim_count": 1109,
       "additional_contributions": {
         "bandra-1640-1700-deep-research": {
           "features": 0,
@@ -164,6 +164,10 @@
         "bandra-evidence-1640": {
           "features": 0,
           "claims": 26
+        },
+        "bandra-hill-terrain": {
+          "features": 1,
+          "claims": 2
         },
         "bandra-shore-1640": {
           "features": 5,
@@ -299,7 +303,7 @@
       "layer_counts": {
         "historical_feature_points": 59,
         "historical_feature_lines": 7,
-        "historical_feature_polygons": 43
+        "historical_feature_polygons": 44
       },
       "excluded_absent_feature_count": 8,
       "absent_features_in_snapshot": [],
