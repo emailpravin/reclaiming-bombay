@@ -948,6 +948,63 @@ def build_model(output: Path) -> dict[str, Any]:
     }
 
 
+LANDCOVER_DEFAULTS = {
+    "canopy_mean_m": 0.0, "canopy_max_m": 0.0, "vegetation_density": "none",
+    "porosity": "open", "seasonality": "none",
+}
+
+
+def apply_dated_landcover(landcover, surface, polygons, state_by_feature, year):
+    """Dated land cover without a ground change.
+
+    A polygon state with landcover_override_class and no surface_override_class
+    replaces the land cover inside it, on dated dry land only (water and tidal
+    ground keep their cover). Canopy, density, porosity and seasonality come
+    from landcover_override_* attributes, with conservative defaults. States
+    with surface_override_class use the ground-change path instead.
+    """
+    dry = surface.loc[surface.surface_class == "dry_land"]
+    if dry.empty or polygons.empty:
+        return landcover
+    dry_union = dry.geometry.union_all()
+    records = []
+    for _, row in polygons.iterrows():
+        state = state_by_feature.get(row.feature_id)
+        if not state:
+            continue
+        attrs = state["attributes"]
+        cover_class = attrs.get("landcover_override_class")
+        if not cover_class or attrs.get("surface_override_class"):
+            continue
+        geom = row.geometry.intersection(dry_union)
+        if geom.is_empty:
+            continue
+        landcover = landcover.copy()
+        landcover["geometry"] = landcover.geometry.difference(geom)
+        landcover = landcover.loc[~landcover.geometry.is_empty].copy()
+        record = {column: None for column in landcover.columns if column != "geometry"}
+        record.update({
+            "cover_id": f"COVER-DATED-{year}-{len(records) + 1:03d}",
+            "primary_class": cover_class,
+            "secondary_class": attrs.get("landcover_override_secondary_class"),
+            **{key: attrs.get(f"landcover_override_{key}", default) for key, default in LANDCOVER_DEFAULTS.items()},
+            "valid_from": attrs.get("valid_from", year),
+            "valid_to": attrs.get("valid_to"),
+            "source_id": attrs.get("evidence_ids"),
+            "evidence_class": state.get("evidence_class", "plausible"),
+            "confidence": state.get("confidence") or attrs.get("confidence", "medium"),
+            "visual_notes": attrs.get("visual_description", "Dated land cover."),
+            "geometry": geom,
+        })
+        records.append(record)
+    if not records:
+        return landcover
+    return gpd.GeoDataFrame(
+        pd.concat([landcover, gpd.GeoDataFrame(records, geometry="geometry", crs=landcover.crs)], ignore_index=True),
+        geometry="geometry", crs=landcover.crs,
+    )
+
+
 def whole_map_topology_audit(surface, landmarks, settlements, linear_features) -> dict[str, Any]:
     """The camera compiler's plan-space topology check, over the whole snapshot."""
     import importlib.util
@@ -1186,6 +1243,7 @@ def build_snapshot(model: Path, output: Path, year: int) -> dict[str, Any]:
         # actually contain a dated override.
         surface = surface.drop(columns=["terrain_override_method"])
     environmental_frames["surface_1640"] = surface
+    landcover = apply_dated_landcover(landcover, surface, selected_geometry["polygon"], state_by_feature, year)
     environmental_frames["landcover_1640"] = landcover
     for layer, frame in environmental_frames.items():
         frame.to_file(temp_output, layer=layer, driver="GPKG", engine="pyogrio")

@@ -11,3 +11,7 @@ rice_field,#c3d36b,"bunded rice fields (green in the monsoon, stubble in the dry
 rocky_foreshore,#6e6a63,"rocky basalt foreshore"
 salt_marsh,#8fae8a,"salt marsh on the upper tidal ground"
 scrub,#a9a46a,"scrub and open grazing ground"
+built_up,#b5523f,"built-up ground: buildings and the yards and lanes between them (dated maps)"
+wooded,#2b4f1f,"wooded ground as a dated map shows it: woodland, palm belts or wooded gardens, not distinguished"
+gardens_and_cultivation,#a9cf6a,"gardens, lawns and cultivated fields as a dated map shows them"
+open_ground,#d8c690,"other open ground on a dated map: not built, wooded, cultivated or marsh"

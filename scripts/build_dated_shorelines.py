@@ -51,6 +51,7 @@ EXPRESSIONS = {
     "r": lambda r, g, b: r, "g": lambda r, g, b: g, "b": lambda r, g, b: b,
     "r-g": lambda r, g, b: r - g, "b-r": lambda r, g, b: b - r, "b-g": lambda r, g, b: b - g,
     "g-r": lambda r, g, b: g - r, "abs(r-g)": lambda r, g, b: np.abs(r - g),
+    "r-b": lambda r, g, b: r - b, "g-b": lambda r, g, b: g - b, "r+g+b": lambda r, g, b: r + g + b,
 }
 
 

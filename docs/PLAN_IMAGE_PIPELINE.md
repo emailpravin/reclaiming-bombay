@@ -230,6 +230,34 @@ Build four packs with `make_view.py`:
 
 Chosen from the backlog below once the Saturday findings are in.
 
+## Land-use pass (started 2026-12-10 on the owner's instruction)
+
+Dated land use from the four georeferenced maps, so views stop using the 1640
+land cover for every year and the research audit's commonest gap (land use)
+can be closed with evidence.
+
+- **L1. Builder:** dated land-cover states without a surface change (today a
+  land-cover change rides only on a coastline or ground change); palette
+  classes for built-up ground and for gardens and cultivation.
+- **L2. 1932 Guide Map:** colour extraction by its legend (buildings pink or
+  dark red-brown; wooded areas dark green; gardens, lawns and cultivation light
+  green; other open spaces buff; marsh tufts), giving land use and the built-up
+  extent of the town.
+- **L3. 1954 AMS inset:** built-up extent (grey) against other land.
+- **L4. 1879 chart and 1812-16 survey:** read by hand: built-up blocks, palm
+  groves and gardens, rice grounds, salt pans, marsh.
+- **L5. Checks:** coverage credits each locality a map covers; plates and audits
+  of the four Saturday views rebuilt.
+
+- **L6. Older years (owner question, 2026-12-11):** do not copy later land
+  use backwards. Use land use seen on two dated sources as present between
+  them (as for map-bracketed presence), the 1640 base and written evidence
+  before the earliest map, and mark each with its evidence class.
+
+Each map's result is its own package for owner review before import. Status:
+L1 done (builder `apply_dated_landcover`, four palette classes); L2 package
+`dated-land-use-1932` validated, awaiting owner review.
+
 ## Backlog (not started until Step 7 is done)
 
 - Bandra shore at the Mahim causeway, 1853-1878 (owner, 2026-12-10): add
