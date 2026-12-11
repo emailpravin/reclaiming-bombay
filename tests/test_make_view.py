@@ -12,7 +12,8 @@ Expected behaviour, written before the code:
   manifest;
 - an ambiguous place name stops with the candidates listed, never a guess
   ("Dongri": South Mumbai and Uttan);
-- "lat,lon" and a numeric bearing are accepted.
+- "lat,lon" and a numeric bearing are accepted;
+- the default frame is 2:1 landscape (owner decision at Step 6 review).
 """
 
 from __future__ import annotations
@@ -68,6 +69,9 @@ class MakeViewTests(unittest.TestCase):
             self.assertIn("NOT READY", self.paste)
         for feature in self.manifest["camera_space_targets_left_to_right"] + self.manifest["dated_linear_features"]:
             self.assertIn(feature["name"], self.paste.split("## Evidence")[1])
+
+    def test_default_frame_is_landscape(self) -> None:
+        self.assertEqual(self.manifest["viewpoint"]["output_aspect_ratio"], "2:1 panoramic landscape")
 
     def test_camera_points_at_target(self) -> None:
         targets = {t["name"]: t for t in self.manifest["camera_space_targets_left_to_right"]}

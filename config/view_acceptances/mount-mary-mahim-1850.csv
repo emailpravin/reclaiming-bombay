@@ -1,0 +1,23 @@
+locality,band,theme,accepted_by,accepted_on,reason
+Bandra West,foreground,land_use,Pravin (project owner); written by Claude on the owner's instruction,2026-12-10,"Test acceptance for the 12 December image test: palms, gardens and fields as the land-cover plate shows; no specific crops or buildings beyond the registered settlements"
+Mahim,foreground,land_use,Pravin (project owner); written by Claude on the owner's instruction,2026-12-10,"Test acceptance for the 12 December image test: palms, gardens and fields as the land-cover plate shows; no specific crops or buildings beyond the registered settlements"
+Mahim,middle,land_use,Pravin (project owner); written by Claude on the owner's instruction,2026-12-10,"Test acceptance for the 12 December image test: palms, gardens and fields as the land-cover plate shows; generic, no specific crops"
+Bandra West,middle,land_use,Pravin (project owner); written by Claude on the owner's instruction,2026-12-10,"Test acceptance for the 12 December image test: palms, gardens and fields as the land-cover plate shows; generic, no specific crops"
+Matunga West,middle,settlements,Pravin (project owner); written by Claude on the owner's instruction,2026-12-10,Test acceptance for the 12 December image test: only sparse low roofs where land shows; none on marsh
+Matunga West,middle,land_use,Pravin (project owner); written by Claude on the owner's instruction,2026-12-10,"Test acceptance for the 12 December image test: palms, gardens and fields as the land-cover plate shows; generic, no specific crops"
+Kherwadi,middle,settlements,Pravin (project owner); written by Claude on the owner's instruction,2026-12-10,Test acceptance for the 12 December image test: only sparse low roofs where land shows; none on marsh
+Kherwadi,middle,land_use,Pravin (project owner); written by Claude on the owner's instruction,2026-12-10,"Test acceptance for the 12 December image test: palms, gardens and fields as the land-cover plate shows; generic, no specific crops"
+Kherwadi,middle,landmarks,Pravin (project owner); written by Claude on the owner's instruction,2026-12-10,Test acceptance for the 12 December image test: no distinct buildings
+Dharavi,middle,settlements,Pravin (project owner); written by Claude on the owner's instruction,2026-12-10,Test acceptance for the 12 December image test: only sparse low roofs where land shows; none on marsh
+Dharavi,middle,land_use,Pravin (project owner); written by Claude on the owner's instruction,2026-12-10,"Test acceptance for the 12 December image test: palms, gardens and fields as the land-cover plate shows; generic, no specific crops"
+Dharavi,middle,coast_water,Pravin (project owner); written by Claude on the owner's instruction,2026-12-10,"Test acceptance for the 12 December image test: creek margins as the plates show (salt marsh, mangrove)"
+Mahul,far,landmarks,Pravin (project owner); written by Claude on the owner's instruction,2026-12-10,Test acceptance for the 12 December image test: no distinct buildings at 3-15 km
+Fertilizer Colony,far,landmarks,Pravin (project owner); written by Claude on the owner's instruction,2026-12-10,Test acceptance for the 12 December image test: no distinct buildings at 3-15 km
+Dharavi,far,settlements,Pravin (project owner); written by Claude on the owner's instruction,2026-12-10,Test acceptance for the 12 December image test: faint scattered village texture only
+Matunga East,far,landmarks,Pravin (project owner); written by Claude on the owner's instruction,2026-12-10,Test acceptance for the 12 December image test: no distinct buildings at 3-15 km
+Kurla East,far,settlements,Pravin (project owner); written by Claude on the owner's instruction,2026-12-10,Test acceptance for the 12 December image test: faint scattered village texture only
+Kurla East,far,landmarks,Pravin (project owner); written by Claude on the owner's instruction,2026-12-10,Test acceptance for the 12 December image test: no distinct buildings at 3-15 km
+Guru Tegh Bahadur Nagar,far,settlements,Pravin (project owner); written by Claude on the owner's instruction,2026-12-10,Test acceptance for the 12 December image test: faint scattered village texture only
+Guru Tegh Bahadur Nagar,far,landmarks,Pravin (project owner); written by Claude on the owner's instruction,2026-12-10,Test acceptance for the 12 December image test: no distinct buildings at 3-15 km
+Bandra Kurla Complex,far,landmarks,Pravin (project owner); written by Claude on the owner's instruction,2026-12-10,Test acceptance for the 12 December image test: no distinct buildings at 3-15 km
+Chembur,far,landmarks,Pravin (project owner); written by Claude on the owner's instruction,2026-12-10,Test acceptance for the 12 December image test: no distinct buildings at 3-15 km

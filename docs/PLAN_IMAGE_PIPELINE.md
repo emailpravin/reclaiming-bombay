@@ -168,7 +168,18 @@ Build four packs with `make_view.py`:
 - **Deliverable:** each pack's audit summary in plain words: what is
   documented, what is plausible, what ChatGPT would invent.
 - **STOP:** the owner reviews the four packs before Saturday.
-- Status: not started.
+- Status: in progress.
+  - Mount Mary to Mahim 1850 reviewed 2026-12-10. Owner decisions: frames
+    are 2:1 landscape (`make_view.py --aspect-ratio`, new default; the 4:5
+    portrait default left half the frame sky); the research gaps are
+    accepted for the Saturday test with the owner's reasons, written by
+    Claude on the owner's instruction in
+    `config/view_acceptances/mount-mary-mahim-1850.csv` (22 rows). At 2:1
+    the audit gives 24 gaps: Bandra East moved from the middle to the far
+    band, and its two far-band rows (settlements, landmarks) await the
+    owner's decision. Gate: NOT READY until then.
+  - Malabar Hill 1879, Sewri Fort 1932, Ghatkopar 1850: not yet reviewed;
+    rebuild each at 2:1 at its review.
 
 ### Step 7. Saturday: generate and judge (owner)
 
@@ -240,10 +251,10 @@ Step 7, never acted on mid-step.
 | 3. Gate and record | done | Step 3 commit (see git log) | 2026-12-10 |
 | 4. Natural-surface plate | done | Step 4 commit (see git log) | 2026-12-10 |
 | 5. One command per view | done | Step 5 commit (see git log) | 2026-12-10 |
-| 6. View packs (STOP) | not started | | |
+| 6. View packs (STOP) | in progress | Mount Mary reviewed (see git log) | 2026-12-10 |
 | 7. Saturday test | not started | | |
 
-**Resume here:** Step 6 (packs are built; owner review is the stop point).
+**Resume here:** Step 6: owner decision on Bandra East far-band rows for Mount Mary; then review Malabar Hill 1879, Sewri Fort 1932, Ghatkopar 1850.
 
 ## Plan changes
 
@@ -253,3 +264,4 @@ Step 7, never acted on mid-step.
   Step 4 acceptance test refined to cover tidal ground.
 - 2026-12-10: Step 5 ambiguity test uses "Dongri" instead of "Mahim"
   ("Mahim" names one feature; "Dongri" names two places).
+- 2026-12-10 (owner): view packs default to a 2:1 landscape frame.

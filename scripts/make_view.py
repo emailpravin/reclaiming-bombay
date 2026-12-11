@@ -196,6 +196,8 @@ def main() -> int:
     parser.add_argument("--toward", required=True, help="target place (as --at) or a bearing in degrees")
     parser.add_argument("--year", type=int, required=True)
     parser.add_argument("--fov", type=float, default=60.0)
+    parser.add_argument("--aspect-ratio", default="2:1 panoramic landscape",
+                        help="frame shape, e.g. '2:1 panoramic landscape', '3:2 landscape', '4:5 portrait'")
     parser.add_argument("--id", default=None, help="view ID; default from the places and year")
     parser.add_argument("--request", default=None, help="the request in the owner's words")
     parser.add_argument("--style", default=STYLE)
@@ -216,7 +218,7 @@ def main() -> int:
     view_id = slug(args.id) if args.id else slug(f"{at['name']}-to-{toward['name']}-{args.year}")
     request = args.request or f"{at['name']} toward {toward['name']}, {args.year}"
     camera = {"latitude": at["latitude"], "longitude": at["longitude"], "bearing_true_deg": round(bearing, 6),
-              "horizontal_fov_deg": args.fov, "year": args.year}
+              "horizontal_fov_deg": args.fov, "aspect_ratio": args.aspect_ratio, "year": args.year}
     if args.dry_run:
         print(json.dumps({"view_id": view_id, "at": at, "toward": toward, "camera": camera}))
         return 0
@@ -228,7 +230,8 @@ def main() -> int:
         shutil.rmtree(pack)
     run(str(ROOT / "scripts" / "42_camera_space_guardrails.py"),
         "--latitude", f"{at['latitude']:.7f}", "--longitude", f"{at['longitude']:.7f}",
-        "--bearing", f"{bearing:.6f}", "--fov", str(args.fov), "--year", str(args.year),
+        "--bearing", f"{bearing:.6f}", "--fov", str(args.fov), "--aspect-ratio", args.aspect_ratio,
+        "--year", str(args.year),
         "--snapshot", str(snapshot), "--output-root", str(VIEWS.relative_to(ROOT)),
         "--id", view_id, "--name", request)
     run(str(ROOT / "scripts" / "audit_view_coverage.py"), "--view-dir", str(pack))
