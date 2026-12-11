@@ -126,6 +126,9 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--id", dest="custom_id", default="CUSTOM01")
     p.add_argument("--name", default="Custom Bombay 1640 viewpoint")
     p.add_argument("--eye-height-m", type=float, default=1.65)
+    p.add_argument("--observer-on-water", action="store_true",
+                   help="deliberate camera on water (from a boat): eye height is above the water surface (0 m) "
+                        "and the landmass check requires the camera to be on water")
     p.add_argument("--camera-ground-elevation-m", type=float)
     p.add_argument("--aspect-ratio", default="4:5 portrait")
     p.add_argument(
@@ -967,7 +970,10 @@ def load_viewpoints(args: argparse.Namespace, saved: gpd.GeoDataFrame, ds: raste
     origin = ll(args.longitude, args.latitude)
     ground = args.camera_ground_elevation_m
     method = "explicit command-line override"
-    if ground is None:
+    if ground is None and args.observer_on_water:
+        ground = 0.0
+        method = "water surface (boat camera): mean sea level"
+    elif ground is None:
         ground = sample_raster(ds, origin)
         method = "exact 30 m Stage-1 DEM cell; supply --camera-ground-elevation-m for a surveyed or corrected summit height"
     return [{
@@ -981,6 +987,7 @@ def load_viewpoints(args: argparse.Namespace, saved: gpd.GeoDataFrame, ds: raste
         "ground_z": float(ground),
         "ground_method": method,
         "eye_height": args.eye_height_m,
+        "observer_on_water": bool(args.observer_on_water),
         "aspect_ratio": args.aspect_ratio,
         "ray_angle_step_deg": args.ray_angle_step_deg,
         "camera_calibration": calibration,
@@ -1514,6 +1521,7 @@ def build_contract(
             "longitude": round(lon, 7),
             "latitude": round(lat, 7),
             "camera_ground_elevation_m": round(vp["ground_z"], 2),
+            "observer_on_water": bool(vp.get("observer_on_water", False)),
             "ground_elevation_method": vp["ground_method"],
             "eye_height_m": round(vp["eye_height"], 2),
             "observer_elevation_m": round(observer_z, 2),
@@ -1617,7 +1625,13 @@ def build_contract(
             "checks": [
                 {"check": "screen axes resolved", "result": "pass"},
                 {"check": "pixel-density rectilinear terrain/surface ray fan compiled", "result": "pass" if len(horizon_rows) == ray_count and angular_step <= requested_angular_step + 1e-9 and ray_count >= control_width else "fail", "expected_minimum": control_width, "observed": len(horizon_rows), "maximum_angular_step_deg": angular_step, "maximum_control_pixel_angular_width_deg": one_pixel_angular_step},
-                {"check": "landmass topology resolved", "result": "pass" if observer_landmass_code > 0 and encountered_landmass_codes else "fail", "observer_component_id": landmass_labels.get(observer_landmass_code), "observed_component_count": len(encountered_landmass_codes)},
+                {"check": "landmass topology resolved",
+                 "result": ("pass" if encountered_landmass_codes and (
+                     observer_landmass_code == 0 if vp.get("observer_on_water") else observer_landmass_code > 0
+                 ) else "fail"),
+                 "observer_component_id": landmass_labels.get(observer_landmass_code),
+                 "observer_on_water": bool(vp.get("observer_on_water", False)),
+                 "observed_component_count": len(encountered_landmass_codes)},
                 {"check": "viewpoint distance and direction to nearest water edge resolved", "result": "pass" if viewpoint_water_edge["status"] != "unresolved" and viewpoint_water_edge["distance_m"] is not None else "fail", "relationship": viewpoint_water_edge},
                 {"check": "targets converted to signed screen offsets", "result": "pass" if targets else "warning", "observed": len(targets)},
                 {"check": "target bearings, compass directions and signed screen offsets agree", "result": "pass" if all(abs(angular_offset(float(x["direction_from_viewpoint"]["bearing_true_deg"]), centre) - float(x["offset_from_centre_deg"])) <= 0.01 for x in targets) else "fail"},

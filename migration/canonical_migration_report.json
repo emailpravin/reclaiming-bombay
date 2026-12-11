@@ -139,17 +139,17 @@
     },
     "canonical_catalog": {
       "counts": {
-        "source": 113,
+        "source": 114,
         "feature": 379,
         "feature_external_id": 445,
-        "feature_state": 532,
-        "claim": 1021,
-        "claim_source": 1041,
-        "model_decision": 256,
+        "feature_state": 534,
+        "claim": 1028,
+        "claim_source": 1048,
+        "model_decision": 257,
         "geometry_registry": 445
       },
       "expected_external_id_count": 445,
-      "expected_claim_count": 1021,
+      "expected_claim_count": 1028,
       "additional_contributions": {
         "bandra-1640-1700-deep-research": {
           "features": 0,
@@ -226,6 +226,10 @@
         "regional-settlement-gazetteer": {
           "features": 91,
           "claims": 140
+        },
+        "santa-ana-form-1675": {
+          "features": 0,
+          "claims": 7
         },
         "settlement-presence-review": {
           "features": 0,

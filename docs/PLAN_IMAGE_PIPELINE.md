@@ -195,6 +195,16 @@ Build four packs with `make_view.py`:
     Open: the research gaps (28 in 1879, 30 in 1640).
   - Sewri Fort 1932, Ghatkopar 1850: not yet reviewed; rebuild each at 2:1
     at its review.
+  - New view requested by the owner: a close-up of Santa Ana (Jesuit college
+    and church, Bandra landing) looking toward St Andrew's, set in 1675
+    (Fryer). Owner-supplied 1718 drawing (Diogo de Matos; book not
+    identified). Package `santa-ana-form-1675` validated, awaiting review:
+    Santa Ana's form from the drawing where Fryer agrees (strongly
+    inferred), towers and baroque front plausible; plus a 1675-1700 landing
+    state with building heights (the existing one had none). Trial: camera
+    in a boat 300 m south-east of the landing works (Santa Ana right, St
+    Andrew's visible left) but fails the landmass check, which assumes the
+    camera stands on land.
 
 ### Step 7. Saturday: generate and judge (owner)
 
@@ -259,6 +269,10 @@ Step 7, never acted on mid-step.
   shore reference point on Malabar Hill's eastern foot, about 1 km west of
   today's Chowpatty; check whether it marks the 1640 shore deliberately.
   (Found in Step 6.)
+- The camera compiler crashes on a target with no height instead of
+  failing the gate with a message. (Found in Step 6, Santa Ana trial.)
+- The Santa Ana landing zone has no building heights in 1640-1674.
+  (Found in Step 6.)
 - Land use has no dated claims in any locality, so every view's middle and
   foreground bands need land-use research or an accepted warning.
   (Found in Step 2.)
@@ -290,3 +304,5 @@ Step 7, never acted on mid-step.
 - 2026-12-10 (owner): rule 3 lifted for one data fix, the Bandra shore in
   the 1879 coastline package; topology checks scoped per view with a
   whole-map audit at snapshot build.
+- 2026-12-10 (owner): rule 3 lifted for Santa Ana form research (new
+  Santa Ana close-up view).

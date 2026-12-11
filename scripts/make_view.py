@@ -201,6 +201,7 @@ def main() -> int:
     parser.add_argument("--id", default=None, help="view ID; default from the places and year")
     parser.add_argument("--request", default=None, help="the request in the owner's words")
     parser.add_argument("--style", default=STYLE)
+    parser.add_argument("--from-water", action="store_true", help="the camera is deliberately on water (from a boat)")
     parser.add_argument("--rebuild", action="store_true", help="rebuild the year's snapshot even if it is current")
     parser.add_argument("--dry-run", action="store_true", help="resolve places and print the camera only")
     args = parser.parse_args()
@@ -233,7 +234,7 @@ def main() -> int:
         "--bearing", f"{bearing:.6f}", "--fov", str(args.fov), "--aspect-ratio", args.aspect_ratio,
         "--year", str(args.year),
         "--snapshot", str(snapshot), "--output-root", str(VIEWS.relative_to(ROOT)),
-        "--id", view_id, "--name", request)
+        "--id", view_id, "--name", request, *(["--observer-on-water"] if args.from_water else []))
     run(str(ROOT / "scripts" / "audit_view_coverage.py"), "--view-dir", str(pack))
     run(str(ROOT / "scripts" / "view_gate_record.py"), "--view-dir", str(pack), "--request", request)
     (pack / "PASTE_INTO_CHATGPT.md").write_text(paste_file(pack, view_id, request, args.style))

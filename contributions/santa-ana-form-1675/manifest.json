@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "contribution_id": "santa-ana-form-1675",
+  "title": "Santa Ana's form for 1675-1700 from the 1718 drawing and Fryer",
+  "description": "Architectural form of the Santa Ana Jesuit college and church at the Bandra landing for 1675-1700, from a 1718 pen-and-ink sketch by Diogo de Matos (owner's photograph of a printed reproduction) where John Fryer's 1675 account agrees.",
+  "status": "reviewed",
+  "contributors": [
+    {
+      "name": "project creator",
+      "role": "project owner and historical reviewer"
+    },
+    {
+      "name": "Claude (Anthropic)",
+      "role": "AI-assisted rule design and generation; requires owner review"
+    }
+  ],
+  "created_at": "2026-12-10",
+  "represented_period": {
+    "valid_from": 1675,
+    "valid_to": 1700,
+    "label": "1675-1700",
+    "precision": "range"
+  },
+  "geographic_scope": {
+    "description": "Santa Ana site at the Bandra landing",
+    "bbox_wgs84": [
+      72.836,
+      19.05,
+      72.843,
+      19.055
+    ]
+  },
+  "licence": {
+    "status": "Original structured interpretation released under CC BY 4.0; the drawing reproduction is not redistributed",
+    "uri": "https://creativecommons.org/licenses/by/4.0/",
+    "redistribution_allowed": true
+  },
+  "files": [
+    {
+      "path": "sources.csv",
+      "role": "sources",
+      "format": "text/csv"
+    },
+    {
+      "path": "claims.csv",
+      "role": "claims",
+      "format": "text/csv"
+    },
+    {
+      "path": "states.csv",
+      "role": "other",
+      "format": "text/csv"
+    },
+    {
+      "path": "model_decisions.csv",
+      "role": "other",
+      "format": "text/csv"
+    },
+    {
+      "path": "README.md",
+      "role": "document",
+      "format": "text/markdown"
+    }
+  ],
+  "limitations": "The 1718 drawing's original and the book reproducing it are not identified; it is a reduced sketch with no scale. Elements seen only in 1718 (two towers, baroque front) are plausible for 1675. Footprint and heights remain estimates.",
+  "review_notes": "Reviewed by the project owner on 2026-12-10 and imported. No generated image was used as evidence.",
+  "updated_at": "2026-12-10"
+}
