@@ -59,7 +59,7 @@
         "--all"
       ],
       "returncode": 0,
-      "stdout_tail": "{\n  \"outputs\": [\n    {\n      \"viewpoint_id\": \"VP01\",\n      \"manifest\": \"outputs/scenes/1640/vp01/vp01_camera_space_manifest.json\",\n      \"guardrails\": \"outputs/scenes/1640/vp01/vp01_render_guardrails.md\",\n      \"visual_prompt\": \"outputs/scenes/1640/vp01/vp01_visual_generation_prompt.md\",\n      \"plate\": \"outputs/scenes/1640/vp01/vp01_camera_space_plate.png\",\n      \"geometry_control\": \"outputs/scenes/1640/vp01/vp01_geometry_control.png\",\n      \"geometry_control_annotated\": \"outputs/scenes/1640/vp01/vp01_geometry_control_annotated.png\",\n      \"target_count\": 4,\n      \"pre_generation_gate\": \"pass\"\n    },\n    {\n      \"viewpoint_id\": \"VP02\",\n      \"manifest\": \"outputs/scenes/1640/vp02/vp02_camera_space_manifest.json\",\n      \"guardrails\": \"outputs/scenes/1640/vp02/vp02_render_guardrails.md\",\n      \"visual_prompt\": \"outputs/scenes/1640/vp02/vp02_visual_generation_prompt.md\",\n      \"plate\": \"outputs/scenes/1640/vp02/vp02_camera_space_plate.png\",\n      \"geometry_control\": \"outputs/scenes/1640/vp02/vp02_geometry_control.png\",\n      \"geometry_control_annotated\": \"outputs/scenes/1640/vp02/vp02_geometry_control_annotated.png\",\n      \"target_count\": 5,\n      \"pre_generation_gate\": \"pass\"\n    },\n    {\n      \"viewpoint_id\": \"VP03\",\n      \"manifest\": \"outputs/scenes/1640/vp03/vp03_camera_space_manifest.json\",\n      \"guardrails\": \"outputs/scenes/1640/vp03/vp03_render_guardrails.md\",\n      \"visual_prompt\": \"outputs/scenes/1640/vp03/vp03_visual_generation_prompt.md\",\n      \"plate\": \"outputs/scenes/1640/vp03/vp03_camera_space_plate.png\",\n      \"geometry_control\": \"outputs/scenes/1640/vp03/vp03_geometry_control.png\",\n      \"geometry_control_annotated\": \"outputs/scenes/1640/vp03/vp03_geometry_control_annotated.png\",\n      \"target_count\": 8,\n      \"pre_generation_gate\": \"pass\"\n    }\n  ],\n  \"summary\": \"outputs/scenes/1640/camera_space_build_summary.json\"\n}\n",
+      "stdout_tail": "{\n  \"outputs\": [\n    {\n      \"viewpoint_id\": \"VP01\",\n      \"manifest\": \"outputs/scenes/1640/vp01/vp01_camera_space_manifest.json\",\n      \"guardrails\": \"outputs/scenes/1640/vp01/vp01_render_guardrails.md\",\n      \"visual_prompt\": \"outputs/scenes/1640/vp01/vp01_visual_generation_prompt.md\",\n      \"plate\": \"outputs/scenes/1640/vp01/vp01_camera_space_plate.png\",\n      \"geometry_control\": \"outputs/scenes/1640/vp01/vp01_geometry_control.png\",\n      \"geometry_control_annotated\": \"outputs/scenes/1640/vp01/vp01_geometry_control_annotated.png\",\n      \"target_count\": 4,\n      \"pre_generation_gate\": \"warning\"\n    },\n    {\n      \"viewpoint_id\": \"VP02\",\n      \"manifest\": \"outputs/scenes/1640/vp02/vp02_camera_space_manifest.json\",\n      \"guardrails\": \"outputs/scenes/1640/vp02/vp02_render_guardrails.md\",\n      \"visual_prompt\": \"outputs/scenes/1640/vp02/vp02_visual_generation_prompt.md\",\n      \"plate\": \"outputs/scenes/1640/vp02/vp02_camera_space_plate.png\",\n      \"geometry_control\": \"outputs/scenes/1640/vp02/vp02_geometry_control.png\",\n      \"geometry_control_annotated\": \"outputs/scenes/1640/vp02/vp02_geometry_control_annotated.png\",\n      \"target_count\": 5,\n      \"pre_generation_gate\": \"warning\"\n    },\n    {\n      \"viewpoint_id\": \"VP03\",\n      \"manifest\": \"outputs/scenes/1640/vp03/vp03_camera_space_manifest.json\",\n      \"guardrails\": \"outputs/scenes/1640/vp03/vp03_render_guardrails.md\",\n      \"visual_prompt\": \"outputs/scenes/1640/vp03/vp03_visual_generation_prompt.md\",\n      \"plate\": \"outputs/scenes/1640/vp03/vp03_camera_space_plate.png\",\n      \"geometry_control\": \"outputs/scenes/1640/vp03/vp03_geometry_control.png\",\n      \"geometry_control_annotated\": \"outputs/scenes/1640/vp03/vp03_geometry_control_annotated.png\",\n      \"target_count\": 8,\n      \"pre_generation_gate\": \"warning\"\n    }\n  ],\n  \"summary\": \"outputs/scenes/1640/camera_space_build_summary.json\"\n}\n",
       "stderr_tail": ""
     },
     {
@@ -89,27 +89,27 @@
   ],
   "missing_outputs": [],
   "output_sha256": {
-    "data/build/historical_model.gpkg": "6c524a3cf9575af8b8f851626c74c54d9d089f2435d3e35eae32b6e753b08b26",
-    "data/build/snapshots/bombay_1640.gpkg": "5e75f793942d967f5ae7123ee0ff93a9cfeefef20915bb873dfbefa61a3bf847",
-    "outputs/scenes/1640/vp01/vp01_camera_space_manifest.json": "b168fd10eef0ced0777675112d596c8ba6e72dd5d99cdea4d12a56023c01a439",
+    "data/build/historical_model.gpkg": "7e9e7384c7fc40dcda87b3d929d2aa53f518729ad87d10cbfc8befbf2d245551",
+    "data/build/snapshots/bombay_1640.gpkg": "613c6d94bce8440df3d19f118832aa7e7a93abf9667d450607a0358f277b6c46",
+    "outputs/scenes/1640/vp01/vp01_camera_space_manifest.json": "6b833b3dcfb458ffb419300d624e73ea6c1dff0c9db66b5fd350b53684f2e566",
     "outputs/scenes/1640/vp01/vp01_geometry_control.png": "99d353118106635f0b4005cdf8cc1d5c889f4f223e141c4b19feecc6326463ad",
     "outputs/scenes/1640/vp01/vp01_geometry_control_annotated.png": "f4b5ec9a9578a84f74d5b54d868e3a541303d53db1eae7b71810e2f425aa3682",
     "outputs/scenes/1640/vp01/vp01_geometry_masks/sky.png": "fb489c7c260795649492571ea0000ab3e2638d167bedeb74cdaa652d266cf05f",
     "outputs/scenes/1640/vp01/vp01_geometry_masks/dry_land.png": "2093d9297ce7fc6f13d10630d721aac117f95c361ebe8a4af1eb186994bab5fe",
     "outputs/scenes/1640/vp01/vp01_geometry_lock_smoke.png": "dc42bd08f80612e81c72e1497a8d34aa5722ac6bac99da861e5513517ad9e9db",
     "outputs/scenes/1640/vp01/vp01_geometry_lock_smoke-skyline-qa.png": "a3a0dd547197ded6f08bf5aa512d9a4ec5dccdc2b1efe4859a13e3b689655718",
-    "outputs/scenes/1640/vp01/vp01_geometry_lock_smoke-geometry-lock-report.json": "fbeb062f16a1f5edffa55471be8e097583c211c87cbf94dd3ee26e83c3e8db71",
-    "outputs/scenes/1640/vp02/vp02_camera_space_manifest.json": "33568ace359377323d33f1fec81810087205072342daf91b7607bbb534c6f3ef",
+    "outputs/scenes/1640/vp01/vp01_geometry_lock_smoke-geometry-lock-report.json": "77bb56fba7742757b9ae57a88b9e8e09132828ca7dad8398917406d0ef3d8450",
+    "outputs/scenes/1640/vp02/vp02_camera_space_manifest.json": "bbd34c0852d597df667cb5f3a8a030bce91972a85c7b07adaf24ffc2dd3fd913",
     "outputs/scenes/1640/vp02/vp02_geometry_control.png": "c657874d0e5adb1ab0110421874887bdc5ade7511a9b468a4ef31d41637fe948",
     "outputs/scenes/1640/vp02/vp02_geometry_control_annotated.png": "47574c375b4ca8a497be6977e1b2dbf8324337bccde5539acb13974036ba0184",
     "outputs/scenes/1640/vp02/vp02_geometry_masks/sky.png": "1f2152c747225fe3da7289c205e26f811af21fa8526c923e6a7afcb68278b29a",
     "outputs/scenes/1640/vp02/vp02_geometry_masks/dry_land.png": "45fe0ab9ed32b2c0325595f24083351ac7da1a7ec93ce7a0383ae0823484e61b",
-    "outputs/scenes/1640/vp03/vp03_camera_space_manifest.json": "a9394ce5347633f0ba3de5f262dc96ea8b839c335724bf5ca7ef8e5c44a2b226",
+    "outputs/scenes/1640/vp03/vp03_camera_space_manifest.json": "891dcba5e479876214a9bd16bbd049b81327505403ea55af6ff126b05f136a14",
     "outputs/scenes/1640/vp03/vp03_geometry_control.png": "4ae2d6e221fa1ec0fde227721c0d7f948072fa1ace72d5fc21b8c3099acd5932",
     "outputs/scenes/1640/vp03/vp03_geometry_control_annotated.png": "37e330fd34e908409fc563d34d5ccba8922a76de4ce8fbf016bb2f3485f26547",
     "outputs/scenes/1640/vp03/vp03_geometry_masks/sky.png": "ad6aa56e36804ea0febc3693c3795c3202c7a5e70aa909e898b2ee487a2e6dd5",
     "outputs/scenes/1640/vp03/vp03_geometry_masks/dry_land.png": "6c2a556bb4f16714a10a04680712e6e93c1fa6990757c7d770f427d3c60e3c28",
     "migration/canonical_migration_report.json": "5a009be6303eed626ca84c2ff34ae0d4ccceea42f8d2858f4adbd22894998240",
-    "migration/scene_migration_report.json": "c1d4141b3effe6e220f9e6455d663be751bd612e1edc43fe595329db699840aa"
+    "migration/scene_migration_report.json": "192dac5d8d6fdc622d7f0cd4413c7e049d7f3e2ca3be1074cbd98283f094a601"
   }
 }

@@ -31,6 +31,7 @@ and Stage-2 overlay remain available only for migration regression checks.
 from __future__ import annotations
 
 import argparse
+import csv
 from collections import Counter
 import colorsys
 import json
@@ -1154,6 +1155,19 @@ def target_records(
 
 
 EVIDENCE_CLASSES = {"documented", "strongly_inferred", "plausible", "speculative", "lead"}
+NATURAL_SURFACE_PALETTE = ROOT / "config" / "natural_surface_palette.csv"
+
+
+def natural_surface_palette() -> dict[str, dict]:
+    """Fixed land-cover colours and meanings, one row per class."""
+    if not NATURAL_SURFACE_PALETTE.exists():
+        return {}
+    with NATURAL_SURFACE_PALETTE.open() as handle:
+        return {row["class"]: {"colour": row["colour"].lower(), "meaning": row["meaning"]} for row in csv.DictReader(handle)}
+
+
+def hex_of(rgb) -> str:
+    return "#{:02x}{:02x}{:02x}".format(*[int(v) for v in rgb])
 
 
 def evidence_fields(row) -> dict:
@@ -1875,6 +1889,7 @@ def render_geometry_controls(
     unlabelled_path: Path,
     annotated_path: Path,
     mask_directory: Path,
+    cover_profiles: dict[str, dict] | None = None,
 ) -> dict:
     """Render an occlusion-aware flat-colour perspective control from GIS rays."""
     width, height = control_dimensions(contract["viewpoint"]["output_aspect_ratio"])
@@ -1964,8 +1979,31 @@ def render_geometry_controls(
         unlabelled_path.name.replace("_geometry_control.png", "_combined_control.png")
     )
 
+    # Land cover is painted on dry and tidal ground (mangrove, salt marsh and
+    # mudflat sit on tidal ground); water and sky stay exactly as in the
+    # geometry plate. Each class has a fixed colour from the palette file, so
+    # the same colour means the same cover in every view.
+    palette = natural_surface_palette()
     cover_codes = sorted(int(code) for code in np.unique(covers) if int(code) > 0)
-    cover_colors = {code: landmass_color(code + 97, -1) for code in cover_codes}
+    cover_colors = {}
+    unpaletted = []
+    for code in cover_codes:
+        name = cover_labels.get(code, f"cover_code_{code}")
+        if name in palette:
+            cover_colors[code] = palette[name]["colour"]
+        else:
+            cover_colors[code] = landmass_color(code + 97, -1)
+            unpaletted.append(name)
+    no_cover_color = "#aaa69b"
+    cover_index = np.zeros((height, width), dtype=np.int16)
+
+    def natural_color(surface_name: str, cover_code: int) -> tuple[str, int]:
+        if surface_name in {"dry_land", "intertidal"} and cover_code > 0:
+            return cover_colors[cover_code], cover_code
+        if surface_name == "dry_land":
+            return no_cover_color, 0
+        return surface_colors.get(surface_name, "#c9c6bd"), 0
+
     natural_canvas = np.empty((height, width, 3), dtype=np.uint8)
     natural_canvas[:, :] = hex_rgb(sky_color)
     for ray_index in range(len(offsets)):
@@ -1983,11 +2021,9 @@ def render_geometry_controls(
         near_surface = surface_labels.get(
             int(surfaces[near_index, ray_index]), "outside_historical_surface_model"
         )
-        if near_surface == "dry_land":
-            near_color = cover_colors.get(int(covers[near_index, ray_index]), "#aaa69b")
-        else:
-            near_color = surface_colors.get(near_surface, "#c9c6bd")
+        near_color, near_code = natural_color(near_surface, int(covers[near_index, ray_index]))
         natural_canvas[skyline_y:, x0:x1] = hex_rgb(near_color)
+        cover_index[skyline_y:, x0:x1] = near_code
         for distance_index in range(len(ray_angles) - 2, 0, -1):
             a0 = float(ray_angles[distance_index])
             a1 = float(ray_angles[distance_index + 1])
@@ -2000,11 +2036,9 @@ def render_geometry_controls(
             if bottom < top:
                 continue
             surface_class = surface_labels.get(int(surfaces[distance_index, ray_index]), "outside_historical_surface_model")
-            if surface_class == "dry_land":
-                color = cover_colors.get(int(covers[distance_index, ray_index]), "#aaa69b")
-            else:
-                color = surface_colors.get(surface_class, "#c9c6bd")
+            color, code = natural_color(surface_class, int(covers[distance_index, ray_index]))
             natural_canvas[top:bottom + 1, x0:x1] = hex_rgb(color)
+            cover_index[top:bottom + 1, x0:x1] = code
     Image.fromarray(natural_canvas, mode="RGB").save(natural_path)
 
     construction = Image.new("RGB", (width, height), "#f2efe8")
@@ -2081,6 +2115,43 @@ def render_geometry_controls(
     landmass_index_path = mask_directory / "landmass_index.png"
     Image.fromarray(landmass_index).save(landmass_index_path)
     mask_files["landmass_index"] = str(landmass_index_path.relative_to(ROOT))
+    legend_entries = []
+    total_pixels = float(height * width)
+    for code in cover_codes:
+        name = cover_labels.get(code, f"cover_code_{code}")
+        cover_mask = cover_index == code
+        if not cover_mask.any():
+            continue
+        save_mask(f"cover_{name}", cover_mask)
+        profile = (cover_profiles or {}).get(name, {})
+        legend_entries.append({
+            "kind": "land_cover", "class": name, "colour": cover_colors[code],
+            "meaning": palette.get(name, {}).get("meaning", "class not in config/natural_surface_palette.csv"),
+            "in_palette": name in palette,
+            "frame_share": round(float(cover_mask.sum()) / total_pixels, 6),
+            "canopy_mean_m": profile.get("canopy_mean_m"), "canopy_max_m": profile.get("canopy_max_m"),
+            "vegetation_density": profile.get("vegetation_density"), "porosity": profile.get("porosity"),
+        })
+    natural_colours_used = {hex_of(c) for c in np.unique(natural_canvas.reshape(-1, 3), axis=0)}
+    for surface_name, colour in [("sky", sky_color), ("dry_land_without_cover", no_cover_color), *surface_colors.items()]:
+        if colour.lower() in natural_colours_used:
+            legend_entries.append({
+                "kind": "surface", "class": surface_name, "colour": colour.lower(),
+                "frame_share": round(float(np.all(natural_canvas == hex_rgb(colour), axis=2).sum()) / total_pixels, 6),
+            })
+    natural_ground = ~np.all(natural_canvas == hex_rgb(sky_color), axis=2)
+    for water_name in ("permanent_water", "river_or_creek"):
+        natural_ground &= ~np.all(natural_canvas == hex_rgb(surface_colors[water_name]), axis=2)
+    legend = {
+        "plate": str(natural_path.relative_to(ROOT)),
+        "palette_file": "config/natural_surface_palette.csv",
+        "rule": "land cover painted on dry and tidal ground; water and sky as in the geometry plate; colours encode class, not final appearance",
+        "classes_not_in_palette": unpaletted,
+        "ground_without_cover_share": round(float((natural_ground & (cover_index == 0)).sum()) / total_pixels, 6),
+        "entries": legend_entries,
+    }
+    legend_path = natural_path.with_name(natural_path.name.replace("_natural_surface_control.png", "_natural_surface_legend.json"))
+    legend_path.write_text(json.dumps(legend, indent=2))
     ground_distance[np.all(canvas == hex_rgb(sky_color), axis=2)] = 0
     ground_distance_path = mask_directory / "ground_distance_m.png"
     Image.fromarray(ground_distance).save(ground_distance_path)
@@ -2120,6 +2191,7 @@ def render_geometry_controls(
         "unlabelled_file": str(unlabelled_path.relative_to(ROOT)),
         "annotated_file": str(annotated_path.relative_to(ROOT)),
         "natural_surface_file": str(natural_path.relative_to(ROOT)),
+        "natural_surface_legend_file": str(legend_path.relative_to(ROOT)),
         "dated_construction_file": str(construction_path.relative_to(ROOT)),
         "combined_file": str(combined_path.relative_to(ROOT)),
         "palette": palette,
@@ -2353,6 +2425,7 @@ def main() -> None:
             contract["geometry_control"] = render_geometry_controls(
                 contract, projection, surface_labels, cover_labels, landmass_labels,
                 geometry_control_path, geometry_control_annotated_path, geometry_mask_directory,
+                cover_profile_lookup,
             )
             for check_name, key in (
                 ("natural-surface camera plate exists", "natural_surface_file"),
@@ -2365,6 +2438,13 @@ def main() -> None:
                     "result": "pass" if control_file_path.exists() else "fail",
                     "file": contract["geometry_control"][key],
                 })
+            natural_legend = json.loads((ROOT / contract["geometry_control"]["natural_surface_legend_file"]).read_text())
+            contract["pre_generation_gate"]["checks"].append({
+                "check": "every land-cover class in view has a fixed palette colour and legend entry",
+                "result": "warning" if natural_legend["classes_not_in_palette"] else "pass",
+                "classes_not_in_palette": natural_legend["classes_not_in_palette"],
+                "file": contract["geometry_control"]["natural_surface_legend_file"],
+            })
             gate_results = [row["result"] for row in contract["pre_generation_gate"]["checks"]]
             contract["pre_generation_gate"]["status"] = (
                 "fail" if "fail" in gate_results else ("warning" if "warning" in gate_results else "pass")

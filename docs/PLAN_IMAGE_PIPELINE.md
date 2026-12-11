@@ -118,7 +118,18 @@ Saturday is spent only on generating and judging images, not on building.
 - **Acceptance test:** the plate's dry-land pixels match the geometry
   plate's dry-land mask exactly; every land-cover class in view appears in
   the legend file.
-- Status: not started.
+- Status: done 2026-12-10. A natural-surface plate already existed but its
+  colours were generated from class index numbers with no legend (in Mount
+  Mary 1850 the foreground rice fields came out almost the colour of creek
+  water), and tidal cover (mangrove, salt marsh, mudflat) was hidden under
+  the intertidal colour. Now: fixed colours per class from
+  `config/natural_surface_palette.csv`; cover painted on dry and tidal
+  ground; a mask per cover class; `<view-id>_natural_surface_legend.json`
+  with colour, meaning, frame share and vegetation attributes; a gate
+  warning for any class missing from the palette. The acceptance test was
+  refined accordingly (`tests/test_natural_surface_plate.py`): water and sky
+  pixel-identical to the geometry plate, cover masks partition the cover
+  pixels.
 
 ### Step 5. One command per view
 
@@ -194,8 +205,8 @@ Step 7, never acted on mid-step.
   features, so the dated coastlines (1816, 1879, 1932, 1954) do not register
   as coastline evidence; and a feature is placed in one locality, so an
   island-wide shoreline would credit only one cell. (Found in Step 2.)
-- The guardrails already write a `natural_surface_control.png`; Step 4 must
-  first check what it contains before building anything. (Found in Step 2.)
+- (Resolved in Step 4) The guardrails already wrote a natural-surface plate;
+  Step 4 fixed its colours, tidal cover, masks and legend.
 - Acceptances are one row per locality, band and theme: Mount Mary 1850
   needs 26. Decide at Step 6 whether the owner may accept by theme and band
   (for example all far-band land use) in one row. (Found in Step 3.)
@@ -211,13 +222,16 @@ Step 7, never acted on mid-step.
 | 1. Evidence in manifest | done | Step 1 commit (see git log) | 2026-12-10 |
 | 2. Research audit | done | Step 2 commit (see git log) | 2026-12-10 |
 | 3. Gate and record | done | Step 3 commit (see git log) | 2026-12-10 |
-| 4. Natural-surface plate | not started | | |
+| 4. Natural-surface plate | done | Step 4 commit (see git log) | 2026-12-10 |
 | 5. One command per view | not started | | |
 | 6. View packs (STOP) | not started | | |
 | 7. Saturday test | not started | | |
 
-**Resume here:** Step 4.
+**Resume here:** Step 5.
 
 ## Plan changes
 
 - 2026-12-10: plan created.
+- 2026-12-10: Step 2 second test view moved to 1850 (no 1879 snapshot is
+  built; building one in a test overwrites tracked `migration/` files).
+  Step 4 acceptance test refined to cover tidal ground.

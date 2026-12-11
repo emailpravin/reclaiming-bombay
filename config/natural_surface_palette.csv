@@ -1,0 +1,13 @@
+class,colour,meaning
+beach_and_dune,#e3d29b,"sand beach and dunes above the water line"
+coconut_palmyra_grove,#4f7f3a,"coconut and palmyra palm groves (oarts)"
+constructed_surface,#b08f72,"built or made ground: causeways, roads, reclaimed fill"
+hill_woodland,#2f5d3a,"woodland on hills and slopes"
+mangrove,#1f4f45,"mangrove on tidal ground"
+moist_deciduous_forest,#3d6b2f,"moist deciduous forest"
+mudflat,#8c7a5e,"bare tidal mud"
+orchard_or_village_garden,#7aa04f,"orchards and village gardens round settlements"
+rice_field,#c3d36b,"bunded rice fields (green in the monsoon, stubble in the dry season)"
+rocky_foreshore,#6e6a63,"rocky basalt foreshore"
+salt_marsh,#8fae8a,"salt marsh on the upper tidal ground"
+scrub,#a9a46a,"scrub and open grazing ground"
