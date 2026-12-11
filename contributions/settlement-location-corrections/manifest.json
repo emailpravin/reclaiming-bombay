@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0",
+  "contribution_id": "settlement-location-corrections",
+  "title": "Settlement location corrections",
+  "description": "Corrected points and envelopes for settlements whose inherited points were misplaced. First entry: Girgaon, whose point lay in Back Bay.",
+  "status": "reviewed",
+  "contributors": [
+    {
+      "name": "project creator",
+      "role": "project owner and historical reviewer"
+    },
+    {
+      "name": "Claude (Anthropic)",
+      "role": "AI-assisted location check and data structuring"
+    }
+  ],
+  "created_at": "2026-12-11",
+  "geographic_scope": {
+    "description": "Bombay island",
+    "bbox_wgs84": [
+      72.8,
+      18.97,
+      72.82,
+      18.99
+    ]
+  },
+  "licence": {
+    "status": "Original structured interpretation released under CC BY 4.0; OpenStreetMap data ODbL",
+    "uri": "https://creativecommons.org/licenses/by/4.0/",
+    "redistribution_allowed": true
+  },
+  "files": [
+    {
+      "path": "sources.csv",
+      "role": "sources",
+      "format": "text/csv"
+    },
+    {
+      "path": "claims.csv",
+      "role": "claims",
+      "format": "text/csv"
+    },
+    {
+      "path": "model_decisions.csv",
+      "role": "other",
+      "format": "text/csv"
+    },
+    {
+      "path": "features.geojson",
+      "role": "other",
+      "format": "application/geo+json"
+    },
+    {
+      "path": "README.md",
+      "role": "document",
+      "format": "text/markdown"
+    }
+  ],
+  "limitations": "The corrected point is the modern locality centre; the 1640 village core is uncertain by about 400 m.",
+  "review_notes": "Owner instruction 2026-12-11 ('fix Girgaon'). No generated image was used as evidence.",
+  "updated_at": "2026-12-11"
+}

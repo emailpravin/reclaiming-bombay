@@ -325,6 +325,11 @@ L1 done (builder `apply_dated_landcover`, four palette classes); L2 package
     - Pali is upgraded to strongly inferred.
     - The bases of the Castella (0 to 4.9 m) and Mahim fort (-1 to 7.7 m)
       are corrected.
+- **Girgaon (owner, 2026-12-11):** the inherited point was about 200 m out
+  in Back Bay; `settlement-location-corrections` moves the point and the
+  F1 envelope to the OSM Girgaon centre (uncertainty 400 m). The envelope is
+  90% on 1640 dry land. The Malabar Hill 1640 pack was rebuilt and is still
+  READY.
 - Next for 1640: the follow-ups listed in the Backlog.
 - Land-use pass L3 (1954) deferred by the owner in favour of this work.
 
@@ -402,7 +407,9 @@ Step 7, never acted on mid-step.
 - The Santa Ana landing zone has no building heights in 1640-1674.
   (Found in Step 6.)
 - 1640 whole-map topology warnings: (Bandra part resolved 2026-12-11 by
-  `bandra-shore-1640`) Bandra lookout tower, Land's End fort,
+  `bandra-shore-1640`; Girgaon resolved 2026-12-11 by
+  `settlement-location-corrections`: its point was in Back Bay; Manori and
+  Walkeshwar remain) Bandra lookout tower, Land's End fort,
   Mahim fort and Santa Ana points are not on 1640 dated dry land, and the
   Girgaon, Manori and Walkeshwar envelopes are mostly off it: the 1640 base
   shoreline or the points need checking. (Found in F2.)

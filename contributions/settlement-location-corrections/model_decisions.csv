@@ -1,0 +1,2 @@
+decision_id,feature_id,decision_type,decision_text,valid_from,valid_to,confidence,rationale,model_version,supporting_claim_ids
+SLC-D001,settlement:girgaon,location_correction,"Move Girgaon's point (ST0011) and its 1600-1700 envelope (SF16-G017) to the modern Girgaon centre, uncertainty 400 m; the old point and envelope stay as non-preferred geometries.",,,medium,"The old point is in Back Bay; a 1640 hill village among palms (MDBB-C013) stood on land behind the beach.",settlement-location-corrections-0.1,SLC-C001;SLC-C002
