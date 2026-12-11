@@ -140,16 +140,16 @@
     "canonical_catalog": {
       "counts": {
         "source": 113,
-        "feature": 378,
-        "feature_external_id": 444,
-        "feature_state": 531,
-        "claim": 1020,
-        "claim_source": 1040,
-        "model_decision": 255,
-        "geometry_registry": 444
+        "feature": 379,
+        "feature_external_id": 445,
+        "feature_state": 532,
+        "claim": 1021,
+        "claim_source": 1041,
+        "model_decision": 256,
+        "geometry_registry": 445
       },
-      "expected_external_id_count": 444,
-      "expected_claim_count": 1020,
+      "expected_external_id_count": 445,
+      "expected_claim_count": 1021,
       "additional_contributions": {
         "bandra-1640-1700-deep-research": {
           "features": 0,
@@ -188,6 +188,10 @@
           "claims": 2
         },
         "dated-shorelines-1816": {
+          "features": 1,
+          "claims": 1
+        },
+        "dated-shorelines-1879": {
           "features": 1,
           "claims": 1
         },

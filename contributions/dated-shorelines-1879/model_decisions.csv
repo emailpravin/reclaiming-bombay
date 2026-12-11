@@ -1,0 +1,2 @@
+decision_id,feature_id,decision_type,decision_text,valid_from,valid_to,confidence,rationale,model_version,supporting_claim_ids
+DSL79-D001,shoreline:mapped-land-1879,surface_model,"From 1879, treat the land shown on the 1879 Admiralty Chart 2621 (Bombay Harbour) as dry land where the 1640 base has water, tidal ground or creek.",1879,,low,Hand trace of the georeferenced map (error about 100 m); filtered to ground that is land today and touches base land.,dated-shorelines-1879-0.1,DSL79-C001

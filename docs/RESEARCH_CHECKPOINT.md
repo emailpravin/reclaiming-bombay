@@ -87,9 +87,16 @@ Also done (reviewed 2026-12-10): the 1816 coastline (`dated-shorelines-1816`),
 hand traced on the raw scan (145 vertices) and placed by its own ten-point
 affine fit (81 m RMS, leave-one-out median 106 m; the spine raster is
 unchanged). Traced island 49.3 km² against the survey's stated 20 sq mi
-(51.8 km²). Adds 17.0 km² of land from 1816 to 1931, mostly the Flats
-("Rice Grounds", land cover rice field). Open: hand trace of the 1879 chart
-(sea flood-fill failed), so 1816 land holds unchanged to 1931. The canonical
+(51.8 km²). Adds 17.2 km² of land from 1816 to 1878, mostly the Flats
+("Rice Grounds", land cover rice field).
+Also done (reviewed 2026-12-10): the 1879 coastline (`dated-shorelines-1879`),
+hand traced from the 1816 outline projected through both fits and redrawn
+where the chart differs (Mazagaon-Elphinstone reclamation and Prince's Dock,
+Mody Bay, Old Woman's Island piers); nine-point affine fit, 61 m RMS,
+leave-one-out median 96 m. 18.7 km² of land from 1879 to 1931, 1.6 km² more
+than 1816. Bombay island now has a dated coastline for every period: 1640
+base, 1816, 1879, 1932, 1954. A dated override is subtracted only if it
+lasts the whole period, and earlier map land is never treated as protected. The canonical
 validator now unwraps single-part multi-geometries, because one multi-part
 polygon promotes the whole GeoPackage layer.
 

@@ -3,7 +3,7 @@
 Snapshots from 1816 to 1931 used the 1640 shoreline, so an 1850 view still
 showed the Flats between the old islands as tidal channels. This package adds
 the land inside the island outline of the 1812-16 Dickinson survey
-(HMAP-S001), valid from 1816 until the 1932 map takes over.
+(HMAP-S001), valid from 1816 until the 1879 chart takes over.
 
 ## How it was traced
 
@@ -26,13 +26,14 @@ Check: the traced island is 49.3 km². The survey's own note gives
 
 ## What it adds
 
-24 areas, 17.0 km², where the 1640 base has water, tidal ground or creek, as
-dry land (shore type `mapped_shore`) from 1816 to 1931. Most of it is the
+25 areas, 17.2 km², where the 1640 base has water, tidal ground or creek, as
+dry land (shore type `mapped_shore`) from 1816 to 1878. Most of it is the
 Flats behind the Hornby Vellard, which the survey shows as fields labelled
 Rice Grounds; land cover there is set to rice field. The same filters as the
 1932 and 1954 extraction apply: land today, at least 40 m wide and 5000 m²,
-touching base land, and existing dated overrides (the Mahim 1812 core) left
-alone. `land_components.csv` lists each area.
+touching base land, and dated overrides that last the whole period left
+alone. (The Mahim 1812 core ends in 1852, so this package covers that ground
+too, or it would revert to creek from 1853.) `land_components.csv` lists each area.
 
 The outline includes the bunded fields and salt pans north of Sewri, which
 the survey draws inside the island edge.
@@ -44,10 +45,9 @@ where the 1640 base has land and the survey shows sea, chiefly Colaba's west
 shore and parts of the Fort and Mazagaon shore. Most are within the fit
 error. They are for review only.
 
-## Not included: 1879
+## Superseded from 1879
 
-The 1879 Admiralty chart needs the same treatment. Until it is traced, the
-1816 land holds unchanged to 1931.
+The 1879 Admiralty chart trace (`dated-shorelines-1879`) takes over from 1879.
 
 ## Rerun
 

@@ -95,20 +95,23 @@ def modern_water(shape_, transform, crs):
     return marks[iy, ix] == 2
 
 
-def active_overrides(year: int, crs, exclude: str = PACKAGE.name):
-    """Geometries other packages already convert in this year."""
+def active_overrides(start: int, end: int | None, crs, exclude: str = PACKAGE.name):
+    """Geometries other packages convert throughout this period. One that lapses
+    within the period is not subtracted, or its ground would revert when it ends."""
     con = sqlite3.connect(MODEL)
     rows = con.execute(
         "select feature_id, attributes_json, contribution_id from feature_state "
         "where attributes_json like '%surface_override_class%' and superseded_at is null "
         "and (valid_from is null or valid_from <= ?) and (valid_to is null or valid_to >= ?)",
-        (year, year),
+        (start, end if end is not None else 9999),
     ).fetchall()
     geoms = []
     for feature_id, attrs_json, contribution in rows:
         if contribution == exclude:
             continue
         attrs = json.loads(attrs_json)
+        if attrs.get("surface_override_shore_type") == "mapped_shore":
+            continue  # land from another dated map: a predecessor, not a construction to protect
         buffer_m = float(attrs.get("surface_override_buffer_m", 0.0) or 0.0)
         for layer in ("feature_line_geometry", "feature_polygon_geometry"):
             frame = gpd.read_file(MODEL, layer=layer, where=f"feature_id = '{feature_id}'")
@@ -203,7 +206,7 @@ def extract(row: dict, masks: gpd.GeoDataFrame, base: gpd.GeoDataFrame, package:
         hit = base[base.surface_class == name].to_crs(crs).union_all()
         gains[f"over_{name}_m2"] = gains.geometry.intersection(hit).area.round(0)
     gains = gains.reset_index(drop=True)
-    overrides = active_overrides(int(row["valid_from"]), crs, package.name)
+    overrides = active_overrides(int(row["valid_from"]), int(row["valid_to"]) if row["valid_to"] else None, crs, package.name)
     if overrides:
         cut = gpd.GeoSeries(overrides, crs=crs).union_all()
         gains["geometry"] = gains.geometry.difference(cut)
