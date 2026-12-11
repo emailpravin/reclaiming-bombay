@@ -1,0 +1,28 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "feature_id": "landmark:elephanta-stone-elephant",
+    "feature_type": "landmark",
+    "canonical_name": "Stone elephant of Elephanta",
+    "external_id": "LF-G001",
+    "source_id": "LF-S001",
+    "geometry_role": "site_point",
+    "valid_from": null,
+    "valid_to": 1814,
+    "horizontal_uncertainty_m": 300.0,
+    "confidence": "medium",
+    "preferred_for_model": true
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9347,
+     18.9582
+    ]
+   }
+  }
+ ]
+}

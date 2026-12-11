@@ -1,13 +1,13 @@
 {
   "model_build": {
     "model": "data/build/historical_model.gpkg",
-    "sources": 114,
+    "sources": 116,
     "features": 385,
-    "feature_states": 571,
-    "claims": 1037,
-    "model_decisions": 260,
+    "feature_states": 575,
+    "claims": 1049,
+    "model_decisions": 262,
     "geometry_counts": {
-      "point": 394,
+      "point": 395,
       "polygon": 67,
       "line": 19
     },
@@ -22,7 +22,7 @@
       "historical_feature_points": 58,
       "historical_feature_lines": 7,
       "historical_feature_polygons": 38,
-      "render_landmarks": 12,
+      "render_landmarks": 16,
       "render_settlements": 37,
       "render_linear_features": 0,
       "benchmark_viewpoints": 3,

@@ -12,7 +12,7 @@ The Bombay island grid is framed on the extent of the georeferenced 1812-16 surv
 ## How it is computed
 
 - **Localities:** 152 modern localities: Voronoi cells around OpenStreetMap `place=suburb|quarter|village|town` points (frozen `data/raw/modern/osm_localities_2026-12-09.json`), clipped to modern land derived from the frozen OSM coastline and the project's selectable area. Same-name places far apart are qualified by their nearest other locality.
-- **Placing a claim:** a claim counts in every locality its feature is placed in, and in every period its dates overlap. A feature is placed by its geometry; a point just off modern land goes to the nearest locality within its own position uncertainty; a feature without geometry is placed through its part-of links, then its recorded modern area, then the evidence map layer of its contribution. Placement counts: geometry 291, modern_area_name 53, nearest_within_uncertainty 21, part_of_relation 5, contribution_evidence_layer 3. A claim without dates takes the span of its feature's states from the same contribution; otherwise it is undated.
+- **Placing a claim:** a claim counts in every locality its feature is placed in, and in every period its dates overlap. A feature is placed by its geometry; a point just off modern land goes to the nearest locality within its own position uncertainty; a feature without geometry is placed through its part-of links, then its recorded modern area, then the evidence map layer of its contribution. Placement counts: geometry 292, modern_area_name 52, nearest_within_uncertainty 21, part_of_relation 5, contribution_evidence_layer 3. A claim without dates takes the span of its feature's states from the same contribution; otherwise it is undated.
 - **Scoring a cell:** `none` = no claims; `speculative` = speculative or lead only; `plausible` = plausible reconstruction; `single_source` = documented, one source; `corroborated` = documented, two or more sources. 'Documented' includes strongly inferred. Sources are counted by source record, which is not the same as independence.
 - **Caveats:** a region-wide feature (such as the soil map) touches every locality, so broad themes look better covered than local detail. Voronoi cells only approximate locality extents: a place can land in a neighbouring cell (for example the gazetteer's Wadala point falls in Matunga East). Long lines, such as railways and schematic roads, count in every locality they cross.
 
@@ -22,8 +22,8 @@ Each cell: localities with documented evidence (corroborated) / localities with 
 
 | Theme | before 1534 | 1534-1660 | 1661-1799 | 1800-1849 | 1850-1899 | 1900-1954 | 1955-now | undated |
 |---|---|---|---|---|---|---|---|---|
-| Settlements | 0 (0) / 0 | 14 (3) / 31 | 10 (4) / 31 | 79 (9) / 79 | 27 (2) / 27 | 45 (9) / 47 | 52 (8) / 52 | 7 (0) / 8 |
-| Landmarks and heritage | 6 (1) / 6 | 13 (4) / 16 | 13 (5) / 17 | 28 (6) / 29 | 18 (5) / 18 | 28 (11) / 28 | 23 (9) / 23 | 0 (0) / 0 |
+| Settlements | 0 (0) / 0 | 15 (3) / 36 | 12 (4) / 36 | 82 (12) / 82 | 30 (3) / 30 | 48 (9) / 50 | 53 (8) / 53 | 7 (0) / 8 |
+| Landmarks and heritage | 6 (1) / 6 | 13 (5) / 16 | 14 (6) / 18 | 29 (6) / 30 | 20 (7) / 20 | 28 (11) / 28 | 23 (9) / 23 | 0 (0) / 0 |
 | Transport | 0 (0) / 0 | 0 (0) / 0 | 1 (1) / 1 | 31 (2) / 31 | 30 (1) / 30 | 25 (25) / 25 | 0 (0) / 0 | 0 (0) / 0 |
 | Coast and water | 0 (0) / 0 | 0 (0) / 0 | 2 (0) / 2 | 44 (5) / 44 | 43 (5) / 43 | 66 (53) / 66 | 0 (0) / 0 | 0 (0) / 0 |
 | Land use and livelihood | 0 (0) / 0 | 4 (2) / 4 | 5 (4) / 5 | 5 (0) / 5 | 9 (0) / 9 | 78 (2) / 78 | 0 (0) / 0 | 0 (0) / 0 |
@@ -37,29 +37,29 @@ Localities ranked by the number of theme-period cells with documented evidence.
 |---|---|---|---|
 | Bandra West | 23 | 16 | 146 |
 | Mahim | 21 | 16 | 133 |
+| Malabar Hill | 20 | 13 | 70 |
 | Fort | 20 | 12 | 95 |
 | Sion East | 20 | 9 | 57 |
-| Malabar Hill | 19 | 13 | 65 |
+| Matunga West | 19 | 9 | 53 |
 | Colaba | 19 | 5 | 69 |
+| Dharavi | 18 | 4 | 42 |
 | Sewri | 16 | 6 | 42 |
 | Worli | 16 | 5 | 44 |
-| Girgaon | 16 | 5 | 34 |
-| Dharavi | 16 | 3 | 32 |
 | Lower Parel | 15 | 4 | 43 |
-| Matunga West | 14 | 7 | 36 |
 | Gamdevi | 14 | 5 | 32 |
 | Kalbadevi | 14 | 4 | 32 |
 | Parel | 13 | 4 | 37 |
+| Tulsi Wadi | 13 | 4 | 34 |
 
-## Localities with no claims outside geology (30 of 152)
+## Localities with no claims outside geology (29 of 152)
 
 The geology and soil maps cover every locality, so they are left out here.
 
-Anand Nagar, Bangur Nagar, Bhandup West, Bhayander Pada, Dadabhai Naoroji Nagar, Dongaripada, Kashimira, Kokanipada, Lokmanya Nagar, Mahavir Nagar, Mira, Mogharpada, Morva, Mulund Colony, Mulund West, Murdha, Orlem, Oshiwara, Panch Pakadi, Pawar Nagar, Poisar, Rai, Sai Baba Nagar, Shivai Nagar, Shree Nagar, Sonapur, Uran, Vartak Nagar, Vasant Vihar, Wagle Industrial Estate
+Anand Nagar, Bangur Nagar, Bhayander Pada, Dadabhai Naoroji Nagar, Dongaripada, Kashimira, Kokanipada, Lokmanya Nagar, Mahavir Nagar, Mira, Mogharpada, Morva, Mulund Colony, Mulund West, Murdha, Orlem, Oshiwara, Panch Pakadi, Pawar Nagar, Poisar, Rai, Sai Baba Nagar, Shivai Nagar, Shree Nagar, Sonapur, Uran, Vartak Nagar, Vasant Vihar, Wagle Industrial Estate
 
 ## Modelled but thinly evidenced
 
-Features present in a dated snapshot whose locality-theme-period cell has no documented evidence. These are the places a view would draw from reconstruction alone. Features bracketed by two dated map sightings (map-bracketed-presence/bridges.csv) are not listed: 0 in 1640, 77 in 1850.
+Features present in a dated snapshot whose locality-theme-period cell has no documented evidence. These are the places a view would draw from reconstruction alone. Features bracketed by two dated map sightings (map-bracketed-presence/bridges.csv) are not listed: 0 in 1640, 76 in 1850.
 
 | Snapshot | Theme | Locality | Feature | Cell |
 |---|---|---|---|---|
@@ -70,20 +70,26 @@ Features present in a dated snapshot whose locality-theme-period cell has no doc
 | 1640 | geology_terrain | Malabar Hill | Malabar Hill | none |
 | 1640 | landmarks | Bhuleshwar | Mumbadevi shrine | plausible |
 | 1640 | landmarks | Cumballa Hill | Haji Ali Dargah | plausible |
+| 1640 | landmarks | Sheva | Stone elephant of Elephanta | none |
 | 1640 | landmarks | Tulsi Wadi | Haji Ali Dargah | plausible |
+| 1640 | settlements | Antop Hill | Matunga | speculative |
+| 1640 | settlements | Antop Hill | Wadala | speculative |
+| 1640 | settlements | Bhandup West | Bhandup | speculative |
 | 1640 | settlements | Chandivali | Tunga | speculative |
 | 1640 | settlements | Charkop | Charkop | speculative |
 | 1640 | settlements | Chena | Chena | speculative |
 | 1640 | settlements | Colaba | Colaba | speculative |
+| 1640 | settlements | Dharavi | Sion | speculative |
 | 1640 | settlements | Dongri (Chinch Bunder) | Dongri (South Mumbai) | speculative |
-| 1640 | settlements | Girgaon | Girgaon | none |
 | 1640 | settlements | Hariom Nagar | Airoli | speculative |
+| 1640 | settlements | Indira Nagar | Matunga | speculative |
 | 1640 | settlements | Jambli Naka | Chendani | speculative |
 | 1640 | settlements | Khar | Chuim | plausible |
 | 1640 | settlements | Khar | Danda | plausible |
 | 1640 | settlements | Khar | Pali | plausible |
 | 1640 | settlements | Madh | Versova (Andheri West) | speculative |
 | 1640 | settlements | Mahul | Mahul | speculative |
+| 1640 | settlements | Malabar Hill | Girgaon | none |
 | 1640 | settlements | Malabar Hill | Walkeshwar | none |
 | 1640 | settlements | Matunga East | Matunga | speculative |
 | 1640 | settlements | Matunga East | Wadala | speculative |
@@ -104,6 +110,7 @@ Features present in a dated snapshot whose locality-theme-period cell has no doc
 | 1640 | transport | Mahim | Bandra–Mahim ferry | none |
 | 1640 | transport | Mahim | Santa Ana–Pali agricultural route | none |
 | 1640 | transport | Mahim | St Andrew–Santa Ana route | none |
+| 1850 | settlements | Bhandup West | Bhandup | none |
 | 1850 | settlements | Chandivali | Tunga | none |
 | 1850 | settlements | Charkop | Charkop | none |
 | 1850 | settlements | Chena | Chena | none |
@@ -113,7 +120,6 @@ Features present in a dated snapshot whose locality-theme-period cell has no doc
 | 1850 | settlements | Kherwadi | East and central Bandra villages, c.1850 (model envelope) | none |
 | 1850 | settlements | Madh | Versova (Andheri West) | none |
 | 1850 | settlements | Manori | Manori | none |
-| 1850 | settlements | Matunga West | Mahim west and north settlement, c.1850 (model envelope) | none |
 | 1850 | settlements | Nahur | Bhandup | none |
 | 1850 | settlements | Saki Naka | Marol | none |
 | 1850 | settlements | Saki Naka | Sahar | none |
@@ -134,7 +140,7 @@ Unplaced features: `landcover:bandra-lowlands`, `landcover:mahim-tidal-margin`, 
 
 ## Dating basis of claims
 
-Own dates: 926; from feature states: 89; undated: 22.
+Own dates: 938; from feature states: 89; undated: 22.
 
 ## Inputs
 

@@ -161,9 +161,13 @@ def paste_file(pack: Path, view_id: str, request: str, style: str) -> str:
     if gate["ready_for_generation"]:
         status = f"READY ({gate['status']}). " + (f"{research['accepted_count']} research gaps accepted by the owner." if research["accepted_count"] else "")
     else:
-        status = (f"NOT READY: the gate failed. {research['unaccepted_count']} research gaps in visually significant areas "
-                  f"need the owner's written acceptance in config/view_acceptances/{view_id}.csv, or research first. "
-                  "Do not generate until then.")
+        failed = [c["check"] for c in gate["checks"] if c["result"] == "fail"]
+        reasons = []
+        if research["unaccepted_count"]:
+            reasons.append(f"{research['unaccepted_count']} research gaps in visually significant areas need the owner's "
+                           f"written acceptance in config/view_acceptances/{view_id}.csv, or research first")
+        reasons += [f"failed check: {name}" for name in failed if not name.startswith("research coverage")]
+        status = "NOT READY: the gate failed. " + "; ".join(reasons) + ". Do not generate until then."
     lines = [f"# Paste into ChatGPT: {request}", "", f"**Gate:** {status}", "",
              "## Upload these images, in this order", ""]
     lines += [f"{i}. `{view_id}_{key}.png` ({label.split(': ', 1)[1]})" for i, (key, label) in enumerate(UPLOADS, 1)]

@@ -1,0 +1,88 @@
+{
+  "schema_version": "1.0",
+  "contribution_id": "landmark-forms-1640",
+  "title": "Landmark forms for 1600-1700: Elephanta, Kanheri, Jogeshwari; manor merge",
+  "description": "Drawable forms for the Elephanta, Kanheri and Jogeshwari caves and the stone elephant of Elephanta for 1600-1700, from the 1880-82 surveys and the period accounts they translate; merges the duplicate Bombaim manor record.",
+  "status": "reviewed",
+  "contributors": [
+    {
+      "name": "project creator",
+      "role": "project owner and historical reviewer"
+    },
+    {
+      "name": "Claude (Anthropic)",
+      "role": "AI-assisted rule design and generation; requires owner review"
+    }
+  ],
+  "created_at": "2026-12-11",
+  "represented_period": {
+    "valid_from": 1600,
+    "valid_to": 1700,
+    "label": "1600-1700",
+    "precision": "range"
+  },
+  "geographic_scope": {
+    "description": "Bombay island and Salsette",
+    "bbox_wgs84": [
+      72.77,
+      18.88,
+      73.02,
+      19.32
+    ]
+  },
+  "licence": {
+    "status": "Original structured interpretation released under CC BY 4.0",
+    "uri": "https://creativecommons.org/licenses/by/4.0/",
+    "redistribution_allowed": true
+  },
+  "files": [
+    {
+      "path": "sources.csv",
+      "role": "sources",
+      "format": "text/csv"
+    },
+    {
+      "path": "claims.csv",
+      "role": "claims",
+      "format": "text/csv"
+    },
+    {
+      "path": "states.csv",
+      "role": "other",
+      "format": "text/csv"
+    },
+    {
+      "path": "model_decisions.csv",
+      "role": "other",
+      "format": "text/csv"
+    },
+    {
+      "path": "features.geojson",
+      "role": "other",
+      "format": "application/geo+json"
+    },
+    {
+      "path": "feature_identities.csv",
+      "role": "other",
+      "format": "text/csv"
+    },
+    {
+      "path": "feature_aliases.csv",
+      "role": "other",
+      "format": "text/csv"
+    },
+    {
+      "path": "names.csv",
+      "role": "other",
+      "format": "text/csv"
+    },
+    {
+      "path": "README.md",
+      "role": "document",
+      "format": "text/markdown"
+    }
+  ],
+  "limitations": "Period accounts are used as summarised and translated in the 1882 Gazetteer, not from the originals. Kanheri's cave level is an estimate (summit 470 m). The stone elephant is placed at the Gharapuri village label (uncertainty 300 m). Jogeshwari has no account before 1760.",
+  "review_notes": "Reviewed by the project owner on 2026-12-11 and imported. No generated image was used as evidence.",
+  "updated_at": "2026-12-11"
+}

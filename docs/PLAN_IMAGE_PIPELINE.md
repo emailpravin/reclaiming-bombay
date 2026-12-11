@@ -266,8 +266,13 @@ L1 done (builder `apply_dated_landcover`, four palette classes); L2 package
   class-level envelopes (small town, village, koliwada); the 1640 snapshot
   draws 37 settlement areas instead of 7. The Malabar Hill 1640 pack is rebuilt
   (now shows Girgaon, Cavel and Bombay town).
-- **F2:** landmark forms (Elephanta, Kanheri and Jogeshwari caves; Garcia da
-  Orta's manor; Walkeshwar customs post). **F3:** drawable 1640 paths.
+- **F2, landmark forms:** done 2026-12-11. Package `landmark-forms-1640`
+  imported: Elephanta Great Cave, the stone elephant of Elephanta (new),
+  Kanheri and Jogeshwari caves drawn for 1600-1700 from the 1880-82 surveys and
+  the period accounts they translate; Garcia da Orta's manor merged into the
+  Bombaim manor. Not drawn: Haji Ali, Mumbadevi, Walkeshwar customs post. The
+  1640 snapshot draws 16 landmarks instead of 12.
+- **F3:** drawable 1640 paths.
   **F4:** period sources for 1640 (1639 Portuguese map of Salsette, Bocarro
   1635, Teixeira's revenue tables).
 - Land-use pass L3 (1954) deferred by the owner in favour of this work.
@@ -325,6 +330,10 @@ Step 7, never acted on mid-step.
   failing the gate with a message. (Found in Step 6, Santa Ana trial.)
 - The Santa Ana landing zone has no building heights in 1640-1674.
   (Found in Step 6.)
+- 1640 whole-map topology warnings: Bandra lookout tower, Land's End fort,
+  Mahim fort and Santa Ana points are not on 1640 dated dry land, and the
+  Girgaon, Manori and Walkeshwar envelopes are mostly off it: the 1640 base
+  shoreline or the points need checking. (Found in F2.)
 - Land use has no dated claims in any locality, so every view's middle and
   foreground bands need land-use research or an accepted warning.
   (Found in Step 2.)
