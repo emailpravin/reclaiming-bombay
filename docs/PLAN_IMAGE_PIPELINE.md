@@ -208,6 +208,13 @@ Chosen from the backlog below once the Saturday findings are in.
 
 ## Backlog (not started until Step 7 is done)
 
+- Bandra shore at the Mahim causeway, 1853-1878 (owner, 2026-12-10): add
+  the ground that is dry land both in the c.1850 Bandra package (to 1852)
+  and in the 1879 Bandra shore outline, valid 1853-1878, as
+  `strongly_inferred` (land at both ends, as with map-bracketed presence).
+  Done when the 1860 snapshot's whole-map topology audit passes. Better
+  evidence stays on the research list: the 1864 first edition of Chart
+  2621, or a dated 1853-1878 map that covers Bandra.
 - Broaden `validate_contribution.py`: states, decisions and features;
   links (claim to source, state to feature, evidence IDs to claims);
   `attributes_json` keys per render category; date ranges; status
@@ -242,9 +249,8 @@ Step 7, never acted on mid-step.
   needs 26. Decide at Step 6 whether the owner may accept by theme and band
   (for example all far-band land use) in one row. (Found in Step 3.)
 - (Resolved at Step 6) The Mahim causeway's Bandra end was off dated land
-  in 1879; fixed by the Bandra shore outline. Still open: nothing places the
-  Bandra shore in 1853-1878, so those snapshots report the causeway in
-  their whole-map audit.
+  in 1879; fixed by the Bandra shore outline. The 1853-1878 gap is now in
+  the Backlog (owner chose the inference option for after Saturday).
 - Land use has no dated claims in any locality, so every view's middle and
   foreground bands need land-use research or an accepted warning.
   (Found in Step 2.)
