@@ -41,6 +41,9 @@ Checkpoint date: 2026-12-10
 
 ## Resume here
 
+Active plan (2026-12-10): `docs/PLAN_IMAGE_PIPELINE.md`. Follow its steps in
+order; no new research packages until its Step 7 is done.
+
 Map-by-theme phase, in progress. Done: the 1812-16 survey
 (`dated-map-reading-1812-16`, reviewed 2026-12-09): 86 claims dated 1816 on
 existing features and 36 new labelled features (localities, landmarks, shore

@@ -1,0 +1,189 @@
+# Plan: image-ready views by Saturday 12 December 2026
+
+Owner: project owner. Executor: Claude (or Codex). Created 2026-12-10.
+Branch: `feat/regional-settlement-gazetteer` (pushed; never merge or push
+without the owner's instruction).
+
+## Goal
+
+The owner gets ChatGPT image credits back on Saturday 12 December. By then:
+
+- any view (place, direction, year) can be turned into a ready-to-paste
+  **view pack** by one command;
+- the pack says, per visible area, what is documented, what is plausible
+  and what ChatGPT would have to invent;
+- four packs are prepared and reviewed by the owner.
+
+Saturday is spent only on generating and judging images, not on building.
+
+## Rules for working on this plan
+
+1. **One step at a time, in order.** A step is done only when its
+   acceptance test passes and is recorded in the status table below.
+2. **One commit per step**, with the status table updated in the same commit.
+   Commit locally; push only when the owner says so.
+3. **No new research or data packages until Step 7 is finished.** Ideas,
+   map findings and research questions go into the Parking lot, not into the
+   current step.
+4. **Tests are written before the code they check**, and their expected
+   outcomes are written from the data as it is now, so the code cannot be
+   tuned to pass them.
+5. **Thresholds live in data files**, not in code (project rule: no
+   hard-coded places, viewpoints or ID lists).
+6. **Stop points** (marked STOP) need the owner's go-ahead before continuing.
+7. **Plan changes** need the owner's agreement and are logged at the bottom.
+8. **End of every session:** update the status table and the "Resume here"
+   line, so the next session (Claude or Codex) starts from the file, not
+   from memory.
+9. Existing project rules stay in force: generated images are never
+   evidence; trial builds go to `data/build/trial/` and `migration/` is
+   restored afterwards; every place in a view gets the MAKING_IMAGES.md §6
+   audit.
+
+## Steps
+
+### Step 1. Evidence in the scene manifest
+
+- **Change:** `scripts/42_camera_space_guardrails.py` copies each feature's
+  `evidence_class`, `confidence`, `evidence_ids` and, where present,
+  `form_evidence` into every camera target, settlement and linear feature
+  in the manifest. New gate check: "every in-frame feature carries an
+  evidence class".
+- **Acceptance test** (`tests/test_manifest_evidence.py`): a view from Mount
+  Mary toward Mahim in 1850 lists an evidence class for every in-frame
+  feature; the bridged village envelopes show `plausible`;
+  `validate_scene_migration.py` still passes.
+- Status: not started.
+
+### Step 2. Research audit for each view (MAKING_IMAGES.md §6)
+
+- **Change:** new `scripts/audit_view_coverage.py`. It takes the view's
+  visible ground samples from the manifest's rays, sorts them into distance
+  bands (foreground, middle, far, horizon), intersects them with the
+  localities in `data/build/research_coverage.gpkg`, and looks up the
+  coverage level for the view's period. Each band requires different themes
+  (foreground: land use, structures, paths, vegetation; middle: settlement
+  texture, land use, landmarks; far: settlement pattern, large structures;
+  horizon: terrain and skyline construction). Band distances and required
+  themes live in `config/view_audit_rules.csv`.
+- **Output:** `view_research_audit.json` with `pass`, `warning` or
+  `research_required` per locality, band and theme, plus the claim IDs
+  behind each result.
+- **Acceptance test** (`tests/test_view_audit.py`): expected outcomes are
+  written first from the current coverage data for Mount Mary to Mahim 1850
+  and Malabar Hill across Back Bay 1879. "Not registered" must never become
+  "did not exist".
+- Status: not started.
+
+### Step 3. Gate and output record (§9 and "Required output record")
+
+- **Change:** the gate also reads the research audit: `research_required`
+  in a visually significant band fails the gate unless the owner accepts a
+  warning in writing (recorded in the pack). The pack gets a
+  `render-record.json` with every field MAKING_IMAGES.md requires: request,
+  camera, snapshot identifier and checksum, git commit of the model,
+  audit, spatial tests, manifest, plates and masks, exact prompt, and empty
+  fields for the unlocked render checksum, locked output and human review.
+- **Acceptance test:** a record missing any required field fails; a view
+  with an unaccepted `research_required` band is marked not ready.
+- Status: not started.
+
+### Step 4. Natural-surface plate (§8.2)
+
+- **Change:** render the land cover already sampled in the rays (class,
+  canopy height, density) as its own pixel-aligned plate and mask set.
+- **Acceptance test:** the plate's dry-land pixels match the geometry
+  plate's dry-land mask exactly; every land-cover class in view appears in
+  the legend file.
+- Status: not started.
+
+### Step 5. One command per view
+
+- **Change:** new `scripts/make_view.py --at <place or lat,lon> --toward
+  <place or bearing> --year <year> [--fov 60]`. Places resolve from model
+  features and localities (no hard-coded list). It builds the year's
+  snapshot if missing (restoring `migration/` afterwards), runs the
+  guardrails, the audit and the gate, and writes
+  `outputs/views/<view-id>/` with the plates, masks, manifest, audit,
+  record, and a `PASTE_INTO_CHATGPT.md` holding the exact prompt and the
+  list of files to upload.
+- **Acceptance test:** the command runs end to end for the four views in
+  Step 6; rerunning it gives identical manifests, audits and plates.
+- Status: not started.
+
+### Step 6. Saturday view packs — STOP for owner review
+
+Build four packs with `make_view.py`:
+
+| View | Why |
+|---|---|
+| Mount Mary toward Mahim, 1850 | Baseline: matches the existing reference in `examples/mount-mary-mahim-1850` |
+| Malabar Hill across Back Bay, 1879 | Tests the 1879 coastline and the town edge |
+| Sewri Fort over the harbour, 1932 | Tests the 1932 reclamation and docks |
+| Ghatkopar, 1850 | Tests open country and the bridged village envelopes |
+
+- **Deliverable:** each pack's audit summary in plain words: what is
+  documented, what is plausible, what ChatGPT would invent.
+- **STOP:** the owner reviews the four packs before Saturday.
+- Status: not started.
+
+### Step 7. Saturday: generate and judge (owner)
+
+- The owner pastes each pack into ChatGPT. For each image, record in the
+  pack's `render-record.json`: the unlocked render, then the geometry-locked
+  result, and the owner's review (horizon, shoreline, landmarks, settlement
+  density, forbidden later features, quality).
+- **Deliverable:** a short findings note: where ChatGPT followed the plates,
+  where it invented, and which gaps hurt most.
+- Status: not started.
+
+### After Step 7 (ordered by what Saturday shows)
+
+Chosen from the backlog below once the Saturday findings are in.
+
+## Backlog (not started until Step 7 is done)
+
+- Broaden `validate_contribution.py`: states, decisions and features;
+  links (claim to source, state to feature, evidence IDs to claims);
+  `attributes_json` keys per render category; date ranges; status
+  vocabulary; ID collisions across packages.
+- GitHub Actions: validate every package and run fixture-based tests.
+- Round and simplify the coastline GeoJSON (changes reviewed files: owner
+  approval needed).
+- Move thresholds in `build_dated_shorelines.py` and
+  `build_bridged_settlement_envelopes.py` into their package CSVs; map-keyed
+  IDs for new shoreline packages; cache the modern-water raster.
+- Checksum check of raw scans used by traced coastlines.
+- Rename snapshot layers `surface_1640` and `landcover_1640` to `surface`
+  and `landcover` (touches guardrails, tests, validators).
+- Split `build_model` into stages; treat the pilot as an ordinary package.
+- One `rebuild_all` script in dependency order.
+- Research: town form (Bombay town, Byculla, Girgaon, Kamathipura), form of
+  the 19 bridged landmarks, north Salsette coastline and settlements, dated
+  land cover. Priority set by Saturday's findings.
+
+## Parking lot
+
+New ideas and findings that come up while working. Each is reviewed after
+Step 7, never acted on mid-step.
+
+- (empty)
+
+## Status
+
+| Step | Status | Commit | Date |
+|---|---|---|---|
+| 0. Push branch | done | `c6c8660` on `origin/feat/regional-settlement-gazetteer` | 2026-12-10 |
+| 1. Evidence in manifest | not started | | |
+| 2. Research audit | not started | | |
+| 3. Gate and record | not started | | |
+| 4. Natural-surface plate | not started | | |
+| 5. One command per view | not started | | |
+| 6. View packs (STOP) | not started | | |
+| 7. Saturday test | not started | | |
+
+**Resume here:** Step 1.
+
+## Plan changes
+
+- 2026-12-10: plan created.
