@@ -143,7 +143,16 @@ Saturday is spent only on generating and judging images, not on building.
   list of files to upload.
 - **Acceptance test:** the command runs end to end for the four views in
   Step 6; rerunning it gives identical manifests, audits and plates.
-- Status: not started.
+- Status: done 2026-12-10. `tests/test_make_view.py`: byte-identical rerun,
+  pack contents, camera centred on the target, ambiguous names refused,
+  coordinates and bearings accepted. Name rule settled while testing: a
+  feature wins over the modern locality of the same name; a name shared by
+  several places, exactly or as "<name> (locality)", is refused with the
+  candidates (the refusal test uses "Dongri", the owner's example, after a
+  bare "Dongri" was found to resolve silently to Dongri (Uttan) through an
+  alias). All four Step 6 packs built in `outputs/views/` (building the 1879
+  and 1932 snapshots; `migration/` restored); every gate is NOT READY until
+  the owner accepts or researches the gaps.
 
 ### Step 6. Saturday view packs — STOP for owner review
 
@@ -210,6 +219,13 @@ Step 7, never acted on mid-step.
 - Acceptances are one row per locality, band and theme: Mount Mary 1850
   needs 26. Decide at Step 6 whether the owner may accept by theme and band
   (for example all far-band land use) in one row. (Found in Step 3.)
+- 1879 snapshot: the plan-space topology check fails because the Mahim end
+  of the Mahim causeway is 108 m from dated dry land, probably the 1879
+  coastline trace near the causeway landing (within its ~96 m fit error).
+  It fails the Malabar Hill 1879 view's geometric gate although that view
+  does not face Mahim. Decide at Step 6: fix the trace locally, or make the
+  topology check consider only features in or near the frame.
+  (Found in Step 5.)
 - Land use has no dated claims in any locality, so every view's middle and
   foreground bands need land-use research or an accepted warning.
   (Found in Step 2.)
@@ -223,11 +239,11 @@ Step 7, never acted on mid-step.
 | 2. Research audit | done | Step 2 commit (see git log) | 2026-12-10 |
 | 3. Gate and record | done | Step 3 commit (see git log) | 2026-12-10 |
 | 4. Natural-surface plate | done | Step 4 commit (see git log) | 2026-12-10 |
-| 5. One command per view | not started | | |
+| 5. One command per view | done | Step 5 commit (see git log) | 2026-12-10 |
 | 6. View packs (STOP) | not started | | |
 | 7. Saturday test | not started | | |
 
-**Resume here:** Step 5.
+**Resume here:** Step 6 (packs are built; owner review is the stop point).
 
 ## Plan changes
 
@@ -235,3 +251,5 @@ Step 7, never acted on mid-step.
 - 2026-12-10: Step 2 second test view moved to 1850 (no 1879 snapshot is
   built; building one in a test overwrites tracked `migration/` files).
   Step 4 acceptance test refined to cover tidal ground.
+- 2026-12-10: Step 5 ambiguity test uses "Dongri" instead of "Mahim"
+  ("Mahim" names one feature; "Dongri" names two places).
