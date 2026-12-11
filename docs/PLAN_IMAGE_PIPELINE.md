@@ -168,7 +168,17 @@ Build four packs with `make_view.py`:
 - **Deliverable:** each pack's audit summary in plain words: what is
   documented, what is plausible, what ChatGPT would invent.
 - **STOP:** the owner reviews the four packs before Saturday.
-- Status: in progress.
+- Status: done 2026-12-10 (owner decisions A-F). Saturday set, all READY
+  (gate `warning`, every research gap accepted in writing for its own view):
+  `mount-mary-mahim-1850` (17), `santa-ana-from-creek-1675` (4),
+  `malabar-hill-brow-across-back-bay-1640` (29),
+  `ghatkopar-to-trombay-hill-1850` (21). Skipped (D): Sewri Fort 1932, whose
+  1932 Port Trust land has railways but no docks or warehouses in the model.
+  Not used: Malabar Hill 1879 (town across the bay unresearched). Kept for
+  Saturday (F): audit thresholds and one acceptance row per locality, band
+  and theme; review after Step 7. Imported (A): `bandra-1675-gap-research`
+  (Thornton's 1685 chart at the Bandra landing; 1660s Bandra evidence
+  located), which closed 3 of Santa Ana's gaps.
   - Mount Mary to Mahim 1850 reviewed 2026-12-10. Owner decisions: frames
     are 2:1 landscape (`make_view.py --aspect-ratio`, new default; the 4:5
     portrait default left half the frame sky); the research gaps are
@@ -287,10 +297,10 @@ Step 7, never acted on mid-step.
 | 3. Gate and record | done | Step 3 commit (see git log) | 2026-12-10 |
 | 4. Natural-surface plate | done | Step 4 commit (see git log) | 2026-12-10 |
 | 5. One command per view | done | Step 5 commit (see git log) | 2026-12-10 |
-| 6. View packs (STOP) | in progress | Mount Mary reviewed (see git log) | 2026-12-10 |
+| 6. View packs (STOP) | done | see git log | 2026-12-10 |
 | 7. Saturday test | not started | | |
 
-**Resume here:** Step 6: Malabar Hill camera choice and gaps (1879, 1640); then Sewri Fort 1932, Ghatkopar 1850 (Mount Mary 1850 is ready).
+**Resume here:** Step 7, Saturday 12 December: the owner pastes the four READY packs in `outputs/views/` into ChatGPT and records the results.
 
 ## Plan changes
 
@@ -305,4 +315,7 @@ Step 7, never acted on mid-step.
   the 1879 coastline package; topology checks scoped per view with a
   whole-map audit at snapshot build.
 - 2026-12-10 (owner): rule 3 lifted for Santa Ana form research (new
-  Santa Ana close-up view).
+  Santa Ana close-up view), then for the Santa Ana view's research gaps
+  (Thornton 1685 chart downloaded with the owner's permission).
+- 2026-12-10 (owner): open water counts only toward coast evidence in the
+  audit; Saturday set fixed by decisions A-F.

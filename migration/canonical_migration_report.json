@@ -140,20 +140,24 @@
     "canonical_catalog": {
       "counts": {
         "source": 114,
-        "feature": 379,
+        "feature": 380,
         "feature_external_id": 445,
         "feature_state": 534,
-        "claim": 1028,
-        "claim_source": 1048,
-        "model_decision": 257,
+        "claim": 1032,
+        "claim_source": 1052,
+        "model_decision": 258,
         "geometry_registry": 445
       },
       "expected_external_id_count": 445,
-      "expected_claim_count": 1028,
+      "expected_claim_count": 1032,
       "additional_contributions": {
         "bandra-1640-1700-deep-research": {
           "features": 0,
           "claims": 35
+        },
+        "bandra-1675-gap-research": {
+          "features": 0,
+          "claims": 4
         },
         "bridged-settlement-envelopes": {
           "features": 15,

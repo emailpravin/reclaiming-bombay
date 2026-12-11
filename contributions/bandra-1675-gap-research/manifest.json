@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0",
+  "contribution_id": "bandra-1675-gap-research",
+  "title": "Bandra 1661-1700: evidence for the Santa Ana view's research gaps",
+  "description": "Reads Thornton's 1685 chart at the Bandra landing and credits existing 1660s Bandora agriculture and house evidence to Bandra, for the Santa Ana 1675 view's research audit.",
+  "status": "reviewed",
+  "contributors": [
+    {
+      "name": "project creator",
+      "role": "project owner and historical reviewer"
+    },
+    {
+      "name": "Claude (Anthropic)",
+      "role": "AI-assisted rule design and generation; requires owner review"
+    }
+  ],
+  "created_at": "2026-12-10",
+  "represented_period": {
+    "valid_from": 1661,
+    "valid_to": 1700,
+    "label": "1661-1700",
+    "precision": "range"
+  },
+  "geographic_scope": {
+    "description": "Santa Ana site at the Bandra landing",
+    "bbox_wgs84": [
+      72.836,
+      19.05,
+      72.843,
+      19.055
+    ]
+  },
+  "licence": {
+    "status": "Original structured interpretation released under CC BY 4.0; the drawing reproduction is not redistributed",
+    "uri": "https://creativecommons.org/licenses/by/4.0/",
+    "redistribution_allowed": true
+  },
+  "files": [
+    {
+      "path": "claims.csv",
+      "role": "claims",
+      "format": "text/csv"
+    },
+    {
+      "path": "feature_identities.csv",
+      "role": "other",
+      "format": "text/csv"
+    },
+    {
+      "path": "model_decisions.csv",
+      "role": "other",
+      "format": "text/csv"
+    },
+    {
+      "path": "README.md",
+      "role": "document",
+      "format": "text/markdown"
+    }
+  ],
+  "limitations": "Thornton's chart is a small-scale navigation chart: its symbols are conventional, it shows no land use or paths on the Bandra side, and two labels near the creek ('Caiman', 'Colaij') are unidentified. The agriculture evidence is regional (Salsette, Bandora) and is credited to Bandra as a whole.",
+  "review_notes": "Reviewed by the project owner on 2026-12-10 and imported. No generated image was used as evidence.",
+  "updated_at": "2026-12-10"
+}

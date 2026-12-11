@@ -1,0 +1,4 @@
+feature_id,modern_name,area,historical_area,part_of,point_records,notes
+landcover:bandra-agriculture,Bandra agriculture,"Bandra West, Bandra East",Bandora (Salsette),,,"Area added so the 1660s agriculture claims (BANDRA-C011 to C013, BM028) are credited to Bandra, treated as one broad area (owner rule)."
+architecture:bandra-domestic-roofs,Bandra houses and roofs,"Bandra West, Bandra East",Bandora (Salsette),,,Area added so the Fryer and Manucci house claims are credited to Bandra.
+shore:bandra-creek-landing,Bandra creek bank at the Santa Ana landing,Bandra West,Bandora (Salsette),,,"New: the Bandra bank of the creek at the landing, as sounded on Thornton's 1685 chart."
