@@ -43,7 +43,7 @@ THEMES = [  # (theme id, label, feature_id prefixes)
     ("settlements", "Settlements", ("settlement", "settlement-zone")),
     ("landmarks", "Landmarks and heritage", ("landmark", "architecture")),
     ("transport", "Transport", ("route",)),
-    ("coast_water", "Coast and water", ("shore", "water", "surface-zone", "surface-exception", "landscape")),
+    ("coast_water", "Coast and water", ("shore", "shoreline", "water", "surface-zone", "surface-exception", "landscape")),
     ("land_use", "Land use and livelihood", ("landcover", "cultivation", "activity")),
     ("geology_terrain", "Geology, soils and terrain", ("substrate", "soil-association", "soil-map", "hill")),
 ]
@@ -308,6 +308,8 @@ def build(args):
         args.bridged[year] = len(bridged)
         for fid in sorted(set(live.feature_id) - bridged):
             theme = theme_of(fid)
+            if theme == "other":
+                continue  # no coverage theme for this ID prefix; never fatal
             for loc in sorted(feat_locs.get(fid, [])):
                 c = cov[(cov.locality_id == loc) & (cov.theme == theme) & (cov.period == pid)].iloc[0]
                 if c.coverage_rank < LEVELS.index("single_source"):

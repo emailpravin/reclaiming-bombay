@@ -6,7 +6,9 @@ ground seen in every pixel, sorts it into distance bands and modern localities,
 and looks up the research coverage of each locality for the view's period.
 
 For each locality and band the visible share of the frame, or of its width,
-decides whether the area is visually significant; each band's required themes are scored from the
+decides whether the area is visually significant. Open water (sea, bay, creek)
+counts only toward coast_water; settlements, land use, paths and landmarks are
+judged on the land the area shows; each band's required themes are scored from the
 coverage level by the rules in config/view_audit_rules.csv:
 
   pass               coverage at or above the band's pass level
@@ -43,6 +45,7 @@ COVERAGE = ROOT / "data" / "build" / "research_coverage.gpkg"
 RULES = ROOT / "config" / "view_audit_rules.csv"
 GEOD = Geod(ellps="WGS84")
 RESULT_ORDER = ["pass", "warning", "research_required"]
+OPEN_WATER_MASKS = ("permanent_water", "river_or_creek")
 NOTE = ("research_required means the model has no adequate evidence for that area at "
         "this visual scale; it does not mean the place or feature did not exist.")
 
@@ -67,7 +70,7 @@ def worst(results) -> str:
     return max(results, key=RESULT_ORDER.index) if results else "pass"
 
 
-def ground_points(manifest: dict, distance: np.ndarray, step: int):
+def ground_points(manifest: dict, distance: np.ndarray, water: np.ndarray, step: int):
     """Longitude, latitude and distance of the ground seen in sampled pixels."""
     view = manifest["viewpoint"]
     height, width = distance.shape
@@ -75,6 +78,7 @@ def ground_points(manifest: dict, distance: np.ndarray, step: int):
     ys, xs = np.mgrid[step // 2:height:step, step // 2:width:step]
     d = distance[ys, xs].astype(float)
     ground = d > 0
+    water_at = water[ys, xs][ground]
     offsets = np.degrees(np.arctan((xs[ground] + 0.5 - width / 2.0) / focal))
     bearings = (float(view["bearing_true_deg"]) + offsets) % 360.0
     n = int(ground.sum())
@@ -82,7 +86,7 @@ def ground_points(manifest: dict, distance: np.ndarray, step: int):
         np.full(n, float(view["longitude"])), np.full(n, float(view["latitude"])), bearings, d[ground]
     )
     total_samples = ys.size
-    return lon, lat, d[ground], xs[ground], total_samples, xs.shape[1]
+    return lon, lat, d[ground], xs[ground], water_at, total_samples, xs.shape[1]
 
 
 def main() -> int:
@@ -98,6 +102,13 @@ def main() -> int:
     manifest = json.loads(manifest_path.read_text())
     distance_path = next(view_dir.glob("*_geometry_masks/ground_distance_m.png"))
     distance = np.asarray(Image.open(distance_path))
+    # Open water (sea, bay, creek) counts only toward coast_water; land themes
+    # are judged on the land an area shows (owner decision 2026-12-10).
+    water = np.zeros(distance.shape, dtype=bool)
+    for name in OPEN_WATER_MASKS:
+        mask_path = distance_path.with_name(f"{name}.png")
+        if mask_path.exists():
+            water |= np.asarray(Image.open(mask_path)) > 0
     view_id = manifest["viewpoint"]["viewpoint_id"]
     year = int(manifest["snapshot_year"])
 
@@ -109,9 +120,9 @@ def main() -> int:
     coverage = coverage[coverage.period == period]
     cell = {(r.locality, r.theme): r for r in coverage.itertuples()}
 
-    lon, lat, dist, column, total, columns = ground_points(manifest, distance, args.pixel_step)
+    lon, lat, dist, column, is_water, total, columns = ground_points(manifest, distance, water, args.pixel_step)
     points = gpd.GeoDataFrame(
-        {"distance_m": dist, "column": column}, geometry=gpd.points_from_xy(lon, lat), crs=4326
+        {"distance_m": dist, "column": column, "water": is_water}, geometry=gpd.points_from_xy(lon, lat), crs=4326
     ).to_crs(localities.crs)
     joined = gpd.sjoin(points, localities[["locality", "geometry"]], how="left", predicate="within")
     joined = joined[~joined.index.duplicated(keep="first")]
@@ -128,11 +139,25 @@ def main() -> int:
         for locality, rows in in_band.dropna(subset=["locality"]).groupby("locality"):
             share = len(rows) / total
             width_share = rows.column.nunique() / columns
+            land = rows[~rows.water]
+
             # Visually significant by area, or by width: a distant area is a
             # thin strip but can span much of the view.
-            significant = share >= float(rule["min_frame_share"]) or width_share >= float(rule["min_width_share"])
+            def is_significant(part):
+                return (len(part) / total >= float(rule["min_frame_share"])
+                        or part.column.nunique() / columns >= float(rule["min_width_share"]))
+
+            significant_all = is_significant(rows)
+            land_significant = is_significant(land) if len(land) else False
+            area_themes = [t for t in themes if t != "coast_water" and land_significant]
+            # The rules file alone decides which themes a band needs; open water
+            # can only bring in coast_water, and only where the band asks for it.
+            if significant_all and "coast_water" in themes:
+                area_themes.append("coast_water")
+            significant = bool(area_themes)
             theme_results = {}
-            for theme in themes:
+            # An area too small to count lists only coast_water if it shows water.
+            for theme in area_themes or (["coast_water"] if rows.water.any() and "coast_water" in themes else []):
                 record = cell.get((locality, theme))
                 level = record.coverage_level if record is not None else "none"
                 rank = levels.index(level)
@@ -153,6 +178,9 @@ def main() -> int:
                 "distance_m": [round(float(rows.distance_m.min())), round(float(rows.distance_m.max()))],
                 "frame_share": round(share, 6),
                 "width_share": round(width_share, 4),
+                "land_share": round(len(land) / total, 6),
+                "water_share": round((len(rows) - len(land)) / total, 6),
+                "land_significant": bool(land_significant),
                 "significant": bool(significant),
                 "scale_note": rule["scale_note"],
                 "themes": theme_results,

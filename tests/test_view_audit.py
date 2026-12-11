@@ -10,6 +10,8 @@ Expected outcomes were written from the coverage data before the audit code
   in the foreground: settlements pass, land use research_required.
 - Malabar Hill across Back Bay: Malabar Hill is in the foreground; its land use
   and transport are research_required (no claims).
+Open water (owner decision 2026-12-10): sea, bay and creek count only toward
+coast_water; land themes are judged on the land an area shows.
 And invariants for every view:
 - every theme result equals the rules applied to the locality's coverage level,
   re-read here independently;
@@ -99,7 +101,9 @@ class ViewAuditTests(unittest.TestCase):
             self.assertEqual(audit["period"], "p4_1850_1899")
             for item in audit["areas"]:
                 rule = self.rules[item["band"]]
-                self.assertEqual(set(item["themes"]), set(rule["required_themes"].split(";")))
+                # Land themes appear only for land an area shows; no theme outside
+                # the band's rule is added (owner decision 2026-12-10).
+                self.assertTrue(set(item["themes"]) <= set(rule["required_themes"].split(";")))
                 for theme, result in item["themes"].items():
                     level = self.levels.get((item["locality"], theme, "p4_1850_1899"), "none")
                     rank = LEVELS.index(level)
@@ -118,6 +122,16 @@ class ViewAuditTests(unittest.TestCase):
             self.assertAlmostEqual(frame["sky_share"] + frame["ground_share"], 1.0, places=6)
             areas = sum(a["frame_share"] for a in audit["areas"]) + frame["outside_localities_share"]
             self.assertAlmostEqual(areas, frame["ground_share"], places=6)
+
+    def test_open_water_never_asks_for_land_evidence(self) -> None:
+        land_themes = {"settlements", "land_use", "transport", "landmarks"}
+        for audit in self.audits.values():
+            for item in audit["areas"]:
+                with self.subTest(locality=item["locality"], band=item["band"]):
+                    self.assertIn("land_share", item)
+                    self.assertIn("water_share", item)
+                    if not item["land_significant"]:
+                        self.assertFalse(set(item["themes"]) & land_themes)
 
     def test_status_and_wording(self) -> None:
         for audit in self.audits.values():
