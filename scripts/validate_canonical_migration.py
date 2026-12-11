@@ -78,6 +78,48 @@ def row_signatures(frame: gpd.GeoDataFrame) -> Counter[str]:
     return signatures
 
 
+OVERRIDE_PREFIXES = {"surface_1640": ("surface_id", "OVERRIDE-"), "landcover_1640": ("cover_id", "COVER-")}
+
+
+def same_value(a, b):
+    """Equal, or equal as numbers: appending override rows can store a numeric column as text."""
+    if a == b:
+        return True
+    try:
+        return float(a) == float(b)
+    except (TypeError, ValueError):
+        return False
+
+
+def base_matches_outside_overrides(source, copied, id_column, prefix, tolerance_m2=0.01):
+    """Dated overrides may cut the 1640 base; every other base row must keep its
+    attributes, and its geometry must equal the source minus the overrides."""
+    is_override = copied[id_column].astype(str).str.startswith(prefix)
+    overrides = copied.loc[is_override]
+    base = copied.loc[~is_override].set_index(id_column)
+    cut = overrides.geometry.union_all() if len(overrides) else None
+    attribute_columns = [c for c in source.columns if c not in {"geometry", "fid", id_column}]
+    changed, missing = [], []
+    for _, row in source.iterrows():
+        key = row[id_column]
+        expected = row.geometry.difference(cut) if cut is not None else row.geometry
+        if key not in base.index:
+            if expected.area > tolerance_m2:
+                missing.append(key)
+            continue
+        got = base.loc[key]
+        same_attributes = all(same_value(normalized_value(row[c]), normalized_value(got[c])) for c in attribute_columns)
+        same_geometry = got.geometry.symmetric_difference(expected).area <= tolerance_m2
+        if not (same_attributes and same_geometry):
+            changed.append(key)
+    extra = sorted(set(base.index) - set(source[id_column]))
+    details = {
+        "override_rows": int(is_override.sum()),
+        "changed_ids": changed, "missing_ids": missing, "extra_ids": extra,
+    }
+    return not (changed or missing or extra), details
+
+
 def check(condition: bool, name: str, details: dict[str, Any], failures: list[str]) -> None:
     details["passed"] = bool(condition)
     if not condition:
@@ -139,22 +181,33 @@ def main() -> int:
     for layer in ENVIRONMENT_LAYERS:
         source = read_layer(STAGE1, layer)
         copied = read_layer(snapshot, layer)
-        same_columns = [column for column in source.columns if column != "fid"] == [
-            column for column in copied.columns if column != "fid"
-        ]
-        same_rows = row_signatures(source) == row_signatures(copied)
         same_crs = source.crs == copied.crs
-        details = {
-            "source_count": len(source),
-            "snapshot_count": len(copied),
-            "same_columns": same_columns,
-            "same_rows_and_geometry": same_rows,
-            "same_crs": same_crs,
-        }
-        check(
-            len(source) == len(copied) and same_columns and same_rows and same_crs,
-            f"environment_layer:{layer}", details, failures,
+        override_key = OVERRIDE_PREFIXES.get(layer)
+        has_overrides = override_key is not None and override_key[0] in copied.columns and (
+            copied[override_key[0]].astype(str).str.startswith(override_key[1]).any()
         )
+        if has_overrides:
+            # A dated surface correction valid in 1640 cuts the base; check the
+            # rest of the base is the pilot's, row by row.
+            ok, details = base_matches_outside_overrides(source, copied, *override_key)
+            details.update({"source_count": len(source), "snapshot_count": len(copied), "same_crs": same_crs})
+            check(ok and same_crs, f"environment_layer:{layer}", details, failures)
+        else:
+            same_columns = [column for column in source.columns if column != "fid"] == [
+                column for column in copied.columns if column != "fid"
+            ]
+            same_rows = row_signatures(source) == row_signatures(copied)
+            details = {
+                "source_count": len(source),
+                "snapshot_count": len(copied),
+                "same_columns": same_columns,
+                "same_rows_and_geometry": same_rows,
+                "same_crs": same_crs,
+            }
+            check(
+                len(source) == len(copied) and same_columns and same_rows and same_crs,
+                f"environment_layer:{layer}", details, failures,
+            )
         environment_results[layer] = details
     report["checks"]["environmental_compatibility"] = environment_results
 

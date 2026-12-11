@@ -57,10 +57,12 @@
     },
     "environmental_compatibility": {
       "surface_1640": {
+        "override_rows": 5,
+        "changed_ids": [],
+        "missing_ids": [],
+        "extra_ids": [],
         "source_count": 2672,
-        "snapshot_count": 2672,
-        "same_columns": true,
-        "same_rows_and_geometry": true,
+        "snapshot_count": 2677,
         "same_crs": true,
         "passed": true
       },
@@ -139,17 +141,17 @@
     },
     "canonical_catalog": {
       "counts": {
-        "source": 123,
-        "feature": 386,
-        "feature_external_id": 482,
-        "feature_state": 583,
-        "claim": 1073,
-        "claim_source": 1093,
-        "model_decision": 267,
-        "geometry_registry": 482
+        "source": 128,
+        "feature": 391,
+        "feature_external_id": 487,
+        "feature_state": 591,
+        "claim": 1102,
+        "claim_source": 1122,
+        "model_decision": 271,
+        "geometry_registry": 487
       },
-      "expected_external_id_count": 482,
-      "expected_claim_count": 1073,
+      "expected_external_id_count": 487,
+      "expected_claim_count": 1102,
       "additional_contributions": {
         "bandra-1640-1700-deep-research": {
           "features": 0,
@@ -158,6 +160,14 @@
         "bandra-1675-gap-research": {
           "features": 0,
           "claims": 4
+        },
+        "bandra-evidence-1640": {
+          "features": 0,
+          "claims": 26
+        },
+        "bandra-shore-1640": {
+          "features": 5,
+          "claims": 3
         },
         "bridged-settlement-envelopes": {
           "features": 15,
@@ -285,7 +295,7 @@
       "layer_counts": {
         "historical_feature_points": 59,
         "historical_feature_lines": 7,
-        "historical_feature_polygons": 38
+        "historical_feature_polygons": 43
       },
       "excluded_absent_feature_count": 8,
       "absent_features_in_snapshot": [],

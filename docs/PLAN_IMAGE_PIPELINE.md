@@ -304,6 +304,27 @@ L1 done (builder `apply_dated_landcover`, four palette classes); L2 package
     at 4.4 km and the pack is still READY.
   - Not done: re-dating the RSG concordance leads from Annex I's column
     legend, which needs checking against the page image.
+- **Bandra 1640 (owner, 2026-12-11, "no need to keep asking permissions"):**
+  - **`bandra-shore-1640`**, made by the new
+    `scripts/build_documented_dry_sites.py`, puts dry ground under the
+    Castella de Aguada, the upper lookout tower and Mahim fort, along the
+    Bandra basalt shore that is land today outside modern fill, and adds a
+    platform joining Santa Ana to the Bandra shore (1600-1852). The 1640 and
+    1675 landmark topology warnings at Bandra are cleared.
+  - The pilot's Santa Ana correction (BM_SF01) had never applied, because it
+    used `surface_class` instead of `surface_override_class`.
+  - `validate_canonical_migration.py` now allows dated corrections in 1640
+    and checks every other base row against the pilot.
+  - **`bandra-evidence-1640`:**
+    - Teixeira's annex, read from the page images: Pali and Chimbai were
+      leased in 1554-71 and appear in the 1727-30 Tombo.
+    - The 1882 Thana Gazetteer: Bandra's ten villages, Jesuit farms c.1620,
+      St Andrew's 1575, St Anne c.1620, Mount Mary and the Agoada c.1640,
+      Bandra Point rocks, and a hill of about 150 ft.
+    - The 1932 shore symbols agree with the 1640 shore types.
+    - Pali is upgraded to strongly inferred.
+    - The bases of the Castella (0 to 4.9 m) and Mahim fort (-1 to 7.7 m)
+      are corrected.
 - Next for 1640: the follow-ups listed in the Backlog.
 - Land-use pass L3 (1954) deferred by the owner in favour of this work.
 
@@ -380,13 +401,22 @@ Step 7, never acted on mid-step.
   failing the gate with a message. (Found in Step 6, Santa Ana trial.)
 - The Santa Ana landing zone has no building heights in 1640-1674.
   (Found in Step 6.)
-- 1640 whole-map topology warnings: Bandra lookout tower, Land's End fort,
+- 1640 whole-map topology warnings: (Bandra part resolved 2026-12-11 by
+  `bandra-shore-1640`) Bandra lookout tower, Land's End fort,
   Mahim fort and Santa Ana points are not on 1640 dated dry land, and the
   Girgaon, Manori and Walkeshwar envelopes are mostly off it: the 1640 base
   shoreline or the points need checking. (Found in F2.)
 - Bombaim manor proxy point is 190 m from the 1640 shore, but Bocarro and Teixeira put
   the gun platform against the house: either the proxy (Bombay Castle compound) or the
   1640 shore there is misplaced. (Found 2026-12-11.)
+- Bandra hill: the 1882 Gazetteer gives about 150 ft (46 m); the terrain
+  model's highest point on the hill is 32 m. It also calls the western slope
+  rocky and rather bare, where the 1640 base has palms, some rice and
+  woodland. Neither is applied on one approximate source; check with a
+  second height source (OSM `ele`, a survey sheet). (Found 2026-12-11.)
+- Bandra villages first recorded in 1882 (Khar, Waroda, Kantwadi, Mala,
+  Sherly-Rajan, Naupada) have no 1600-1700 record; Kantwadi has no
+  feature. Ranwar and Danda have only the 1727-30 Tombo. (Found 2026-12-11.)
 - (Partly resolved 2026-12-11: the 1932 land-use import cut localities with no
   1900-1954 land-use evidence from 138 to 74; earlier years still have none)
   Land use has no dated claims in any locality, so every view's middle and
@@ -428,3 +458,6 @@ Step 7, never acted on mid-step.
 - 2026-12-11 (owner): 1640 foundation F1-F4 and the Teixeira follow-ups
   done; the plan updated with F4's follow-ups, the missing code-review item,
   and two Parking-lot items marked resolved.
+- 2026-12-11 (owner): Bandra 1640 shoreline, villages, land use, shore and
+  terrain checks done without stopping for review ("no need to keep asking
+  permissions").

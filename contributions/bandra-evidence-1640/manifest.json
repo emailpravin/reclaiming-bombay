@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "contribution_id": "bandra-evidence-1640",
+  "title": "Bandra 1640: villages, land use, shore and terrain checks",
+  "description": "Dated village evidence for Bandra from Teixeira's annexes (1554-1730) and the 1882 Thana Gazetteer; land-use, shore and terrain evidence; Pali's 1640 presence upgraded; the Castella and Mahim fort bases corrected to dry ground.",
+  "status": "reviewed",
+  "contributors": [
+    {
+      "name": "project creator",
+      "role": "project owner and historical reviewer"
+    },
+    {
+      "name": "Claude (Anthropic)",
+      "role": "AI-assisted rule design and generation; requires owner review"
+    }
+  ],
+  "created_at": "2026-12-11",
+  "represented_period": {
+    "valid_from": 1516,
+    "valid_to": 1882,
+    "label": "1516-1882",
+    "precision": "range"
+  },
+  "geographic_scope": {
+    "description": "Bandra west coast and the Mahim creek mouth",
+    "bbox_wgs84": [
+      72.81,
+      19.034,
+      72.842,
+      19.075
+    ]
+  },
+  "licence": {
+    "status": "Original structured interpretation released under CC BY 4.0",
+    "uri": "https://creativecommons.org/licenses/by/4.0/",
+    "redistribution_allowed": true
+  },
+  "files": [
+    {
+      "path": "sources.csv",
+      "role": "sources",
+      "format": "text/csv"
+    },
+    {
+      "path": "claims.csv",
+      "role": "claims",
+      "format": "text/csv"
+    },
+    {
+      "path": "states.csv",
+      "role": "other",
+      "format": "text/csv"
+    },
+    {
+      "path": "model_decisions.csv",
+      "role": "other",
+      "format": "text/csv"
+    },
+    {
+      "path": "README.md",
+      "role": "document",
+      "format": "text/markdown"
+    }
+  ],
+  "limitations": "The Gazetteer describes 1882 Bandra; its villages are not dated earlier. Bandra hill's height differs from the terrain model by about 14 m and is recorded, not applied.",
+  "review_notes": "Owner instruction 2026-12-11: proceed and import without asking. No generated image was used as evidence.",
+  "updated_at": "2026-12-11"
+}
