@@ -330,6 +330,13 @@ L1 done (builder `apply_dated_landcover`, four palette classes); L2 package
   F1 envelope to the OSM Girgaon centre (uncertainty 400 m). The envelope is
   90% on 1640 dry land. The Malabar Hill 1640 pack was rebuilt and is still
   READY.
+- **Walkeshwar and Manori (owner, 2026-12-11):** same package.
+  - Walkeshwar's point was about 600 m out to sea; it now sits between the
+    Banganga tank and the temple.
+  - Manori's circle fell in the creek mouth, which the 1640 base draws
+    wider; it now sits on the nearest 1640 dry land, moved inland by its
+    radius.
+  - The 1640 and 1675 whole-map topology audits now pass with no warnings.
 - Next for 1640: the follow-ups listed in the Backlog.
 - Land-use pass L3 (1954) deferred by the owner in favour of this work.
 
@@ -408,8 +415,9 @@ Step 7, never acted on mid-step.
   (Found in Step 6.)
 - 1640 whole-map topology warnings: (Bandra part resolved 2026-12-11 by
   `bandra-shore-1640`; Girgaon resolved 2026-12-11 by
-  `settlement-location-corrections`: its point was in Back Bay; Manori and
-  Walkeshwar remain) Bandra lookout tower, Land's End fort,
+  `settlement-location-corrections`: its point was in Back Bay; Walkeshwar
+  (point at sea) and Manori (creek mouth drawn wider) resolved the same day;
+  the 1640 and 1675 whole-map audits now pass) Bandra lookout tower, Land's End fort,
   Mahim fort and Santa Ana points are not on 1640 dated dry land, and the
   Girgaon, Manori and Walkeshwar envelopes are mostly off it: the 1640 base
   shoreline or the points need checking. (Found in F2.)

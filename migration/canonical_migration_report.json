@@ -141,17 +141,17 @@
     },
     "canonical_catalog": {
       "counts": {
-        "source": 130,
+        "source": 132,
         "feature": 391,
-        "feature_external_id": 489,
+        "feature_external_id": 493,
         "feature_state": 591,
-        "claim": 1104,
-        "claim_source": 1124,
-        "model_decision": 272,
-        "geometry_registry": 489
+        "claim": 1107,
+        "claim_source": 1127,
+        "model_decision": 274,
+        "geometry_registry": 493
       },
-      "expected_external_id_count": 489,
-      "expected_claim_count": 1104,
+      "expected_external_id_count": 493,
+      "expected_claim_count": 1107,
       "additional_contributions": {
         "bandra-1640-1700-deep-research": {
           "features": 0,
@@ -274,8 +274,8 @@
           "claims": 0
         },
         "settlement-location-corrections": {
-          "features": 2,
-          "claims": 2
+          "features": 6,
+          "claims": 5
         },
         "settlement-presence-review": {
           "features": 0,

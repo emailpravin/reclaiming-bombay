@@ -1,14 +1,14 @@
 {
   "model_build": {
     "model": "data/build/historical_model.gpkg",
-    "sources": 130,
+    "sources": 132,
     "features": 391,
     "feature_states": 591,
-    "claims": 1104,
-    "model_decisions": 272,
+    "claims": 1107,
+    "model_decisions": 274,
     "geometry_counts": {
-      "point": 397,
-      "polygon": 73,
+      "point": 399,
+      "polygon": 75,
       "line": 19
     },
     "evidence_vector_layers": {
@@ -27,7 +27,7 @@
       "render_linear_features": 6,
       "benchmark_viewpoints": 3,
       "evidence_foundational-geology-soils_03": 332,
-      "snapshot_topology_audit": "warning"
+      "snapshot_topology_audit": "pass"
     },
     "environmental_layers": [
       "surface_1640",
