@@ -11,6 +11,7 @@ import argparse
 import csv
 import hashlib
 import json
+import sys
 import math
 import re
 import shutil
@@ -947,6 +948,16 @@ def build_model(output: Path) -> dict[str, Any]:
     }
 
 
+def whole_map_topology_audit(surface, landmarks, settlements, linear_features) -> dict[str, Any]:
+    """The camera compiler's plan-space topology check, over the whole snapshot."""
+    import importlib.util
+
+    spec = importlib.util.spec_from_file_location("camera_space_guardrails", ROOT / "scripts" / "42_camera_space_guardrails.py")
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module.plan_space_topology_audit(surface, landmarks, settlements, linear_features)
+
+
 def build_snapshot(model: Path, output: Path, year: int) -> dict[str, Any]:
     output.parent.mkdir(parents=True, exist_ok=True)
     temp_output = output.with_name(output.stem + ".tmp.gpkg")
@@ -1254,6 +1265,23 @@ def build_snapshot(model: Path, output: Path, year: int) -> dict[str, Any]:
         frame.to_file(temp_output, layer=layer_name, driver="GPKG", engine="pyogrio")
         output_layers[layer_name] = len(frame)
 
+    # Whole-map plan-space topology audit, run once per snapshot with the same
+    # check each view uses on its own scope. Failures are printed and stored;
+    # each view's gate reports them.
+    topology = whole_map_topology_audit(
+        environmental_frames["surface_1640"], render_landmarks, render_settlements, render_linear
+    )
+    if topology["status"] != "pass":
+        print(f"WARNING: {year} snapshot whole-map topology audit: {topology['status']}: "
+              + "; ".join(topology["failures"] + topology["warnings"]), file=sys.stderr)
+    topology_rows = [("summary", None, topology["status"], json.dumps({
+        "failures": topology["failures"], "warnings": topology["warnings"]}))]
+    topology_rows += [("constructed_embankment", c["feature_id"], c["result"], json.dumps(c)) for c in topology["route_checks"]]
+    topology_rows += [("landmark_on_dry_land", c["feature_id"], "pass" if c["on_dated_dry_land"] else "warning", json.dumps(c))
+                      for c in topology["landmark_checks"]]
+    topology_rows += [("settlement_dry_land", c["feature_id"], c["result"], json.dumps(c)) for c in topology["settlement_checks"]]
+    output_layers["snapshot_topology_audit"] = topology["status"]
+
     # Copy canonical non-spatial tables into the dated exchange snapshot.
     core_tables = [
         "contribution", "source", "feature", "feature_external_id",
@@ -1267,6 +1295,8 @@ def build_snapshot(model: Path, output: Path, year: int) -> dict[str, Any]:
             database.execute(f'CREATE TABLE "{table}" AS SELECT * FROM model."{table}"')
         database.execute("CREATE TABLE snapshot_metadata (snapshot_year INTEGER NOT NULL, model_version TEXT NOT NULL)")
         database.execute("INSERT INTO snapshot_metadata VALUES (?, ?)", (year, MODEL_VERSION))
+        database.execute("CREATE TABLE snapshot_topology_audit (check_type TEXT NOT NULL, feature_id TEXT, result TEXT NOT NULL, detail TEXT)")
+        database.executemany("INSERT INTO snapshot_topology_audit VALUES (?, ?, ?, ?)", topology_rows)
         database.commit()
     temp_output.replace(output)
     return {

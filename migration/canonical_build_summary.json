@@ -26,7 +26,8 @@
       "render_settlements": 7,
       "render_linear_features": 0,
       "benchmark_viewpoints": 3,
-      "evidence_foundational-geology-soils_03": 332
+      "evidence_foundational-geology-soils_03": 332,
+      "snapshot_topology_audit": "pass"
     },
     "environmental_layers": [
       "surface_1640",

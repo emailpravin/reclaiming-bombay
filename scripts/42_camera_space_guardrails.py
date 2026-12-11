@@ -448,6 +448,30 @@ def plan_space_topology_audit(
     }
 
 
+VIEW_SCOPE_MARGIN_DEG = 10.0
+VIEW_SCOPE_NEAR_RADIUS_M = 1000.0
+
+
+def view_scope_polygon(vp: dict, margin_deg: float = VIEW_SCOPE_MARGIN_DEG,
+                       near_radius_m: float = VIEW_SCOPE_NEAR_RADIUS_M):
+    """Ground a view can show: its field of view widened by a margin, out to
+    the maximum distance, plus a disc round the camera."""
+    from shapely.geometry import Polygon as ShapelyPolygon
+
+    origin = vp["origin"]
+    radius = float(vp["max_distance_km"]) * 1000.0
+    half = float(vp["fov"]) / 2.0 + margin_deg
+    bearings = np.linspace(vp["bearing"] - half, vp["bearing"] + half, 64)
+    arc = [(origin.x + radius * math.sin(math.radians(b)), origin.y + radius * math.cos(math.radians(b))) for b in bearings]
+    return ShapelyPolygon([(origin.x, origin.y), *arc]).union(origin.buffer(near_radius_m))
+
+
+def features_in_scope(frame: gpd.GeoDataFrame, scope) -> gpd.GeoDataFrame:
+    if frame.empty:
+        return frame
+    return frame.loc[frame.geometry.intersects(scope)]
+
+
 def screen_zone(offset: float, fov: float) -> str:
     third = fov / 6.0
     if offset < -third:
@@ -2346,9 +2370,6 @@ def main() -> None:
     # Those are not shorelines. Measure water-edge relationships against the
     # boundary of the dated wet/intertidal surface instead.
     shoreline = dated_water_edge(surface)
-    plan_topology_audit = plan_space_topology_audit(
-        surface, landmarks, settlements, linear_features
-    )
     landmass_components = derived_landmass_components(dry_land)
     landmass_labels = {
         int(row.component_code): row.component_id for _, row in landmass_components.iterrows()
@@ -2392,6 +2413,19 @@ def main() -> None:
         viewpoints = load_viewpoints(args, saved, ds)
         for vp in viewpoints:
             vp["snapshot_year"] = args.year
+            # Per-view topology: only features this view can show. The whole
+            # map is audited when the snapshot is built (snapshot_topology_audit)
+            # and reported by the view gate.
+            scope = view_scope_polygon(vp)
+            scoped = [features_in_scope(frame, scope) for frame in (landmarks, settlements, linear_features)]
+            plan_topology_audit = plan_space_topology_audit(surface, *scoped)
+            plan_topology_audit["scope"] = {
+                "rule": "features within the field of view widened by the margin, out to the maximum distance, or within the near radius of the camera",
+                "margin_deg": VIEW_SCOPE_MARGIN_DEG,
+                "near_radius_m": VIEW_SCOPE_NEAR_RADIUS_M,
+                "features_checked": int(sum(len(frame) for frame in scoped)),
+                "features_outside_scope": int(len(landmarks) + len(settlements) + len(linear_features) - sum(len(frame) for frame in scoped)),
+            }
             contract, projection = build_contract(
                 vp, ds, terrain, surface_grid, cover_grid, landmass_grid, landmass_components, surface_labels, cover_labels,
                 landmass_labels, landmass_metadata,

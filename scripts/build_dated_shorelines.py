@@ -136,9 +136,14 @@ def traced_polygon(row: dict, package: Path):
     design = np.column_stack([np.ones(len(px)), px])
     cx = np.linalg.lstsq(design, en[:, 0], rcond=None)[0]
     cy = np.linalg.lstsq(design, en[:, 1], rcond=None)[0]
-    vertices = [(float(v["px"]), float(v["py"])) for v in csv.DictReader((package / row["trace"]).open())]
-    ring = [(cx @ [1, x, y], cy @ [1, x, y]) for x, y in vertices]
-    return Polygon(ring).buffer(0), rasterio.crs.CRS.from_epsg(32643)
+    from shapely.ops import unary_union
+
+    # One or more traced outlines (";"-separated files), each closed, unioned.
+    rings = []
+    for trace in [t.strip() for t in row["trace"].split(";") if t.strip()]:
+        vertices = [(float(v["px"]), float(v["py"])) for v in csv.DictReader((package / trace).open())]
+        rings.append(Polygon([(cx @ [1, x, y], cy @ [1, x, y]) for x, y in vertices]).buffer(0))
+    return unary_union(rings), rasterio.crs.CRS.from_epsg(32643)
 
 
 def extract(row: dict, masks: gpd.GeoDataFrame, base: gpd.GeoDataFrame, package: Path = PACKAGE):

@@ -112,6 +112,25 @@ def snapshot_info(manifest: dict) -> tuple[dict, list[dict]]:
     return {"path": rel(path), "sha256": sha256(path), "snapshot_year": year, "model_version": model_version}, contributions
 
 
+def map_wide_topology_check(manifest: dict) -> dict:
+    """Whole-snapshot topology, stored when the snapshot was built. Problems
+    outside this view's own scope are a warning, never a failure: they belong
+    to other views of the same year."""
+    path = Path(manifest["data_source"])
+    path = path if path.is_absolute() else ROOT / path
+    name = "map-wide topology (whole snapshot, beyond this view's own check)"
+    with sqlite3.connect(path) as database:
+        exists = database.execute(
+            "SELECT 1 FROM sqlite_master WHERE type = 'table' AND name = 'snapshot_topology_audit'").fetchone()
+        if not exists:
+            return {"check": name, "result": "warning", "detail": "snapshot built before this check; rebuild it"}
+        rows = database.execute("SELECT check_type, feature_id, result FROM snapshot_topology_audit").fetchall()
+    summary = next(r[2] for r in rows if r[0] == "summary")
+    problems = [{"check_type": t, "feature_id": f, "result": r} for t, f, r in rows if t != "summary" and r != "pass"]
+    return {"check": name, "result": "pass" if summary == "pass" else "warning",
+            "snapshot_status": summary, "problems": problems}
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--view-dir", type=Path)
@@ -180,6 +199,7 @@ def main() -> int:
          "result": "pass",
          "method": "by construction, not re-tested here: render layers hold only states valid in the snapshot year (build_canonical_model.py state selection)"},
     ]
+    checks.append(map_wide_topology_check(manifest))
     results = [c["result"] for c in checks]
     status = "fail" if "fail" in results else ("warning" if "warning" in results else "pass")
     snapshot, contributions = snapshot_info(manifest)
