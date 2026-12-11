@@ -102,7 +102,14 @@ Saturday is spent only on generating and judging images, not on building.
   fields for the unlocked render checksum, locked output and human review.
 - **Acceptance test:** a record missing any required field fails; a view
   with an unaccepted `research_required` band is marked not ready.
-- Status: not started.
+- Status: done 2026-12-10. `scripts/view_gate_record.py` writes
+  `<view-id>_render_record.json` with the gate inside it. Owner acceptances
+  live in `config/view_acceptances/<view-id>.csv` (format in that folder's
+  README); rows without a name or reason are ignored and reported. The
+  "later features excluded" check is recorded as true by construction (the
+  snapshot holds only states valid in its year), not re-tested. First result:
+  Mount Mary to Mahim 1850 fails only on research coverage, with 26
+  unaccepted items.
 
 ### Step 4. Natural-surface plate (§8.2)
 
@@ -189,6 +196,9 @@ Step 7, never acted on mid-step.
   island-wide shoreline would credit only one cell. (Found in Step 2.)
 - The guardrails already write a `natural_surface_control.png`; Step 4 must
   first check what it contains before building anything. (Found in Step 2.)
+- Acceptances are one row per locality, band and theme: Mount Mary 1850
+  needs 26. Decide at Step 6 whether the owner may accept by theme and band
+  (for example all far-band land use) in one row. (Found in Step 3.)
 - Land use has no dated claims in any locality, so every view's middle and
   foreground bands need land-use research or an accepted warning.
   (Found in Step 2.)
@@ -200,13 +210,13 @@ Step 7, never acted on mid-step.
 | 0. Push branch | done | `c6c8660` on `origin/feat/regional-settlement-gazetteer` | 2026-12-10 |
 | 1. Evidence in manifest | done | Step 1 commit (see git log) | 2026-12-10 |
 | 2. Research audit | done | Step 2 commit (see git log) | 2026-12-10 |
-| 3. Gate and record | not started | | |
+| 3. Gate and record | done | Step 3 commit (see git log) | 2026-12-10 |
 | 4. Natural-surface plate | not started | | |
 | 5. One command per view | not started | | |
 | 6. View packs (STOP) | not started | | |
 | 7. Saturday test | not started | | |
 
-**Resume here:** Step 3.
+**Resume here:** Step 4.
 
 ## Plan changes
 
