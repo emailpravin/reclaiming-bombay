@@ -3,9 +3,9 @@
     "model": "data/build/historical_model.gpkg",
     "sources": 116,
     "features": 385,
-    "feature_states": 575,
+    "feature_states": 581,
     "claims": 1049,
-    "model_decisions": 262,
+    "model_decisions": 263,
     "geometry_counts": {
       "point": 395,
       "polygon": 67,
@@ -24,7 +24,7 @@
       "historical_feature_polygons": 38,
       "render_landmarks": 16,
       "render_settlements": 37,
-      "render_linear_features": 0,
+      "render_linear_features": 6,
       "benchmark_viewpoints": 3,
       "evidence_foundational-geology-soils_03": 332,
       "snapshot_topology_audit": "warning"

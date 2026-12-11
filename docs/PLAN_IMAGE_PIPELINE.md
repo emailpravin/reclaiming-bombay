@@ -272,8 +272,15 @@ L1 done (builder `apply_dated_landcover`, four palette classes); L2 package
   the period accounts they translate; Garcia da Orta's manor merged into the
   Bombaim manor. Not drawn: Haji Ali, Mumbadevi, Walkeshwar customs post. The
   1640 snapshot draws 16 landmarks instead of 12.
-- **F3:** drawable 1640 paths.
-  **F4:** period sources for 1640 (1639 Portuguese map of Salsette, Bocarro
+- **F3, drawable paths:** done 2026-12-11. Package `route-forms-1640`
+  imported: the six Bandra pilot land routes drawn as earth tracks for
+  1600-1700 (Land's End-Mount Mary garrison track 2 m, strongly inferred; five
+  field and shore paths 1.5 m, plausible). The Bandra-Mahim ferry is not drawn
+  as a line. The 1640 and 1675 snapshots draw 6 paths instead of none. The
+  Santa Ana 1675 pack is rebuilt (five paths in view; still READY). From Mount
+  Mary the garrison track runs beside the camera and reads as a broad
+  foreground band.
+- **F4:** period sources for 1640 (1639 Portuguese map of Salsette, Bocarro
   1635, Teixeira's revenue tables).
 - Land-use pass L3 (1954) deferred by the owner in favour of this work.
 
@@ -351,7 +358,7 @@ Step 7, never acted on mid-step.
 | 6. View packs (STOP) | done | see git log | 2026-12-10 |
 | 7. Saturday test | not started | | |
 
-**Resume here:** Step 7, Saturday 12 December: the owner pastes the four READY packs in `outputs/views/` into ChatGPT and records the results.
+**Resume here:** Step 7, Saturday 12 December: the owner pastes the four READY packs in `outputs/views/` into ChatGPT and records the results. Foundation work: F1-F3 done; F4 (period sources for 1640) next.
 
 ## Plan changes
 

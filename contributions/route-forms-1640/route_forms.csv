@@ -1,0 +1,8 @@
+feature_id,form,reason
+route:lands-end-mount-mary-garrison-path,garrison_track,Pilot route BM_RT01 (strongly inferred): path between the fort and the chapel; traces recorded later (BM027)
+route:mount-mary-st-andrew-path,field_path,Pilot route BM_RT02 (plausible): schematic connection
+route:pali-ranwar-st-andrew-field-path,field_path,Pilot route BM_RT05 (plausible): schematic connection
+route:santa-ana-pali-agricultural-route,field_path,Pilot route BM_RT06 (plausible): schematic connection
+route:st-andrew-chimbai-chuim-shore-path,shore_path,Pilot route BM_RT03 (plausible): schematic connection
+route:st-andrew-santa-ana-route,field_path,Pilot route BM_RT04 (plausible): schematic connection
+route:bandra-mahim-ferry,not_drawn,Ferry crossing (strongly inferred; 1665 and 1681 records): boats and crossing are described in the landing zone; a line on the water would read as a causeway
