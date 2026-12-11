@@ -259,6 +259,19 @@ L1 done (builder `apply_dated_landcover`, four palette classes); L2 package
 `dated-land-use-1932` reviewed and imported 2026-12-11 (localities with no
 1900-1954 land-use evidence: 138 to 74). Next: L3 (1954 built-up extent).
 
+## 1640 foundation (owner, 2026-12-11)
+
+- **F1, drawable 1600-1700 settlements:** done 2026-12-11. Package
+  `settlement-forms-1640` imported: 30 point-only settlements drawn as
+  class-level envelopes (small town, village, koliwada); the 1640 snapshot
+  draws 37 settlement areas instead of 7. The Malabar Hill 1640 pack is rebuilt
+  (now shows Girgaon, Cavel and Bombay town).
+- **F2:** landmark forms (Elephanta, Kanheri and Jogeshwari caves; Garcia da
+  Orta's manor; Walkeshwar customs post). **F3:** drawable 1640 paths.
+  **F4:** period sources for 1640 (1639 Portuguese map of Salsette, Bocarro
+  1635, Teixeira's revenue tables).
+- Land-use pass L3 (1954) deferred by the owner in favour of this work.
+
 ## Backlog (not started until Step 7 is done)
 
 - Bandra shore at the Mahim causeway, 1853-1878 (owner, 2026-12-10): add

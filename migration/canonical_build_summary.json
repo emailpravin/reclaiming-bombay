@@ -3,12 +3,12 @@
     "model": "data/build/historical_model.gpkg",
     "sources": 114,
     "features": 385,
-    "feature_states": 539,
+    "feature_states": 571,
     "claims": 1037,
-    "model_decisions": 259,
+    "model_decisions": 260,
     "geometry_counts": {
       "point": 394,
-      "polygon": 37,
+      "polygon": 67,
       "line": 19
     },
     "evidence_vector_layers": {
@@ -21,13 +21,13 @@
     "layers": {
       "historical_feature_points": 58,
       "historical_feature_lines": 7,
-      "historical_feature_polygons": 8,
+      "historical_feature_polygons": 38,
       "render_landmarks": 12,
-      "render_settlements": 7,
+      "render_settlements": 37,
       "render_linear_features": 0,
       "benchmark_viewpoints": 3,
       "evidence_foundational-geology-soils_03": 332,
-      "snapshot_topology_audit": "pass"
+      "snapshot_topology_audit": "warning"
     },
     "environmental_layers": [
       "surface_1640",

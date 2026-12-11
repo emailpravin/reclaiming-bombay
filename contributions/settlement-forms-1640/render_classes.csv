@@ -1,0 +1,35 @@
+feature_id,render_class,reason
+settlement:bombay-town,small_town,Small Portuguese administrative and trading town (Back Bay package)
+settlement:mahim,small_town,District seat with revenue from 1535
+settlement:cavel-koli-hamlet,koliwada,Christian Koli hamlet (Back Bay package)
+settlement:worli,koliwada,Koli fishing village on the Worli headland
+settlement:colaba,koliwada,Koli fishing island
+settlement:danda,koliwada,Koli fishing village on the Danda shore
+settlement:dongri-south-mumbai,koliwada,Koli settlement at Dongri
+settlement:mahul,koliwada,"Shore village (Maula, 1548)"
+settlement:manori,koliwada,Fishing island village
+settlement:airoli,village,Village present in the Portuguese period (settlement-presence-review or Back Bay package)
+settlement:anik,village,Village present in the Portuguese period (settlement-presence-review or Back Bay package)
+settlement:bhandup,village,Village present in the Portuguese period (settlement-presence-review or Back Bay package)
+settlement:charkop,village,Village present in the Portuguese period (settlement-presence-review or Back Bay package)
+settlement:chembur,village,Village present in the Portuguese period (settlement-presence-review or Back Bay package)
+settlement:chena,village,Village present in the Portuguese period (settlement-presence-review or Back Bay package)
+settlement:deonar,village,Village present in the Portuguese period (settlement-presence-review or Back Bay package)
+settlement:girgaon,village,Village present in the Portuguese period (settlement-presence-review or Back Bay package)
+settlement:kurla,village,Village present in the Portuguese period (settlement-presence-review or Back Bay package)
+settlement:marol,village,Village present in the Portuguese period (settlement-presence-review or Back Bay package)
+settlement:matunga,village,Village present in the Portuguese period (settlement-presence-review or Back Bay package)
+settlement:mazagaon,village,Village present in the Portuguese period (settlement-presence-review or Back Bay package)
+settlement:naigaon,village,Village present in the Portuguese period (settlement-presence-review or Back Bay package)
+settlement:parel,village,Village present in the Portuguese period (settlement-presence-review or Back Bay package)
+settlement:sahar,village,Village present in the Portuguese period (settlement-presence-review or Back Bay package)
+settlement:sewri,village,Village present in the Portuguese period (settlement-presence-review or Back Bay package)
+settlement:sion,village,Village present in the Portuguese period (settlement-presence-review or Back Bay package)
+settlement:tunga,village,Village present in the Portuguese period (settlement-presence-review or Back Bay package)
+settlement:vikhroli,village,Village present in the Portuguese period (settlement-presence-review or Back Bay package)
+settlement:wadala,village,Village present in the Portuguese period (settlement-presence-review or Back Bay package)
+settlement:walkeshwar,village,Village present in the Portuguese period (settlement-presence-review or Back Bay package)
+settlement:chuim,covered,Already drawn by its own 1640 zone
+settlement:pali,covered,Already drawn by its own 1640 zone
+settlement:ranwar,covered,Already drawn by its own 1640 zone
+settlement:chimbai,covered,Within the St Andrew-Chimbai zone
