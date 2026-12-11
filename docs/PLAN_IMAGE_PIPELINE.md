@@ -176,8 +176,10 @@ Build four packs with `make_view.py`:
     Claude on the owner's instruction in
     `config/view_acceptances/mount-mary-mahim-1850.csv` (22 rows). At 2:1
     the audit gives 24 gaps: Bandra East moved from the middle to the far
-    band, and its two far-band rows (settlements, landmarks) await the
-    owner's decision. Gate: NOT READY until then.
+    band; the owner accepted its two far-band rows for this view only
+    (24 rows). Gate: READY (warning).
+  - Acceptances apply only to the view they are written for; the same place
+    in another view needs its own decision (owner, 2026-12-10).
   - Malabar Hill 1879, Sewri Fort 1932, Ghatkopar 1850: not yet reviewed;
     rebuild each at 2:1 at its review.
 
@@ -254,7 +256,7 @@ Step 7, never acted on mid-step.
 | 6. View packs (STOP) | in progress | Mount Mary reviewed (see git log) | 2026-12-10 |
 | 7. Saturday test | not started | | |
 
-**Resume here:** Step 6: owner decision on Bandra East far-band rows for Mount Mary; then review Malabar Hill 1879, Sewri Fort 1932, Ghatkopar 1850.
+**Resume here:** Step 6: review Malabar Hill 1879, Sewri Fort 1932, Ghatkopar 1850 (Mount Mary 1850 is ready).
 
 ## Plan changes
 
