@@ -14,6 +14,13 @@ Updated on 11 December:
 - section 5.13 covers the final Saturday packs, what is passed to ChatGPT, and
   where the packs are in git.
 
+Updated on 12 December:
+- section 11 lists the work done after the eighth push: the local Flux test,
+  the timeline maps and site key, the two videos, and the model gaps they
+  showed;
+- the four Saturday packs were re-checked: all READY, snapshots current, and
+  unchanged. Their prompts are the ones to use.
+
 This file is kept in two places with the same content:
 `/Users/pravin/projects/bombay_handoff_for_chatgpt_2026-12-10.md` and the
 repository copy `docs/HANDOFF_FOR_CHATGPT.md`.
@@ -994,3 +1001,72 @@ repository; these generated the package files and did the map work.
   manifest.
 - Every place in a view needs the §6 research audit, and a generated image is
   never evidence.
+
+## 11. Updates after the eighth push (11 December evening to 12 December)
+
+Nothing in the model, the packages or the packs changed. All of the work
+below is outside the repository and was made from the dated snapshots. None
+of it is evidence.
+
+### 11.1 Saturday packs: confirmed ready, unchanged
+
+| Pack | Gaps accepted | Camera height |
+|---|---|---|
+| `mount-mary-mahim-1850` | 14 | 33.71 m |
+| `santa-ana-from-creek-1675` | none open | 1.65 m (boat) |
+| `malabar-hill-brow-across-back-bay-1640` | 28 | 48.29 m |
+| `ghatkopar-to-trombay-hill-1850` | 21 | 14.15 m |
+
+- Use each pack's `PASTE_INTO_CHATGPT.md` as it stands, in
+  `outputs/views/<pack>/`.
+- After the test, commit the owner's `render_record.json` results before any
+  rebuild, so a rebuild cannot overwrite them.
+- `outputs/views/mount-mary-mahim-1640/` is a local test pack. Its gate fails;
+  it is not for ChatGPT and is not in git.
+
+### 11.2 Local image model (Flux): tried and shelved
+
+- Flux dev (quantised) was run locally in ComfyUI, with a depth LoRA, using
+  the depth and plate images from a view pack.
+- Views tried: Mount Mary to Mahim 1640, then a layered version (downhill,
+  rice fields, villages, the Bandra shore, the creek, Mahim).
+- **Result:** poor. It got the coastline, the distances and the buildings
+  wrong, added modern boats, and drew a church that looked American. The owner
+  judged it far below ChatGPT.
+- **Decision:** ChatGPT stays the image maker. The packs and their prompts are
+  kept as they are.
+- The tools stay at `/Users/pravin/projects/comfyui/bombay_tools/`. They are
+  not part of the project.
+
+### 11.3 Timeline maps and site key
+
+- In `/Users/pravin/projects/bombay_maps/`:
+  - top-down maps of terrain, soil and cultivation for 1550 and 1650;
+  - numbered maps for 1550, 1650, 1750, 1850 and 1950, an overview, and a site
+    key of 91 numbered sites (`timeline/bombay_sites_key.{png,csv,md}`).
+- The maps are illustrations from the snapshots, not new evidence.
+
+### 11.4 Videos (illustrative, not evidence)
+
+- **Bombay 1550-1950:** a 54-second top-down animation of the islands being
+  joined and settlements growing (`bombay_maps/video/bombay_1550_1950.mp4`).
+  It ends at 1950 because there is no land use for 1954.
+- **Bandra 1550-1950 drone shot:** a 64-second, 1920x1080 Blender render
+  (`bombay_maps/bandra3d/bandra_1550_1950.mp4`).
+  - It shows Bandra fort, Mount Mary, St Andrew's, Santa Ana built and
+    destroyed, Mahim across the creek, and the Mahim causeway being built.
+  - The owner asked for it to be "quasi historical". Terrain and shore come
+    from the snapshots; houses, trees and timings are illustrative.
+  - Known faults: sun glare in some shots, mangrove patches, and the model
+    edge faintly visible.
+- **Route:** a data-driven 3D render gets the geography right; an AI model
+  would be used only for the finish. This is a proposal, not planned work.
+
+### 11.5 Model gaps the maps and videos showed (added to open items)
+
+- **Bombay town** has no settlement area between 1700 and 1932.
+- **`settlement:bandra`** has no point.
+- **Land cover** is the same from 1500 to 1816, because it comes from one
+  rule-based reconstruction.
+- **1750** has little evidence.
+
