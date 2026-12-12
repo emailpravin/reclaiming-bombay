@@ -1,0 +1,87 @@
+{
+  "plate": "outputs/views/santa-ana-from-creek-1675/santa-ana-from-creek-1675_natural_surface_control.png",
+  "palette_file": "config/natural_surface_palette.csv",
+  "rule": "land cover painted on dry and tidal ground; water and sky as in the geometry plate; colours encode class, not final appearance",
+  "classes_not_in_palette": [],
+  "ground_without_cover_share": 0.0,
+  "entries": [
+    {
+      "kind": "land_cover",
+      "class": "coconut_palmyra_grove",
+      "colour": "#4f7f3a",
+      "meaning": "coconut and palmyra palm groves (oarts)",
+      "in_palette": true,
+      "frame_share": 9.9e-05,
+      "canopy_mean_m": 14.0,
+      "canopy_max_m": 25.0,
+      "vegetation_density": "medium",
+      "porosity": "broken"
+    },
+    {
+      "kind": "land_cover",
+      "class": "mangrove",
+      "colour": "#1f4f45",
+      "meaning": "mangrove on tidal ground",
+      "in_palette": true,
+      "frame_share": 0.001907,
+      "canopy_mean_m": 6.0,
+      "canopy_max_m": 12.0,
+      "vegetation_density": "high",
+      "porosity": "dense"
+    },
+    {
+      "kind": "land_cover",
+      "class": "orchard_or_village_garden",
+      "colour": "#7aa04f",
+      "meaning": "orchards and village gardens round settlements",
+      "in_palette": true,
+      "frame_share": 0.00018,
+      "canopy_mean_m": 10.0,
+      "canopy_max_m": 25.0,
+      "vegetation_density": "medium",
+      "porosity": "broken"
+    },
+    {
+      "kind": "land_cover",
+      "class": "rice_field",
+      "colour": "#c3d36b",
+      "meaning": "bunded rice fields (green in the monsoon, stubble in the dry season)",
+      "in_palette": true,
+      "frame_share": 0.000122,
+      "canopy_mean_m": 0.8,
+      "canopy_max_m": 1.2,
+      "vegetation_density": "seasonal",
+      "porosity": "open"
+    },
+    {
+      "kind": "land_cover",
+      "class": "salt_marsh",
+      "colour": "#8fae8a",
+      "meaning": "salt marsh on the upper tidal ground",
+      "in_palette": true,
+      "frame_share": 0.000377,
+      "canopy_mean_m": 0.4,
+      "canopy_max_m": 1.2,
+      "vegetation_density": "medium",
+      "porosity": "open"
+    },
+    {
+      "kind": "surface",
+      "class": "sky",
+      "colour": "#dce6e8",
+      "frame_share": 0.468362
+    },
+    {
+      "kind": "surface",
+      "class": "permanent_water",
+      "colour": "#588c9b",
+      "frame_share": 0.523558
+    },
+    {
+      "kind": "surface",
+      "class": "river_or_creek",
+      "colour": "#76a5ae",
+      "frame_share": 0.005394
+    }
+  ]
+}

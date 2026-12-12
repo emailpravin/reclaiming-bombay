@@ -1,0 +1,886 @@
+{
+  "record_version": "1.0",
+  "view_id": "malabar-hill-brow-across-back-bay-1640",
+  "request": "Malabar Hill, east brow near Hanging Gardens, across Back Bay toward Chowpatty and the Fort, 1640",
+  "camera": {
+    "longitude": 72.80593,
+    "latitude": 18.95612,
+    "bearing_true_deg": 116.8,
+    "horizontal_fov_deg": 60.0,
+    "pitch_deg": 0.0,
+    "eye_height_m": 1.65,
+    "observer_elevation_m": 48.29,
+    "snapshot_year": 1640,
+    "output_aspect_ratio": "2:1 panoramic landscape",
+    "projection_model": "rectilinear"
+  },
+  "dated_snapshot": {
+    "path": "data/build/snapshots/bombay_1640.gpkg",
+    "sha256": "b67416489acab25177843f7015c805c5a241663d5fad38fd8b3c4fa6b6430755",
+    "snapshot_year": 1640,
+    "model_version": "migration-0.1"
+  },
+  "source_and_model_versions": {
+    "git_commit": "fa0fd68bcf7e2d708d8af53a32df7fcfaeebc795",
+    "git_branch": "feat/regional-settlement-gazetteer",
+    "uncommitted_changes": false,
+    "contributions": [
+      {
+        "contribution_id": "bandra-1640-1700-deep-research",
+        "status": "accepted"
+      },
+      {
+        "contribution_id": "bandra-1675-gap-research",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "bandra-evidence-1640",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "bandra-hill-terrain",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "bandra-shore-1640",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "bridged-settlement-envelopes",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "dated-land-use-1932",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "dated-map-reading-1812-16",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "dated-map-reading-1879",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "dated-map-reading-1933",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "dated-map-reading-1954",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "dated-map-reading-salsette-c1810",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "dated-map-transport-links",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "dated-shorelines",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "dated-shorelines-1816",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "dated-shorelines-1879",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "foundational-geology-soils",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "heritage-candidate-sites",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "historical-map-spine",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "initial-bombay-1640-pilot",
+        "status": "validated"
+      },
+      {
+        "contribution_id": "landmark-forms-1640",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "landmark-location-corrections",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "mahim-causeway-era-c1850",
+        "status": "accepted"
+      },
+      {
+        "contribution_id": "manor-constraints-1640",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "manor-gun-platform-1634",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "map-bracketed-presence",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "marine-drive-back-bay-1640-1700",
+        "status": "accepted"
+      },
+      {
+        "contribution_id": "period-sources-1640",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "regional-settlement-gazetteer",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "route-forms-1640",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "santa-ana-form-1675",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "settlement-forms-1640",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "settlement-location-corrections",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "settlement-presence-review",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "teixeira-bacaim-1600-1665",
+        "status": "reviewed"
+      }
+    ]
+  },
+  "research_audit": {
+    "path": "outputs/views/malabar-hill-brow-across-back-bay-1640/malabar-hill-brow-across-back-bay-1640_view_research_audit.json",
+    "sha256": "c2a0356bbeea1f1249056b3863f725122129f3077daf821d3d232a703a8abfe5",
+    "status": "research_required",
+    "period": "p1_1534_1660",
+    "summary": {
+      "pass": 1,
+      "warning": 0,
+      "research_required": 11
+    },
+    "acceptance_file": "config/view_acceptances/malabar-hill-brow-across-back-bay-1640.csv",
+    "accepted_warnings": [
+      {
+        "locality": "Malabar Hill",
+        "band": "foreground",
+        "theme": "land_use",
+        "accepted_by": "Pravin (project owner); written by Claude on the owner's instruction",
+        "accepted_on": "2026-12-10",
+        "reason": "Test acceptance for the 12 December image test, this view only: palms, gardens and fields as the land-cover plate shows"
+      },
+      {
+        "locality": "Malabar Hill",
+        "band": "foreground",
+        "theme": "transport",
+        "accepted_by": "Pravin (project owner); written by Claude on the owner's instruction",
+        "accepted_on": "2026-12-10",
+        "reason": "Test acceptance for the 12 December image test, this view only: simple earth paths only"
+      },
+      {
+        "locality": "Gamdevi",
+        "band": "foreground",
+        "theme": "settlements",
+        "accepted_by": "Pravin (project owner); written by Claude on the owner's instruction",
+        "accepted_on": "2026-12-10",
+        "reason": "Test acceptance for the 12 December image test, this view only: generic low villages of tiled and thatched roofs among palms; no town"
+      },
+      {
+        "locality": "Gamdevi",
+        "band": "foreground",
+        "theme": "transport",
+        "accepted_by": "Pravin (project owner); written by Claude on the owner's instruction",
+        "accepted_on": "2026-12-10",
+        "reason": "Test acceptance for the 12 December image test, this view only: simple earth paths only"
+      },
+      {
+        "locality": "Gamdevi",
+        "band": "foreground",
+        "theme": "landmarks",
+        "accepted_by": "Pravin (project owner); written by Claude on the owner's instruction",
+        "accepted_on": "2026-12-10",
+        "reason": "Test acceptance for the 12 December image test, this view only: no distinct buildings beyond the registered landmarks (Church of Our Lady of Hope, the Portuguese manor)"
+      },
+      {
+        "locality": "Gamdevi",
+        "band": "middle",
+        "theme": "settlements",
+        "accepted_by": "Pravin (project owner); written by Claude on the owner's instruction",
+        "accepted_on": "2026-12-10",
+        "reason": "Test acceptance for the 12 December image test, this view only: generic low villages of tiled and thatched roofs among palms; no town"
+      },
+      {
+        "locality": "Gamdevi",
+        "band": "middle",
+        "theme": "landmarks",
+        "accepted_by": "Pravin (project owner); written by Claude on the owner's instruction",
+        "accepted_on": "2026-12-10",
+        "reason": "Test acceptance for the 12 December image test, this view only: no distinct buildings beyond the registered landmarks (Church of Our Lady of Hope, the Portuguese manor)"
+      },
+      {
+        "locality": "Gamdevi",
+        "band": "middle",
+        "theme": "coast_water",
+        "accepted_by": "Pravin (project owner); written by Claude on the owner's instruction",
+        "accepted_on": "2026-12-10",
+        "reason": "Test acceptance for the 12 December image test, this view only: shore and tidal ground as the plates show"
+      },
+      {
+        "locality": "Girgaon",
+        "band": "middle",
+        "theme": "settlements",
+        "accepted_by": "Pravin (project owner); written by Claude on the owner's instruction",
+        "accepted_on": "2026-12-10",
+        "reason": "Test acceptance for the 12 December image test, this view only: generic low villages of tiled and thatched roofs among palms; no town"
+      },
+      {
+        "locality": "Girgaon",
+        "band": "middle",
+        "theme": "landmarks",
+        "accepted_by": "Pravin (project owner); written by Claude on the owner's instruction",
+        "accepted_on": "2026-12-10",
+        "reason": "Test acceptance for the 12 December image test, this view only: no distinct buildings beyond the registered landmarks (Church of Our Lady of Hope, the Portuguese manor)"
+      },
+      {
+        "locality": "Girgaon",
+        "band": "middle",
+        "theme": "coast_water",
+        "accepted_by": "Pravin (project owner); written by Claude on the owner's instruction",
+        "accepted_on": "2026-12-10",
+        "reason": "Test acceptance for the 12 December image test, this view only: shore and tidal ground as the plates show"
+      },
+      {
+        "locality": "Kalbadevi",
+        "band": "middle",
+        "theme": "land_use",
+        "accepted_by": "Pravin (project owner); written by Claude on the owner's instruction",
+        "accepted_on": "2026-12-10",
+        "reason": "Test acceptance for the 12 December image test, this view only: palms, gardens and fields as the land-cover plate shows"
+      },
+      {
+        "locality": "Kalbadevi",
+        "band": "middle",
+        "theme": "landmarks",
+        "accepted_by": "Pravin (project owner); written by Claude on the owner's instruction",
+        "accepted_on": "2026-12-10",
+        "reason": "Test acceptance for the 12 December image test, this view only: no distinct buildings beyond the registered landmarks (Church of Our Lady of Hope, the Portuguese manor)"
+      },
+      {
+        "locality": "Kalbadevi",
+        "band": "middle",
+        "theme": "coast_water",
+        "accepted_by": "Pravin (project owner); written by Claude on the owner's instruction",
+        "accepted_on": "2026-12-10",
+        "reason": "Test acceptance for the 12 December image test, this view only: shore and tidal ground as the plates show"
+      },
+      {
+        "locality": "Bhuleshwar",
+        "band": "middle",
+        "theme": "settlements",
+        "accepted_by": "Pravin (project owner); written by Claude on the owner's instruction",
+        "accepted_on": "2026-12-10",
+        "reason": "Test acceptance for the 12 December image test, this view only: generic low villages of tiled and thatched roofs among palms; no town"
+      },
+      {
+        "locality": "Bhuleshwar",
+        "band": "middle",
+        "theme": "land_use",
+        "accepted_by": "Pravin (project owner); written by Claude on the owner's instruction",
+        "accepted_on": "2026-12-10",
+        "reason": "Test acceptance for the 12 December image test, this view only: palms, gardens and fields as the land-cover plate shows"
+      },
+      {
+        "locality": "Bhuleshwar",
+        "band": "middle",
+        "theme": "coast_water",
+        "accepted_by": "Pravin (project owner); written by Claude on the owner's instruction",
+        "accepted_on": "2026-12-10",
+        "reason": "Test acceptance for the 12 December image test, this view only: shore and tidal ground as the plates show"
+      },
+      {
+        "locality": "Lohar Chawl",
+        "band": "middle",
+        "theme": "settlements",
+        "accepted_by": "Pravin (project owner); written by Claude on the owner's instruction",
+        "accepted_on": "2026-12-10",
+        "reason": "Test acceptance for the 12 December image test, this view only: generic low villages of tiled and thatched roofs among palms; no town"
+      },
+      {
+        "locality": "Lohar Chawl",
+        "band": "middle",
+        "theme": "land_use",
+        "accepted_by": "Pravin (project owner); written by Claude on the owner's instruction",
+        "accepted_on": "2026-12-10",
+        "reason": "Test acceptance for the 12 December image test, this view only: palms, gardens and fields as the land-cover plate shows"
+      },
+      {
+        "locality": "Lohar Chawl",
+        "band": "middle",
+        "theme": "landmarks",
+        "accepted_by": "Pravin (project owner); written by Claude on the owner's instruction",
+        "accepted_on": "2026-12-10",
+        "reason": "Test acceptance for the 12 December image test, this view only: no distinct buildings beyond the registered landmarks (Church of Our Lady of Hope, the Portuguese manor)"
+      },
+      {
+        "locality": "Lohar Chawl",
+        "band": "middle",
+        "theme": "coast_water",
+        "accepted_by": "Pravin (project owner); written by Claude on the owner's instruction",
+        "accepted_on": "2026-12-10",
+        "reason": "Test acceptance for the 12 December image test, this view only: shore and tidal ground as the plates show"
+      },
+      {
+        "locality": "Fort",
+        "band": "middle",
+        "theme": "coast_water",
+        "accepted_by": "Pravin (project owner); written by Claude on the owner's instruction",
+        "accepted_on": "2026-12-10",
+        "reason": "Test acceptance for the 12 December image test, this view only: shore and tidal ground as the plates show"
+      },
+      {
+        "locality": "Uran",
+        "band": "far",
+        "theme": "settlements",
+        "accepted_by": "Pravin (project owner); written by Claude on the owner's instruction",
+        "accepted_on": "2026-12-10",
+        "reason": "Test acceptance for the 12 December image test, this view only: generic low villages of tiled and thatched roofs among palms; no town"
+      },
+      {
+        "locality": "Uran",
+        "band": "far",
+        "theme": "landmarks",
+        "accepted_by": "Pravin (project owner); written by Claude on the owner's instruction",
+        "accepted_on": "2026-12-10",
+        "reason": "Test acceptance for the 12 December image test, this view only: no distinct buildings beyond the registered landmarks (Church of Our Lady of Hope, the Portuguese manor)"
+      },
+      {
+        "locality": "Lohar Chawl",
+        "band": "far",
+        "theme": "settlements",
+        "accepted_by": "Pravin (project owner); written by Claude on the owner's instruction",
+        "accepted_on": "2026-12-10",
+        "reason": "Test acceptance for the 12 December image test, this view only: generic low villages of tiled and thatched roofs among palms; no town"
+      },
+      {
+        "locality": "Lohar Chawl",
+        "band": "far",
+        "theme": "landmarks",
+        "accepted_by": "Pravin (project owner); written by Claude on the owner's instruction",
+        "accepted_on": "2026-12-10",
+        "reason": "Test acceptance for the 12 December image test, this view only: no distinct buildings beyond the registered landmarks (Church of Our Lady of Hope, the Portuguese manor)"
+      },
+      {
+        "locality": "Masjid Bunder",
+        "band": "far",
+        "theme": "settlements",
+        "accepted_by": "Pravin (project owner); written by Claude on the owner's instruction",
+        "accepted_on": "2026-12-10",
+        "reason": "Test acceptance for the 12 December image test, this view only: generic low villages of tiled and thatched roofs among palms; no town"
+      },
+      {
+        "locality": "Masjid Bunder",
+        "band": "far",
+        "theme": "landmarks",
+        "accepted_by": "Pravin (project owner); written by Claude on the owner's instruction",
+        "accepted_on": "2026-12-10",
+        "reason": "Test acceptance for the 12 December image test, this view only: no distinct buildings beyond the registered landmarks (Church of Our Lady of Hope, the Portuguese manor)"
+      }
+    ],
+    "rejected_acceptances": []
+  },
+  "spatial_tests": {
+    "manifest_gate_status": "pass",
+    "checks": [
+      {
+        "check": "screen axes resolved",
+        "result": "pass"
+      },
+      {
+        "check": "pixel-density rectilinear terrain/surface ray fan compiled",
+        "result": "pass",
+        "expected_minimum": 1440,
+        "observed": 1440,
+        "maximum_angular_step_deg": 0.045975999930935256,
+        "maximum_control_pixel_angular_width_deg": 0.045975999930935256
+      },
+      {
+        "check": "landmass topology resolved",
+        "result": "pass",
+        "observer_component_id": "derived-landmass-006",
+        "observer_on_water": false,
+        "observed_component_count": 9
+      },
+      {
+        "check": "viewpoint distance and direction to nearest water edge resolved",
+        "result": "pass",
+        "relationship": {
+          "status": "resolved",
+          "distance_m": 190.4,
+          "bearing_true_deg": 129.458,
+          "compass_direction": "southeast",
+          "cardinal_direction": "E",
+          "nearest_edge_longitude": 72.8073261,
+          "nearest_edge_latitude": 18.9550266
+        }
+      },
+      {
+        "check": "targets converted to signed screen offsets",
+        "result": "pass",
+        "observed": 7
+      },
+      {
+        "check": "target bearings, compass directions and signed screen offsets agree",
+        "result": "pass"
+      },
+      {
+        "check": "every target has a measured relationship to the nearest water edge",
+        "result": "pass"
+      },
+      {
+        "check": "every in-frame target has apparent scale and uncertainty-based visibility",
+        "result": "pass"
+      },
+      {
+        "check": "every in-frame landmark carries coordinate provenance",
+        "result": "pass"
+      },
+      {
+        "check": "every in-frame landmark has a visual scale budget",
+        "result": "pass"
+      },
+      {
+        "check": "nearby origin landmarks are explicitly classified inside or outside the frame",
+        "result": "pass",
+        "observed": 0
+      },
+      {
+        "check": "every intervening blocker has resolved environmental context",
+        "result": "pass"
+      },
+      {
+        "check": "earth curvature and refraction applied",
+        "result": "pass"
+      },
+      {
+        "check": "plan-space topology audit completed before camera projection",
+        "result": "pass",
+        "audit": {
+          "method": "north-up dated-surface topology QA before camera projection",
+          "route_checks": [],
+          "landmark_checks": [
+            {
+              "feature_id": "landmark:bombay-manor-gun-platform",
+              "on_dated_dry_land": true
+            },
+            {
+              "feature_id": "landmark:bombay-manor-house-castle",
+              "on_dated_dry_land": true
+            },
+            {
+              "feature_id": "landmark:elephanta-caves-gharapuri",
+              "on_dated_dry_land": true
+            },
+            {
+              "feature_id": "landmark:elephanta-stone-elephant",
+              "on_dated_dry_land": true
+            },
+            {
+              "feature_id": "landmark:our-lady-of-hope-esperanca",
+              "on_dated_dry_land": true
+            }
+          ],
+          "settlement_checks": [
+            {
+              "feature_id": "settlement:bombay-town",
+              "dry_land_fraction": 1.0,
+              "result": "pass"
+            },
+            {
+              "feature_id": "settlement:cavel-koli-hamlet",
+              "dry_land_fraction": 1.0,
+              "result": "pass"
+            },
+            {
+              "feature_id": "settlement:dongri-south-mumbai",
+              "dry_land_fraction": 1.0,
+              "result": "pass"
+            },
+            {
+              "feature_id": "settlement:girgaon",
+              "dry_land_fraction": 0.9037,
+              "result": "pass"
+            },
+            {
+              "feature_id": "settlement:mazagaon",
+              "dry_land_fraction": 0.4204,
+              "result": "pass"
+            }
+          ],
+          "failures": [],
+          "warnings": [],
+          "status": "pass",
+          "scope": {
+            "rule": "features within the field of view widened by the margin, out to the maximum distance, or within the near radius of the camera",
+            "margin_deg": 10.0,
+            "near_radius_m": 1000.0,
+            "features_checked": 10,
+            "features_outside_scope": 50
+          }
+        }
+      },
+      {
+        "check": "dated linear features retain ordered projected paths",
+        "result": "pass",
+        "observed": 0
+      },
+      {
+        "check": "north-up plan limited to preprocessing and topology QA",
+        "result": "pass"
+      },
+      {
+        "check": "every in-frame feature carries an evidence class",
+        "result": "pass",
+        "observed": [
+          "documented",
+          "strongly_inferred"
+        ]
+      },
+      {
+        "check": "dated dry-surface terrain overrides applied",
+        "result": "pass",
+        "audit": [
+          {
+            "method": "raw_dem",
+            "feature_count": 4,
+            "cell_count": 88
+          },
+          {
+            "method": "constant",
+            "surface_id": "OVERRIDE-1640-006",
+            "z_best_m": 4.5,
+            "cell_count": 27
+          },
+          {
+            "method": "stretch_crest",
+            "surface_id": "OVERRIDE-1640-001",
+            "applied": true,
+            "base_m": 10.0,
+            "crest_before_m": 32.061790466308594,
+            "target_m": 46.0,
+            "cell_count": 530
+          }
+        ]
+      },
+      {
+        "check": "natural-surface camera plate exists",
+        "result": "pass",
+        "file": "outputs/views/malabar-hill-brow-across-back-bay-1640/malabar-hill-brow-across-back-bay-1640_natural_surface_control.png"
+      },
+      {
+        "check": "dated-construction camera plate exists",
+        "result": "pass",
+        "file": "outputs/views/malabar-hill-brow-across-back-bay-1640/malabar-hill-brow-across-back-bay-1640_dated_construction_control.png"
+      },
+      {
+        "check": "combined camera plate exists",
+        "result": "pass",
+        "file": "outputs/views/malabar-hill-brow-across-back-bay-1640/malabar-hill-brow-across-back-bay-1640_combined_control.png"
+      },
+      {
+        "check": "every land-cover class in view has a fixed palette colour and legend entry",
+        "result": "pass",
+        "classes_not_in_palette": [],
+        "file": "outputs/views/malabar-hill-brow-across-back-bay-1640/malabar-hill-brow-across-back-bay-1640_natural_surface_legend.json"
+      }
+    ]
+  },
+  "scene_manifest": {
+    "path": "outputs/views/malabar-hill-brow-across-back-bay-1640/malabar-hill-brow-across-back-bay-1640_camera_space_manifest.json",
+    "sha256": "821583642a57e9b6d19a8c0592674a80f020ee482d813252f3462cac528ae659"
+  },
+  "control_plates": {
+    "geometry_control": {
+      "path": "outputs/views/malabar-hill-brow-across-back-bay-1640/malabar-hill-brow-across-back-bay-1640_geometry_control.png",
+      "sha256": "d5d45a46d537fc54298d2f28d247611ea509f9aea297e11ff2568f994a0e3300"
+    },
+    "natural_surface_control": {
+      "path": "outputs/views/malabar-hill-brow-across-back-bay-1640/malabar-hill-brow-across-back-bay-1640_natural_surface_control.png",
+      "sha256": "efb473bad125c02d8744167e062828bd1f37446620af9f5f78094caa6a3f6d25"
+    },
+    "dated_construction_control": {
+      "path": "outputs/views/malabar-hill-brow-across-back-bay-1640/malabar-hill-brow-across-back-bay-1640_dated_construction_control.png",
+      "sha256": "8406e0da2d7a2b656dd687a1ea259df4b9d32256b08ca6e55d9fac036ebd2db9"
+    },
+    "combined_control": {
+      "path": "outputs/views/malabar-hill-brow-across-back-bay-1640/malabar-hill-brow-across-back-bay-1640_combined_control.png",
+      "sha256": "a841c2385907c458907cd95c1f8e5c9256c3b3452469c9da8bed2b49aaed8156"
+    }
+  },
+  "masks": {
+    "cover_beach_and_dune": {
+      "path": "outputs/views/malabar-hill-brow-across-back-bay-1640/malabar-hill-brow-across-back-bay-1640_geometry_masks/cover_beach_and_dune.png",
+      "sha256": "a6dbf8cd60755b5878a586c0b94eec19c65ff1ee76e2dcf74be3c6f0f9698056"
+    },
+    "cover_coconut_palmyra_grove": {
+      "path": "outputs/views/malabar-hill-brow-across-back-bay-1640/malabar-hill-brow-across-back-bay-1640_geometry_masks/cover_coconut_palmyra_grove.png",
+      "sha256": "065a5680b1218dc52bc5cdcb0e3db522251e6a580795b70cf89dc192fcc31078"
+    },
+    "cover_hill_woodland": {
+      "path": "outputs/views/malabar-hill-brow-across-back-bay-1640/malabar-hill-brow-across-back-bay-1640_geometry_masks/cover_hill_woodland.png",
+      "sha256": "b76e6a03e789a16865ea6eb385f2b96d5529d6b2cda9d1fc31b0418c8d077d35"
+    },
+    "cover_mangrove": {
+      "path": "outputs/views/malabar-hill-brow-across-back-bay-1640/malabar-hill-brow-across-back-bay-1640_geometry_masks/cover_mangrove.png",
+      "sha256": "71320f6a7b9dfe21f1ef506bee0eb4c1465050c92db0f3b5a622b0ddbd755692"
+    },
+    "cover_moist_deciduous_forest": {
+      "path": "outputs/views/malabar-hill-brow-across-back-bay-1640/malabar-hill-brow-across-back-bay-1640_geometry_masks/cover_moist_deciduous_forest.png",
+      "sha256": "68ae21f8bb1114a3a75f9f8dc09d003b8a6ba5d6efcb476c1942c0b561cf5e66"
+    },
+    "cover_mudflat": {
+      "path": "outputs/views/malabar-hill-brow-across-back-bay-1640/malabar-hill-brow-across-back-bay-1640_geometry_masks/cover_mudflat.png",
+      "sha256": "d84db4ebf7441ec2aad58711a1abea7a1842ba1408582bf5d791472410b71243"
+    },
+    "cover_orchard_or_village_garden": {
+      "path": "outputs/views/malabar-hill-brow-across-back-bay-1640/malabar-hill-brow-across-back-bay-1640_geometry_masks/cover_orchard_or_village_garden.png",
+      "sha256": "1aad0de9bb0d2ed8bf2d21e4744d7f821e6b4dc4302efa43f9d75aa80349fe7a"
+    },
+    "cover_rice_field": {
+      "path": "outputs/views/malabar-hill-brow-across-back-bay-1640/malabar-hill-brow-across-back-bay-1640_geometry_masks/cover_rice_field.png",
+      "sha256": "7b8c70efc966af81a6364b7d363a9e06c4814bf3a4c36189af28a4c850cc3d31"
+    },
+    "cover_rocky_foreshore": {
+      "path": "outputs/views/malabar-hill-brow-across-back-bay-1640/malabar-hill-brow-across-back-bay-1640_geometry_masks/cover_rocky_foreshore.png",
+      "sha256": "fc6cefa8de5920746b263f42a37e24d892e53c88a5b1bff9488ff0ea0e75adbf"
+    },
+    "cover_salt_marsh": {
+      "path": "outputs/views/malabar-hill-brow-across-back-bay-1640/malabar-hill-brow-across-back-bay-1640_geometry_masks/cover_salt_marsh.png",
+      "sha256": "5cd089c2839ed7e42ebc7c9e5c12dc93a5db54d4ca68c99fb4cfe638bf110592"
+    },
+    "cover_scrub": {
+      "path": "outputs/views/malabar-hill-brow-across-back-bay-1640/malabar-hill-brow-across-back-bay-1640_geometry_masks/cover_scrub.png",
+      "sha256": "79b8c79961963757c21b362e684833d6adeee7a660a1562b48278f64aec9ee61"
+    },
+    "dry_land": {
+      "path": "outputs/views/malabar-hill-brow-across-back-bay-1640/malabar-hill-brow-across-back-bay-1640_geometry_masks/dry_land.png",
+      "sha256": "ac0f1b95048c9e05af2abe1aa064fc98634a63aa5d6551d34251f54a4b2274bb"
+    },
+    "ground_distance_m": {
+      "path": "outputs/views/malabar-hill-brow-across-back-bay-1640/malabar-hill-brow-across-back-bay-1640_geometry_masks/ground_distance_m.png",
+      "sha256": "854c57873392216b9aeefdf18ab78b449a5e585a8a0f530bac021ce2dd2a54eb"
+    },
+    "intertidal": {
+      "path": "outputs/views/malabar-hill-brow-across-back-bay-1640/malabar-hill-brow-across-back-bay-1640_geometry_masks/intertidal.png",
+      "sha256": "4bad58ba0c709db036867366a5b67853855ac48aeb2e82684e283663dcd7df3c"
+    },
+    "landmass_index": {
+      "path": "outputs/views/malabar-hill-brow-across-back-bay-1640/malabar-hill-brow-across-back-bay-1640_geometry_masks/landmass_index.png",
+      "sha256": "2da4a1a0b3407ec58d353cf7aab2e631db1394a94f64f77fc548adc5d6af3094"
+    },
+    "outside_historical_surface_model": {
+      "path": "outputs/views/malabar-hill-brow-across-back-bay-1640/malabar-hill-brow-across-back-bay-1640_geometry_masks/outside_historical_surface_model.png",
+      "sha256": "05dc0e2f383e0d863e34525ff47d00095dc6b89795637613e67832923f3a55d6"
+    },
+    "permanent_water": {
+      "path": "outputs/views/malabar-hill-brow-across-back-bay-1640/malabar-hill-brow-across-back-bay-1640_geometry_masks/permanent_water.png",
+      "sha256": "9e2c8f9ae1686c7611d6bebbe5fe3902a9cc6bc8ddd747ce94273128ebb76152"
+    },
+    "river_or_creek": {
+      "path": "outputs/views/malabar-hill-brow-across-back-bay-1640/malabar-hill-brow-across-back-bay-1640_geometry_masks/river_or_creek.png",
+      "sha256": "c0807c737ef6aa408101fc0bf4f228b2377d26ea78bb5ac41b9b9490d92134ad"
+    },
+    "sky": {
+      "path": "outputs/views/malabar-hill-brow-across-back-bay-1640/malabar-hill-brow-across-back-bay-1640_geometry_masks/sky.png",
+      "sha256": "0743f3f108b5d7a5b9bdf33e4fdffd3b6a557b10a787e01127e3a9f75af1f2b2"
+    }
+  },
+  "generation_prompt": {
+    "path": "outputs/views/malabar-hill-brow-across-back-bay-1640/malabar-hill-brow-across-back-bay-1640_visual_generation_prompt.md",
+    "sha256": "269e0bbf16342160aa77af5b796412eb7dda0f0942e9797dc7a15b0409362de3"
+  },
+  "unlocked_render": {
+    "path": null,
+    "sha256": null
+  },
+  "geometry_locked_output": {
+    "path": null,
+    "sha256": null,
+    "geometry_lock_report": null
+  },
+  "qa_overlay": {
+    "path": "outputs/views/malabar-hill-brow-across-back-bay-1640/malabar-hill-brow-across-back-bay-1640_geometry_control_annotated.png",
+    "sha256": "1959598946ba5237826b44890c31556b4b9748bcfc26c65d8b49346bcdeb74e9"
+  },
+  "human_review": {
+    "status": "not_reviewed",
+    "notes": ""
+  },
+  "pre_generation_gate": {
+    "status": "warning",
+    "ready_for_generation": true,
+    "checks": [
+      {
+        "check": "scene manifest geometric checks",
+        "result": "pass",
+        "detail": [
+          {
+            "check": "screen axes resolved",
+            "result": "pass"
+          },
+          {
+            "check": "pixel-density rectilinear terrain/surface ray fan compiled",
+            "result": "pass"
+          },
+          {
+            "check": "landmass topology resolved",
+            "result": "pass"
+          },
+          {
+            "check": "viewpoint distance and direction to nearest water edge resolved",
+            "result": "pass"
+          },
+          {
+            "check": "targets converted to signed screen offsets",
+            "result": "pass"
+          },
+          {
+            "check": "target bearings, compass directions and signed screen offsets agree",
+            "result": "pass"
+          },
+          {
+            "check": "every target has a measured relationship to the nearest water edge",
+            "result": "pass"
+          },
+          {
+            "check": "every in-frame target has apparent scale and uncertainty-based visibility",
+            "result": "pass"
+          },
+          {
+            "check": "every in-frame landmark carries coordinate provenance",
+            "result": "pass"
+          },
+          {
+            "check": "every in-frame landmark has a visual scale budget",
+            "result": "pass"
+          },
+          {
+            "check": "nearby origin landmarks are explicitly classified inside or outside the frame",
+            "result": "pass"
+          },
+          {
+            "check": "every intervening blocker has resolved environmental context",
+            "result": "pass"
+          },
+          {
+            "check": "earth curvature and refraction applied",
+            "result": "pass"
+          },
+          {
+            "check": "plan-space topology audit completed before camera projection",
+            "result": "pass"
+          },
+          {
+            "check": "dated linear features retain ordered projected paths",
+            "result": "pass"
+          },
+          {
+            "check": "north-up plan limited to preprocessing and topology QA",
+            "result": "pass"
+          },
+          {
+            "check": "every in-frame feature carries an evidence class",
+            "result": "pass"
+          },
+          {
+            "check": "dated dry-surface terrain overrides applied",
+            "result": "pass"
+          },
+          {
+            "check": "natural-surface camera plate exists",
+            "result": "pass"
+          },
+          {
+            "check": "dated-construction camera plate exists",
+            "result": "pass"
+          },
+          {
+            "check": "combined camera plate exists",
+            "result": "pass"
+          },
+          {
+            "check": "every land-cover class in view has a fixed palette colour and legend entry",
+            "result": "pass"
+          }
+        ]
+      },
+      {
+        "check": "camera inputs are explicit",
+        "result": "pass",
+        "fields": {
+          "longitude": 72.80593,
+          "latitude": 18.95612,
+          "bearing_true_deg": 116.8,
+          "horizontal_fov_deg": 60.0,
+          "pitch_deg": 0.0,
+          "eye_height_m": 1.65
+        }
+      },
+      {
+        "check": "research coverage passes or reviewed warnings are accepted",
+        "result": "warning",
+        "audit_status": "research_required",
+        "research_required_count": 28,
+        "accepted_count": 28,
+        "unaccepted_count": 0,
+        "unaccepted": [],
+        "rejected_acceptances": 0
+      },
+      {
+        "check": "control plates and masks exist and are pixel-aligned",
+        "result": "pass",
+        "plates": [
+          "combined_control",
+          "dated_construction_control",
+          "geometry_control",
+          "natural_surface_control"
+        ],
+        "mask_count": 19,
+        "sizes": [
+          [
+            1440,
+            720
+          ]
+        ]
+      },
+      {
+        "check": "dated construction present only where supported; later features excluded",
+        "result": "pass",
+        "method": "by construction, not re-tested here: render layers hold only states valid in the snapshot year (build_canonical_model.py state selection)"
+      },
+      {
+        "check": "map-wide topology (whole snapshot, beyond this view's own check)",
+        "result": "pass",
+        "snapshot_status": "pass",
+        "problems": []
+      }
+    ]
+  }
+}

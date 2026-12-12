@@ -1,0 +1,993 @@
+{
+  "view_id": "mount-mary-mahim-1850",
+  "snapshot_year": 1850,
+  "period": "p4_1850_1899",
+  "rules_file": "config/view_audit_rules.csv",
+  "coverage_file": "data/build/research_coverage.gpkg",
+  "pixel_step": 2,
+  "frame": {
+    "sky_share": 0.490845,
+    "ground_share": 0.509155,
+    "outside_localities_share": 0.041132,
+    "outside_localities_note": "ground outside the modern-land locality cells: open water, tidal ground or land beyond the model's localities"
+  },
+  "areas": [
+    {
+      "locality": "Bandra West",
+      "band": "foreground",
+      "distance_m": [
+        30,
+        480
+      ],
+      "frame_share": 0.383553,
+      "width_share": 1.0,
+      "land_share": 0.380706,
+      "water_share": 0.002847,
+      "land_significant": true,
+      "significant": true,
+      "scale_note": "detailed land use, structures, paths and vegetation (MAKING_IMAGES.md section 6)",
+      "themes": {
+        "settlements": {
+          "coverage_level": "corroborated",
+          "result": "pass",
+          "claims": 16,
+          "claim_ids": [
+            "AMR-C061",
+            "AMR-C062",
+            "AMR-C075",
+            "AMR-C076",
+            "BV-C018",
+            "BV-C020",
+            "BV-C021",
+            "BV-C022",
+            "BV-C023",
+            "BV-C024",
+            "MCE-C009",
+            "MCE-C018",
+            "MCE-C019",
+            "MCE-C020",
+            "SE0051",
+            "SE0080"
+          ]
+        },
+        "land_use": {
+          "coverage_level": "none",
+          "result": "research_required",
+          "claims": 0,
+          "claim_ids": []
+        },
+        "transport": {
+          "coverage_level": "single_source",
+          "result": "pass",
+          "claims": 1,
+          "claim_ids": [
+            "MCE-C005"
+          ]
+        },
+        "landmarks": {
+          "coverage_level": "corroborated",
+          "result": "pass",
+          "claims": 5,
+          "claim_ids": [
+            "AMR-C069",
+            "AMR-C070",
+            "AMR-C071",
+            "BV-C015",
+            "MCE-C006"
+          ]
+        }
+      },
+      "result": "research_required"
+    },
+    {
+      "locality": "Mahim",
+      "band": "foreground",
+      "distance_m": [
+        360,
+        480
+      ],
+      "frame_share": 0.011215,
+      "width_share": 0.4847,
+      "land_share": 0.008646,
+      "water_share": 0.002569,
+      "land_significant": true,
+      "significant": true,
+      "scale_note": "detailed land use, structures, paths and vegetation (MAKING_IMAGES.md section 6)",
+      "themes": {
+        "settlements": {
+          "coverage_level": "corroborated",
+          "result": "pass",
+          "claims": 6,
+          "claim_ids": [
+            "AMR-C064",
+            "AMR-C065",
+            "AMR-C066",
+            "MCE-C015",
+            "MCE-C017",
+            "MCE-C021"
+          ]
+        },
+        "land_use": {
+          "coverage_level": "none",
+          "result": "research_required",
+          "claims": 0,
+          "claim_ids": []
+        },
+        "transport": {
+          "coverage_level": "corroborated",
+          "result": "pass",
+          "claims": 6,
+          "claim_ids": [
+            "MCE-C004",
+            "MCE-C005",
+            "TML-C006",
+            "TML-C007",
+            "TML-C021",
+            "TML-C025"
+          ]
+        },
+        "landmarks": {
+          "coverage_level": "corroborated",
+          "result": "pass",
+          "claims": 8,
+          "claim_ids": [
+            "AMR-C063",
+            "AMR-C072",
+            "AMR-C073",
+            "AMR-C074",
+            "HCS-C065",
+            "MCE-C010",
+            "MCE-C011",
+            "MCE-C012"
+          ]
+        }
+      },
+      "result": "research_required"
+    },
+    {
+      "locality": "Mahim",
+      "band": "middle",
+      "distance_m": [
+        510,
+        2790
+      ],
+      "frame_share": 0.032203,
+      "width_share": 0.9972,
+      "land_share": 0.005108,
+      "water_share": 0.027095,
+      "land_significant": true,
+      "significant": true,
+      "scale_note": "settlement texture, major land use and landmarks",
+      "themes": {
+        "settlements": {
+          "coverage_level": "corroborated",
+          "result": "pass",
+          "claims": 6,
+          "claim_ids": [
+            "AMR-C064",
+            "AMR-C065",
+            "AMR-C066",
+            "MCE-C015",
+            "MCE-C017",
+            "MCE-C021"
+          ]
+        },
+        "land_use": {
+          "coverage_level": "none",
+          "result": "research_required",
+          "claims": 0,
+          "claim_ids": []
+        },
+        "landmarks": {
+          "coverage_level": "corroborated",
+          "result": "pass",
+          "claims": 8,
+          "claim_ids": [
+            "AMR-C063",
+            "AMR-C072",
+            "AMR-C073",
+            "AMR-C074",
+            "HCS-C065",
+            "MCE-C010",
+            "MCE-C011",
+            "MCE-C012"
+          ]
+        },
+        "coast_water": {
+          "coverage_level": "corroborated",
+          "result": "pass",
+          "claims": 4,
+          "claim_ids": [
+            "DSL79-C001",
+            "MCE-C024",
+            "MCE-C025",
+            "MCE-C027"
+          ]
+        }
+      },
+      "result": "research_required"
+    },
+    {
+      "locality": "Bandra West",
+      "band": "middle",
+      "distance_m": [
+        510,
+        1740
+      ],
+      "frame_share": 0.01277,
+      "width_share": 0.4708,
+      "land_share": 0.008492,
+      "water_share": 0.004279,
+      "land_significant": true,
+      "significant": true,
+      "scale_note": "settlement texture, major land use and landmarks",
+      "themes": {
+        "settlements": {
+          "coverage_level": "corroborated",
+          "result": "pass",
+          "claims": 16,
+          "claim_ids": [
+            "AMR-C061",
+            "AMR-C062",
+            "AMR-C075",
+            "AMR-C076",
+            "BV-C018",
+            "BV-C020",
+            "BV-C021",
+            "BV-C022",
+            "BV-C023",
+            "BV-C024",
+            "MCE-C009",
+            "MCE-C018",
+            "MCE-C019",
+            "MCE-C020",
+            "SE0051",
+            "SE0080"
+          ]
+        },
+        "land_use": {
+          "coverage_level": "none",
+          "result": "research_required",
+          "claims": 0,
+          "claim_ids": []
+        },
+        "landmarks": {
+          "coverage_level": "corroborated",
+          "result": "pass",
+          "claims": 5,
+          "claim_ids": [
+            "AMR-C069",
+            "AMR-C070",
+            "AMR-C071",
+            "BV-C015",
+            "MCE-C006"
+          ]
+        },
+        "coast_water": {
+          "coverage_level": "corroborated",
+          "result": "pass",
+          "claims": 3,
+          "claim_ids": [
+            "DSL79-C001",
+            "MCE-C024",
+            "MCE-C025"
+          ]
+        }
+      },
+      "result": "research_required"
+    },
+    {
+      "locality": "Matunga West",
+      "band": "middle",
+      "distance_m": [
+        2070,
+        2970
+      ],
+      "frame_share": 0.002446,
+      "width_share": 0.3139,
+      "land_share": 0.001748,
+      "water_share": 0.000698,
+      "land_significant": true,
+      "significant": true,
+      "scale_note": "settlement texture, major land use and landmarks",
+      "themes": {
+        "settlements": {
+          "coverage_level": "corroborated",
+          "result": "pass",
+          "claims": 4,
+          "claim_ids": [
+            "AMR-C064",
+            "MCE-C015",
+            "MCE-C017",
+            "MCE-C021"
+          ]
+        },
+        "land_use": {
+          "coverage_level": "none",
+          "result": "research_required",
+          "claims": 0,
+          "claim_ids": []
+        },
+        "landmarks": {
+          "coverage_level": "corroborated",
+          "result": "pass",
+          "claims": 2,
+          "claim_ids": [
+            "AMR-C072",
+            "MCE-C012"
+          ]
+        },
+        "coast_water": {
+          "coverage_level": "corroborated",
+          "result": "pass",
+          "claims": 2,
+          "claim_ids": [
+            "DSL79-C001",
+            "MCE-C027"
+          ]
+        }
+      },
+      "result": "research_required"
+    },
+    {
+      "locality": "Kherwadi",
+      "band": "middle",
+      "distance_m": [
+        2130,
+        2820
+      ],
+      "frame_share": 0.001281,
+      "width_share": 0.1931,
+      "land_share": 0.000251,
+      "water_share": 0.00103,
+      "land_significant": false,
+      "significant": true,
+      "scale_note": "settlement texture, major land use and landmarks",
+      "themes": {
+        "coast_water": {
+          "coverage_level": "corroborated",
+          "result": "pass",
+          "claims": 3,
+          "claim_ids": [
+            "DSL79-C001",
+            "MCE-C024",
+            "MCE-C025"
+          ]
+        }
+      },
+      "result": "pass"
+    },
+    {
+      "locality": "Dharavi",
+      "band": "middle",
+      "distance_m": [
+        2790,
+        2970
+      ],
+      "frame_share": 0.000556,
+      "width_share": 0.1736,
+      "land_share": 0.000505,
+      "water_share": 5e-05,
+      "land_significant": true,
+      "significant": true,
+      "scale_note": "settlement texture, major land use and landmarks",
+      "themes": {
+        "settlements": {
+          "coverage_level": "single_source",
+          "result": "pass",
+          "claims": 1,
+          "claim_ids": [
+            "AMR-C078"
+          ]
+        },
+        "land_use": {
+          "coverage_level": "none",
+          "result": "research_required",
+          "claims": 0,
+          "claim_ids": []
+        },
+        "landmarks": {
+          "coverage_level": "single_source",
+          "result": "pass",
+          "claims": 1,
+          "claim_ids": [
+            "AMR-C067"
+          ]
+        },
+        "coast_water": {
+          "coverage_level": "single_source",
+          "result": "pass",
+          "claims": 1,
+          "claim_ids": [
+            "DSL79-C001"
+          ]
+        }
+      },
+      "result": "research_required"
+    },
+    {
+      "locality": "Bandra East",
+      "band": "middle",
+      "distance_m": [
+        2790,
+        2940
+      ],
+      "frame_share": 0.000147,
+      "width_share": 0.0528,
+      "land_share": 8.9e-05,
+      "water_share": 5.8e-05,
+      "land_significant": false,
+      "significant": false,
+      "scale_note": "settlement texture, major land use and landmarks",
+      "themes": {
+        "coast_water": {
+          "coverage_level": "none",
+          "result": "research_required",
+          "claims": 0,
+          "claim_ids": []
+        }
+      },
+      "result": "research_required"
+    },
+    {
+      "locality": "Mahul",
+      "band": "far",
+      "distance_m": [
+        7410,
+        10710
+      ],
+      "frame_share": 0.005752,
+      "width_share": 0.2403,
+      "land_share": 0.005405,
+      "water_share": 0.000347,
+      "land_significant": true,
+      "significant": true,
+      "scale_note": "broad settlement pattern and large structures",
+      "themes": {
+        "settlements": {
+          "coverage_level": "single_source",
+          "result": "pass",
+          "claims": 1,
+          "claim_ids": [
+            "AMR-C056"
+          ]
+        },
+        "landmarks": {
+          "coverage_level": "none",
+          "result": "research_required",
+          "claims": 0,
+          "claim_ids": []
+        }
+      },
+      "result": "research_required"
+    },
+    {
+      "locality": "Fertilizer Colony",
+      "band": "far",
+      "distance_m": [
+        7050,
+        9480
+      ],
+      "frame_share": 0.003642,
+      "width_share": 0.2306,
+      "land_share": 0.003434,
+      "water_share": 0.000208,
+      "land_significant": true,
+      "significant": true,
+      "scale_note": "broad settlement pattern and large structures",
+      "themes": {
+        "settlements": {
+          "coverage_level": "single_source",
+          "result": "pass",
+          "claims": 3,
+          "claim_ids": [
+            "AMR-C082",
+            "AMR-C083",
+            "AMR-C100"
+          ]
+        },
+        "landmarks": {
+          "coverage_level": "none",
+          "result": "research_required",
+          "claims": 0,
+          "claim_ids": []
+        }
+      },
+      "result": "research_required"
+    },
+    {
+      "locality": "Dharavi",
+      "band": "far",
+      "distance_m": [
+        3030,
+        4410
+      ],
+      "frame_share": 0.002951,
+      "width_share": 0.4694,
+      "land_share": 0.002002,
+      "water_share": 0.000949,
+      "land_significant": true,
+      "significant": true,
+      "scale_note": "broad settlement pattern and large structures",
+      "themes": {
+        "settlements": {
+          "coverage_level": "single_source",
+          "result": "pass",
+          "claims": 1,
+          "claim_ids": [
+            "AMR-C078"
+          ]
+        },
+        "landmarks": {
+          "coverage_level": "single_source",
+          "result": "pass",
+          "claims": 1,
+          "claim_ids": [
+            "AMR-C067"
+          ]
+        }
+      },
+      "result": "pass"
+    },
+    {
+      "locality": "Anushakti Nagar",
+      "band": "far",
+      "distance_m": [
+        9390,
+        10410
+      ],
+      "frame_share": 0.002577,
+      "width_share": 0.1472,
+      "land_share": 0.002577,
+      "water_share": 0.0,
+      "land_significant": false,
+      "significant": false,
+      "scale_note": "broad settlement pattern and large structures",
+      "themes": {},
+      "result": "pass"
+    },
+    {
+      "locality": "Matunga East",
+      "band": "far",
+      "distance_m": [
+        3390,
+        4560
+      ],
+      "frame_share": 0.001755,
+      "width_share": 0.3472,
+      "land_share": 0.001755,
+      "water_share": 0.0,
+      "land_significant": true,
+      "significant": true,
+      "scale_note": "broad settlement pattern and large structures",
+      "themes": {
+        "settlements": {
+          "coverage_level": "single_source",
+          "result": "pass",
+          "claims": 2,
+          "claim_ids": [
+            "AMR-C068",
+            "AMR-C079"
+          ]
+        },
+        "landmarks": {
+          "coverage_level": "none",
+          "result": "research_required",
+          "claims": 0,
+          "claim_ids": []
+        }
+      },
+      "result": "research_required"
+    },
+    {
+      "locality": "Nhava",
+      "band": "far",
+      "distance_m": [
+        14400,
+        14970
+      ],
+      "frame_share": 0.000972,
+      "width_share": 0.0861,
+      "land_share": 0.000972,
+      "water_share": 0.0,
+      "land_significant": false,
+      "significant": false,
+      "scale_note": "broad settlement pattern and large structures",
+      "themes": {},
+      "result": "pass"
+    },
+    {
+      "locality": "Sion East",
+      "band": "far",
+      "distance_m": [
+        4170,
+        5400
+      ],
+      "frame_share": 0.000895,
+      "width_share": 0.2569,
+      "land_share": 0.000868,
+      "water_share": 2.7e-05,
+      "land_significant": true,
+      "significant": true,
+      "scale_note": "broad settlement pattern and large structures",
+      "themes": {
+        "settlements": {
+          "coverage_level": "single_source",
+          "result": "pass",
+          "claims": 1,
+          "claim_ids": [
+            "AMR-C078"
+          ]
+        },
+        "landmarks": {
+          "coverage_level": "corroborated",
+          "result": "pass",
+          "claims": 3,
+          "claim_ids": [
+            "AMR-C077",
+            "MCE-C022",
+            "MCE-C023"
+          ]
+        }
+      },
+      "result": "pass"
+    },
+    {
+      "locality": "Kurla East",
+      "band": "far",
+      "distance_m": [
+        5430,
+        7650
+      ],
+      "frame_share": 0.000891,
+      "width_share": 0.2653,
+      "land_share": 0.000841,
+      "water_share": 5e-05,
+      "land_significant": true,
+      "significant": true,
+      "scale_note": "broad settlement pattern and large structures",
+      "themes": {
+        "settlements": {
+          "coverage_level": "none",
+          "result": "research_required",
+          "claims": 0,
+          "claim_ids": []
+        },
+        "landmarks": {
+          "coverage_level": "none",
+          "result": "research_required",
+          "claims": 0,
+          "claim_ids": []
+        }
+      },
+      "result": "research_required"
+    },
+    {
+      "locality": "Guru Tegh Bahadur Nagar",
+      "band": "far",
+      "distance_m": [
+        3360,
+        4200
+      ],
+      "frame_share": 0.000733,
+      "width_share": 0.2222,
+      "land_share": 0.000733,
+      "water_share": 0.0,
+      "land_significant": true,
+      "significant": true,
+      "scale_note": "broad settlement pattern and large structures",
+      "themes": {
+        "settlements": {
+          "coverage_level": "none",
+          "result": "research_required",
+          "claims": 0,
+          "claim_ids": []
+        },
+        "landmarks": {
+          "coverage_level": "none",
+          "result": "research_required",
+          "claims": 0,
+          "claim_ids": []
+        }
+      },
+      "result": "research_required"
+    },
+    {
+      "locality": "Bandra Kurla Complex",
+      "band": "far",
+      "distance_m": [
+        4170,
+        5490
+      ],
+      "frame_share": 0.000667,
+      "width_share": 0.1542,
+      "land_share": 0.000359,
+      "water_share": 0.000309,
+      "land_significant": false,
+      "significant": false,
+      "scale_note": "broad settlement pattern and large structures",
+      "themes": {},
+      "result": "pass"
+    },
+    {
+      "locality": "Chembur",
+      "band": "far",
+      "distance_m": [
+        6600,
+        8250
+      ],
+      "frame_share": 0.000532,
+      "width_share": 0.1542,
+      "land_share": 0.000532,
+      "water_share": 0.0,
+      "land_significant": true,
+      "significant": true,
+      "scale_note": "broad settlement pattern and large structures",
+      "themes": {
+        "settlements": {
+          "coverage_level": "single_source",
+          "result": "pass",
+          "claims": 1,
+          "claim_ids": [
+            "AMR-C081"
+          ]
+        },
+        "landmarks": {
+          "coverage_level": "none",
+          "result": "research_required",
+          "claims": 0,
+          "claim_ids": []
+        }
+      },
+      "result": "research_required"
+    },
+    {
+      "locality": "Bandra East",
+      "band": "far",
+      "distance_m": [
+        3000,
+        4140
+      ],
+      "frame_share": 0.000471,
+      "width_share": 0.1542,
+      "land_share": 7.3e-05,
+      "water_share": 0.000397,
+      "land_significant": false,
+      "significant": false,
+      "scale_note": "broad settlement pattern and large structures",
+      "themes": {},
+      "result": "pass"
+    },
+    {
+      "locality": "Sheva",
+      "band": "far",
+      "distance_m": [
+        14340,
+        14760
+      ],
+      "frame_share": 0.000386,
+      "width_share": 0.0417,
+      "land_share": 0.000386,
+      "water_share": 0.0,
+      "land_significant": false,
+      "significant": false,
+      "scale_note": "broad settlement pattern and large structures",
+      "themes": {},
+      "result": "pass"
+    },
+    {
+      "locality": "Deonar",
+      "band": "far",
+      "distance_m": [
+        8430,
+        9360
+      ],
+      "frame_share": 0.000343,
+      "width_share": 0.0861,
+      "land_share": 0.000343,
+      "water_share": 0.0,
+      "land_significant": false,
+      "significant": false,
+      "scale_note": "broad settlement pattern and large structures",
+      "themes": {},
+      "result": "pass"
+    },
+    {
+      "locality": "Antop Hill",
+      "band": "far",
+      "distance_m": [
+        5010,
+        5340
+      ],
+      "frame_share": 0.000332,
+      "width_share": 0.1083,
+      "land_share": 0.000332,
+      "water_share": 0.0,
+      "land_significant": false,
+      "significant": false,
+      "scale_note": "broad settlement pattern and large structures",
+      "themes": {},
+      "result": "pass"
+    },
+    {
+      "locality": "Matunga West",
+      "band": "far",
+      "distance_m": [
+        3000,
+        3360
+      ],
+      "frame_share": 0.000266,
+      "width_share": 0.0958,
+      "land_share": 0.000266,
+      "water_share": 0.0,
+      "land_significant": false,
+      "significant": false,
+      "scale_note": "broad settlement pattern and large structures",
+      "themes": {},
+      "result": "pass"
+    },
+    {
+      "locality": "Shivaji Nagar",
+      "band": "far",
+      "distance_m": [
+        10260,
+        11400
+      ],
+      "frame_share": 0.000231,
+      "width_share": 0.0653,
+      "land_share": 0.000201,
+      "water_share": 3.1e-05,
+      "land_significant": false,
+      "significant": false,
+      "scale_note": "broad settlement pattern and large structures",
+      "themes": {},
+      "result": "pass"
+    },
+    {
+      "locality": "Indira Nagar",
+      "band": "far",
+      "distance_m": [
+        4200,
+        5010
+      ],
+      "frame_share": 0.00017,
+      "width_share": 0.05,
+      "land_share": 0.00017,
+      "water_share": 0.0,
+      "land_significant": false,
+      "significant": false,
+      "scale_note": "broad settlement pattern and large structures",
+      "themes": {},
+      "result": "pass"
+    },
+    {
+      "locality": "Kurla West",
+      "band": "far",
+      "distance_m": [
+        5490,
+        6210
+      ],
+      "frame_share": 5.8e-05,
+      "width_share": 0.0139,
+      "land_share": 3.5e-05,
+      "water_share": 2.3e-05,
+      "land_significant": false,
+      "significant": false,
+      "scale_note": "broad settlement pattern and large structures",
+      "themes": {},
+      "result": "pass"
+    },
+    {
+      "locality": "Ghatkopar",
+      "band": "far",
+      "distance_m": [
+        11280,
+        12000
+      ],
+      "frame_share": 5.4e-05,
+      "width_share": 0.0194,
+      "land_share": 5.4e-05,
+      "water_share": 0.0,
+      "land_significant": false,
+      "significant": false,
+      "scale_note": "broad settlement pattern and large structures",
+      "themes": {},
+      "result": "pass"
+    },
+    {
+      "locality": "Cheeta Camp",
+      "band": "far",
+      "distance_m": [
+        12150,
+        12660
+      ],
+      "frame_share": 2.3e-05,
+      "width_share": 0.0083,
+      "land_share": 2.3e-05,
+      "water_share": 0.0,
+      "land_significant": false,
+      "significant": false,
+      "scale_note": "broad settlement pattern and large structures",
+      "themes": {},
+      "result": "pass"
+    },
+    {
+      "locality": "Ghatkopar East",
+      "band": "far",
+      "distance_m": [
+        9750,
+        9810
+      ],
+      "frame_share": 2.3e-05,
+      "width_share": 0.0083,
+      "land_share": 2.3e-05,
+      "water_share": 0.0,
+      "land_significant": false,
+      "significant": false,
+      "scale_note": "broad settlement pattern and large structures",
+      "themes": {},
+      "result": "pass"
+    },
+    {
+      "locality": "Govandi West",
+      "band": "far",
+      "distance_m": [
+        9450,
+        9450
+      ],
+      "frame_share": 4e-06,
+      "width_share": 0.0014,
+      "land_share": 4e-06,
+      "water_share": 0.0,
+      "land_significant": false,
+      "significant": false,
+      "scale_note": "broad settlement pattern and large structures",
+      "themes": {},
+      "result": "pass"
+    },
+    {
+      "locality": "Nhava",
+      "band": "horizon",
+      "distance_m": [
+        15000,
+        17280
+      ],
+      "frame_share": 8.9e-05,
+      "width_share": 0.0319,
+      "land_share": 8.9e-05,
+      "water_share": 0.0,
+      "land_significant": false,
+      "significant": false,
+      "scale_note": "terrain silhouette (from the elevation model) and skyline-changing construction",
+      "themes": {},
+      "result": "pass"
+    },
+    {
+      "locality": "Sheva",
+      "band": "horizon",
+      "distance_m": [
+        18330,
+        19260
+      ],
+      "frame_share": 3.5e-05,
+      "width_share": 0.0125,
+      "land_share": 3.5e-05,
+      "water_share": 0.0,
+      "land_significant": false,
+      "significant": false,
+      "scale_note": "terrain silhouette (from the elevation model) and skyline-changing construction",
+      "themes": {},
+      "result": "pass"
+    }
+  ],
+  "summary": {
+    "pass": 3,
+    "warning": 0,
+    "research_required": 12
+  },
+  "status": "research_required",
+  "notes": [
+    "research_required means the model has no adequate evidence for that area at this visual scale; it does not mean the place or feature did not exist.",
+    "Terrain and the skyline come from the elevation model, not from claims, so they are not scored here."
+  ]
+}

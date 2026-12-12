@@ -1,0 +1,157 @@
+{
+  "view_id": "santa-ana-from-creek-1675",
+  "snapshot_year": 1675,
+  "period": "p2_1661_1799",
+  "rules_file": "config/view_audit_rules.csv",
+  "coverage_file": "data/build/research_coverage.gpkg",
+  "pixel_step": 2,
+  "frame": {
+    "sky_share": 0.467346,
+    "ground_share": 0.532654,
+    "outside_localities_share": 0.0,
+    "outside_localities_note": "ground outside the modern-land locality cells: open water, tidal ground or land beyond the model's localities"
+  },
+  "areas": [
+    {
+      "locality": "Mahim",
+      "band": "foreground",
+      "distance_m": [
+        30,
+        330
+      ],
+      "frame_share": 0.528688,
+      "width_share": 1.0,
+      "land_share": 0.0,
+      "water_share": 0.528688,
+      "land_significant": false,
+      "significant": false,
+      "scale_note": "detailed land use, structures, paths and vegetation (MAKING_IMAGES.md section 6)",
+      "themes": {},
+      "result": "pass"
+    },
+    {
+      "locality": "Kherwadi",
+      "band": "foreground",
+      "distance_m": [
+        150,
+        330
+      ],
+      "frame_share": 0.001246,
+      "width_share": 0.0236,
+      "land_share": 0.000394,
+      "water_share": 0.000853,
+      "land_significant": false,
+      "significant": false,
+      "scale_note": "detailed land use, structures, paths and vegetation (MAKING_IMAGES.md section 6)",
+      "themes": {},
+      "result": "pass"
+    },
+    {
+      "locality": "Bandra West",
+      "band": "foreground",
+      "distance_m": [
+        300,
+        480
+      ],
+      "frame_share": 0.00054,
+      "width_share": 0.0417,
+      "land_share": 0.000394,
+      "water_share": 0.000147,
+      "land_significant": false,
+      "significant": false,
+      "scale_note": "detailed land use, structures, paths and vegetation (MAKING_IMAGES.md section 6)",
+      "themes": {},
+      "result": "pass"
+    },
+    {
+      "locality": "Bandra West",
+      "band": "middle",
+      "distance_m": [
+        630,
+        1770
+      ],
+      "frame_share": 0.00218,
+      "width_share": 0.2,
+      "land_share": 0.002141,
+      "water_share": 3.9e-05,
+      "land_significant": true,
+      "significant": true,
+      "scale_note": "settlement texture, major land use and landmarks",
+      "themes": {
+        "settlements": {
+          "coverage_level": "corroborated",
+          "result": "pass",
+          "claims": 27,
+          "claim_ids": [
+            "BANDRA-C001",
+            "BANDRA-C017",
+            "BANDRA-C018",
+            "BANDRA-C020",
+            "BANDRA-C021",
+            "BANDRA-C022",
+            "BANDRA-C024",
+            "BANDRA-C025",
+            "BANDRA-C027",
+            "BANDRA-C028",
+            "BANDRA-C031",
+            "BANDRA-C033",
+            "BANDRA-C034",
+            "BANDRA-C035",
+            "BM016",
+            "BM019",
+            "BV-C003",
+            "BV-C004",
+            "BV-C005",
+            "BV-C007"
+          ]
+        },
+        "land_use": {
+          "coverage_level": "corroborated",
+          "result": "pass",
+          "claims": 4,
+          "claim_ids": [
+            "BANDRA-C011",
+            "BANDRA-C012",
+            "BANDRA-C013",
+            "BM028"
+          ]
+        },
+        "landmarks": {
+          "coverage_level": "corroborated",
+          "result": "pass",
+          "claims": 9,
+          "claim_ids": [
+            "BANDRA-C026",
+            "BM013",
+            "BM014",
+            "BV-C013",
+            "BV-C014",
+            "LE01",
+            "LE02",
+            "LE03",
+            "MCE-C006"
+          ]
+        },
+        "coast_water": {
+          "coverage_level": "single_source",
+          "result": "pass",
+          "claims": 1,
+          "claim_ids": [
+            "BTR-C002"
+          ]
+        }
+      },
+      "result": "pass"
+    }
+  ],
+  "summary": {
+    "pass": 1,
+    "warning": 0,
+    "research_required": 0
+  },
+  "status": "pass",
+  "notes": [
+    "research_required means the model has no adequate evidence for that area at this visual scale; it does not mean the place or feature did not exist.",
+    "Terrain and the skyline come from the elevation model, not from claims, so they are not scored here."
+  ]
+}

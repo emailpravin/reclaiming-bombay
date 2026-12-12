@@ -1,0 +1,791 @@
+{
+  "record_version": "1.0",
+  "view_id": "ghatkopar-to-trombay-hill-1850",
+  "request": "Ghatkopar toward Trombay, 1850",
+  "camera": {
+    "longitude": 72.901,
+    "latitude": 19.0843,
+    "bearing_true_deg": 173.85,
+    "horizontal_fov_deg": 60.0,
+    "pitch_deg": 0.0,
+    "eye_height_m": 1.65,
+    "observer_elevation_m": 14.15,
+    "snapshot_year": 1850,
+    "output_aspect_ratio": "2:1 panoramic landscape",
+    "projection_model": "rectilinear"
+  },
+  "dated_snapshot": {
+    "path": "data/build/snapshots/bombay_1850.gpkg",
+    "sha256": "832bdef4d06ba9c5658fccfea708536cf5c6c1a8ea2892a826d642cb3630cc2b",
+    "snapshot_year": 1850,
+    "model_version": "migration-0.1"
+  },
+  "source_and_model_versions": {
+    "git_commit": "fa0fd68bcf7e2d708d8af53a32df7fcfaeebc795",
+    "git_branch": "feat/regional-settlement-gazetteer",
+    "uncommitted_changes": false,
+    "contributions": [
+      {
+        "contribution_id": "bandra-1640-1700-deep-research",
+        "status": "accepted"
+      },
+      {
+        "contribution_id": "bandra-1675-gap-research",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "bandra-evidence-1640",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "bandra-hill-terrain",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "bandra-shore-1640",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "bridged-settlement-envelopes",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "dated-land-use-1932",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "dated-map-reading-1812-16",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "dated-map-reading-1879",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "dated-map-reading-1933",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "dated-map-reading-1954",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "dated-map-reading-salsette-c1810",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "dated-map-transport-links",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "dated-shorelines",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "dated-shorelines-1816",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "dated-shorelines-1879",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "foundational-geology-soils",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "heritage-candidate-sites",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "historical-map-spine",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "initial-bombay-1640-pilot",
+        "status": "validated"
+      },
+      {
+        "contribution_id": "landmark-forms-1640",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "landmark-location-corrections",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "mahim-causeway-era-c1850",
+        "status": "accepted"
+      },
+      {
+        "contribution_id": "manor-constraints-1640",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "manor-gun-platform-1634",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "map-bracketed-presence",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "marine-drive-back-bay-1640-1700",
+        "status": "accepted"
+      },
+      {
+        "contribution_id": "period-sources-1640",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "regional-settlement-gazetteer",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "route-forms-1640",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "santa-ana-form-1675",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "settlement-forms-1640",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "settlement-location-corrections",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "settlement-presence-review",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "teixeira-bacaim-1600-1665",
+        "status": "reviewed"
+      }
+    ]
+  },
+  "research_audit": {
+    "path": "outputs/views/ghatkopar-to-trombay-hill-1850/ghatkopar-to-trombay-hill-1850_view_research_audit.json",
+    "sha256": "b9250aeb5c6f027c85366089a0efd72fd5b1317a303804917282436e42147435",
+    "status": "research_required",
+    "period": "p4_1850_1899",
+    "summary": {
+      "pass": 0,
+      "warning": 0,
+      "research_required": 9
+    },
+    "acceptance_file": "config/view_acceptances/ghatkopar-to-trombay-hill-1850.csv",
+    "accepted_warnings": [
+      {
+        "locality": "Vidya Vihar East",
+        "band": "foreground",
+        "theme": "settlements",
+        "accepted_by": "Pravin (project owner); written by Claude on the owner's instruction",
+        "accepted_on": "2026-12-10",
+        "reason": "Test acceptance for the 12 December image test, this view only: scattered low villages only"
+      },
+      {
+        "locality": "Vidya Vihar East",
+        "band": "foreground",
+        "theme": "land_use",
+        "accepted_by": "Pravin (project owner); written by Claude on the owner's instruction",
+        "accepted_on": "2026-12-10",
+        "reason": "Test acceptance for the 12 December image test, this view only: rice fields as the land-cover plate shows"
+      },
+      {
+        "locality": "Vidya Vihar East",
+        "band": "foreground",
+        "theme": "transport",
+        "accepted_by": "Pravin (project owner); written by Claude on the owner's instruction",
+        "accepted_on": "2026-12-10",
+        "reason": "Test acceptance for the 12 December image test, this view only: field paths only"
+      },
+      {
+        "locality": "Vidya Vihar East",
+        "band": "foreground",
+        "theme": "landmarks",
+        "accepted_by": "Pravin (project owner); written by Claude on the owner's instruction",
+        "accepted_on": "2026-12-10",
+        "reason": "Test acceptance for the 12 December image test, this view only: no distinct buildings"
+      },
+      {
+        "locality": "Vidya Vihar East",
+        "band": "middle",
+        "theme": "settlements",
+        "accepted_by": "Pravin (project owner); written by Claude on the owner's instruction",
+        "accepted_on": "2026-12-10",
+        "reason": "Test acceptance for the 12 December image test, this view only: scattered low villages only"
+      },
+      {
+        "locality": "Vidya Vihar East",
+        "band": "middle",
+        "theme": "land_use",
+        "accepted_by": "Pravin (project owner); written by Claude on the owner's instruction",
+        "accepted_on": "2026-12-10",
+        "reason": "Test acceptance for the 12 December image test, this view only: rice fields as the land-cover plate shows"
+      },
+      {
+        "locality": "Vidya Vihar East",
+        "band": "middle",
+        "theme": "landmarks",
+        "accepted_by": "Pravin (project owner); written by Claude on the owner's instruction",
+        "accepted_on": "2026-12-10",
+        "reason": "Test acceptance for the 12 December image test, this view only: no distinct buildings"
+      },
+      {
+        "locality": "Vidya Vihar East",
+        "band": "middle",
+        "theme": "coast_water",
+        "accepted_by": "Pravin (project owner); written by Claude on the owner's instruction",
+        "accepted_on": "2026-12-10",
+        "reason": "Test acceptance for the 12 December image test, this view only: creek and tidal margins as the plates show"
+      },
+      {
+        "locality": "Chembur",
+        "band": "middle",
+        "theme": "land_use",
+        "accepted_by": "Pravin (project owner); written by Claude on the owner's instruction",
+        "accepted_on": "2026-12-10",
+        "reason": "Test acceptance for the 12 December image test, this view only: rice fields as the land-cover plate shows"
+      },
+      {
+        "locality": "Chembur",
+        "band": "middle",
+        "theme": "landmarks",
+        "accepted_by": "Pravin (project owner); written by Claude on the owner's instruction",
+        "accepted_on": "2026-12-10",
+        "reason": "Test acceptance for the 12 December image test, this view only: no distinct buildings"
+      },
+      {
+        "locality": "Chembur",
+        "band": "middle",
+        "theme": "coast_water",
+        "accepted_by": "Pravin (project owner); written by Claude on the owner's instruction",
+        "accepted_on": "2026-12-10",
+        "reason": "Test acceptance for the 12 December image test, this view only: creek and tidal margins as the plates show"
+      },
+      {
+        "locality": "Chheda Nagar",
+        "band": "middle",
+        "theme": "settlements",
+        "accepted_by": "Pravin (project owner); written by Claude on the owner's instruction",
+        "accepted_on": "2026-12-10",
+        "reason": "Test acceptance for the 12 December image test, this view only: scattered low villages only"
+      },
+      {
+        "locality": "Chheda Nagar",
+        "band": "middle",
+        "theme": "land_use",
+        "accepted_by": "Pravin (project owner); written by Claude on the owner's instruction",
+        "accepted_on": "2026-12-10",
+        "reason": "Test acceptance for the 12 December image test, this view only: rice fields as the land-cover plate shows"
+      },
+      {
+        "locality": "Chheda Nagar",
+        "band": "middle",
+        "theme": "landmarks",
+        "accepted_by": "Pravin (project owner); written by Claude on the owner's instruction",
+        "accepted_on": "2026-12-10",
+        "reason": "Test acceptance for the 12 December image test, this view only: no distinct buildings"
+      },
+      {
+        "locality": "Chheda Nagar",
+        "band": "middle",
+        "theme": "coast_water",
+        "accepted_by": "Pravin (project owner); written by Claude on the owner's instruction",
+        "accepted_on": "2026-12-10",
+        "reason": "Test acceptance for the 12 December image test, this view only: creek and tidal margins as the plates show"
+      },
+      {
+        "locality": "Anushakti Nagar",
+        "band": "far",
+        "theme": "settlements",
+        "accepted_by": "Pravin (project owner); written by Claude on the owner's instruction",
+        "accepted_on": "2026-12-10",
+        "reason": "Test acceptance for the 12 December image test, this view only: scattered low villages only"
+      },
+      {
+        "locality": "Anushakti Nagar",
+        "band": "far",
+        "theme": "landmarks",
+        "accepted_by": "Pravin (project owner); written by Claude on the owner's instruction",
+        "accepted_on": "2026-12-10",
+        "reason": "Test acceptance for the 12 December image test, this view only: no distinct buildings"
+      },
+      {
+        "locality": "Deonar",
+        "band": "far",
+        "theme": "landmarks",
+        "accepted_by": "Pravin (project owner); written by Claude on the owner's instruction",
+        "accepted_on": "2026-12-10",
+        "reason": "Test acceptance for the 12 December image test, this view only: no distinct buildings"
+      },
+      {
+        "locality": "Fertilizer Colony",
+        "band": "far",
+        "theme": "landmarks",
+        "accepted_by": "Pravin (project owner); written by Claude on the owner's instruction",
+        "accepted_on": "2026-12-10",
+        "reason": "Test acceptance for the 12 December image test, this view only: no distinct buildings"
+      },
+      {
+        "locality": "Govandi West",
+        "band": "far",
+        "theme": "landmarks",
+        "accepted_by": "Pravin (project owner); written by Claude on the owner's instruction",
+        "accepted_on": "2026-12-10",
+        "reason": "Test acceptance for the 12 December image test, this view only: no distinct buildings"
+      },
+      {
+        "locality": "Chembur",
+        "band": "far",
+        "theme": "landmarks",
+        "accepted_by": "Pravin (project owner); written by Claude on the owner's instruction",
+        "accepted_on": "2026-12-10",
+        "reason": "Test acceptance for the 12 December image test, this view only: no distinct buildings"
+      }
+    ],
+    "rejected_acceptances": []
+  },
+  "spatial_tests": {
+    "manifest_gate_status": "pass",
+    "checks": [
+      {
+        "check": "screen axes resolved",
+        "result": "pass"
+      },
+      {
+        "check": "pixel-density rectilinear terrain/surface ray fan compiled",
+        "result": "pass",
+        "expected_minimum": 1440,
+        "observed": 1440,
+        "maximum_angular_step_deg": 0.045975999930935256,
+        "maximum_control_pixel_angular_width_deg": 0.045975999930935256
+      },
+      {
+        "check": "landmass topology resolved",
+        "result": "pass",
+        "observer_component_id": "derived-landmass-001",
+        "observer_on_water": false,
+        "observed_component_count": 11
+      },
+      {
+        "check": "viewpoint distance and direction to nearest water edge resolved",
+        "result": "pass",
+        "relationship": {
+          "status": "resolved",
+          "distance_m": 823.0,
+          "bearing_true_deg": 219.232,
+          "compass_direction": "southwest",
+          "cardinal_direction": "S",
+          "nearest_edge_longitude": 72.8960539,
+          "nearest_edge_latitude": 19.0785406
+        }
+      },
+      {
+        "check": "targets converted to signed screen offsets",
+        "result": "pass",
+        "observed": 3
+      },
+      {
+        "check": "target bearings, compass directions and signed screen offsets agree",
+        "result": "pass"
+      },
+      {
+        "check": "every target has a measured relationship to the nearest water edge",
+        "result": "pass"
+      },
+      {
+        "check": "every in-frame target has apparent scale and uncertainty-based visibility",
+        "result": "pass"
+      },
+      {
+        "check": "every in-frame landmark carries coordinate provenance",
+        "result": "pass"
+      },
+      {
+        "check": "every in-frame landmark has a visual scale budget",
+        "result": "pass"
+      },
+      {
+        "check": "nearby origin landmarks are explicitly classified inside or outside the frame",
+        "result": "pass",
+        "observed": 0
+      },
+      {
+        "check": "every intervening blocker has resolved environmental context",
+        "result": "pass"
+      },
+      {
+        "check": "earth curvature and refraction applied",
+        "result": "pass"
+      },
+      {
+        "check": "plan-space topology audit completed before camera projection",
+        "result": "pass",
+        "audit": {
+          "method": "north-up dated-surface topology QA before camera projection",
+          "route_checks": [],
+          "landmark_checks": [],
+          "settlement_checks": [
+            {
+              "feature_id": "settlement:borla",
+              "dry_land_fraction": 1.0,
+              "result": "pass"
+            },
+            {
+              "feature_id": "settlement:ghatkopar",
+              "dry_land_fraction": 1.0,
+              "result": "pass"
+            },
+            {
+              "feature_id": "settlement:kirol-ghatkopar",
+              "dry_land_fraction": 1.0,
+              "result": "pass"
+            },
+            {
+              "feature_id": "settlement:mandala-trombay",
+              "dry_land_fraction": 1.0,
+              "result": "pass"
+            },
+            {
+              "feature_id": "settlement:maraoli",
+              "dry_land_fraction": 0.5864,
+              "result": "pass"
+            },
+            {
+              "feature_id": "settlement:wadavli",
+              "dry_land_fraction": 1.0,
+              "result": "pass"
+            }
+          ],
+          "failures": [],
+          "warnings": [],
+          "status": "pass",
+          "scope": {
+            "rule": "features within the field of view widened by the margin, out to the maximum distance, or within the near radius of the camera",
+            "margin_deg": 10.0,
+            "near_radius_m": 1000.0,
+            "features_checked": 7,
+            "features_outside_scope": 22
+          }
+        }
+      },
+      {
+        "check": "dated linear features retain ordered projected paths",
+        "result": "pass",
+        "observed": 1
+      },
+      {
+        "check": "north-up plan limited to preprocessing and topology QA",
+        "result": "pass"
+      },
+      {
+        "check": "every in-frame feature carries an evidence class",
+        "result": "pass",
+        "observed": [
+          "documented",
+          "plausible"
+        ]
+      },
+      {
+        "check": "dated dry-surface terrain overrides applied",
+        "result": "pass",
+        "audit": [
+          {
+            "method": "raw_dem",
+            "feature_count": 6,
+            "cell_count": 5093
+          },
+          {
+            "method": "constant",
+            "surface_id": "OVERRIDE-1850-001",
+            "z_best_m": 2.5,
+            "cell_count": 63
+          },
+          {
+            "method": "constant",
+            "surface_id": "OVERRIDE-1850-008",
+            "z_best_m": 4.5,
+            "cell_count": 27
+          }
+        ]
+      },
+      {
+        "check": "natural-surface camera plate exists",
+        "result": "pass",
+        "file": "outputs/views/ghatkopar-to-trombay-hill-1850/ghatkopar-to-trombay-hill-1850_natural_surface_control.png"
+      },
+      {
+        "check": "dated-construction camera plate exists",
+        "result": "pass",
+        "file": "outputs/views/ghatkopar-to-trombay-hill-1850/ghatkopar-to-trombay-hill-1850_dated_construction_control.png"
+      },
+      {
+        "check": "combined camera plate exists",
+        "result": "pass",
+        "file": "outputs/views/ghatkopar-to-trombay-hill-1850/ghatkopar-to-trombay-hill-1850_combined_control.png"
+      },
+      {
+        "check": "every land-cover class in view has a fixed palette colour and legend entry",
+        "result": "pass",
+        "classes_not_in_palette": [],
+        "file": "outputs/views/ghatkopar-to-trombay-hill-1850/ghatkopar-to-trombay-hill-1850_natural_surface_legend.json"
+      }
+    ]
+  },
+  "scene_manifest": {
+    "path": "outputs/views/ghatkopar-to-trombay-hill-1850/ghatkopar-to-trombay-hill-1850_camera_space_manifest.json",
+    "sha256": "b5ef756e24e72a1ea46898749ecb8563064fd81213df35ac2aad63d763dc3b2e"
+  },
+  "control_plates": {
+    "geometry_control": {
+      "path": "outputs/views/ghatkopar-to-trombay-hill-1850/ghatkopar-to-trombay-hill-1850_geometry_control.png",
+      "sha256": "17a97ac1a2f902af73d73ff6b10cca8ddb78f6c3c0ad47debc886a2071d39875"
+    },
+    "natural_surface_control": {
+      "path": "outputs/views/ghatkopar-to-trombay-hill-1850/ghatkopar-to-trombay-hill-1850_natural_surface_control.png",
+      "sha256": "e731ec9182307ce271d68fa6706fdf456f27d572512bd6bbc7f4e2bb6887ca4b"
+    },
+    "dated_construction_control": {
+      "path": "outputs/views/ghatkopar-to-trombay-hill-1850/ghatkopar-to-trombay-hill-1850_dated_construction_control.png",
+      "sha256": "dc62095e403fd81ddbeeb3092282101a2cbc32eb721dedb47e14ff2af77a37d1"
+    },
+    "combined_control": {
+      "path": "outputs/views/ghatkopar-to-trombay-hill-1850/ghatkopar-to-trombay-hill-1850_combined_control.png",
+      "sha256": "2b188efd6ff858cb027906d99e92bb879d06eccdfb4ec97d0a64d3ef31a6f42a"
+    }
+  },
+  "masks": {
+    "cover_hill_woodland": {
+      "path": "outputs/views/ghatkopar-to-trombay-hill-1850/ghatkopar-to-trombay-hill-1850_geometry_masks/cover_hill_woodland.png",
+      "sha256": "d6b00cdcf9d8bcad3d206b35ac79fbfc97e559b8dee3f7bcb8dee0cb7ac60b91"
+    },
+    "cover_mangrove": {
+      "path": "outputs/views/ghatkopar-to-trombay-hill-1850/ghatkopar-to-trombay-hill-1850_geometry_masks/cover_mangrove.png",
+      "sha256": "ac65729f118b4020cbeecd12c43ed5899fe98501b3fd27bb4cb4c9811326f217"
+    },
+    "cover_moist_deciduous_forest": {
+      "path": "outputs/views/ghatkopar-to-trombay-hill-1850/ghatkopar-to-trombay-hill-1850_geometry_masks/cover_moist_deciduous_forest.png",
+      "sha256": "07b6279c2832284581ba1dd3cbd1f41e7e60bcd153f93742561bb63840b5e97f"
+    },
+    "cover_orchard_or_village_garden": {
+      "path": "outputs/views/ghatkopar-to-trombay-hill-1850/ghatkopar-to-trombay-hill-1850_geometry_masks/cover_orchard_or_village_garden.png",
+      "sha256": "513928df3d1395381999f55d9ab5b3e51022157b8f32c9de886b9f106f14e2eb"
+    },
+    "cover_rice_field": {
+      "path": "outputs/views/ghatkopar-to-trombay-hill-1850/ghatkopar-to-trombay-hill-1850_geometry_masks/cover_rice_field.png",
+      "sha256": "e2ad215256f6b60906957a4f4a1053ebe4466cc34bde3d57bdb40214529ecf60"
+    },
+    "cover_salt_marsh": {
+      "path": "outputs/views/ghatkopar-to-trombay-hill-1850/ghatkopar-to-trombay-hill-1850_geometry_masks/cover_salt_marsh.png",
+      "sha256": "d0716c82da755f9bdda85149e6bd6612bcc9eefed2ef74c7fb8414f6a34dd180"
+    },
+    "dry_land": {
+      "path": "outputs/views/ghatkopar-to-trombay-hill-1850/ghatkopar-to-trombay-hill-1850_geometry_masks/dry_land.png",
+      "sha256": "bd020e6bb99959142d74dc93185828f18eb43884de635614a00c18fb6bb564e0"
+    },
+    "ground_distance_m": {
+      "path": "outputs/views/ghatkopar-to-trombay-hill-1850/ghatkopar-to-trombay-hill-1850_geometry_masks/ground_distance_m.png",
+      "sha256": "1c89da2c62b3fa78cf25b20d79a66d965434b5aa4ca8c7089feacf1dd38ab293"
+    },
+    "intertidal": {
+      "path": "outputs/views/ghatkopar-to-trombay-hill-1850/ghatkopar-to-trombay-hill-1850_geometry_masks/intertidal.png",
+      "sha256": "417b68deb88a290882943702772600b420690e137d5eb5798c2e78d100314140"
+    },
+    "landmass_index": {
+      "path": "outputs/views/ghatkopar-to-trombay-hill-1850/ghatkopar-to-trombay-hill-1850_geometry_masks/landmass_index.png",
+      "sha256": "dd199e0f160aa16042a91fab1fc7cceaefc79cf69e9257d97896abb55af91ccf"
+    },
+    "outside_historical_surface_model": {
+      "path": "outputs/views/ghatkopar-to-trombay-hill-1850/ghatkopar-to-trombay-hill-1850_geometry_masks/outside_historical_surface_model.png",
+      "sha256": "05dc0e2f383e0d863e34525ff47d00095dc6b89795637613e67832923f3a55d6"
+    },
+    "permanent_water": {
+      "path": "outputs/views/ghatkopar-to-trombay-hill-1850/ghatkopar-to-trombay-hill-1850_geometry_masks/permanent_water.png",
+      "sha256": "f100f56f1873785fda715492cb7b450d674a4545c75f5527c4c0fe426a5cc763"
+    },
+    "river_or_creek": {
+      "path": "outputs/views/ghatkopar-to-trombay-hill-1850/ghatkopar-to-trombay-hill-1850_geometry_masks/river_or_creek.png",
+      "sha256": "7d0f622671f6cc200cc504fb6dfafd732e365de6c7bd61b6d6545a3e1474fd91"
+    },
+    "sky": {
+      "path": "outputs/views/ghatkopar-to-trombay-hill-1850/ghatkopar-to-trombay-hill-1850_geometry_masks/sky.png",
+      "sha256": "3974bfaa3281235ba4acc0e861a3617babeb248c9ea43a68a7dcf7970e96f113"
+    }
+  },
+  "generation_prompt": {
+    "path": "outputs/views/ghatkopar-to-trombay-hill-1850/ghatkopar-to-trombay-hill-1850_visual_generation_prompt.md",
+    "sha256": "0879942a8dd8f7022bdf3da3e79c732fe48fd57fdc227e67bd73957d1531744f"
+  },
+  "unlocked_render": {
+    "path": null,
+    "sha256": null
+  },
+  "geometry_locked_output": {
+    "path": null,
+    "sha256": null,
+    "geometry_lock_report": null
+  },
+  "qa_overlay": {
+    "path": "outputs/views/ghatkopar-to-trombay-hill-1850/ghatkopar-to-trombay-hill-1850_geometry_control_annotated.png",
+    "sha256": "12b0878d1d55a3b54449cbc01db20d77e4b3a1ddd902f49be8708dd921452845"
+  },
+  "human_review": {
+    "status": "not_reviewed",
+    "notes": ""
+  },
+  "pre_generation_gate": {
+    "status": "warning",
+    "ready_for_generation": true,
+    "checks": [
+      {
+        "check": "scene manifest geometric checks",
+        "result": "pass",
+        "detail": [
+          {
+            "check": "screen axes resolved",
+            "result": "pass"
+          },
+          {
+            "check": "pixel-density rectilinear terrain/surface ray fan compiled",
+            "result": "pass"
+          },
+          {
+            "check": "landmass topology resolved",
+            "result": "pass"
+          },
+          {
+            "check": "viewpoint distance and direction to nearest water edge resolved",
+            "result": "pass"
+          },
+          {
+            "check": "targets converted to signed screen offsets",
+            "result": "pass"
+          },
+          {
+            "check": "target bearings, compass directions and signed screen offsets agree",
+            "result": "pass"
+          },
+          {
+            "check": "every target has a measured relationship to the nearest water edge",
+            "result": "pass"
+          },
+          {
+            "check": "every in-frame target has apparent scale and uncertainty-based visibility",
+            "result": "pass"
+          },
+          {
+            "check": "every in-frame landmark carries coordinate provenance",
+            "result": "pass"
+          },
+          {
+            "check": "every in-frame landmark has a visual scale budget",
+            "result": "pass"
+          },
+          {
+            "check": "nearby origin landmarks are explicitly classified inside or outside the frame",
+            "result": "pass"
+          },
+          {
+            "check": "every intervening blocker has resolved environmental context",
+            "result": "pass"
+          },
+          {
+            "check": "earth curvature and refraction applied",
+            "result": "pass"
+          },
+          {
+            "check": "plan-space topology audit completed before camera projection",
+            "result": "pass"
+          },
+          {
+            "check": "dated linear features retain ordered projected paths",
+            "result": "pass"
+          },
+          {
+            "check": "north-up plan limited to preprocessing and topology QA",
+            "result": "pass"
+          },
+          {
+            "check": "every in-frame feature carries an evidence class",
+            "result": "pass"
+          },
+          {
+            "check": "dated dry-surface terrain overrides applied",
+            "result": "pass"
+          },
+          {
+            "check": "natural-surface camera plate exists",
+            "result": "pass"
+          },
+          {
+            "check": "dated-construction camera plate exists",
+            "result": "pass"
+          },
+          {
+            "check": "combined camera plate exists",
+            "result": "pass"
+          },
+          {
+            "check": "every land-cover class in view has a fixed palette colour and legend entry",
+            "result": "pass"
+          }
+        ]
+      },
+      {
+        "check": "camera inputs are explicit",
+        "result": "pass",
+        "fields": {
+          "longitude": 72.901,
+          "latitude": 19.0843,
+          "bearing_true_deg": 173.85,
+          "horizontal_fov_deg": 60.0,
+          "pitch_deg": 0.0,
+          "eye_height_m": 1.65
+        }
+      },
+      {
+        "check": "research coverage passes or reviewed warnings are accepted",
+        "result": "warning",
+        "audit_status": "research_required",
+        "research_required_count": 21,
+        "accepted_count": 21,
+        "unaccepted_count": 0,
+        "unaccepted": [],
+        "rejected_acceptances": 0
+      },
+      {
+        "check": "control plates and masks exist and are pixel-aligned",
+        "result": "pass",
+        "plates": [
+          "combined_control",
+          "dated_construction_control",
+          "geometry_control",
+          "natural_surface_control"
+        ],
+        "mask_count": 14,
+        "sizes": [
+          [
+            1440,
+            720
+          ]
+        ]
+      },
+      {
+        "check": "dated construction present only where supported; later features excluded",
+        "result": "pass",
+        "method": "by construction, not re-tested here: render layers hold only states valid in the snapshot year (build_canonical_model.py state selection)"
+      },
+      {
+        "check": "map-wide topology (whole snapshot, beyond this view's own check)",
+        "result": "pass",
+        "snapshot_status": "pass",
+        "problems": []
+      }
+    ]
+  }
+}

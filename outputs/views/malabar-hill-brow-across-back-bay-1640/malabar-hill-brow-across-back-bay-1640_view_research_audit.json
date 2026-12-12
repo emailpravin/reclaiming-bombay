@@ -1,0 +1,660 @@
+{
+  "view_id": "malabar-hill-brow-across-back-bay-1640",
+  "snapshot_year": 1640,
+  "period": "p1_1534_1660",
+  "rules_file": "config/view_audit_rules.csv",
+  "coverage_file": "data/build/research_coverage.gpkg",
+  "pixel_step": 2,
+  "frame": {
+    "sky_share": 0.502431,
+    "ground_share": 0.497569,
+    "outside_localities_share": 0.06985,
+    "outside_localities_note": "ground outside the modern-land locality cells: open water, tidal ground or land beyond the model's localities"
+  },
+  "areas": [
+    {
+      "locality": "Malabar Hill",
+      "band": "foreground",
+      "distance_m": [
+        30,
+        240
+      ],
+      "frame_share": 0.286717,
+      "width_share": 1.0,
+      "land_share": 0.286717,
+      "water_share": 0.0,
+      "land_significant": true,
+      "significant": true,
+      "scale_note": "detailed land use, structures, paths and vegetation (MAKING_IMAGES.md section 6)",
+      "themes": {
+        "settlements": {
+          "coverage_level": "single_source",
+          "result": "pass",
+          "claims": 1,
+          "claim_ids": [
+            "SLC-C003"
+          ]
+        },
+        "land_use": {
+          "coverage_level": "none",
+          "result": "research_required",
+          "claims": 0,
+          "claim_ids": []
+        },
+        "transport": {
+          "coverage_level": "none",
+          "result": "research_required",
+          "claims": 0,
+          "claim_ids": []
+        },
+        "landmarks": {
+          "coverage_level": "corroborated",
+          "result": "pass",
+          "claims": 5,
+          "claim_ids": [
+            "LE14",
+            "LE15",
+            "MDBB-C018",
+            "MDBB-C027",
+            "MDBB-C028"
+          ]
+        }
+      },
+      "result": "research_required"
+    },
+    {
+      "locality": "Gamdevi",
+      "band": "foreground",
+      "distance_m": [
+        210,
+        480
+      ],
+      "frame_share": 0.067326,
+      "width_share": 0.5194,
+      "land_share": 0.065849,
+      "water_share": 0.001478,
+      "land_significant": true,
+      "significant": true,
+      "scale_note": "detailed land use, structures, paths and vegetation (MAKING_IMAGES.md section 6)",
+      "themes": {
+        "settlements": {
+          "coverage_level": "none",
+          "result": "research_required",
+          "claims": 0,
+          "claim_ids": []
+        },
+        "land_use": {
+          "coverage_level": "single_source",
+          "result": "pass",
+          "claims": 1,
+          "claim_ids": [
+            "MDBB-C020"
+          ]
+        },
+        "transport": {
+          "coverage_level": "none",
+          "result": "research_required",
+          "claims": 0,
+          "claim_ids": []
+        },
+        "landmarks": {
+          "coverage_level": "none",
+          "result": "research_required",
+          "claims": 0,
+          "claim_ids": []
+        }
+      },
+      "result": "research_required"
+    },
+    {
+      "locality": "Gamdevi",
+      "band": "middle",
+      "distance_m": [
+        510,
+        960
+      ],
+      "frame_share": 0.02777,
+      "width_share": 0.3931,
+      "land_share": 0.024703,
+      "water_share": 0.003067,
+      "land_significant": true,
+      "significant": true,
+      "scale_note": "settlement texture, major land use and landmarks",
+      "themes": {
+        "settlements": {
+          "coverage_level": "none",
+          "result": "research_required",
+          "claims": 0,
+          "claim_ids": []
+        },
+        "land_use": {
+          "coverage_level": "single_source",
+          "result": "pass",
+          "claims": 1,
+          "claim_ids": [
+            "MDBB-C020"
+          ]
+        },
+        "landmarks": {
+          "coverage_level": "none",
+          "result": "research_required",
+          "claims": 0,
+          "claim_ids": []
+        },
+        "coast_water": {
+          "coverage_level": "none",
+          "result": "research_required",
+          "claims": 0,
+          "claim_ids": []
+        }
+      },
+      "result": "research_required"
+    },
+    {
+      "locality": "Girgaon",
+      "band": "middle",
+      "distance_m": [
+        810,
+        1830
+      ],
+      "frame_share": 0.022079,
+      "width_share": 0.5778,
+      "land_share": 0.022079,
+      "water_share": 0.0,
+      "land_significant": true,
+      "significant": true,
+      "scale_note": "settlement texture, major land use and landmarks",
+      "themes": {
+        "settlements": {
+          "coverage_level": "none",
+          "result": "research_required",
+          "claims": 0,
+          "claim_ids": []
+        },
+        "land_use": {
+          "coverage_level": "corroborated",
+          "result": "pass",
+          "claims": 2,
+          "claim_ids": [
+            "MDBB-C025",
+            "PS-C007"
+          ]
+        },
+        "landmarks": {
+          "coverage_level": "none",
+          "result": "research_required",
+          "claims": 0,
+          "claim_ids": []
+        },
+        "coast_water": {
+          "coverage_level": "none",
+          "result": "research_required",
+          "claims": 0,
+          "claim_ids": []
+        }
+      },
+      "result": "research_required"
+    },
+    {
+      "locality": "Kalbadevi",
+      "band": "middle",
+      "distance_m": [
+        1830,
+        2820
+      ],
+      "frame_share": 0.006624,
+      "width_share": 0.5167,
+      "land_share": 0.006466,
+      "water_share": 0.000158,
+      "land_significant": true,
+      "significant": true,
+      "scale_note": "settlement texture, major land use and landmarks",
+      "themes": {
+        "settlements": {
+          "coverage_level": "single_source",
+          "result": "pass",
+          "claims": 2,
+          "claim_ids": [
+            "MDBB-C015",
+            "RSG-C114"
+          ]
+        },
+        "land_use": {
+          "coverage_level": "none",
+          "result": "research_required",
+          "claims": 0,
+          "claim_ids": []
+        },
+        "landmarks": {
+          "coverage_level": "none",
+          "result": "research_required",
+          "claims": 0,
+          "claim_ids": []
+        },
+        "coast_water": {
+          "coverage_level": "none",
+          "result": "research_required",
+          "claims": 0,
+          "claim_ids": []
+        }
+      },
+      "result": "research_required"
+    },
+    {
+      "locality": "Bhuleshwar",
+      "band": "middle",
+      "distance_m": [
+        1800,
+        2940
+      ],
+      "frame_share": 0.004803,
+      "width_share": 0.3528,
+      "land_share": 0.004803,
+      "water_share": 0.0,
+      "land_significant": true,
+      "significant": true,
+      "scale_note": "settlement texture, major land use and landmarks",
+      "themes": {
+        "settlements": {
+          "coverage_level": "none",
+          "result": "research_required",
+          "claims": 0,
+          "claim_ids": []
+        },
+        "land_use": {
+          "coverage_level": "none",
+          "result": "research_required",
+          "claims": 0,
+          "claim_ids": []
+        },
+        "landmarks": {
+          "coverage_level": "plausible",
+          "result": "warning",
+          "claims": 1,
+          "claim_ids": [
+            "LE13"
+          ]
+        },
+        "coast_water": {
+          "coverage_level": "none",
+          "result": "research_required",
+          "claims": 0,
+          "claim_ids": []
+        }
+      },
+      "result": "research_required"
+    },
+    {
+      "locality": "Lohar Chawl",
+      "band": "middle",
+      "distance_m": [
+        2640,
+        2970
+      ],
+      "frame_share": 0.001346,
+      "width_share": 0.3861,
+      "land_share": 0.001323,
+      "water_share": 2.3e-05,
+      "land_significant": true,
+      "significant": true,
+      "scale_note": "settlement texture, major land use and landmarks",
+      "themes": {
+        "settlements": {
+          "coverage_level": "none",
+          "result": "research_required",
+          "claims": 0,
+          "claim_ids": []
+        },
+        "land_use": {
+          "coverage_level": "none",
+          "result": "research_required",
+          "claims": 0,
+          "claim_ids": []
+        },
+        "landmarks": {
+          "coverage_level": "none",
+          "result": "research_required",
+          "claims": 0,
+          "claim_ids": []
+        },
+        "coast_water": {
+          "coverage_level": "none",
+          "result": "research_required",
+          "claims": 0,
+          "claim_ids": []
+        }
+      },
+      "result": "research_required"
+    },
+    {
+      "locality": "Fort",
+      "band": "middle",
+      "distance_m": [
+        2790,
+        2970
+      ],
+      "frame_share": 0.000301,
+      "width_share": 0.1083,
+      "land_share": 8.5e-05,
+      "water_share": 0.000216,
+      "land_significant": false,
+      "significant": true,
+      "scale_note": "settlement texture, major land use and landmarks",
+      "themes": {
+        "coast_water": {
+          "coverage_level": "none",
+          "result": "research_required",
+          "claims": 0,
+          "claim_ids": []
+        }
+      },
+      "result": "research_required"
+    },
+    {
+      "locality": "Dongri (Chinch Bunder)",
+      "band": "middle",
+      "distance_m": [
+        2910,
+        2940
+      ],
+      "frame_share": 0.00012,
+      "width_share": 0.0431,
+      "land_share": 0.00012,
+      "water_share": 0.0,
+      "land_significant": false,
+      "significant": false,
+      "scale_note": "settlement texture, major land use and landmarks",
+      "themes": {},
+      "result": "pass"
+    },
+    {
+      "locality": "Masjid Bunder",
+      "band": "middle",
+      "distance_m": [
+        2940,
+        2940
+      ],
+      "frame_share": 6.2e-05,
+      "width_share": 0.0222,
+      "land_share": 6.2e-05,
+      "water_share": 0.0,
+      "land_significant": false,
+      "significant": false,
+      "scale_note": "settlement texture, major land use and landmarks",
+      "themes": {},
+      "result": "pass"
+    },
+    {
+      "locality": "Fort",
+      "band": "far",
+      "distance_m": [
+        3000,
+        4290
+      ],
+      "frame_share": 0.004965,
+      "width_share": 0.4528,
+      "land_share": 0.004367,
+      "water_share": 0.000598,
+      "land_significant": true,
+      "significant": true,
+      "scale_note": "broad settlement pattern and large structures",
+      "themes": {
+        "settlements": {
+          "coverage_level": "corroborated",
+          "result": "pass",
+          "claims": 8,
+          "claim_ids": [
+            "MDBB-C019",
+            "PS-C001",
+            "PS-C004",
+            "RSG-C117",
+            "RSP-C003",
+            "TX-C003",
+            "TX-C004",
+            "TX-C005"
+          ]
+        },
+        "landmarks": {
+          "coverage_level": "corroborated",
+          "result": "pass",
+          "claims": 13,
+          "claim_ids": [
+            "GP-C001",
+            "GP-C002",
+            "GP-C003",
+            "LE05",
+            "LE06",
+            "LE11",
+            "MDBB-C016",
+            "MDBB-C017",
+            "MDBB-C021",
+            "PS-C002",
+            "PS-C003",
+            "TX-C001",
+            "TX-C002"
+          ]
+        }
+      },
+      "result": "pass"
+    },
+    {
+      "locality": "Uran",
+      "band": "far",
+      "distance_m": [
+        12330,
+        13920
+      ],
+      "frame_share": 0.002604,
+      "width_share": 0.1653,
+      "land_share": 0.002508,
+      "water_share": 9.6e-05,
+      "land_significant": true,
+      "significant": true,
+      "scale_note": "broad settlement pattern and large structures",
+      "themes": {
+        "settlements": {
+          "coverage_level": "none",
+          "result": "research_required",
+          "claims": 0,
+          "claim_ids": []
+        },
+        "landmarks": {
+          "coverage_level": "none",
+          "result": "research_required",
+          "claims": 0,
+          "claim_ids": []
+        }
+      },
+      "result": "research_required"
+    },
+    {
+      "locality": "Sheva",
+      "band": "far",
+      "distance_m": [
+        12540,
+        13500
+      ],
+      "frame_share": 0.00076,
+      "width_share": 0.1069,
+      "land_share": 0.000687,
+      "water_share": 7.3e-05,
+      "land_significant": false,
+      "significant": false,
+      "scale_note": "broad settlement pattern and large structures",
+      "themes": {},
+      "result": "pass"
+    },
+    {
+      "locality": "Lohar Chawl",
+      "band": "far",
+      "distance_m": [
+        3000,
+        3660
+      ],
+      "frame_share": 0.00059,
+      "width_share": 0.2028,
+      "land_share": 0.00059,
+      "water_share": 0.0,
+      "land_significant": true,
+      "significant": true,
+      "scale_note": "broad settlement pattern and large structures",
+      "themes": {
+        "settlements": {
+          "coverage_level": "none",
+          "result": "research_required",
+          "claims": 0,
+          "claim_ids": []
+        },
+        "landmarks": {
+          "coverage_level": "none",
+          "result": "research_required",
+          "claims": 0,
+          "claim_ids": []
+        }
+      },
+      "result": "research_required"
+    },
+    {
+      "locality": "Masjid Bunder",
+      "band": "far",
+      "distance_m": [
+        3060,
+        3240
+      ],
+      "frame_share": 0.000455,
+      "width_share": 0.1639,
+      "land_share": 0.000455,
+      "water_share": 0.0,
+      "land_significant": true,
+      "significant": true,
+      "scale_note": "broad settlement pattern and large structures",
+      "themes": {
+        "settlements": {
+          "coverage_level": "none",
+          "result": "research_required",
+          "claims": 0,
+          "claim_ids": []
+        },
+        "landmarks": {
+          "coverage_level": "none",
+          "result": "research_required",
+          "claims": 0,
+          "claim_ids": []
+        }
+      },
+      "result": "research_required"
+    },
+    {
+      "locality": "Colaba",
+      "band": "far",
+      "distance_m": [
+        4050,
+        4800
+      ],
+      "frame_share": 0.000278,
+      "width_share": 0.0542,
+      "land_share": 0.000278,
+      "water_share": 0.0,
+      "land_significant": false,
+      "significant": false,
+      "scale_note": "broad settlement pattern and large structures",
+      "themes": {},
+      "result": "pass"
+    },
+    {
+      "locality": "Dongri (Chinch Bunder)",
+      "band": "far",
+      "distance_m": [
+        3060,
+        3090
+      ],
+      "frame_share": 0.000154,
+      "width_share": 0.0556,
+      "land_share": 0.000154,
+      "water_share": 0.0,
+      "land_significant": false,
+      "significant": false,
+      "scale_note": "broad settlement pattern and large structures",
+      "themes": {},
+      "result": "pass"
+    },
+    {
+      "locality": "Darukhana",
+      "band": "far",
+      "distance_m": [
+        9960,
+        10200
+      ],
+      "frame_share": 9.3e-05,
+      "width_share": 0.0333,
+      "land_share": 9.3e-05,
+      "water_share": 0.0,
+      "land_significant": false,
+      "significant": false,
+      "scale_note": "broad settlement pattern and large structures",
+      "themes": {},
+      "result": "pass"
+    },
+    {
+      "locality": "Nhava",
+      "band": "far",
+      "distance_m": [
+        13560,
+        13560
+      ],
+      "frame_share": 4e-06,
+      "width_share": 0.0014,
+      "land_share": 4e-06,
+      "water_share": 0.0,
+      "land_significant": false,
+      "significant": false,
+      "scale_note": "broad settlement pattern and large structures",
+      "themes": {},
+      "result": "pass"
+    },
+    {
+      "locality": "Sheva",
+      "band": "horizon",
+      "distance_m": [
+        15420,
+        16650
+      ],
+      "frame_share": 0.00061,
+      "width_share": 0.1556,
+      "land_share": 0.00061,
+      "water_share": 0.0,
+      "land_significant": false,
+      "significant": false,
+      "scale_note": "terrain silhouette (from the elevation model) and skyline-changing construction",
+      "themes": {},
+      "result": "pass"
+    },
+    {
+      "locality": "Uran",
+      "band": "horizon",
+      "distance_m": [
+        15780,
+        19680
+      ],
+      "frame_share": 5.8e-05,
+      "width_share": 0.0208,
+      "land_share": 5.8e-05,
+      "water_share": 0.0,
+      "land_significant": false,
+      "significant": false,
+      "scale_note": "terrain silhouette (from the elevation model) and skyline-changing construction",
+      "themes": {},
+      "result": "pass"
+    }
+  ],
+  "summary": {
+    "pass": 1,
+    "warning": 0,
+    "research_required": 11
+  },
+  "status": "research_required",
+  "notes": [
+    "research_required means the model has no adequate evidence for that area at this visual scale; it does not mean the place or feature did not exist.",
+    "Terrain and the skyline come from the elevation model, not from claims, so they are not scored here."
+  ]
+}

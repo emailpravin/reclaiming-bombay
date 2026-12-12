@@ -1,0 +1,545 @@
+{
+  "view_id": "ghatkopar-to-trombay-hill-1850",
+  "snapshot_year": 1850,
+  "period": "p4_1850_1899",
+  "rules_file": "config/view_audit_rules.csv",
+  "coverage_file": "data/build/research_coverage.gpkg",
+  "pixel_step": 2,
+  "frame": {
+    "sky_share": 0.480069,
+    "ground_share": 0.519931,
+    "outside_localities_share": 1e-06,
+    "outside_localities_note": "ground outside the modern-land locality cells: open water, tidal ground or land beyond the model's localities"
+  },
+  "areas": [
+    {
+      "locality": "Vidya Vihar East",
+      "band": "foreground",
+      "distance_m": [
+        30,
+        480
+      ],
+      "frame_share": 0.489641,
+      "width_share": 1.0,
+      "land_share": 0.489641,
+      "water_share": 0.0,
+      "land_significant": true,
+      "significant": true,
+      "scale_note": "detailed land use, structures, paths and vegetation (MAKING_IMAGES.md section 6)",
+      "themes": {
+        "settlements": {
+          "coverage_level": "none",
+          "result": "research_required",
+          "claims": 0,
+          "claim_ids": []
+        },
+        "land_use": {
+          "coverage_level": "none",
+          "result": "research_required",
+          "claims": 0,
+          "claim_ids": []
+        },
+        "transport": {
+          "coverage_level": "none",
+          "result": "research_required",
+          "claims": 0,
+          "claim_ids": []
+        },
+        "landmarks": {
+          "coverage_level": "none",
+          "result": "research_required",
+          "claims": 0,
+          "claim_ids": []
+        }
+      },
+      "result": "research_required"
+    },
+    {
+      "locality": "Vidya Vihar East",
+      "band": "middle",
+      "distance_m": [
+        510,
+        1740
+      ],
+      "frame_share": 0.004792,
+      "width_share": 0.5431,
+      "land_share": 0.004792,
+      "water_share": 0.0,
+      "land_significant": true,
+      "significant": true,
+      "scale_note": "settlement texture, major land use and landmarks",
+      "themes": {
+        "settlements": {
+          "coverage_level": "none",
+          "result": "research_required",
+          "claims": 0,
+          "claim_ids": []
+        },
+        "land_use": {
+          "coverage_level": "none",
+          "result": "research_required",
+          "claims": 0,
+          "claim_ids": []
+        },
+        "landmarks": {
+          "coverage_level": "none",
+          "result": "research_required",
+          "claims": 0,
+          "claim_ids": []
+        },
+        "coast_water": {
+          "coverage_level": "none",
+          "result": "research_required",
+          "claims": 0,
+          "claim_ids": []
+        }
+      },
+      "result": "research_required"
+    },
+    {
+      "locality": "Chembur",
+      "band": "middle",
+      "distance_m": [
+        2400,
+        2970
+      ],
+      "frame_share": 0.001493,
+      "width_share": 0.3917,
+      "land_share": 0.001493,
+      "water_share": 0.0,
+      "land_significant": true,
+      "significant": true,
+      "scale_note": "settlement texture, major land use and landmarks",
+      "themes": {
+        "settlements": {
+          "coverage_level": "single_source",
+          "result": "pass",
+          "claims": 1,
+          "claim_ids": [
+            "AMR-C081"
+          ]
+        },
+        "land_use": {
+          "coverage_level": "none",
+          "result": "research_required",
+          "claims": 0,
+          "claim_ids": []
+        },
+        "landmarks": {
+          "coverage_level": "none",
+          "result": "research_required",
+          "claims": 0,
+          "claim_ids": []
+        },
+        "coast_water": {
+          "coverage_level": "none",
+          "result": "research_required",
+          "claims": 0,
+          "claim_ids": []
+        }
+      },
+      "result": "research_required"
+    },
+    {
+      "locality": "Chheda Nagar",
+      "band": "middle",
+      "distance_m": [
+        1500,
+        2970
+      ],
+      "frame_share": 0.001346,
+      "width_share": 0.3792,
+      "land_share": 0.001343,
+      "water_share": 4e-06,
+      "land_significant": true,
+      "significant": true,
+      "scale_note": "settlement texture, major land use and landmarks",
+      "themes": {
+        "settlements": {
+          "coverage_level": "none",
+          "result": "research_required",
+          "claims": 0,
+          "claim_ids": []
+        },
+        "land_use": {
+          "coverage_level": "none",
+          "result": "research_required",
+          "claims": 0,
+          "claim_ids": []
+        },
+        "landmarks": {
+          "coverage_level": "none",
+          "result": "research_required",
+          "claims": 0,
+          "claim_ids": []
+        },
+        "coast_water": {
+          "coverage_level": "none",
+          "result": "research_required",
+          "claims": 0,
+          "claim_ids": []
+        }
+      },
+      "result": "research_required"
+    },
+    {
+      "locality": "Kurla East",
+      "band": "middle",
+      "distance_m": [
+        2460,
+        2580
+      ],
+      "frame_share": 0.000174,
+      "width_share": 0.0625,
+      "land_share": 0.000174,
+      "water_share": 0.0,
+      "land_significant": false,
+      "significant": false,
+      "scale_note": "settlement texture, major land use and landmarks",
+      "themes": {},
+      "result": "pass"
+    },
+    {
+      "locality": "Shivaji Nagar",
+      "band": "middle",
+      "distance_m": [
+        2910,
+        2970
+      ],
+      "frame_share": 6.6e-05,
+      "width_share": 0.0236,
+      "land_share": 6.6e-05,
+      "water_share": 0.0,
+      "land_significant": false,
+      "significant": false,
+      "scale_note": "settlement texture, major land use and landmarks",
+      "themes": {},
+      "result": "pass"
+    },
+    {
+      "locality": "Anushakti Nagar",
+      "band": "far",
+      "distance_m": [
+        4800,
+        7020
+      ],
+      "frame_share": 0.013943,
+      "width_share": 0.4556,
+      "land_share": 0.013943,
+      "water_share": 0.0,
+      "land_significant": true,
+      "significant": true,
+      "scale_note": "broad settlement pattern and large structures",
+      "themes": {
+        "settlements": {
+          "coverage_level": "none",
+          "result": "research_required",
+          "claims": 0,
+          "claim_ids": []
+        },
+        "landmarks": {
+          "coverage_level": "none",
+          "result": "research_required",
+          "claims": 0,
+          "claim_ids": []
+        }
+      },
+      "result": "research_required"
+    },
+    {
+      "locality": "Deonar",
+      "band": "far",
+      "distance_m": [
+        3390,
+        5430
+      ],
+      "frame_share": 0.003314,
+      "width_share": 0.2806,
+      "land_share": 0.003314,
+      "water_share": 0.0,
+      "land_significant": true,
+      "significant": true,
+      "scale_note": "broad settlement pattern and large structures",
+      "themes": {
+        "settlements": {
+          "coverage_level": "single_source",
+          "result": "pass",
+          "claims": 2,
+          "claim_ids": [
+            "AMR-C097",
+            "AMR-C098"
+          ]
+        },
+        "landmarks": {
+          "coverage_level": "none",
+          "result": "research_required",
+          "claims": 0,
+          "claim_ids": []
+        }
+      },
+      "result": "research_required"
+    },
+    {
+      "locality": "Fertilizer Colony",
+      "band": "far",
+      "distance_m": [
+        4800,
+        6480
+      ],
+      "frame_share": 0.001532,
+      "width_share": 0.1875,
+      "land_share": 0.001532,
+      "water_share": 0.0,
+      "land_significant": true,
+      "significant": true,
+      "scale_note": "broad settlement pattern and large structures",
+      "themes": {
+        "settlements": {
+          "coverage_level": "single_source",
+          "result": "pass",
+          "claims": 3,
+          "claim_ids": [
+            "AMR-C082",
+            "AMR-C083",
+            "AMR-C100"
+          ]
+        },
+        "landmarks": {
+          "coverage_level": "none",
+          "result": "research_required",
+          "claims": 0,
+          "claim_ids": []
+        }
+      },
+      "result": "research_required"
+    },
+    {
+      "locality": "Govandi West",
+      "band": "far",
+      "distance_m": [
+        3360,
+        4800
+      ],
+      "frame_share": 0.001516,
+      "width_share": 0.2861,
+      "land_share": 0.001516,
+      "water_share": 0.0,
+      "land_significant": true,
+      "significant": true,
+      "scale_note": "broad settlement pattern and large structures",
+      "themes": {
+        "settlements": {
+          "coverage_level": "single_source",
+          "result": "pass",
+          "claims": 2,
+          "claim_ids": [
+            "AMR-C094",
+            "AMR-C096"
+          ]
+        },
+        "landmarks": {
+          "coverage_level": "none",
+          "result": "research_required",
+          "claims": 0,
+          "claim_ids": []
+        }
+      },
+      "result": "research_required"
+    },
+    {
+      "locality": "Cheeta Camp",
+      "band": "far",
+      "distance_m": [
+        6330,
+        6720
+      ],
+      "frame_share": 0.001292,
+      "width_share": 0.0583,
+      "land_share": 0.001292,
+      "water_share": 0.0,
+      "land_significant": false,
+      "significant": false,
+      "scale_note": "broad settlement pattern and large structures",
+      "themes": {},
+      "result": "pass"
+    },
+    {
+      "locality": "Chembur",
+      "band": "far",
+      "distance_m": [
+        3000,
+        3990
+      ],
+      "frame_share": 0.000486,
+      "width_share": 0.175,
+      "land_share": 0.000486,
+      "water_share": 0.0,
+      "land_significant": true,
+      "significant": true,
+      "scale_note": "broad settlement pattern and large structures",
+      "themes": {
+        "settlements": {
+          "coverage_level": "single_source",
+          "result": "pass",
+          "claims": 1,
+          "claim_ids": [
+            "AMR-C081"
+          ]
+        },
+        "landmarks": {
+          "coverage_level": "none",
+          "result": "research_required",
+          "claims": 0,
+          "claim_ids": []
+        }
+      },
+      "result": "research_required"
+    },
+    {
+      "locality": "Mankhurd",
+      "band": "far",
+      "distance_m": [
+        5250,
+        6060
+      ],
+      "frame_share": 9.3e-05,
+      "width_share": 0.0319,
+      "land_share": 9.3e-05,
+      "water_share": 0.0,
+      "land_significant": false,
+      "significant": false,
+      "scale_note": "broad settlement pattern and large structures",
+      "themes": {},
+      "result": "pass"
+    },
+    {
+      "locality": "Mahul",
+      "band": "far",
+      "distance_m": [
+        7470,
+        7620
+      ],
+      "frame_share": 4.2e-05,
+      "width_share": 0.0153,
+      "land_share": 4.2e-05,
+      "water_share": 0.0,
+      "land_significant": false,
+      "significant": false,
+      "scale_note": "broad settlement pattern and large structures",
+      "themes": {},
+      "result": "pass"
+    },
+    {
+      "locality": "Mazgaon",
+      "band": "far",
+      "distance_m": [
+        13920,
+        13980
+      ],
+      "frame_share": 2.7e-05,
+      "width_share": 0.0097,
+      "land_share": 2.7e-05,
+      "water_share": 0.0,
+      "land_significant": false,
+      "significant": false,
+      "scale_note": "broad settlement pattern and large structures",
+      "themes": {},
+      "result": "pass"
+    },
+    {
+      "locality": "Chinch Bunder",
+      "band": "far",
+      "distance_m": [
+        14010,
+        14370
+      ],
+      "frame_share": 2.3e-05,
+      "width_share": 0.0083,
+      "land_share": 2.3e-05,
+      "water_share": 0.0,
+      "land_significant": false,
+      "significant": false,
+      "scale_note": "broad settlement pattern and large structures",
+      "themes": {},
+      "result": "pass"
+    },
+    {
+      "locality": "Govandi East",
+      "band": "far",
+      "distance_m": [
+        3030,
+        3090
+      ],
+      "frame_share": 2.3e-05,
+      "width_share": 0.0083,
+      "land_share": 2.3e-05,
+      "water_share": 0.0,
+      "land_significant": false,
+      "significant": false,
+      "scale_note": "broad settlement pattern and large structures",
+      "themes": {},
+      "result": "pass"
+    },
+    {
+      "locality": "Chheda Nagar",
+      "band": "far",
+      "distance_m": [
+        3000,
+        3000
+      ],
+      "frame_share": 1.5e-05,
+      "width_share": 0.0056,
+      "land_share": 1.5e-05,
+      "water_share": 0.0,
+      "land_significant": false,
+      "significant": false,
+      "scale_note": "broad settlement pattern and large structures",
+      "themes": {},
+      "result": "pass"
+    },
+    {
+      "locality": "Fort",
+      "band": "horizon",
+      "distance_m": [
+        17160,
+        17730
+      ],
+      "frame_share": 8.9e-05,
+      "width_share": 0.0319,
+      "land_share": 8.9e-05,
+      "water_share": 0.0,
+      "land_significant": false,
+      "significant": false,
+      "scale_note": "terrain silhouette (from the elevation model) and skyline-changing construction",
+      "themes": {},
+      "result": "pass"
+    },
+    {
+      "locality": "Lohar Chawl",
+      "band": "horizon",
+      "distance_m": [
+        16950,
+        17100
+      ],
+      "frame_share": 2.3e-05,
+      "width_share": 0.0083,
+      "land_share": 2.3e-05,
+      "water_share": 0.0,
+      "land_significant": false,
+      "significant": false,
+      "scale_note": "terrain silhouette (from the elevation model) and skyline-changing construction",
+      "themes": {},
+      "result": "pass"
+    }
+  ],
+  "summary": {
+    "pass": 0,
+    "warning": 0,
+    "research_required": 9
+  },
+  "status": "research_required",
+  "notes": [
+    "research_required means the model has no adequate evidence for that area at this visual scale; it does not mean the place or feature did not exist.",
+    "Terrain and the skyline come from the elevation model, not from claims, so they are not scored here."
+  ]
+}

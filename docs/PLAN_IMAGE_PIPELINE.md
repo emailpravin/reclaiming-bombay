@@ -466,7 +466,7 @@ Step 7, never acted on mid-step.
 | 6. View packs (STOP) | done | see git log | 2026-12-10 |
 | 7. Saturday test | not started | | |
 
-**Resume here:** Step 7, Saturday 12 December: the owner pastes the four READY packs in `outputs/views/` into ChatGPT and records the results. Foundation work: F1-F4 done.
+**Resume here:** Step 7, Saturday 12 December: the owner pastes the four READY packs in `outputs/views/` into ChatGPT and records the results. Foundation work: F1-F4 done. The four Saturday packs were rebuilt on 11 December and are tracked in git under `outputs/views/<view-id>/` (force-added); the handoff for ChatGPT and Codex is `docs/HANDOFF_FOR_CHATGPT.md`.
 
 ## Plan changes
 

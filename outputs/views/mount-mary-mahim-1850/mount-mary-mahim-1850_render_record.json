@@ -1,0 +1,817 @@
+{
+  "record_version": "1.0",
+  "view_id": "mount-mary-mahim-1850",
+  "request": "Mount Mary toward Mahim, 1850 (baseline against the reference reconstruction)",
+  "camera": {
+    "longitude": 72.8225061,
+    "latitude": 19.0469307,
+    "bearing_true_deg": 102.0,
+    "horizontal_fov_deg": 62.0,
+    "pitch_deg": 0.0,
+    "eye_height_m": 1.65,
+    "observer_elevation_m": 33.71,
+    "snapshot_year": 1850,
+    "output_aspect_ratio": "2:1 panoramic landscape",
+    "projection_model": "rectilinear"
+  },
+  "dated_snapshot": {
+    "path": "data/build/snapshots/bombay_1850.gpkg",
+    "sha256": "832bdef4d06ba9c5658fccfea708536cf5c6c1a8ea2892a826d642cb3630cc2b",
+    "snapshot_year": 1850,
+    "model_version": "migration-0.1"
+  },
+  "source_and_model_versions": {
+    "git_commit": "60eeb3ece6869da83da272ffd42bfd1be6a88f71",
+    "git_branch": "feat/regional-settlement-gazetteer",
+    "uncommitted_changes": true,
+    "contributions": [
+      {
+        "contribution_id": "bandra-1640-1700-deep-research",
+        "status": "accepted"
+      },
+      {
+        "contribution_id": "bandra-1675-gap-research",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "bandra-evidence-1640",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "bandra-hill-terrain",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "bandra-shore-1640",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "bridged-settlement-envelopes",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "dated-land-use-1932",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "dated-map-reading-1812-16",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "dated-map-reading-1879",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "dated-map-reading-1933",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "dated-map-reading-1954",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "dated-map-reading-salsette-c1810",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "dated-map-transport-links",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "dated-shorelines",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "dated-shorelines-1816",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "dated-shorelines-1879",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "foundational-geology-soils",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "heritage-candidate-sites",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "historical-map-spine",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "initial-bombay-1640-pilot",
+        "status": "validated"
+      },
+      {
+        "contribution_id": "landmark-forms-1640",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "landmark-location-corrections",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "mahim-causeway-era-c1850",
+        "status": "accepted"
+      },
+      {
+        "contribution_id": "manor-constraints-1640",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "manor-gun-platform-1634",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "map-bracketed-presence",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "marine-drive-back-bay-1640-1700",
+        "status": "accepted"
+      },
+      {
+        "contribution_id": "period-sources-1640",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "regional-settlement-gazetteer",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "route-forms-1640",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "santa-ana-form-1675",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "settlement-forms-1640",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "settlement-location-corrections",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "settlement-presence-review",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "teixeira-bacaim-1600-1665",
+        "status": "reviewed"
+      }
+    ]
+  },
+  "research_audit": {
+    "path": "outputs/views/mount-mary-mahim-1850/mount-mary-mahim-1850_view_research_audit.json",
+    "sha256": "598e13c482ff0a28c1b16eced1d0b84a346db845f2cb0c9e6212faab60ee9407",
+    "status": "research_required",
+    "period": "p4_1850_1899",
+    "summary": {
+      "pass": 3,
+      "warning": 0,
+      "research_required": 12
+    },
+    "acceptance_file": "config/view_acceptances/mount-mary-mahim-1850.csv",
+    "accepted_warnings": [
+      {
+        "locality": "Bandra West",
+        "band": "foreground",
+        "theme": "land_use",
+        "accepted_by": "Pravin (project owner); written by Claude on the owner's instruction",
+        "accepted_on": "2026-12-10",
+        "reason": "Test acceptance for the 12 December image test: palms, gardens and fields as the land-cover plate shows; no specific crops or buildings beyond the registered settlements"
+      },
+      {
+        "locality": "Mahim",
+        "band": "foreground",
+        "theme": "land_use",
+        "accepted_by": "Pravin (project owner); written by Claude on the owner's instruction",
+        "accepted_on": "2026-12-10",
+        "reason": "Test acceptance for the 12 December image test: palms, gardens and fields as the land-cover plate shows; no specific crops or buildings beyond the registered settlements"
+      },
+      {
+        "locality": "Mahim",
+        "band": "middle",
+        "theme": "land_use",
+        "accepted_by": "Pravin (project owner); written by Claude on the owner's instruction",
+        "accepted_on": "2026-12-10",
+        "reason": "Test acceptance for the 12 December image test: palms, gardens and fields as the land-cover plate shows; generic, no specific crops"
+      },
+      {
+        "locality": "Bandra West",
+        "band": "middle",
+        "theme": "land_use",
+        "accepted_by": "Pravin (project owner); written by Claude on the owner's instruction",
+        "accepted_on": "2026-12-10",
+        "reason": "Test acceptance for the 12 December image test: palms, gardens and fields as the land-cover plate shows; generic, no specific crops"
+      },
+      {
+        "locality": "Matunga West",
+        "band": "middle",
+        "theme": "land_use",
+        "accepted_by": "Pravin (project owner); written by Claude on the owner's instruction",
+        "accepted_on": "2026-12-10",
+        "reason": "Test acceptance for the 12 December image test: palms, gardens and fields as the land-cover plate shows; generic, no specific crops"
+      },
+      {
+        "locality": "Dharavi",
+        "band": "middle",
+        "theme": "land_use",
+        "accepted_by": "Pravin (project owner); written by Claude on the owner's instruction",
+        "accepted_on": "2026-12-10",
+        "reason": "Test acceptance for the 12 December image test: palms, gardens and fields as the land-cover plate shows; generic, no specific crops"
+      },
+      {
+        "locality": "Mahul",
+        "band": "far",
+        "theme": "landmarks",
+        "accepted_by": "Pravin (project owner); written by Claude on the owner's instruction",
+        "accepted_on": "2026-12-10",
+        "reason": "Test acceptance for the 12 December image test: no distinct buildings at 3-15 km"
+      },
+      {
+        "locality": "Fertilizer Colony",
+        "band": "far",
+        "theme": "landmarks",
+        "accepted_by": "Pravin (project owner); written by Claude on the owner's instruction",
+        "accepted_on": "2026-12-10",
+        "reason": "Test acceptance for the 12 December image test: no distinct buildings at 3-15 km"
+      },
+      {
+        "locality": "Matunga East",
+        "band": "far",
+        "theme": "landmarks",
+        "accepted_by": "Pravin (project owner); written by Claude on the owner's instruction",
+        "accepted_on": "2026-12-10",
+        "reason": "Test acceptance for the 12 December image test: no distinct buildings at 3-15 km"
+      },
+      {
+        "locality": "Kurla East",
+        "band": "far",
+        "theme": "settlements",
+        "accepted_by": "Pravin (project owner); written by Claude on the owner's instruction",
+        "accepted_on": "2026-12-10",
+        "reason": "Test acceptance for the 12 December image test: faint scattered village texture only"
+      },
+      {
+        "locality": "Kurla East",
+        "band": "far",
+        "theme": "landmarks",
+        "accepted_by": "Pravin (project owner); written by Claude on the owner's instruction",
+        "accepted_on": "2026-12-10",
+        "reason": "Test acceptance for the 12 December image test: no distinct buildings at 3-15 km"
+      },
+      {
+        "locality": "Guru Tegh Bahadur Nagar",
+        "band": "far",
+        "theme": "settlements",
+        "accepted_by": "Pravin (project owner); written by Claude on the owner's instruction",
+        "accepted_on": "2026-12-10",
+        "reason": "Test acceptance for the 12 December image test: faint scattered village texture only"
+      },
+      {
+        "locality": "Guru Tegh Bahadur Nagar",
+        "band": "far",
+        "theme": "landmarks",
+        "accepted_by": "Pravin (project owner); written by Claude on the owner's instruction",
+        "accepted_on": "2026-12-10",
+        "reason": "Test acceptance for the 12 December image test: no distinct buildings at 3-15 km"
+      },
+      {
+        "locality": "Chembur",
+        "band": "far",
+        "theme": "landmarks",
+        "accepted_by": "Pravin (project owner); written by Claude on the owner's instruction",
+        "accepted_on": "2026-12-10",
+        "reason": "Test acceptance for the 12 December image test: no distinct buildings at 3-15 km"
+      }
+    ],
+    "rejected_acceptances": []
+  },
+  "spatial_tests": {
+    "manifest_gate_status": "pass",
+    "checks": [
+      {
+        "check": "screen axes resolved",
+        "result": "pass"
+      },
+      {
+        "check": "pixel-density rectilinear terrain/surface ray fan compiled",
+        "result": "pass",
+        "expected_minimum": 1440,
+        "observed": 1440,
+        "maximum_angular_step_deg": 0.0478481939473364,
+        "maximum_control_pixel_angular_width_deg": 0.0478481939473364
+      },
+      {
+        "check": "landmass topology resolved",
+        "result": "pass",
+        "observer_component_id": "derived-landmass-001",
+        "observer_on_water": false,
+        "observed_component_count": 20
+      },
+      {
+        "check": "viewpoint distance and direction to nearest water edge resolved",
+        "result": "pass",
+        "relationship": {
+          "status": "resolved",
+          "distance_m": 284.9,
+          "bearing_true_deg": 269.289,
+          "compass_direction": "west",
+          "cardinal_direction": "W",
+          "nearest_edge_longitude": 72.8197995,
+          "nearest_edge_latitude": 19.0468987
+        }
+      },
+      {
+        "check": "targets converted to signed screen offsets",
+        "result": "pass",
+        "observed": 11
+      },
+      {
+        "check": "target bearings, compass directions and signed screen offsets agree",
+        "result": "pass"
+      },
+      {
+        "check": "every target has a measured relationship to the nearest water edge",
+        "result": "pass"
+      },
+      {
+        "check": "every in-frame target has apparent scale and uncertainty-based visibility",
+        "result": "pass"
+      },
+      {
+        "check": "every in-frame landmark carries coordinate provenance",
+        "result": "pass"
+      },
+      {
+        "check": "every in-frame landmark has a visual scale budget",
+        "result": "pass"
+      },
+      {
+        "check": "nearby origin landmarks are explicitly classified inside or outside the frame",
+        "result": "pass",
+        "observed": 1
+      },
+      {
+        "check": "every intervening blocker has resolved environmental context",
+        "result": "pass"
+      },
+      {
+        "check": "earth curvature and refraction applied",
+        "result": "pass"
+      },
+      {
+        "check": "plan-space topology audit completed before camera projection",
+        "result": "pass",
+        "audit": {
+          "method": "north-up dated-surface topology QA before camera projection",
+          "route_checks": [
+            {
+              "feature_id": "route:mahim-causeway",
+              "endpoint_support": [
+                {
+                  "endpoint": "start",
+                  "distance_to_nonconstructed_dry_land_m": 0.0,
+                  "tolerance_m": 30.0,
+                  "result": "pass"
+                },
+                {
+                  "endpoint": "end",
+                  "distance_to_nonconstructed_dry_land_m": 0.0,
+                  "tolerance_m": 30.0,
+                  "result": "pass"
+                }
+              ],
+              "requires_wet_crossing": true,
+              "wet_crossing_result": "pass",
+              "result": "pass"
+            }
+          ],
+          "landmark_checks": [
+            {
+              "feature_id": "landmark:mahim-earlier-fortified-site",
+              "on_dated_dry_land": true
+            },
+            {
+              "feature_id": "landmark:makhdoom-ali-mahimi-shrine",
+              "on_dated_dry_land": true
+            },
+            {
+              "feature_id": "landmark:mount-mary-chapel",
+              "on_dated_dry_land": true
+            },
+            {
+              "feature_id": "landmark:sion-fort",
+              "on_dated_dry_land": true
+            },
+            {
+              "feature_id": "landmark:st-michaels-church-mahim",
+              "on_dated_dry_land": true
+            }
+          ],
+          "settlement_checks": [
+            {
+              "feature_id": "settlement-zone:bandra-east-central-c1850",
+              "dry_land_fraction": 0.6546,
+              "result": "pass"
+            },
+            {
+              "feature_id": "settlement-zone:mahim-west-north-c1850",
+              "dry_land_fraction": 0.5571,
+              "result": "pass"
+            },
+            {
+              "feature_id": "settlement:borla",
+              "dry_land_fraction": 1.0,
+              "result": "pass"
+            },
+            {
+              "feature_id": "settlement:ghatkopar",
+              "dry_land_fraction": 1.0,
+              "result": "pass"
+            },
+            {
+              "feature_id": "settlement:kirol-ghatkopar",
+              "dry_land_fraction": 1.0,
+              "result": "pass"
+            },
+            {
+              "feature_id": "settlement:mandala-trombay",
+              "dry_land_fraction": 1.0,
+              "result": "pass"
+            },
+            {
+              "feature_id": "settlement:maraoli",
+              "dry_land_fraction": 0.5864,
+              "result": "pass"
+            },
+            {
+              "feature_id": "settlement:sion-koliwada",
+              "dry_land_fraction": 1.0,
+              "result": "pass"
+            },
+            {
+              "feature_id": "settlement:wadavli",
+              "dry_land_fraction": 1.0,
+              "result": "pass"
+            }
+          ],
+          "failures": [],
+          "warnings": [],
+          "status": "pass",
+          "scope": {
+            "rule": "features within the field of view widened by the margin, out to the maximum distance, or within the near radius of the camera",
+            "margin_deg": 10.0,
+            "near_radius_m": 1000.0,
+            "features_checked": 19,
+            "features_outside_scope": 10
+          }
+        }
+      },
+      {
+        "check": "dated linear features retain ordered projected paths",
+        "result": "pass",
+        "observed": 5
+      },
+      {
+        "check": "north-up plan limited to preprocessing and topology QA",
+        "result": "pass"
+      },
+      {
+        "check": "every in-frame feature carries an evidence class",
+        "result": "pass",
+        "observed": [
+          "documented",
+          "plausible",
+          "strongly_inferred"
+        ]
+      },
+      {
+        "check": "dated dry-surface terrain overrides applied",
+        "result": "pass",
+        "audit": [
+          {
+            "method": "raw_dem",
+            "feature_count": 6,
+            "cell_count": 5093
+          },
+          {
+            "method": "constant",
+            "surface_id": "OVERRIDE-1850-001",
+            "z_best_m": 2.5,
+            "cell_count": 63
+          },
+          {
+            "method": "constant",
+            "surface_id": "OVERRIDE-1850-008",
+            "z_best_m": 4.5,
+            "cell_count": 27
+          }
+        ]
+      },
+      {
+        "check": "natural-surface camera plate exists",
+        "result": "pass",
+        "file": "outputs/views/mount-mary-mahim-1850/mount-mary-mahim-1850_natural_surface_control.png"
+      },
+      {
+        "check": "dated-construction camera plate exists",
+        "result": "pass",
+        "file": "outputs/views/mount-mary-mahim-1850/mount-mary-mahim-1850_dated_construction_control.png"
+      },
+      {
+        "check": "combined camera plate exists",
+        "result": "pass",
+        "file": "outputs/views/mount-mary-mahim-1850/mount-mary-mahim-1850_combined_control.png"
+      },
+      {
+        "check": "every land-cover class in view has a fixed palette colour and legend entry",
+        "result": "pass",
+        "classes_not_in_palette": [],
+        "file": "outputs/views/mount-mary-mahim-1850/mount-mary-mahim-1850_natural_surface_legend.json"
+      }
+    ]
+  },
+  "scene_manifest": {
+    "path": "outputs/views/mount-mary-mahim-1850/mount-mary-mahim-1850_camera_space_manifest.json",
+    "sha256": "42dac8b1496809e20302160dad8ed3af4e66fa0c18aebaa482d4441a0abf841e"
+  },
+  "control_plates": {
+    "geometry_control": {
+      "path": "outputs/views/mount-mary-mahim-1850/mount-mary-mahim-1850_geometry_control.png",
+      "sha256": "9175658d4a7203704d24e0bfa6ee7630958b3cd50104b9bfce8fa65776c8b668"
+    },
+    "natural_surface_control": {
+      "path": "outputs/views/mount-mary-mahim-1850/mount-mary-mahim-1850_natural_surface_control.png",
+      "sha256": "18f7583fbd0a862f2d087cb5d574817fa02fd25f94469dcad16bd5dfe2f716ba"
+    },
+    "dated_construction_control": {
+      "path": "outputs/views/mount-mary-mahim-1850/mount-mary-mahim-1850_dated_construction_control.png",
+      "sha256": "d35ee4f8577bfe38a5842f35020940df1768a0a293ef22c1157c7c3e47f161da"
+    },
+    "combined_control": {
+      "path": "outputs/views/mount-mary-mahim-1850/mount-mary-mahim-1850_combined_control.png",
+      "sha256": "e8d77121d49ec13fd625319f8cfcf432601ea963456760a856216481eee41c13"
+    }
+  },
+  "masks": {
+    "cover_beach_and_dune": {
+      "path": "outputs/views/mount-mary-mahim-1850/mount-mary-mahim-1850_geometry_masks/cover_beach_and_dune.png",
+      "sha256": "03be5d6bdb1c5783ce3d6574037a30258af000119151704e9ceefba7dfdb96cd"
+    },
+    "cover_coconut_palmyra_grove": {
+      "path": "outputs/views/mount-mary-mahim-1850/mount-mary-mahim-1850_geometry_masks/cover_coconut_palmyra_grove.png",
+      "sha256": "11f7fe12e62714f4dd9d9d4643d330431903763749438d699587e0153b819a7d"
+    },
+    "cover_constructed_surface": {
+      "path": "outputs/views/mount-mary-mahim-1850/mount-mary-mahim-1850_geometry_masks/cover_constructed_surface.png",
+      "sha256": "02c217aa8f4c221bb4c87e0a3f7ca3f4ad21565be0bb68a36296b15f2057fd9d"
+    },
+    "cover_hill_woodland": {
+      "path": "outputs/views/mount-mary-mahim-1850/mount-mary-mahim-1850_geometry_masks/cover_hill_woodland.png",
+      "sha256": "b89cf99ff5be9636016d813eba4aacb0c75e11837c319e31be5caf7920702840"
+    },
+    "cover_mangrove": {
+      "path": "outputs/views/mount-mary-mahim-1850/mount-mary-mahim-1850_geometry_masks/cover_mangrove.png",
+      "sha256": "def933bffd3251404ead16aaf2f101127c2eeaf086edc97366997dfc8f774cef"
+    },
+    "cover_moist_deciduous_forest": {
+      "path": "outputs/views/mount-mary-mahim-1850/mount-mary-mahim-1850_geometry_masks/cover_moist_deciduous_forest.png",
+      "sha256": "41896bc999123bcfa449c77b4f84b22c4734c7f6333a26ef8d49d9c65c84fa78"
+    },
+    "cover_mudflat": {
+      "path": "outputs/views/mount-mary-mahim-1850/mount-mary-mahim-1850_geometry_masks/cover_mudflat.png",
+      "sha256": "42d0666f06370b396f29aacc0957da8fe43d108cea724c99d4767a3b675a66f7"
+    },
+    "cover_orchard_or_village_garden": {
+      "path": "outputs/views/mount-mary-mahim-1850/mount-mary-mahim-1850_geometry_masks/cover_orchard_or_village_garden.png",
+      "sha256": "456af815fa8070cf05666d2db45f32293d9cef5a768ce6714aeae5492c78151d"
+    },
+    "cover_rice_field": {
+      "path": "outputs/views/mount-mary-mahim-1850/mount-mary-mahim-1850_geometry_masks/cover_rice_field.png",
+      "sha256": "bdae3e3830a1f90209e847783ec39cba7f0fe963ca7d739ee920fa51eebfdeeb"
+    },
+    "cover_rocky_foreshore": {
+      "path": "outputs/views/mount-mary-mahim-1850/mount-mary-mahim-1850_geometry_masks/cover_rocky_foreshore.png",
+      "sha256": "28fe66aa3146e1313a64814529e37f404064f89de10e3c08f79665ae8bd93586"
+    },
+    "cover_salt_marsh": {
+      "path": "outputs/views/mount-mary-mahim-1850/mount-mary-mahim-1850_geometry_masks/cover_salt_marsh.png",
+      "sha256": "9ecdea494c0bdf81a90da9b7b110c8adb2ee1329d633a399f2c2045ca33f9b8d"
+    },
+    "cover_scrub": {
+      "path": "outputs/views/mount-mary-mahim-1850/mount-mary-mahim-1850_geometry_masks/cover_scrub.png",
+      "sha256": "fec25ecb73cf3b923df2794b6eb4d89b16606d29f695f2c9fb68a73a9ee28845"
+    },
+    "dry_land": {
+      "path": "outputs/views/mount-mary-mahim-1850/mount-mary-mahim-1850_geometry_masks/dry_land.png",
+      "sha256": "88940c5d6d29ae46b47d99f880294d59097b34c1b9204a3fa83b8d0f5182a1ec"
+    },
+    "ground_distance_m": {
+      "path": "outputs/views/mount-mary-mahim-1850/mount-mary-mahim-1850_geometry_masks/ground_distance_m.png",
+      "sha256": "cd60b5ba09f2bfc0930b5a93682ed5871cfb2c892ff617b172a9c32f50be1de0"
+    },
+    "intertidal": {
+      "path": "outputs/views/mount-mary-mahim-1850/mount-mary-mahim-1850_geometry_masks/intertidal.png",
+      "sha256": "096eff44bd9e3933a17c7c806f18cd4c50f648716d30d43f2bd1240a4f4b9e0e"
+    },
+    "landmass_index": {
+      "path": "outputs/views/mount-mary-mahim-1850/mount-mary-mahim-1850_geometry_masks/landmass_index.png",
+      "sha256": "8b1389b2b6a4bea220424367d55567844cc71cfd1a33270c7baf9dc17d9b1ea6"
+    },
+    "outside_historical_surface_model": {
+      "path": "outputs/views/mount-mary-mahim-1850/mount-mary-mahim-1850_geometry_masks/outside_historical_surface_model.png",
+      "sha256": "05dc0e2f383e0d863e34525ff47d00095dc6b89795637613e67832923f3a55d6"
+    },
+    "permanent_water": {
+      "path": "outputs/views/mount-mary-mahim-1850/mount-mary-mahim-1850_geometry_masks/permanent_water.png",
+      "sha256": "430d2fd3ee3a60b772bf951547b9851dc267a15cf622b21cde75fb3e921476bd"
+    },
+    "river_or_creek": {
+      "path": "outputs/views/mount-mary-mahim-1850/mount-mary-mahim-1850_geometry_masks/river_or_creek.png",
+      "sha256": "0541cb24ded520262ad75bcab0e7f5518f25f3e49e67a2d829d030a89258dda6"
+    },
+    "sky": {
+      "path": "outputs/views/mount-mary-mahim-1850/mount-mary-mahim-1850_geometry_masks/sky.png",
+      "sha256": "04519484f04cee22ff5f5f2713446f6ab4fb5d6c59328720204b81594333ce40"
+    }
+  },
+  "generation_prompt": {
+    "path": "outputs/views/mount-mary-mahim-1850/mount-mary-mahim-1850_visual_generation_prompt.md",
+    "sha256": "a8fc8fb25039d821ec476a9cc003d7ca40aeac483a9537f627b32051098a1226"
+  },
+  "unlocked_render": {
+    "path": null,
+    "sha256": null
+  },
+  "geometry_locked_output": {
+    "path": null,
+    "sha256": null,
+    "geometry_lock_report": null
+  },
+  "qa_overlay": {
+    "path": "outputs/views/mount-mary-mahim-1850/mount-mary-mahim-1850_geometry_control_annotated.png",
+    "sha256": "8eda2c164d2f0ab8a1734cc594c2725b7b5664d4778e5ad4bc835440b3604548"
+  },
+  "human_review": {
+    "status": "not_reviewed",
+    "notes": ""
+  },
+  "pre_generation_gate": {
+    "status": "warning",
+    "ready_for_generation": true,
+    "checks": [
+      {
+        "check": "scene manifest geometric checks",
+        "result": "pass",
+        "detail": [
+          {
+            "check": "screen axes resolved",
+            "result": "pass"
+          },
+          {
+            "check": "pixel-density rectilinear terrain/surface ray fan compiled",
+            "result": "pass"
+          },
+          {
+            "check": "landmass topology resolved",
+            "result": "pass"
+          },
+          {
+            "check": "viewpoint distance and direction to nearest water edge resolved",
+            "result": "pass"
+          },
+          {
+            "check": "targets converted to signed screen offsets",
+            "result": "pass"
+          },
+          {
+            "check": "target bearings, compass directions and signed screen offsets agree",
+            "result": "pass"
+          },
+          {
+            "check": "every target has a measured relationship to the nearest water edge",
+            "result": "pass"
+          },
+          {
+            "check": "every in-frame target has apparent scale and uncertainty-based visibility",
+            "result": "pass"
+          },
+          {
+            "check": "every in-frame landmark carries coordinate provenance",
+            "result": "pass"
+          },
+          {
+            "check": "every in-frame landmark has a visual scale budget",
+            "result": "pass"
+          },
+          {
+            "check": "nearby origin landmarks are explicitly classified inside or outside the frame",
+            "result": "pass"
+          },
+          {
+            "check": "every intervening blocker has resolved environmental context",
+            "result": "pass"
+          },
+          {
+            "check": "earth curvature and refraction applied",
+            "result": "pass"
+          },
+          {
+            "check": "plan-space topology audit completed before camera projection",
+            "result": "pass"
+          },
+          {
+            "check": "dated linear features retain ordered projected paths",
+            "result": "pass"
+          },
+          {
+            "check": "north-up plan limited to preprocessing and topology QA",
+            "result": "pass"
+          },
+          {
+            "check": "every in-frame feature carries an evidence class",
+            "result": "pass"
+          },
+          {
+            "check": "dated dry-surface terrain overrides applied",
+            "result": "pass"
+          },
+          {
+            "check": "natural-surface camera plate exists",
+            "result": "pass"
+          },
+          {
+            "check": "dated-construction camera plate exists",
+            "result": "pass"
+          },
+          {
+            "check": "combined camera plate exists",
+            "result": "pass"
+          },
+          {
+            "check": "every land-cover class in view has a fixed palette colour and legend entry",
+            "result": "pass"
+          }
+        ]
+      },
+      {
+        "check": "camera inputs are explicit",
+        "result": "pass",
+        "fields": {
+          "longitude": 72.8225061,
+          "latitude": 19.0469307,
+          "bearing_true_deg": 102.0,
+          "horizontal_fov_deg": 62.0,
+          "pitch_deg": 0.0,
+          "eye_height_m": 1.65
+        }
+      },
+      {
+        "check": "research coverage passes or reviewed warnings are accepted",
+        "result": "warning",
+        "audit_status": "research_required",
+        "research_required_count": 14,
+        "accepted_count": 14,
+        "unaccepted_count": 0,
+        "unaccepted": [],
+        "rejected_acceptances": 0
+      },
+      {
+        "check": "control plates and masks exist and are pixel-aligned",
+        "result": "pass",
+        "plates": [
+          "combined_control",
+          "dated_construction_control",
+          "geometry_control",
+          "natural_surface_control"
+        ],
+        "mask_count": 20,
+        "sizes": [
+          [
+            1440,
+            720
+          ]
+        ]
+      },
+      {
+        "check": "dated construction present only where supported; later features excluded",
+        "result": "pass",
+        "method": "by construction, not re-tested here: render layers hold only states valid in the snapshot year (build_canonical_model.py state selection)"
+      },
+      {
+        "check": "map-wide topology (whole snapshot, beyond this view's own check)",
+        "result": "pass",
+        "snapshot_status": "pass",
+        "problems": []
+      }
+    ]
+  }
+}

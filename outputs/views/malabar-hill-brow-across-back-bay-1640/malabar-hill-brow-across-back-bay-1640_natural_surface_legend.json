@@ -1,0 +1,171 @@
+{
+  "plate": "outputs/views/malabar-hill-brow-across-back-bay-1640/malabar-hill-brow-across-back-bay-1640_natural_surface_control.png",
+  "palette_file": "config/natural_surface_palette.csv",
+  "rule": "land cover painted on dry and tidal ground; water and sky as in the geometry plate; colours encode class, not final appearance",
+  "classes_not_in_palette": [],
+  "ground_without_cover_share": 0.000611,
+  "entries": [
+    {
+      "kind": "land_cover",
+      "class": "beach_and_dune",
+      "colour": "#e3d29b",
+      "meaning": "sand beach and dunes above the water line",
+      "in_palette": true,
+      "frame_share": 0.026878,
+      "canopy_mean_m": 0.3,
+      "canopy_max_m": 10.0,
+      "vegetation_density": "low",
+      "porosity": "open"
+    },
+    {
+      "kind": "land_cover",
+      "class": "coconut_palmyra_grove",
+      "colour": "#4f7f3a",
+      "meaning": "coconut and palmyra palm groves (oarts)",
+      "in_palette": true,
+      "frame_share": 0.017502,
+      "canopy_mean_m": 14.0,
+      "canopy_max_m": 25.0,
+      "vegetation_density": "medium",
+      "porosity": "broken"
+    },
+    {
+      "kind": "land_cover",
+      "class": "hill_woodland",
+      "colour": "#2f5d3a",
+      "meaning": "woodland on hills and slopes",
+      "in_palette": true,
+      "frame_share": 0.002054,
+      "canopy_mean_m": 10.0,
+      "canopy_max_m": 20.0,
+      "vegetation_density": "medium",
+      "porosity": "broken"
+    },
+    {
+      "kind": "land_cover",
+      "class": "mangrove",
+      "colour": "#1f4f45",
+      "meaning": "mangrove on tidal ground",
+      "in_palette": true,
+      "frame_share": 4.4e-05,
+      "canopy_mean_m": 6.0,
+      "canopy_max_m": 12.0,
+      "vegetation_density": "high",
+      "porosity": "dense"
+    },
+    {
+      "kind": "land_cover",
+      "class": "moist_deciduous_forest",
+      "colour": "#3d6b2f",
+      "meaning": "moist deciduous forest",
+      "in_palette": true,
+      "frame_share": 0.001256,
+      "canopy_mean_m": 18.0,
+      "canopy_max_m": 30.0,
+      "vegetation_density": "high",
+      "porosity": "dense"
+    },
+    {
+      "kind": "land_cover",
+      "class": "mudflat",
+      "colour": "#8c7a5e",
+      "meaning": "bare tidal mud",
+      "in_palette": true,
+      "frame_share": 2.7e-05,
+      "canopy_mean_m": 0.0,
+      "canopy_max_m": 0.0,
+      "vegetation_density": "none",
+      "porosity": "open"
+    },
+    {
+      "kind": "land_cover",
+      "class": "orchard_or_village_garden",
+      "colour": "#7aa04f",
+      "meaning": "orchards and village gardens round settlements",
+      "in_palette": true,
+      "frame_share": 0.001634,
+      "canopy_mean_m": 10.0,
+      "canopy_max_m": 25.0,
+      "vegetation_density": "medium",
+      "porosity": "broken"
+    },
+    {
+      "kind": "land_cover",
+      "class": "rice_field",
+      "colour": "#c3d36b",
+      "meaning": "bunded rice fields (green in the monsoon, stubble in the dry season)",
+      "in_palette": true,
+      "frame_share": 0.129289,
+      "canopy_mean_m": 0.8,
+      "canopy_max_m": 1.2,
+      "vegetation_density": "seasonal",
+      "porosity": "open"
+    },
+    {
+      "kind": "land_cover",
+      "class": "rocky_foreshore",
+      "colour": "#6e6a63",
+      "meaning": "rocky basalt foreshore",
+      "in_palette": true,
+      "frame_share": 0.000415,
+      "canopy_mean_m": 0.0,
+      "canopy_max_m": 0.0,
+      "vegetation_density": "none",
+      "porosity": "open"
+    },
+    {
+      "kind": "land_cover",
+      "class": "salt_marsh",
+      "colour": "#8fae8a",
+      "meaning": "salt marsh on the upper tidal ground",
+      "in_palette": true,
+      "frame_share": 0.03034,
+      "canopy_mean_m": 0.4,
+      "canopy_max_m": 1.2,
+      "vegetation_density": "medium",
+      "porosity": "open"
+    },
+    {
+      "kind": "land_cover",
+      "class": "scrub",
+      "colour": "#a9a46a",
+      "meaning": "scrub and open grazing ground",
+      "in_palette": true,
+      "frame_share": 0.228271,
+      "canopy_mean_m": 4.0,
+      "canopy_max_m": 10.0,
+      "vegetation_density": "low",
+      "porosity": "sparse"
+    },
+    {
+      "kind": "surface",
+      "class": "sky",
+      "colour": "#dce6e8",
+      "frame_share": 0.502962
+    },
+    {
+      "kind": "surface",
+      "class": "dry_land_without_cover",
+      "colour": "#aaa69b",
+      "frame_share": 0.000597
+    },
+    {
+      "kind": "surface",
+      "class": "intertidal",
+      "colour": "#9a8a6d",
+      "frame_share": 1.4e-05
+    },
+    {
+      "kind": "surface",
+      "class": "permanent_water",
+      "colour": "#588c9b",
+      "frame_share": 0.034166
+    },
+    {
+      "kind": "surface",
+      "class": "river_or_creek",
+      "colour": "#76a5ae",
+      "frame_share": 0.024552
+    }
+  ]
+}

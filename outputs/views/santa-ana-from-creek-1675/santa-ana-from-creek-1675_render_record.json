@@ -1,0 +1,640 @@
+{
+  "record_version": "1.0",
+  "view_id": "santa-ana-from-creek-1675",
+  "request": "Santa Ana (Jesuit college and church) from a boat on the creek, toward St Andrew's, 1675",
+  "camera": {
+    "longitude": 72.84045,
+    "latitude": 19.05126,
+    "bearing_true_deg": 308.0,
+    "horizontal_fov_deg": 66.0,
+    "pitch_deg": 0.0,
+    "eye_height_m": 1.65,
+    "observer_elevation_m": 1.65,
+    "snapshot_year": 1675,
+    "output_aspect_ratio": "2:1 panoramic landscape",
+    "projection_model": "rectilinear"
+  },
+  "dated_snapshot": {
+    "path": "data/build/snapshots/bombay_1675.gpkg",
+    "sha256": "8cd38c71dce075a09296786ee61b4bb788407a2e65db1c565d44e852a576a51c",
+    "snapshot_year": 1675,
+    "model_version": "migration-0.1"
+  },
+  "source_and_model_versions": {
+    "git_commit": "fa0fd68bcf7e2d708d8af53a32df7fcfaeebc795",
+    "git_branch": "feat/regional-settlement-gazetteer",
+    "uncommitted_changes": false,
+    "contributions": [
+      {
+        "contribution_id": "bandra-1640-1700-deep-research",
+        "status": "accepted"
+      },
+      {
+        "contribution_id": "bandra-1675-gap-research",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "bandra-evidence-1640",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "bandra-hill-terrain",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "bandra-shore-1640",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "bridged-settlement-envelopes",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "dated-land-use-1932",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "dated-map-reading-1812-16",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "dated-map-reading-1879",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "dated-map-reading-1933",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "dated-map-reading-1954",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "dated-map-reading-salsette-c1810",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "dated-map-transport-links",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "dated-shorelines",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "dated-shorelines-1816",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "dated-shorelines-1879",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "foundational-geology-soils",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "heritage-candidate-sites",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "historical-map-spine",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "initial-bombay-1640-pilot",
+        "status": "validated"
+      },
+      {
+        "contribution_id": "landmark-forms-1640",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "landmark-location-corrections",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "mahim-causeway-era-c1850",
+        "status": "accepted"
+      },
+      {
+        "contribution_id": "manor-constraints-1640",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "manor-gun-platform-1634",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "map-bracketed-presence",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "marine-drive-back-bay-1640-1700",
+        "status": "accepted"
+      },
+      {
+        "contribution_id": "period-sources-1640",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "regional-settlement-gazetteer",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "route-forms-1640",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "santa-ana-form-1675",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "settlement-forms-1640",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "settlement-location-corrections",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "settlement-presence-review",
+        "status": "reviewed"
+      },
+      {
+        "contribution_id": "teixeira-bacaim-1600-1665",
+        "status": "reviewed"
+      }
+    ]
+  },
+  "research_audit": {
+    "path": "outputs/views/santa-ana-from-creek-1675/santa-ana-from-creek-1675_view_research_audit.json",
+    "sha256": "58f5b4dae1343eec7d83676d0f71979e17b72716b4430643351382df95a4ee35",
+    "status": "pass",
+    "period": "p2_1661_1799",
+    "summary": {
+      "pass": 1,
+      "warning": 0,
+      "research_required": 0
+    },
+    "acceptance_file": "config/view_acceptances/santa-ana-from-creek-1675.csv",
+    "accepted_warnings": [],
+    "rejected_acceptances": []
+  },
+  "spatial_tests": {
+    "manifest_gate_status": "warning",
+    "checks": [
+      {
+        "check": "screen axes resolved",
+        "result": "pass"
+      },
+      {
+        "check": "pixel-density rectilinear terrain/surface ray fan compiled",
+        "result": "pass",
+        "expected_minimum": 1440,
+        "observed": 1440,
+        "maximum_angular_step_deg": 0.051714123346732546,
+        "maximum_control_pixel_angular_width_deg": 0.051714123346732546
+      },
+      {
+        "check": "landmass topology resolved",
+        "result": "pass",
+        "observer_component_id": null,
+        "observer_on_water": true,
+        "observed_component_count": 8
+      },
+      {
+        "check": "viewpoint distance and direction to nearest water edge resolved",
+        "result": "pass",
+        "relationship": {
+          "status": "resolved",
+          "distance_m": 107.2,
+          "bearing_true_deg": 315.508,
+          "compass_direction": "northwest",
+          "cardinal_direction": "N",
+          "nearest_edge_longitude": 72.8397363,
+          "nearest_edge_latitude": 19.0519508
+        }
+      },
+      {
+        "check": "targets converted to signed screen offsets",
+        "result": "pass",
+        "observed": 8
+      },
+      {
+        "check": "target bearings, compass directions and signed screen offsets agree",
+        "result": "pass"
+      },
+      {
+        "check": "every target has a measured relationship to the nearest water edge",
+        "result": "pass"
+      },
+      {
+        "check": "every in-frame target has apparent scale and uncertainty-based visibility",
+        "result": "pass"
+      },
+      {
+        "check": "every in-frame landmark carries coordinate provenance",
+        "result": "pass"
+      },
+      {
+        "check": "every in-frame landmark has a visual scale budget",
+        "result": "pass"
+      },
+      {
+        "check": "nearby origin landmarks are explicitly classified inside or outside the frame",
+        "result": "pass",
+        "observed": 1
+      },
+      {
+        "check": "every intervening blocker has resolved environmental context",
+        "result": "warning"
+      },
+      {
+        "check": "earth curvature and refraction applied",
+        "result": "pass"
+      },
+      {
+        "check": "plan-space topology audit completed before camera projection",
+        "result": "pass",
+        "audit": {
+          "method": "north-up dated-surface topology QA before camera projection",
+          "route_checks": [],
+          "landmark_checks": [
+            {
+              "feature_id": "landmark:santa-ana-fortified-residence",
+              "on_dated_dry_land": true
+            },
+            {
+              "feature_id": "landmark:st-andrews-church-bandra",
+              "on_dated_dry_land": true
+            },
+            {
+              "feature_id": "landmark:st-michaels-church-mahim",
+              "on_dated_dry_land": true
+            }
+          ],
+          "settlement_checks": [
+            {
+              "feature_id": "settlement-zone:santa-ana-bandra-landing",
+              "dry_land_fraction": 1.0,
+              "result": "pass"
+            },
+            {
+              "feature_id": "settlement-zone:st-andrew-chimbai",
+              "dry_land_fraction": 1.0,
+              "result": "pass"
+            },
+            {
+              "feature_id": "settlement:chuim",
+              "dry_land_fraction": 1.0,
+              "result": "pass"
+            },
+            {
+              "feature_id": "settlement:danda",
+              "dry_land_fraction": 0.7115,
+              "result": "pass"
+            },
+            {
+              "feature_id": "settlement:manori",
+              "dry_land_fraction": 0.957,
+              "result": "pass"
+            },
+            {
+              "feature_id": "settlement:pali",
+              "dry_land_fraction": 1.0,
+              "result": "pass"
+            },
+            {
+              "feature_id": "settlement:ranwar",
+              "dry_land_fraction": 1.0,
+              "result": "pass"
+            }
+          ],
+          "failures": [],
+          "warnings": [],
+          "status": "pass",
+          "scope": {
+            "rule": "features within the field of view widened by the margin, out to the maximum distance, or within the near radius of the camera",
+            "margin_deg": 10.0,
+            "near_radius_m": 1000.0,
+            "features_checked": 15,
+            "features_outside_scope": 46
+          }
+        }
+      },
+      {
+        "check": "dated linear features retain ordered projected paths",
+        "result": "pass",
+        "observed": 5
+      },
+      {
+        "check": "north-up plan limited to preprocessing and topology QA",
+        "result": "pass"
+      },
+      {
+        "check": "every in-frame feature carries an evidence class",
+        "result": "pass",
+        "observed": [
+          "documented",
+          "plausible",
+          "strongly_inferred"
+        ]
+      },
+      {
+        "check": "dated dry-surface terrain overrides applied",
+        "result": "pass",
+        "audit": [
+          {
+            "method": "raw_dem",
+            "feature_count": 4,
+            "cell_count": 88
+          },
+          {
+            "method": "constant",
+            "surface_id": "OVERRIDE-1675-006",
+            "z_best_m": 4.5,
+            "cell_count": 27
+          },
+          {
+            "method": "stretch_crest",
+            "surface_id": "OVERRIDE-1675-001",
+            "applied": true,
+            "base_m": 10.0,
+            "crest_before_m": 32.061790466308594,
+            "target_m": 46.0,
+            "cell_count": 530
+          }
+        ]
+      },
+      {
+        "check": "natural-surface camera plate exists",
+        "result": "pass",
+        "file": "outputs/views/santa-ana-from-creek-1675/santa-ana-from-creek-1675_natural_surface_control.png"
+      },
+      {
+        "check": "dated-construction camera plate exists",
+        "result": "pass",
+        "file": "outputs/views/santa-ana-from-creek-1675/santa-ana-from-creek-1675_dated_construction_control.png"
+      },
+      {
+        "check": "combined camera plate exists",
+        "result": "pass",
+        "file": "outputs/views/santa-ana-from-creek-1675/santa-ana-from-creek-1675_combined_control.png"
+      },
+      {
+        "check": "every land-cover class in view has a fixed palette colour and legend entry",
+        "result": "pass",
+        "classes_not_in_palette": [],
+        "file": "outputs/views/santa-ana-from-creek-1675/santa-ana-from-creek-1675_natural_surface_legend.json"
+      }
+    ]
+  },
+  "scene_manifest": {
+    "path": "outputs/views/santa-ana-from-creek-1675/santa-ana-from-creek-1675_camera_space_manifest.json",
+    "sha256": "452c54149e24b985acd44990685d336266aa55d449f28ea460f8b6f55b947e1d"
+  },
+  "control_plates": {
+    "geometry_control": {
+      "path": "outputs/views/santa-ana-from-creek-1675/santa-ana-from-creek-1675_geometry_control.png",
+      "sha256": "02d400deadad637bfbaca9bd72ee3b152fa6e483c94655cc7ef773b0740336bd"
+    },
+    "natural_surface_control": {
+      "path": "outputs/views/santa-ana-from-creek-1675/santa-ana-from-creek-1675_natural_surface_control.png",
+      "sha256": "c1a14d11a2fd34be3f9cdbcab7be36e711bee159ed73b26723c0d23ad9cde0dc"
+    },
+    "dated_construction_control": {
+      "path": "outputs/views/santa-ana-from-creek-1675/santa-ana-from-creek-1675_dated_construction_control.png",
+      "sha256": "10bca0a5ef319b4c9380c839dbfc3ac9fc3ffdb6eab42cc8f6649c007a1f0594"
+    },
+    "combined_control": {
+      "path": "outputs/views/santa-ana-from-creek-1675/santa-ana-from-creek-1675_combined_control.png",
+      "sha256": "60b25ec8688836be6e3c2e09a709fc10d7d2229dea67f25e826c9bdff12ba957"
+    }
+  },
+  "masks": {
+    "cover_coconut_palmyra_grove": {
+      "path": "outputs/views/santa-ana-from-creek-1675/santa-ana-from-creek-1675_geometry_masks/cover_coconut_palmyra_grove.png",
+      "sha256": "7d87aafb02c9b46d1c059360e07eda9de0b58d9f43f0bfe3e6820ee6adf16b7d"
+    },
+    "cover_mangrove": {
+      "path": "outputs/views/santa-ana-from-creek-1675/santa-ana-from-creek-1675_geometry_masks/cover_mangrove.png",
+      "sha256": "342b5e772af7a11cef4f069f05291ba8d0b275a651d9fa2a545b3fdfd342f1a1"
+    },
+    "cover_orchard_or_village_garden": {
+      "path": "outputs/views/santa-ana-from-creek-1675/santa-ana-from-creek-1675_geometry_masks/cover_orchard_or_village_garden.png",
+      "sha256": "30b1dde98242075121e4113c196dc1a2a3fb086c5ccd14d4ef91496efef85669"
+    },
+    "cover_rice_field": {
+      "path": "outputs/views/santa-ana-from-creek-1675/santa-ana-from-creek-1675_geometry_masks/cover_rice_field.png",
+      "sha256": "49496388ab5e7fa1e39fa6236a3697519a708a4333eaa8151e1473f56b7bebb1"
+    },
+    "cover_salt_marsh": {
+      "path": "outputs/views/santa-ana-from-creek-1675/santa-ana-from-creek-1675_geometry_masks/cover_salt_marsh.png",
+      "sha256": "bff7201f225515e43bb1a4fe3e0f51a5d920eae7a52b09a717ac0ab79783be0e"
+    },
+    "dry_land": {
+      "path": "outputs/views/santa-ana-from-creek-1675/santa-ana-from-creek-1675_geometry_masks/dry_land.png",
+      "sha256": "e03c16934b4cb0b27e3bb38238a0ca5c5e5d573e95a4a071721bbf1e2d689084"
+    },
+    "ground_distance_m": {
+      "path": "outputs/views/santa-ana-from-creek-1675/santa-ana-from-creek-1675_geometry_masks/ground_distance_m.png",
+      "sha256": "e672c5abd6fb87ca7fd1bc066b2ebcdfd7e3ea5861de1f69db5aea2de0c7d41a"
+    },
+    "intertidal": {
+      "path": "outputs/views/santa-ana-from-creek-1675/santa-ana-from-creek-1675_geometry_masks/intertidal.png",
+      "sha256": "e457c6057263395af441a250ed6d54094f33e4895006ed8682d88c29f4c027ac"
+    },
+    "landmass_index": {
+      "path": "outputs/views/santa-ana-from-creek-1675/santa-ana-from-creek-1675_geometry_masks/landmass_index.png",
+      "sha256": "3bcd9fd7e2e472272ebc42c8b2b3736267ec695deee4b26bafd3110071e21c2b"
+    },
+    "outside_historical_surface_model": {
+      "path": "outputs/views/santa-ana-from-creek-1675/santa-ana-from-creek-1675_geometry_masks/outside_historical_surface_model.png",
+      "sha256": "05dc0e2f383e0d863e34525ff47d00095dc6b89795637613e67832923f3a55d6"
+    },
+    "permanent_water": {
+      "path": "outputs/views/santa-ana-from-creek-1675/santa-ana-from-creek-1675_geometry_masks/permanent_water.png",
+      "sha256": "0e791865a0d4a7ce84ab40d930a44b0663853b62f7c83b36a34cf77def8ea689"
+    },
+    "river_or_creek": {
+      "path": "outputs/views/santa-ana-from-creek-1675/santa-ana-from-creek-1675_geometry_masks/river_or_creek.png",
+      "sha256": "797bd242dd7cd36188e35da5bc52159e13eb01d12d17ee06400fe1017561ac68"
+    },
+    "sky": {
+      "path": "outputs/views/santa-ana-from-creek-1675/santa-ana-from-creek-1675_geometry_masks/sky.png",
+      "sha256": "4b15bc99ae33640087da4ea664303a6b383efcd3153149218ef84ba3c90a26e4"
+    }
+  },
+  "generation_prompt": {
+    "path": "outputs/views/santa-ana-from-creek-1675/santa-ana-from-creek-1675_visual_generation_prompt.md",
+    "sha256": "3fed10d41d06ebbd35cca67a527f0547a95c812fff40904bd9e0b556711b0c73"
+  },
+  "unlocked_render": {
+    "path": null,
+    "sha256": null
+  },
+  "geometry_locked_output": {
+    "path": null,
+    "sha256": null,
+    "geometry_lock_report": null
+  },
+  "qa_overlay": {
+    "path": "outputs/views/santa-ana-from-creek-1675/santa-ana-from-creek-1675_geometry_control_annotated.png",
+    "sha256": "d1945d43baa1f6a13d7751ef19efb2ad31f61d7243a299319d6a87816507e033"
+  },
+  "human_review": {
+    "status": "not_reviewed",
+    "notes": ""
+  },
+  "pre_generation_gate": {
+    "status": "warning",
+    "ready_for_generation": true,
+    "checks": [
+      {
+        "check": "scene manifest geometric checks",
+        "result": "warning",
+        "detail": [
+          {
+            "check": "screen axes resolved",
+            "result": "pass"
+          },
+          {
+            "check": "pixel-density rectilinear terrain/surface ray fan compiled",
+            "result": "pass"
+          },
+          {
+            "check": "landmass topology resolved",
+            "result": "pass"
+          },
+          {
+            "check": "viewpoint distance and direction to nearest water edge resolved",
+            "result": "pass"
+          },
+          {
+            "check": "targets converted to signed screen offsets",
+            "result": "pass"
+          },
+          {
+            "check": "target bearings, compass directions and signed screen offsets agree",
+            "result": "pass"
+          },
+          {
+            "check": "every target has a measured relationship to the nearest water edge",
+            "result": "pass"
+          },
+          {
+            "check": "every in-frame target has apparent scale and uncertainty-based visibility",
+            "result": "pass"
+          },
+          {
+            "check": "every in-frame landmark carries coordinate provenance",
+            "result": "pass"
+          },
+          {
+            "check": "every in-frame landmark has a visual scale budget",
+            "result": "pass"
+          },
+          {
+            "check": "nearby origin landmarks are explicitly classified inside or outside the frame",
+            "result": "pass"
+          },
+          {
+            "check": "every intervening blocker has resolved environmental context",
+            "result": "warning"
+          },
+          {
+            "check": "earth curvature and refraction applied",
+            "result": "pass"
+          },
+          {
+            "check": "plan-space topology audit completed before camera projection",
+            "result": "pass"
+          },
+          {
+            "check": "dated linear features retain ordered projected paths",
+            "result": "pass"
+          },
+          {
+            "check": "north-up plan limited to preprocessing and topology QA",
+            "result": "pass"
+          },
+          {
+            "check": "every in-frame feature carries an evidence class",
+            "result": "pass"
+          },
+          {
+            "check": "dated dry-surface terrain overrides applied",
+            "result": "pass"
+          },
+          {
+            "check": "natural-surface camera plate exists",
+            "result": "pass"
+          },
+          {
+            "check": "dated-construction camera plate exists",
+            "result": "pass"
+          },
+          {
+            "check": "combined camera plate exists",
+            "result": "pass"
+          },
+          {
+            "check": "every land-cover class in view has a fixed palette colour and legend entry",
+            "result": "pass"
+          }
+        ]
+      },
+      {
+        "check": "camera inputs are explicit",
+        "result": "pass",
+        "fields": {
+          "longitude": 72.84045,
+          "latitude": 19.05126,
+          "bearing_true_deg": 308.0,
+          "horizontal_fov_deg": 66.0,
+          "pitch_deg": 0.0,
+          "eye_height_m": 1.65
+        }
+      },
+      {
+        "check": "research coverage passes or reviewed warnings are accepted",
+        "result": "pass",
+        "audit_status": "pass",
+        "research_required_count": 0,
+        "accepted_count": 0,
+        "unaccepted_count": 0,
+        "unaccepted": [],
+        "rejected_acceptances": 0
+      },
+      {
+        "check": "control plates and masks exist and are pixel-aligned",
+        "result": "pass",
+        "plates": [
+          "combined_control",
+          "dated_construction_control",
+          "geometry_control",
+          "natural_surface_control"
+        ],
+        "mask_count": 13,
+        "sizes": [
+          [
+            1440,
+            720
+          ]
+        ]
+      },
+      {
+        "check": "dated construction present only where supported; later features excluded",
+        "result": "pass",
+        "method": "by construction, not re-tested here: render layers hold only states valid in the snapshot year (build_canonical_model.py state selection)"
+      },
+      {
+        "check": "map-wide topology (whole snapshot, beyond this view's own check)",
+        "result": "pass",
+        "snapshot_status": "pass",
+        "problems": []
+      }
+    ]
+  }
+}
