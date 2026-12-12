@@ -3,7 +3,7 @@
     "model": "data/build/historical_model.gpkg",
     "sources": 135,
     "features": 392,
-    "feature_states": 594,
+    "feature_states": 593,
     "claims": 1109,
     "model_decisions": 275,
     "geometry_counts": {

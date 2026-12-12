@@ -341,14 +341,15 @@ L1 done (builder `apply_dated_landcover`, four palette classes); L2 package
   - The only other figure is Wikipedia's uncited "about 80 metres", so the
     1882 Gazetteer's 150 ft (46 m) is used.
   - `bandra-hill-terrain` stretches the hill above 10 m so its crest
-    reaches 46 m, using the new terrain method `stretch_crest`.
+    reaches 46 m for 1500-1700, using the new terrain method
+    `stretch_crest`.
   - Cameras whose ground height comes from the elevation model now stand on
     the corrected terrain.
   - The Mount Mary chapel's base rises with the ground.
-  - Mount Mary 1850 camera now at 47.7 m (was 33.7 m); it sees more of
-    Trombay hill, and two far-band gaps (Anushakti Nagar: settlements,
-    landmarks) await the owner's acceptance, so that pack is NOT READY until
-    then. Santa Ana 1675 and Malabar Hill 1640 stay READY.
+  - Owner, same day: Mount Mary 1850 keeps its calibrated 33.7 m camera
+    (the baseline against the reference reconstruction), so the hill
+    correction is limited to 1500-1700 and later years keep the bare-earth
+    hill. All four Saturday packs are READY.
 - Next for 1640: the follow-ups listed in the Backlog.
 - Land-use pass L3 (1954) deferred by the owner in favour of this work.
 
@@ -437,7 +438,7 @@ Step 7, never acted on mid-step.
   the gun platform against the house: either the proxy (Bombay Castle compound) or the
   1640 shore there is misplaced. (Found 2026-12-11.)
 - (Height resolved 2026-12-11 by `bandra-hill-terrain`: the owner chose the
-  higher, recorded height; crest stretched to 46 m) Bandra hill: the 1882
+  higher, recorded height; crest stretched to 46 m for 1500-1700; Mount Mary 1850 keeps 33.7 m) Bandra hill: the 1882
   Gazetteer gives about 150 ft (46 m); the terrain
   model's highest point on the hill is 32 m. It also calls the western slope
   rocky and rather bare, where the 1640 base has palms, some rice and

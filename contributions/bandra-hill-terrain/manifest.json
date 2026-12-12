@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "contribution_id": "bandra-hill-terrain",
   "title": "Bandra hill raised to its recorded height (150 ft)",
-  "description": "Terrain correction: Bandra hill above 10 m is stretched so its crest reaches the 1882 Gazetteer's 150 ft (46 m) instead of the bare-earth model's 32 m; the Mount Mary chapel's base rises with it.",
+  "description": "Terrain correction for 1500-1700: Bandra hill above 10 m is stretched so its crest reaches the 1882 Gazetteer's 150 ft (46 m) instead of the bare-earth model's 32 m; the Mount Mary chapel's 1570-1700 base rises with it. Later years keep the bare-earth hill.",
   "status": "reviewed",
   "contributors": [
     {
@@ -17,8 +17,8 @@
   "created_at": "2026-12-11",
   "represented_period": {
     "valid_from": 1500,
-    "valid_to": null,
-    "label": "all years",
+    "valid_to": 1700,
+    "label": "1500-1700",
     "precision": "range"
   },
   "geographic_scope": {
@@ -68,6 +68,6 @@
     }
   ],
   "limitations": "'About 150 feet' is a round 1882 figure. The stretch keeps the model's hill shape and footprint; only heights above 10 m change. Wikipedia's uncited 80 m is not used.",
-  "review_notes": "Owner instruction 2026-12-11 ('check the Bandra hill height again, use higher height'). No generated image was used as evidence.",
+  "review_notes": "Owner instructions 2026-12-11 ('use higher height'; then 'for Mount Mary 1850 use 33.7 m'). No generated image was used as evidence.",
   "updated_at": "2026-12-11"
 }
