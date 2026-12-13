@@ -1,0 +1,11 @@
+feature_id,display_name,phase_start,phase_end,phase_status,visual_rule,evidence_class,confidence,evidence_ids
+route:mahim-causeway,Mahim Causeway,1843,1845,construction,"Build as a fairly direct narrow stone embankment across the creek between its fixed Bandra and Mahim endpoints",documented,high,BCG-C014;BCG-C015
+route:mahim-causeway,Mahim Causeway,1846,1950,present,"Retain the direct creek crossing; widen only documented approach segments from the 1920s",documented,high,BCG-C015;BCG-C017
+route:bbci-line,BB&CI railway through Bandra,1864,1867,construction,"Build a separate raised railway corridor approximately parallel to the causeway approach",documented,high,BCG-C021
+route:bbci-line,BB&CI railway through Bandra,1868,1950,present,"Keep the railway fixed and distinct from the causeway and roads",documented,high,BCG-C021;BPS-ST018
+route:causeway-to-mount-mary-road,Causeway to Mount Mary road,1848,1854,construction,"Build a modest road from the causeway landing through the later Hill Road corridor; narrow into a winding hill ascent",documented,medium,MCE-C005;BTM-C001
+route:hill-road-bandra,Hill Road,1855,1950,present,"Retain a modest east-west road and allow gradual institutional and commercial infill; never turn it into a broad boulevard",documented,medium,BCG-C034;BPS-ST019
+route:ghodbunder-road-bandra,Ghodbunder Road / later S.V. Road,1816,1950,present_alignment_uncertain,"Principal northward continuation from the causeway head; use dated-map geometry rather than a modern-name inference",map_derived,medium,HMAP-S001;HMAP-S003
+route:turner-road-bandra,Turner Road and Perry Road,1932,1950,present,"Use their mapped 1932 alignments",documented,medium,BPS-ST020
+route:linking-road-bandra,Linking Road,1940,1949,construction_window,"Introduce as a separate northbound arterial toward Khar and Juhu; exact opening year unresolved",documented,medium,BCG-C049
+route:linking-road-bandra,Linking Road,1950,1950,present,"Retain as a distinct arterial; do not merge with Hill Road or S.V. Road",documented,medium,BCG-C049

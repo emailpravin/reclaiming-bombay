@@ -71,6 +71,8 @@ The causeway's principal northward continuation follows the older Ghodbunder Roa
 
 Every named landmark uses a lifecycle state rather than a timeless icon. A callout becomes eligible only when the dated structure or institution exists. Construction, destruction, relocation, rebuilding and name changes must alter both the visual asset and its label. Mount Mary therefore progresses through the 1570 oratory, 1640 chapel, 1738-60 ruin, 1761 rebuilt chapel, nineteenth-century renovations and 1904 church.
 
+The film pipeline reads the draft working registries in `contributions/bandra-continuous-growth-1600-1975/`. A landmark with no registered historical coordinate remains a research gap and is not placed by visual guesswork. Settlement population ranges control relative density only; village character and mapped envelopes control where that density appears.
+
 Callouts are deterministic overlays, not image-model text. Each contains:
 
 1. the historically appropriate name;

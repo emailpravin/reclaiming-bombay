@@ -4,6 +4,16 @@ This draft package records evidence needed for a fixed-camera annual reconstruct
 
 The package does not assert that its annual interpolation rules are historical observations. `claims.csv` records attributable evidence. `annual_events.csv` records proposed visual behaviour derived from those claims and from existing accepted project data.
 
+## Film working registries
+
+Three concise tables make the existing evidence usable by the fixed-camera film pipeline without replacing the underlying claims:
+
+- `landmark_lifecycle_registry.csv`: dated architectural phases, destruction or replacement, location status and evidence references for emotionally recognizable places;
+- `settlement_growth_registry.csv`: the twelve mapped village blocks, their distinct community character and deliberately broad village-level growth estimates;
+- `route_lifecycle_registry.csv`: dated causeway, railway and road phases with constraints that preserve their separate alignments.
+
+These are draft reconstruction tables. Blank coordinates mean that a defensible historical location has not yet been registered. Village populations are low-confidence allocations of municipal totals, rounded into broad ranges; they are visual density guides, not village censuses.
+
 ## Important constraints
 
 - The base terrain, camera, shoreline and registered landmarks remain pixel-aligned across annual frames.

@@ -36,6 +36,9 @@
     {"path": "sources.csv", "role": "sources", "format": "text/csv"},
     {"path": "claims.csv", "role": "claims", "format": "text/csv"},
     {"path": "annual_events.csv", "role": "other", "format": "text/csv"},
+    {"path": "landmark_lifecycle_registry.csv", "role": "other", "format": "text/csv"},
+    {"path": "settlement_growth_registry.csv", "role": "other", "format": "text/csv"},
+    {"path": "route_lifecycle_registry.csv", "role": "other", "format": "text/csv"},
     {"path": "README.md", "role": "document", "format": "text/markdown"}
   ],
   "limitations": "Settlement and traffic ratios are reconstruction rules rather than measured annual counts. Exact dates for causeway widening, many hill bungalows and local filling remain unresolved. Major Bandra Reclamation is after the initial 1950 preview endpoint.",
