@@ -1,0 +1,3 @@
+feature_id,modern_name,area,historical_area,part_of,point_records,notes
+landmark:bombay-town-walls,Bombay town walls (the Fort),Fort,Bombay town,settlement:bombay-town,,"New: the walled circuit round the Fort with its ditch, gates (Apollo, Church, Bazar) and Esplanade. No geometry yet; the line can be traced from the 1812-16 survey."
+landmark:dongri-fort-south-mumbai,"Dongri Fort (Dongri, south Mumbai)",Dongri,"Dongri hill, Bombay island",,,"New: the fort on Dongri hill north of the Fort, blown up in 1769. Distinct from landmark:dongri-fort (Dongri, Uttan). No geometry yet."

@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "contribution_id": "bombay-fort-defences-1665-1889",
+  "title": "Bombay's Fort defences (1665-1889)",
+  "description": "Dated evidence for Bombay Castle, the town walls and gates, Dongri Fort (south Mumbai) and Fort George, from Edwardes, The Rise of Bombay (1902).",
+  "status": "reviewed",
+  "contributors": [
+    {
+      "name": "project creator",
+      "role": "project owner and historical reviewer"
+    },
+    {
+      "name": "Claude (Anthropic)",
+      "role": "AI-assisted rule design and generation; requires owner review"
+    }
+  ],
+  "created_at": "2026-12-13",
+  "represented_period": {
+    "valid_from": 1665,
+    "valid_to": 1889,
+    "label": "1665-1889",
+    "precision": "range"
+  },
+  "geographic_scope": {
+    "description": "Bombay island: the Fort, Dongri and the Esplanade",
+    "bbox_wgs84": [
+      72.82,
+      18.92,
+      72.85,
+      18.97
+    ]
+  },
+  "licence": {
+    "status": "Original structured interpretation released under CC BY 4.0",
+    "uri": "https://creativecommons.org/licenses/by/4.0/",
+    "redistribution_allowed": true
+  },
+  "files": [
+    {
+      "path": "sources.csv",
+      "role": "sources",
+      "format": "text/csv"
+    },
+    {
+      "path": "claims.csv",
+      "role": "claims",
+      "format": "text/csv"
+    },
+    {
+      "path": "model_decisions.csv",
+      "role": "other",
+      "format": "text/csv"
+    },
+    {
+      "path": "feature_identities.csv",
+      "role": "other",
+      "format": "text/csv"
+    },
+    {
+      "path": "README.md",
+      "role": "document",
+      "format": "text/markdown"
+    }
+  ],
+  "limitations": "One secondary source read from OCR (page numbers \u00b11, not checked against images); the 1909 Gazetteer cross-check could not be reached. No geometry: the town wall and Dongri Fort (south Mumbai) are new features without position.",
+  "review_notes": "Imported on the project owner's instruction on 2026-12-13, before the 1909 Gazetteer cross-check (the 1718 wall date, the 1664 contract year and Fort George 1769/1770 remain to be checked). No generated image was used as evidence.",
+  "updated_at": "2026-12-13"
+}
