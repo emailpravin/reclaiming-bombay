@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0",
+  "contribution_id": "bandra-st-andrews-school-1780-1955",
+  "title": "St Andrew's School, Bandra, 1780-1955 (gap research)",
+  "description": "Founding lead (1780), 1923-41 alumni evidence and the separate St Andrew's Indian Christians' School, Khar (1918-1952).",
+  "status": "draft",
+  "contributors": [
+    {
+      "name": "project creator",
+      "role": "project owner and historical reviewer"
+    },
+    {
+      "name": "Claude (Anthropic)",
+      "role": "AI-assisted research; requires owner review"
+    }
+  ],
+  "created_at": "2026-12-13",
+  "updated_at": "2026-12-13",
+  "represented_period": {
+    "valid_from": 1780,
+    "valid_to": 1955,
+    "label": "1780-1955",
+    "precision": "range"
+  },
+  "geographic_scope": {
+    "description": "Bandra and Khar",
+    "bbox_wgs84": [
+      72.81,
+      19.03,
+      72.85,
+      19.08
+    ]
+  },
+  "licence": {
+    "status": "Original structured interpretation released under CC BY 4.0",
+    "uri": "https://creativecommons.org/licenses/by/4.0/",
+    "redistribution_allowed": true
+  },
+  "files": [
+    {
+      "path": "sources.csv",
+      "role": "sources",
+      "format": "text/csv"
+    },
+    {
+      "path": "claims.csv",
+      "role": "claims",
+      "format": "text/csv"
+    },
+    {
+      "path": "feature_identities.csv",
+      "role": "other",
+      "format": "text/csv"
+    },
+    {
+      "path": "README.md",
+      "role": "document",
+      "format": "text/markdown"
+    }
+  ],
+  "limitations": "Wikipedia and alumni/parish web pages only; the school's own history pages are unavailable. No positions.",
+  "review_notes": "Draft for owner review. No generated image was used as evidence."
+}
