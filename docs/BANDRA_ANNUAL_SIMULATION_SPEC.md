@@ -1,0 +1,74 @@
+# Bandra annual growth simulation
+
+## Output
+
+The simulation represents every year from 1600 through 1950. Each year has one explicit state. The final 30 fps video holds each annual state for three video frames, with longer pauses only at documented turning points.
+
+## Registration
+
+One immutable high-resolution terrain and water plate defines the camera, crop, relief, horizon and geographic control. Image generation may create texture and reusable assets but may not redraw the whole frame for each year.
+
+Every accepted annual frame must pass these checks:
+
+1. shoreline and hill control points differ from the master by no more than two pixels;
+2. enduring landmarks retain fixed projected coordinates;
+3. causeway and railway endpoints remain fixed after construction;
+4. no crop, zoom, roll or focal-length change occurs;
+5. mangrove, mudflat, open water and reclaimed land masks remain mutually exclusive.
+
+## Layer order
+
+1. immutable terrain and natural shoreline;
+2. dated land gain, embankments, drainage and reclamation;
+3. tidal channels, mudflat, salt marsh and mangroves;
+4. fields, orchards and palm groves;
+5. settlement envelopes and household compounds;
+6. landmark lifecycle states;
+7. routes and transport;
+8. atmosphere, smoke and temporary activity.
+
+## Settlement growth
+
+The opening landscape is not a miniature continuous town. It contains Koli shore settlements and separate agrarian pakhadis including Chimbai, Ranwar, Chuim, Pali, Danda, Sherly, Rajan, Mala and Kantwadi. Annual household growth is deterministic inside each settlement envelope.
+
+Population anchors guide total density but do not place houses by themselves. Ordinary compounds use small plinths, narrow lanes and mixed courtyards. Large institutions and hill houses remain a small minority.
+
+## Architecture
+
+- 1600s: country clay tile, palm or straw according to status and settlement zone.
+- After the mid-1800s: gradual Mangalore-tile adoption, pitched roofs, porches, verandahs and timber details.
+- Late 1800s to early 1900s: selected tropical cottages, bungalows and mansions on Mount Mary and Pali Hill.
+- 1930s to 1950: modest chawl-like rows and low apartment blocks increase, while village cores remain legible.
+- 1954 onward: Godiwala Bungalow may be used as a specific Mount Mary mansion anchor. Its original construction date remains unresolved, so it must not be projected into 1950 without further evidence and must never become a generic style for ordinary homes.
+
+## Reclamation and wetlands
+
+The 1843-45 causeway is constructed visibly over three annual states. The later railway is a separate raised corridor. Before 1950, land gain is mainly linear embankments and localized filling near the station, slaughterhouse and road approaches.
+
+Mangroves remain extensive in the sheltered Mahim and Mithi creek system. Restricted tidal circulation can produce local silting and mangrove expansion in one pocket while filling or drainage removes another. Major Bandra Reclamation is reserved for a later extension into the 1960s and 1970s.
+
+## Traffic
+
+Traffic is sampled from dated route-specific weights rather than scattered uniformly:
+
+- early village lanes: pedestrians, head loads and handcarts;
+- shore settlements: fishing boats, net carriers and fish baskets;
+- causeway after 1845: pedestrians, bullock carts and horse traffic;
+- station after the 1860s: trains, porters, tangas and goods handling;
+- slaughterhouse 1867-78: livestock and meat train;
+- after 1879: bullock meat-vans;
+- early twentieth century: rare cars among continued animal traffic;
+- late 1920s and 1930s: sparse buses on arterial routes;
+- after 1949: more buses, taxis and cars, while bicycles and goods carts remain.
+
+The weights are reconstruction parameters, not claimed traffic counts.
+
+## Approval previews
+
+Before the annual renderer is built, produce three low-resolution, identically framed approval images:
+
+1. opening village landscape, 1640;
+2. earliest stable post-causeway state, 1846;
+3. mature low-rise suburb, 1950.
+
+Do not begin the full annual render until these three states are accepted.

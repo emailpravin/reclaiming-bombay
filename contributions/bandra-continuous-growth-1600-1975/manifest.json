@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "contribution_id": "bandra-continuous-growth-1600-1975",
+  "title": "Bandra settlement, architecture, reclamation and traffic, 1600-1975",
+  "description": "Additive research for an annual fixed-camera reconstruction of Bandra's growth from village landscape to suburb.",
+  "status": "draft",
+  "contributors": [
+    {
+      "name": "project creator",
+      "role": "project owner and historical reviewer"
+    },
+    {
+      "name": "OpenAI",
+      "role": "AI-assisted research and structuring; requires owner review"
+    }
+  ],
+  "created_at": "2026-12-13",
+  "updated_at": "2026-12-13",
+  "represented_period": {
+    "valid_from": 1600,
+    "valid_to": 1975,
+    "label": "1600-1975",
+    "precision": "range"
+  },
+  "geographic_scope": {
+    "description": "Bandra, Khar, Mahim Causeway and the Bandra edge of Mahim Creek",
+    "bbox_wgs84": [72.81, 19.025, 72.86, 19.085]
+  },
+  "licence": {
+    "status": "Original structured interpretation released under CC BY 4.0",
+    "uri": "https://creativecommons.org/licenses/by/4.0/",
+    "redistribution_allowed": true,
+    "notes": "Linked source material retains its original rights status."
+  },
+  "files": [
+    {"path": "sources.csv", "role": "sources", "format": "text/csv"},
+    {"path": "claims.csv", "role": "claims", "format": "text/csv"},
+    {"path": "annual_events.csv", "role": "other", "format": "text/csv"},
+    {"path": "README.md", "role": "document", "format": "text/markdown"}
+  ],
+  "limitations": "Settlement and traffic ratios are reconstruction rules rather than measured annual counts. Exact dates for causeway widening, many hill bungalows and local filling remain unresolved. Major Bandra Reclamation is after the initial 1950 preview endpoint.",
+  "review_notes": "Draft. Generated images are excluded as evidence. Claims classified as leads require source-page verification before promotion."
+}
