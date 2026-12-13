@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "contribution_id": "bandra-1675-gap-research",
   "title": "Bandra 1661-1700: evidence for the Santa Ana view's research gaps",
-  "description": "Reads Thornton's 1685 chart at the Bandra landing and credits existing 1660s Bandora agriculture and house evidence to Bandra, for the Santa Ana 1675 view's research audit.",
+  "description": "Reads Thornton's 1685 chart at the Bandra landing and across the Bandra–Mahim creek mouth, and credits existing 1660s Bandora agriculture and house evidence to Bandra, for the Santa Ana 1675 view's research audit.",
   "status": "reviewed",
   "contributors": [
     {
@@ -59,5 +59,5 @@
   ],
   "limitations": "Thornton's chart is a small-scale navigation chart: its symbols are conventional, it shows no land use or paths on the Bandra side, and two labels near the creek ('Caiman', 'Colaij') are unidentified. The agriculture evidence is regional (Salsette, Bandora) and is credited to Bandra as a whole.",
   "review_notes": "Reviewed by the project owner on 2026-12-10 and imported. No generated image was used as evidence.",
-  "updated_at": "2026-12-10"
+  "updated_at": "2026-12-12"
 }

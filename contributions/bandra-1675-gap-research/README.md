@@ -17,6 +17,10 @@ Wikimedia Commons; public domain; 9.5 MB; kept out of git). East is at the top.
   the Mahim cell).
 - **BTR-C003:** palms along the shore beyond Mahim.
 - **BTR-C004:** Mahim (Maijem) as a battlemented fort.
+- **BTR-C005:** the chart shows continuous tidal water between Bandura and
+  Mahim. This is recorded separately as `water:bandra-mahim-creek-mouth`,
+  credited to both modern locality cells but not treated as a surveyed
+  shoreline or exact tidal boundary.
 
 The chart shows **no land use or paths on the Bandra side**; its straight lines
 are compass lines. Two labels near the creek are unidentified: "Caiman" (two

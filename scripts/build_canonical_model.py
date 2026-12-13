@@ -1034,20 +1034,14 @@ def build_snapshot(model: Path, output: Path, year: int) -> dict[str, Any]:
     evidence_frames = {layer: read_layer(model, layer) for layer in evidence_layer_names}
 
     with sqlite3.connect(model) as database:
-        state_rows = database.execute(
+        active_state_rows = database.execute(
             """
-            WITH ranked AS (
-              SELECT *, ROW_NUMBER() OVER (
-                PARTITION BY feature_id
-                ORDER BY model_priority DESC, state_id DESC
-              ) AS rank_number
-              FROM feature_state
-              WHERE (valid_from IS NULL OR valid_from <= ?)
-                AND (valid_to IS NULL OR valid_to >= ?)
-            )
             SELECT feature_id, status, attributes_json, state_id, evidence_class,
-                   confidence, contribution_id
-            FROM ranked WHERE rank_number = 1
+                   confidence, contribution_id, model_priority
+            FROM feature_state
+            WHERE (valid_from IS NULL OR valid_from <= ?)
+              AND (valid_to IS NULL OR valid_to >= ?)
+            ORDER BY feature_id, model_priority DESC, state_id DESC
             """,
             (year, year),
         ).fetchall()
@@ -1055,17 +1049,39 @@ def build_snapshot(model: Path, output: Path, year: int) -> dict[str, Any]:
             """SELECT feature_id, external_id FROM feature_external_id
                WHERE source_dataset = 'stage2_landmarks'"""
         ).fetchall())
-    state_by_feature = {
-        feature_id: {
+    active_states_by_feature: dict[str, list[dict[str, Any]]] = {}
+    for feature_id, status, attributes_json, state_id, evidence_class, confidence, contribution_id, model_priority in active_state_rows:
+        active_states_by_feature.setdefault(feature_id, []).append({
             "status": status,
             "attributes": json.loads(attributes_json),
             "state_id": state_id,
             "evidence_class": evidence_class,
             "confidence": confidence,
             "contribution_id": contribution_id,
-        }
-        for feature_id, status, attributes_json, state_id, evidence_class, confidence, contribution_id
-        in state_rows
+            "model_priority": model_priority,
+        })
+    state_by_feature = {
+        feature_id: states[0]
+        for feature_id, states in active_states_by_feature.items()
+    }
+
+    # A high-priority state may document presence or activity without repeating
+    # the lower-priority form attributes required by the camera compiler.  Keep
+    # the selected state authoritative, but fill only missing render attributes
+    # from concurrent states and record exactly where those values came from.
+    # This avoids both NaN projection failures and silent hard-coded defaults.
+    render_attribute_fields = {
+        "name", "height_low_m", "height_best_m", "height_high_m",
+        "typical_height_m", "maximum_height_m", "footprint_length_m",
+        "footprint_width_m", "base_elevation_model_m", "visual_description",
+        "visual_notes", "negative_constraints", "roof_form", "roof_material",
+        "wall_material", "colour_or_finish", "orientation_deg",
+        "boundary_status", "building_density", "community", "compound_low",
+        "compound_central", "compound_high", "primary_material",
+        "secondary_material", "principal_occupations", "settlement_pattern",
+        "visible_roof_forms_low", "visible_roof_forms_central",
+        "visible_roof_forms_high", "activities", "render_category",
+        "form_evidence", "constraint_basis", "landmark_subtype",
     }
 
     def with_state_evidence(feature_id: str) -> dict[str, Any]:
@@ -1077,6 +1093,37 @@ def build_snapshot(model: Path, output: Path, year: int) -> dict[str, Any]:
         """
         state = state_by_feature[feature_id]
         attributes = dict(state["attributes"])
+        inherited_from = []
+        inherited_keys = []
+        for donor in active_states_by_feature.get(feature_id, [])[1:]:
+            donor_keys = []
+            for key, value in donor["attributes"].items():
+                if key not in render_attribute_fields or key in attributes or value is None:
+                    continue
+                if isinstance(value, float) and math.isnan(value):
+                    continue
+                attributes[key] = value
+                donor_keys.append(key)
+                inherited_keys.append(key)
+            if donor_keys:
+                inherited_from.append({
+                    "state_id": donor["state_id"],
+                    "evidence_class": donor["evidence_class"],
+                    "confidence": donor["confidence"],
+                    "fields": sorted(donor_keys),
+                })
+        if inherited_from:
+            attributes["render_attribute_sources"] = json.dumps(inherited_from, sort_keys=True)
+            attributes["render_attribute_inherited_fields"] = ";".join(sorted(inherited_keys))
+            attributes.setdefault(
+                "form_evidence",
+                "Render-only attributes inherited from concurrent dated states; "
+                "see render_attribute_sources. Presence, activity and selected-state "
+                "evidence remain those of the authoritative state.",
+            )
+            donor_confidences = [item["confidence"] for item in inherited_from if item["confidence"]]
+            if donor_confidences:
+                attributes.setdefault("attribute_confidence", donor_confidences[0])
         if attributes.get("confidence") not in (None, state["confidence"]):
             attributes["attribute_confidence"] = attributes["confidence"]
         attributes.update({

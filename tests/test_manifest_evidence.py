@@ -24,6 +24,7 @@ import geopandas as gpd
 
 ROOT = Path(__file__).resolve().parents[1]
 SNAPSHOT_1850 = ROOT / "data" / "build" / "snapshots" / "bombay_1850.gpkg"
+SNAPSHOT_1640 = ROOT / "data" / "build" / "snapshots" / "bombay_1640.gpkg"
 EVIDENCE_CLASSES = {"documented", "strongly_inferred", "plausible", "speculative", "lead"}
 CONFIDENCE = {"high", "medium", "low"}
 RUN_ROOT = ROOT / "outputs" / "test-runs" / "manifest-evidence"
@@ -56,6 +57,20 @@ class SnapshotEvidenceTests(unittest.TestCase):
         by_shore = overrides.groupby("shore_type").evidence_class.agg(set).to_dict()
         self.assertEqual(by_shore["mapped_shore"], {"documented"})
         self.assertEqual(by_shore["uncertain_historical_land_margin"], {"strongly_inferred"})
+
+    def test_selected_activity_state_inherits_only_missing_render_form(self) -> None:
+        settlements = gpd.read_file(SNAPSHOT_1640, layer="render_settlements", engine="pyogrio")
+        row = settlements[
+            settlements.feature_id == "settlement-zone:santa-ana-bandra-landing"
+        ].iloc[0]
+        self.assertEqual(row.state_id, "BANDRA-ST004")
+        self.assertEqual(row.evidence_class, "documented")
+        self.assertEqual(row.confidence, "high")
+        self.assertEqual(row.typical_height_m, 4.2)
+        self.assertEqual(row.maximum_height_m, 6.5)
+        donors = json.loads(row.render_attribute_sources)
+        self.assertEqual(donors[0]["state_id"], "state:stage2_settlements:BM_ST01")
+        self.assertEqual(donors[0]["evidence_class"], "plausible")
 
 
 class ManifestEvidenceTests(unittest.TestCase):
