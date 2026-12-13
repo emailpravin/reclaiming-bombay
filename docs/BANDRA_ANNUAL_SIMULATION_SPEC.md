@@ -39,7 +39,7 @@ Population anchors guide total density but do not place houses by themselves. Or
 - After the mid-1800s: gradual Mangalore-tile adoption, pitched roofs, porches, verandahs and timber details.
 - Late 1800s to early 1900s: selected tropical cottages, bungalows and mansions on Mount Mary and Pali Hill.
 - 1930s to 1950: modest chawl-like rows and low apartment blocks increase, while village cores remain legible.
-- 1954 onward: Godiwala Bungalow may be used as a specific Mount Mary mansion anchor. Its original construction date remains unresolved, so it must not be projected into 1950 without further evidence and must never become a generic style for ordinary homes.
+- Circa 1875 onward: Godiwala Bungalow may be used as a specific Mount Mary mansion anchor. Oral history identifies Nusserwanji Pestonji Godiwala as its builder and a recent architectural profile supports an approximately 150-year age, but no deed or exact construction year has been verified. Treat 1875 as a medium-confidence modelling date and never use the bungalow as a generic style for ordinary homes.
 
 ## Reclamation and wetlands
 
