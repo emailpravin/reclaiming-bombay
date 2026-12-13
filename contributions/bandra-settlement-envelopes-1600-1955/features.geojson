@@ -1,0 +1,6613 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.824497,
+       19.054562
+      ],
+      [
+       72.826925,
+       19.054807
+      ],
+      [
+       72.832991,
+       19.055818
+      ],
+      [
+       72.836635,
+       19.05615
+      ],
+      [
+       72.838164,
+       19.055445
+      ],
+      [
+       72.838205,
+       19.052266
+      ],
+      [
+       72.836676,
+       19.052971
+      ],
+      [
+       72.833014,
+       19.054084
+      ],
+      [
+       72.829375,
+       19.053463
+      ],
+      [
+       72.82848,
+       19.052152
+      ],
+      [
+       72.826936,
+       19.054012
+      ],
+      [
+       72.824512,
+       19.053406
+      ],
+      [
+       72.824497,
+       19.054562
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:bandra",
+    "feature_type": "settlement",
+    "canonical_name": "Bandra town (built-up belt)",
+    "source_id": "SEN-S001",
+    "claim_id": "SEN-C001",
+    "geometry_role": "map_derived_1932_built_up",
+    "valid_from": 1932,
+    "valid_to": 1932,
+    "horizontal_uncertainty_m": 75,
+    "uncertainty_basis": "1932 map georeference about 44 m plus generalised digitising",
+    "confidence": "medium",
+    "geometry_kind": "map-derived",
+    "preferred_for_model": false,
+    "model_use": "candidate only; not drawn until reviewed"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.824191,
+       19.054703
+      ],
+      [
+       72.826926,
+       19.054735
+      ],
+      [
+       72.826951,
+       19.052856
+      ],
+      [
+       72.824215,
+       19.052824
+      ],
+      [
+       72.824191,
+       19.054703
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:waroda-bandra",
+    "feature_type": "settlement",
+    "canonical_name": "Waroda",
+    "source_id": "SEN-S001",
+    "claim_id": "SEN-C002",
+    "geometry_role": "map_derived_1932_built_up",
+    "valid_from": 1932,
+    "valid_to": 1932,
+    "horizontal_uncertainty_m": 75,
+    "uncertainty_basis": "1932 map georeference about 44 m plus generalised digitising",
+    "confidence": "medium",
+    "geometry_kind": "map-derived",
+    "preferred_for_model": false,
+    "model_use": "candidate only; not drawn until reviewed"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.823386,
+       19.058162
+      ],
+      [
+       72.825058,
+       19.058181
+      ],
+      [
+       72.825243,
+       19.055582
+      ],
+      [
+       72.824332,
+       19.055571
+      ],
+      [
+       72.823386,
+       19.058162
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:chimbai",
+    "feature_type": "settlement",
+    "canonical_name": "Chimbai",
+    "source_id": "SEN-S001",
+    "claim_id": "SEN-C003",
+    "geometry_role": "map_derived_1932_built_up",
+    "valid_from": 1932,
+    "valid_to": 1932,
+    "horizontal_uncertainty_m": 75,
+    "uncertainty_basis": "1932 map georeference about 44 m plus generalised digitising",
+    "confidence": "medium",
+    "geometry_kind": "map-derived",
+    "preferred_for_model": false,
+    "model_use": "candidate only; not drawn until reviewed"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.839631,
+       19.059509
+      ],
+      [
+       72.841151,
+       19.059527
+      ],
+      [
+       72.841179,
+       19.057359
+      ],
+      [
+       72.839659,
+       19.057341
+      ],
+      [
+       72.839631,
+       19.059509
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:naupada-bandra",
+    "feature_type": "settlement",
+    "canonical_name": "Naupada",
+    "source_id": "SEN-S001",
+    "claim_id": "SEN-C004",
+    "geometry_role": "map_derived_1932_built_up",
+    "valid_from": 1932,
+    "valid_to": 1932,
+    "horizontal_uncertainty_m": 75,
+    "uncertainty_basis": "1932 map georeference about 44 m plus generalised digitising",
+    "confidence": "medium",
+    "geometry_kind": "map-derived",
+    "preferred_for_model": false,
+    "model_use": "candidate only; not drawn until reviewed"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.82233,
+       19.078642
+      ],
+      [
+       72.827829,
+       19.076539
+      ],
+      [
+       72.827844,
+       19.075383
+      ],
+      [
+       72.822373,
+       19.075318
+      ],
+      [
+       72.82233,
+       19.078642
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:danda",
+    "feature_type": "settlement",
+    "canonical_name": "Danda",
+    "source_id": "SEN-S001",
+    "claim_id": "SEN-C005",
+    "geometry_role": "map_derived_1932_built_up",
+    "valid_from": 1932,
+    "valid_to": 1932,
+    "horizontal_uncertainty_m": 75,
+    "uncertainty_basis": "1932 map georeference about 44 m plus generalised digitising",
+    "confidence": "medium",
+    "geometry_kind": "map-derived",
+    "preferred_for_model": false,
+    "model_use": "candidate only; not drawn until reviewed"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.824966,
+       19.074626
+      ],
+      [
+       72.826334,
+       19.074642
+      ],
+      [
+       72.826353,
+       19.073197
+      ],
+      [
+       72.824985,
+       19.073181
+      ],
+      [
+       72.824966,
+       19.074626
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:chuim",
+    "feature_type": "settlement",
+    "canonical_name": "Chuim",
+    "source_id": "SEN-S001",
+    "claim_id": "SEN-C006",
+    "geometry_role": "map_derived_1932_built_up",
+    "valid_from": 1932,
+    "valid_to": 1932,
+    "horizontal_uncertainty_m": 75,
+    "uncertainty_basis": "1932 map georeference about 44 m plus generalised digitising",
+    "confidence": "medium",
+    "geometry_kind": "map-derived",
+    "preferred_for_model": false,
+    "model_use": "candidate only; not drawn until reviewed"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.823374,
+       19.068538
+      ],
+      [
+       72.824285,
+       19.068548
+      ],
+      [
+       72.824304,
+       19.067103
+      ],
+      [
+       72.823392,
+       19.067093
+      ],
+      [
+       72.823374,
+       19.068538
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:sherly-rajan",
+    "feature_type": "settlement",
+    "canonical_name": "Ranjan (Rajan)",
+    "source_id": "SEN-S001",
+    "claim_id": "SEN-C007",
+    "geometry_role": "map_derived_1932_built_up",
+    "valid_from": 1932,
+    "valid_to": 1932,
+    "horizontal_uncertainty_m": 75,
+    "uncertainty_basis": "1932 map georeference about 44 m plus generalised digitising",
+    "confidence": "medium",
+    "geometry_kind": "map-derived",
+    "preferred_for_model": false,
+    "model_use": "candidate only; not drawn until reviewed"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.823702,
+       19.066663
+      ],
+      [
+       72.824766,
+       19.066675
+      ],
+      [
+       72.824781,
+       19.065519
+      ],
+      [
+       72.823717,
+       19.065507
+      ],
+      [
+       72.823702,
+       19.066663
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:sherly-rajan",
+    "feature_type": "settlement",
+    "canonical_name": "Sherli (Sherly)",
+    "source_id": "SEN-S001",
+    "claim_id": "SEN-C008",
+    "geometry_role": "map_derived_1932_built_up",
+    "valid_from": 1932,
+    "valid_to": 1932,
+    "horizontal_uncertainty_m": 75,
+    "uncertainty_basis": "1932 map georeference about 44 m plus generalised digitising",
+    "confidence": "medium",
+    "geometry_kind": "map-derived",
+    "preferred_for_model": false,
+    "model_use": "candidate only; not drawn until reviewed"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.82449,
+       19.064504
+      ],
+      [
+       72.825858,
+       19.06452
+      ],
+      [
+       72.825879,
+       19.062931
+      ],
+      [
+       72.824511,
+       19.062915
+      ],
+      [
+       72.82449,
+       19.064504
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:mala",
+    "feature_type": "settlement",
+    "canonical_name": "Mala",
+    "source_id": "SEN-S001",
+    "claim_id": "SEN-C009",
+    "geometry_role": "map_derived_1932_built_up",
+    "valid_from": 1932,
+    "valid_to": 1932,
+    "horizontal_uncertainty_m": 75,
+    "uncertainty_basis": "1932 map georeference about 44 m plus generalised digitising",
+    "confidence": "medium",
+    "geometry_kind": "map-derived",
+    "preferred_for_model": false,
+    "model_use": "candidate only; not drawn until reviewed"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.829496,
+       19.065286
+      ],
+      [
+       72.830863,
+       19.065302
+      ],
+      [
+       72.830894,
+       19.06299
+      ],
+      [
+       72.829526,
+       19.062974
+      ],
+      [
+       72.829496,
+       19.065286
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:pali",
+    "feature_type": "settlement",
+    "canonical_name": "Pali",
+    "source_id": "SEN-S001",
+    "claim_id": "SEN-C010",
+    "geometry_role": "map_derived_1932_built_up",
+    "valid_from": 1932,
+    "valid_to": 1932,
+    "horizontal_uncertainty_m": 75,
+    "uncertainty_basis": "1932 map georeference about 44 m plus generalised digitising",
+    "confidence": "medium",
+    "geometry_kind": "map-derived",
+    "preferred_for_model": false,
+    "model_use": "candidate only; not drawn until reviewed"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.823766,
+       19.06175
+      ],
+      [
+       72.82483,
+       19.061762
+      ],
+      [
+       72.824843,
+       19.060751
+      ],
+      [
+       72.823779,
+       19.060738
+      ],
+      [
+       72.823766,
+       19.06175
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:kantwadi-bandra",
+    "feature_type": "settlement",
+    "canonical_name": "Kantwadi",
+    "source_id": "SEN-S001",
+    "claim_id": "SEN-C011",
+    "geometry_role": "map_derived_1932_built_up",
+    "valid_from": 1932,
+    "valid_to": 1932,
+    "horizontal_uncertainty_m": 75,
+    "uncertainty_basis": "1932 map georeference about 44 m plus generalised digitising",
+    "confidence": "medium",
+    "geometry_kind": "map-derived",
+    "preferred_for_model": false,
+    "model_use": "candidate only; not drawn until reviewed"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.836006,
+       19.067241
+      ],
+      [
+       72.837678,
+       19.067261
+      ],
+      [
+       72.837706,
+       19.065093
+      ],
+      [
+       72.836034,
+       19.065074
+      ],
+      [
+       72.836006,
+       19.067241
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:khar",
+    "feature_type": "settlement",
+    "canonical_name": "Khar village",
+    "source_id": "SEN-S001",
+    "claim_id": "SEN-C012",
+    "geometry_role": "map_derived_1932_built_up",
+    "valid_from": 1932,
+    "valid_to": 1932,
+    "horizontal_uncertainty_m": 75,
+    "uncertainty_basis": "1932 map georeference about 44 m plus generalised digitising",
+    "confidence": "medium",
+    "geometry_kind": "map-derived",
+    "preferred_for_model": false,
+    "model_use": "candidate only; not drawn until reviewed"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.830437,
+       19.074691
+      ],
+      [
+       72.840012,
+       19.074803
+      ],
+      [
+       72.840087,
+       19.069023
+      ],
+      [
+       72.830512,
+       19.068911
+      ],
+      [
+       72.830437,
+       19.074691
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement-zone:khar-planned-grid-1932",
+    "feature_type": "settlement_zone",
+    "canonical_name": "Khar planned street grid",
+    "source_id": "SEN-S001",
+    "claim_id": "SEN-C013",
+    "geometry_role": "map_derived_1932_zone",
+    "valid_from": 1932,
+    "valid_to": 1932,
+    "horizontal_uncertainty_m": 100,
+    "uncertainty_basis": "generalised from the 1932 map",
+    "confidence": "medium",
+    "geometry_kind": "map-derived",
+    "preferred_for_model": false,
+    "model_use": "candidate only; not drawn until reviewed"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.827011,
+       19.069303
+      ],
+      [
+       72.830051,
+       19.069339
+      ],
+      [
+       72.830117,
+       19.064281
+      ],
+      [
+       72.827077,
+       19.064246
+      ],
+      [
+       72.827011,
+       19.069303
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement-zone:pali-hill-villas-1932",
+    "feature_type": "settlement_zone",
+    "canonical_name": "Pali Hill villas",
+    "source_id": "SEN-S001",
+    "claim_id": "SEN-C014",
+    "geometry_role": "map_derived_1932_zone",
+    "valid_from": 1932,
+    "valid_to": 1932,
+    "horizontal_uncertainty_m": 100,
+    "uncertainty_basis": "generalised from the 1932 map",
+    "confidence": "medium",
+    "geometry_kind": "map-derived",
+    "preferred_for_model": false,
+    "model_use": "candidate only; not drawn until reviewed"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.819811,
+       19.052628
+      ],
+      [
+       72.827712,
+       19.052721
+      ],
+      [
+       72.827816,
+       19.044774
+      ],
+      [
+       72.819914,
+       19.04468
+      ],
+      [
+       72.819811,
+       19.052628
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement-zone:bandra-hill-villas-1932",
+    "feature_type": "settlement_zone",
+    "canonical_name": "Bandra Hill (Mount Mary hill) houses",
+    "source_id": "SEN-S001",
+    "claim_id": "SEN-C015",
+    "geometry_role": "map_derived_1932_zone",
+    "valid_from": 1932,
+    "valid_to": 1932,
+    "horizontal_uncertainty_m": 100,
+    "uncertainty_basis": "generalised from the 1932 map",
+    "confidence": "medium",
+    "geometry_kind": "map-derived",
+    "preferred_for_model": false,
+    "model_use": "candidate only; not drawn until reviewed"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.824626,
+       19.056298
+      ],
+      [
+       72.837539,
+       19.056738
+      ],
+      [
+       72.837562,
+       19.055004
+      ],
+      [
+       72.824645,
+       19.054853
+      ],
+      [
+       72.824626,
+       19.056298
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement-zone:hill-road-corridor-1932",
+    "feature_type": "settlement_zone",
+    "canonical_name": "Hill Road corridor",
+    "source_id": "SEN-S001",
+    "claim_id": "SEN-C016",
+    "geometry_role": "map_derived_1932_zone",
+    "valid_from": 1932,
+    "valid_to": 1932,
+    "horizontal_uncertainty_m": 100,
+    "uncertainty_basis": "generalised from the 1932 map",
+    "confidence": "medium",
+    "geometry_kind": "map-derived",
+    "preferred_for_model": false,
+    "model_use": "candidate only; not drawn until reviewed"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.822596,
+       19.060465
+      ],
+      [
+       72.83749,
+       19.060495
+      ],
+      [
+       72.837509,
+       19.05905
+      ],
+      [
+       72.822615,
+       19.05902
+      ],
+      [
+       72.822596,
+       19.060465
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement-zone:turner-road-corridor-1932",
+    "feature_type": "settlement_zone",
+    "canonical_name": "Perry Road and Turner Road corridor",
+    "source_id": "SEN-S001",
+    "claim_id": "SEN-C017",
+    "geometry_role": "map_derived_1932_zone",
+    "valid_from": 1932,
+    "valid_to": 1932,
+    "horizontal_uncertainty_m": 100,
+    "uncertainty_basis": "generalised from the 1932 map",
+    "confidence": "medium",
+    "geometry_kind": "map-derived",
+    "preferred_for_model": false,
+    "model_use": "candidate only; not drawn until reviewed"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.837543,
+       19.056449
+      ],
+      [
+       72.841494,
+       19.056496
+      ],
+      [
+       72.841524,
+       19.054184
+      ],
+      [
+       72.837573,
+       19.054137
+      ],
+      [
+       72.837543,
+       19.056449
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement-zone:bandra-station-precinct-1932",
+    "feature_type": "settlement_zone",
+    "canonical_name": "Bandra station precinct",
+    "source_id": "SEN-S001",
+    "claim_id": "SEN-C018",
+    "geometry_role": "map_derived_1932_zone",
+    "valid_from": 1932,
+    "valid_to": 1932,
+    "horizontal_uncertainty_m": 100,
+    "uncertainty_basis": "generalised from the 1932 map",
+    "confidence": "medium",
+    "geometry_kind": "map-derived",
+    "preferred_for_model": false,
+    "model_use": "candidate only; not drawn until reviewed"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.83432221240572,
+       19.054451352341015
+      ],
+      [
+       72.83419417842123,
+       19.053797179021316
+      ],
+      [
+       72.83381262531638,
+       19.05323939219245
+      ],
+      [
+       72.83323564261603,
+       19.052862908663784
+      ],
+      [
+       72.83255106990617,
+       19.052725043203584
+      ],
+      [
+       72.83186312452179,
+       19.052846783726196
+      ],
+      [
+       72.83127653695702,
+       19.053209596571463
+      ],
+      [
+       72.8308806083273,
+       19.053758247951343
+      ],
+      [
+       72.8307356159767,
+       19.05440921210313
+      ],
+      [
+       72.83086363633075,
+       19.055063386488264
+      ],
+      [
+       72.83124518240597,
+       19.05562117875599
+      ],
+      [
+       72.83182216879534,
+       19.05599766891091
+      ],
+      [
+       72.8325067537519,
+       19.05613553830318
+      ],
+      [
+       72.83319471276673,
+       19.05601379671512
+      ],
+      [
+       72.83378130736114,
+       19.055650978431
+      ],
+      [
+       72.83417723230184,
+       19.055102320424872
+      ],
+      [
+       72.83432221240572,
+       19.054451352341015
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:bandra",
+    "feature_type": "settlement",
+    "canonical_name": "Bandra town (built-up belt) (modelled 1739)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1739,
+    "valid_to": 1739,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.83456232357236,
+       19.054454171005247
+      ],
+      [
+       72.83441714564529,
+       19.05371240826411
+      ],
+      [
+       72.83398450455718,
+       19.053079937862513
+      ],
+      [
+       72.83333026795042,
+       19.05265304616993
+      ],
+      [
+       72.83255403638944,
+       19.052496721730346
+      ],
+      [
+       72.83177398068001,
+       19.05263476242692
+      ],
+      [
+       72.8311088534343,
+       19.053046153111698
+      ],
+      [
+       72.83065991228673,
+       19.053668264797682
+      ],
+      [
+       72.83049550548498,
+       19.054406388466838
+      ],
+      [
+       72.83064066588719,
+       19.055148152577836
+      ],
+      [
+       72.8310732979372,
+       19.05578062997225
+      ],
+      [
+       72.83172753928697,
+       19.056207530184285
+      ],
+      [
+       72.83250378659373,
+       19.0563638596794
+      ],
+      [
+       72.833283859828,
+       19.05622581761296
+      ],
+      [
+       72.83394899611186,
+       19.055814419935373
+      ],
+      [
+       72.83439793251638,
+       19.055192299729928
+      ],
+      [
+       72.83456232357236,
+       19.054454171005247
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:bandra",
+    "feature_type": "settlement",
+    "canonical_name": "Bandra town (built-up belt) (modelled 1816)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1816,
+    "valid_to": 1816,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.83477693314708,
+       19.05445669004191
+      ],
+      [
+       72.83461643188745,
+       19.053636640556665
+      ],
+      [
+       72.83413812864089,
+       19.05293741862693
+      ],
+      [
+       72.83341484313473,
+       19.052465472600428
+      ],
+      [
+       72.83255668777382,
+       19.052292649724773
+      ],
+      [
+       72.83169430476156,
+       19.052445259377006
+      ],
+      [
+       72.83095897945155,
+       19.05290006848366
+      ],
+      [
+       72.83046265606183,
+       19.05358783833333
+      ],
+      [
+       72.83028089658517,
+       19.054403864458116
+      ],
+      [
+       72.83044137642554,
+       19.055223915617646
+      ],
+      [
+       72.8309196686255,
+       19.055923146094145
+      ],
+      [
+       72.8316429599287,
+       19.05639510253332
+      ],
+      [
+       72.83250113453443,
+       19.056567931587953
+      ],
+      [
+       72.83336353896597,
+       19.056415320261436
+      ],
+      [
+       72.83409887532255,
+       19.055960502608016
+      ],
+      [
+       72.83459519291526,
+       19.055272722345673
+      ],
+      [
+       72.83477693314708,
+       19.05445669004191
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:bandra",
+    "feature_type": "settlement",
+    "canonical_name": "Bandra town (built-up belt) (modelled 1845)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1845,
+    "valid_to": 1845,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.83506502202819,
+       19.054460071168922
+      ],
+      [
+       72.83488395063887,
+       19.053534930700536
+      ],
+      [
+       72.83434435100479,
+       19.052746102595275
+      ],
+      [
+       72.83352837532532,
+       19.052213676423555
+      ],
+      [
+       72.83256024690118,
+       19.052018706371477
+      ],
+      [
+       72.83158734920023,
+       19.05219087315773
+      ],
+      [
+       72.83075779116963,
+       19.05270396641138
+      ],
+      [
+       72.83019786245175,
+       19.053479874693025
+      ],
+      [
+       72.82999280871641,
+       19.054400475873024
+      ],
+      [
+       72.83017385284485,
+       19.055325618472313
+      ],
+      [
+       72.83071343841965,
+       19.05611445745527
+      ],
+      [
+       72.83152942147716,
+       19.05664689687948
+      ],
+      [
+       72.83249757439472,
+       19.056841874795715
+      ],
+      [
+       72.83347049935655,
+       19.05666970587856
+      ],
+      [
+       72.83430007144645,
+       19.056156601747222
+      ],
+      [
+       72.83485999278628,
+       19.055380680213087
+      ],
+      [
+       72.83506502202819,
+       19.054460071168922
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:bandra",
+    "feature_type": "settlement",
+    "canonical_name": "Bandra town (built-up belt) (modelled 1865)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1865,
+    "valid_to": 1865,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.83524012776752,
+       19.054462126060525
+      ],
+      [
+       72.83504655330398,
+       19.053473109377187
+      ],
+      [
+       72.83446969651189,
+       19.05262981706239
+      ],
+      [
+       72.83359738209035,
+       19.0520606300319
+      ],
+      [
+       72.83256241017432,
+       19.051852198569062
+      ],
+      [
+       72.83152233978905,
+       19.052036252526907
+      ],
+      [
+       72.83063550546996,
+       19.05258477188627
+      ],
+      [
+       72.83003691621973,
+       19.053414252241016
+      ],
+      [
+       72.829817703652,
+       19.054398416009363
+      ],
+      [
+       72.83001124696025,
+       19.05538743512802
+      ],
+      [
+       72.83058808768457,
+       19.05623073987447
+      ],
+      [
+       72.83146041053816,
+       19.056799942050674
+      ],
+      [
+       72.83249541044667,
+       19.05700838250112
+      ],
+      [
+       72.83353551198724,
+       19.05682432610796
+      ],
+      [
+       72.8344223623741,
+       19.05627579431693
+      ],
+      [
+       72.83502094319229,
+       19.05544629881648
+      ],
+      [
+       72.83524012776752,
+       19.054462126060525
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:bandra",
+    "feature_type": "settlement",
+    "canonical_name": "Bandra town (built-up belt) (modelled 1885)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1885,
+    "valid_to": 1885,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.83540459069398,
+       19.05446405590581
+      ],
+      [
+       72.83519927296804,
+       19.05341504537904
+      ],
+      [
+       72.83458742342712,
+       19.05252059920752
+      ],
+      [
+       72.83366219453424,
+       19.05191688568113
+      ],
+      [
+       72.83256444194438,
+       19.051695811019027
+      ],
+      [
+       72.83146128171298,
+       19.051891029643283
+      ],
+      [
+       72.83052065238869,
+       19.052472821881363
+      ],
+      [
+       72.8298857523406,
+       19.053352618169676
+      ],
+      [
+       72.82965324140045,
+       19.054396481192022
+      ],
+      [
+       72.82985852407667,
+       19.05544549445851
+      ],
+      [
+       72.83047035554137,
+       19.056339954615666
+      ],
+      [
+       72.8313955939203,
+       19.05694368518097
+      ],
+      [
+       72.8324933780017,
+       19.057164769954127
+      ],
+      [
+       72.83359657328282,
+       19.056969548590146
+      ],
+      [
+       72.83453722068334,
+       19.056387742366447
+      ],
+      [
+       72.83517211124536,
+       19.05550792903921
+      ],
+      [
+       72.83540459069398,
+       19.05446405590581
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:bandra",
+    "feature_type": "settlement",
+    "canonical_name": "Bandra town (built-up belt) (modelled 1915)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1915,
+    "valid_to": 1915,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.82392715494085,
+       19.054555312985066
+      ],
+      [
+       72.82405283847099,
+       19.05490153076255
+      ],
+      [
+       72.8243814233155,
+       19.055092645314662
+      ],
+      [
+       72.82684564365115,
+       19.055343942617508
+      ],
+      [
+       72.83289262137515,
+       19.05635177393478
+      ],
+      [
+       72.83673590065696,
+       19.056683349320643
+      ],
+      [
+       72.83846291592197,
+       19.055906385861235
+      ],
+      [
+       72.83868556288503,
+       19.055663404277936
+      ],
+      [
+       72.83876552375041,
+       19.052168179050632
+      ],
+      [
+       72.83853343886524,
+       19.051823139005098
+      ],
+      [
+       72.83805974801867,
+       19.05174198661816
+      ],
+      [
+       72.83646385655861,
+       19.052466559630304
+      ],
+      [
+       72.83297533425194,
+       19.053526836187512
+      ],
+      [
+       72.82971860468523,
+       19.05297107317502
+      ],
+      [
+       72.82888692037818,
+       19.05177260983945
+      ],
+      [
+       72.82836484360992,
+       19.051621270999433
+      ],
+      [
+       72.82807011784861,
+       19.051775504003892
+      ],
+      [
+       72.82671993371231,
+       19.05339766272759
+      ],
+      [
+       72.82460067218994,
+       19.052870693310023
+      ],
+      [
+       72.82416680550917,
+       19.052974820057095
+      ],
+      [
+       72.82394576323233,
+       19.053344785244484
+      ],
+      [
+       72.82392715494085,
+       19.054555312985066
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:bandra",
+    "feature_type": "settlement",
+    "canonical_name": "Bandra town (built-up belt) (modelled 1954)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1954,
+    "valid_to": 1954,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.82634676965525,
+       19.05378859125479
+      ],
+      [
+       72.82612627899347,
+       19.053264125656124
+      ],
+      [
+       72.82558037027634,
+       19.053041527584828
+      ],
+      [
+       72.8250288273176,
+       19.05325119057335
+      ],
+      [
+       72.82479473376578,
+       19.05377029774678
+      ],
+      [
+       72.82501522055753,
+       19.054294764562133
+      ],
+      [
+       72.82556113225719,
+       19.05451736461169
+      ],
+      [
+       72.82611267908595,
+       19.054307700406497
+      ],
+      [
+       72.82634676965525,
+       19.05378859125479
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:waroda-bandra",
+    "feature_type": "settlement",
+    "canonical_name": "Waroda (modelled 1739)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1739,
+    "valid_to": 1739,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.82645067341447,
+       19.053789815479448
+      ],
+      [
+       72.82620066021038,
+       19.05319512748098
+      ],
+      [
+       72.82558165813502,
+       19.052942725143012
+      ],
+      [
+       72.82495626749757,
+       19.053180460533557
+      ],
+      [
+       72.82469083013333,
+       19.053769072591102
+      ],
+      [
+       72.82494083836168,
+       19.054363762153876
+      ],
+      [
+       72.82555984427171,
+       19.054616167035334
+      ],
+      [
+       72.82618523988492,
+       19.054378430080487
+      ],
+      [
+       72.82645067341447,
+       19.053789815479448
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:waroda-bandra",
+    "feature_type": "settlement",
+    "canonical_name": "Waroda (modelled 1816)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1816,
+    "valid_to": 1816,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.82654354181285,
+       19.05379090963272
+      ],
+      [
+       72.8262671415257,
+       19.053133457404577
+      ],
+      [
+       72.82558280920662,
+       19.052854416269206
+      ],
+      [
+       72.82489141413294,
+       19.05311724254123
+      ],
+      [
+       72.82459796186176,
+       19.05376797750682
+      ],
+      [
+       72.82487435606743,
+       19.05442543164689
+      ],
+      [
+       72.82555869307333,
+       19.05470447589096
+      ],
+      [
+       72.82625009422848,
+       19.054441647707016
+      ],
+      [
+       72.82654354181285,
+       19.05379090963272
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:waroda-bandra",
+    "feature_type": "settlement",
+    "canonical_name": "Waroda (modelled 1845)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1845,
+    "valid_to": 1845,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.82666820703443,
+       19.05379237833507
+      ],
+      [
+       72.82635638501675,
+       19.05305067232883
+      ],
+      [
+       72.82558435437868,
+       19.052735871696836
+      ],
+      [
+       72.82480435597968,
+       19.053032379582394
+      ],
+      [
+       72.82447329683035,
+       19.05376650740794
+      ],
+      [
+       72.82478511110799,
+       19.054508215847545
+      ],
+      [
+       72.82555714771108,
+       19.05482302043608
+      ],
+      [
+       72.82633715385015,
+       19.05452651011715
+      ],
+      [
+       72.82666820703443,
+       19.05379237833507
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:waroda-bandra",
+    "feature_type": "settlement",
+    "canonical_name": "Waroda (modelled 1865)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1865,
+    "valid_to": 1865,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.82674398084983,
+       19.053793270998224
+      ],
+      [
+       72.82641062880538,
+       19.053000354014596
+      ],
+      [
+       72.82558529355704,
+       19.05266381812915
+      ],
+      [
+       72.82475144047945,
+       19.052980798302293
+      ],
+      [
+       72.82439752314174,
+       19.053765613813766
+      ],
+      [
+       72.82473086634042,
+       19.054558533578383
+      ],
+      [
+       72.82555620840594,
+       19.05489507398558
+      ],
+      [
+       72.82639007032931,
+       19.054578091031452
+      ],
+      [
+       72.82674398084983,
+       19.053793270998224
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:waroda-bandra",
+    "feature_type": "settlement",
+    "canonical_name": "Waroda (modelled 1885)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1885,
+    "valid_to": 1885,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.82681514917704,
+       19.053794109377495
+      ],
+      [
+       72.82646157565577,
+       19.052953094002905
+      ],
+      [
+       72.82558617564878,
+       19.052596143938295
+      ],
+      [
+       72.82470174118481,
+       19.052932352093737
+      ],
+      [
+       72.82432635494132,
+       19.053764774503477
+      ],
+      [
+       72.82467991851111,
+       19.054605793006676
+      ],
+      [
+       72.82555532618743,
+       19.054962748158257
+      ],
+      [
+       72.82643977060287,
+       19.05462653687421
+      ],
+      [
+       72.82681514917704,
+       19.053794109377495
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:waroda-bandra",
+    "feature_type": "settlement",
+    "canonical_name": "Waroda (modelled 1915)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1915,
+    "valid_to": 1915,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.82362115321753,
+       19.054696417437217
+      ],
+      [
+       72.82374608469293,
+       19.055041637505703
+      ],
+      [
+       72.8241281686858,
+       19.055241602926404
+      ],
+      [
+       72.82718838866745,
+       19.055216052159793
+      ],
+      [
+       72.82749239541414,
+       19.054794922003097
+      ],
+      [
+       72.82745692040373,
+       19.052606557932705
+      ],
+      [
+       72.82701383725296,
+       19.052317396749363
+      ],
+      [
+       72.82395253977941,
+       19.05234298596005
+      ],
+      [
+       72.82364858272594,
+       19.052764332169552
+      ],
+      [
+       72.82362115321753,
+       19.054696417437217
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:waroda-bandra",
+    "feature_type": "settlement",
+    "canonical_name": "Waroda (modelled 1954)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1954,
+    "valid_to": 1954,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.82510433007184,
+       19.05700878868739
+      ],
+      [
+       72.8249260780595,
+       19.056584790555533
+      ],
+      [
+       72.82448473869965,
+       19.05640483074095
+      ],
+      [
+       72.82403884122516,
+       19.05657432634791
+      ],
+      [
+       72.82384958454027,
+       19.056993989710897
+      ],
+      [
+       72.82402783402267,
+       19.05741798863799
+      ],
+      [
+       72.82446917533208,
+       19.05759794974583
+      ],
+      [
+       72.82491507533649,
+       19.057428453343626
+      ],
+      [
+       72.82510433007184,
+       19.05700878868739
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:chimbai",
+    "feature_type": "settlement",
+    "canonical_name": "Chimbai (modelled 1739)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1739,
+    "valid_to": 1739,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.82518833119791,
+       19.05700977912587
+      ],
+      [
+       72.82498621222214,
+       19.056529010494852
+      ],
+      [
+       72.82448578057443,
+       19.05632495534357
+      ],
+      [
+       72.8239801805546,
+       19.05651714523649
+      ],
+      [
+       72.8237655834971,
+       19.05699299866382
+      ],
+      [
+       72.8239676992201,
+       19.05747376831729
+      ],
+      [
+       72.82446813337438,
+       19.05767782513132
+      ],
+      [
+       72.82497373664698,
+       19.057485634215944
+      ],
+      [
+       72.82518833119791,
+       19.05700977912587
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:chimbai",
+    "feature_type": "settlement",
+    "canonical_name": "Chimbai (modelled 1816)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1816,
+    "valid_to": 1816,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.82526341077144,
+       19.057010664339955
+      ],
+      [
+       72.82503995964646,
+       19.056479154679586
+      ],
+      [
+       72.82448671178982,
+       19.05625356331881
+      ],
+      [
+       72.82392775012632,
+       19.056466037180265
+      ],
+      [
+       72.82369050400649,
+       19.056992112841147
+      ],
+      [
+       72.82391395115583,
+       19.057523623751177
+      ],
+      [
+       72.8244672020761,
+       19.057749217144206
+      ],
+      [
+       72.8250261677152,
+       19.05753674203308
+      ],
+      [
+       72.82526341077144,
+       19.057010664339955
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:chimbai",
+    "feature_type": "settlement",
+    "canonical_name": "Chimbai (modelled 1845)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1845,
+    "valid_to": 1845,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.82536419652516,
+       19.057011852590737
+      ],
+      [
+       72.8251121093708,
+       19.056412228915182
+      ],
+      [
+       72.82448796183353,
+       19.05615772768348
+      ],
+      [
+       72.82385736831866,
+       19.0563974304367
+      ],
+      [
+       72.82358971837714,
+       19.05699092367747
+      ],
+      [
+       72.8238418004716,
+       19.057590548943505
+      ],
+      [
+       72.82446595190801,
+       19.057845052761714
+      ],
+      [
+       72.82509655048275,
+       19.057605348418008
+      ],
+      [
+       72.82536419652516,
+       19.057011852590737
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:chimbai",
+    "feature_type": "settlement",
+    "canonical_name": "Chimbai (modelled 1865)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1865,
+    "valid_to": 1865,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.82542545595977,
+       19.057012574804506
+      ],
+      [
+       72.82515596326928,
+       19.056371550190374
+      ],
+      [
+       72.82448872162935,
+       19.05609947702482
+      ],
+      [
+       72.8238145889924,
+       19.056355729988184
+      ],
+      [
+       72.82352845902543,
+       19.056990200855104
+      ],
+      [
+       72.8237979459332,
+       19.057631227286926
+      ],
+      [
+       72.82446519202927,
+       19.057903303408498
+      ],
+      [
+       72.82513933044893,
+       19.057647048627427
+      ],
+      [
+       72.82542545595977,
+       19.057012574804506
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:chimbai",
+    "feature_type": "settlement",
+    "canonical_name": "Chimbai (modelled 1885)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1885,
+    "valid_to": 1885,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.82548299208118,
+       19.057013253104014
+      ],
+      [
+       72.82519715173177,
+       19.056333343885168
+      ],
+      [
+       72.82448943524268,
+       19.056044766809723
+      ],
+      [
+       72.8237744097902,
+       19.05631656406341
+      ],
+      [
+       72.82347092298694,
+       19.056989521947006
+      ],
+      [
+       72.82375675683079,
+       19.05766943321076
+      ],
+      [
+       72.82446447833303,
+       19.0579580136117
+      ],
+      [
+       72.82517951029106,
+       19.05768621431311
+      ],
+      [
+       72.82548299208118,
+       19.057013253104014
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:chimbai",
+    "feature_type": "settlement",
+    "canonical_name": "Chimbai (modelled 1915)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1915,
+    "valid_to": 1915,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.82284762394286,
+       19.05798426613445
+      ],
+      [
+       72.82290391365316,
+       19.058451010181358
+      ],
+      [
+       72.82326651910951,
+       19.05869186282442
+      ],
+      [
+       72.82510869134939,
+       19.05872075871412
+      ],
+      [
+       72.82546528691168,
+       19.058560047743498
+      ],
+      [
+       72.8256266003205,
+       19.05821759520377
+      ],
+      [
+       72.82581159161853,
+       19.05561859376652
+      ],
+      [
+       72.82564286857763,
+       19.05519588330784
+      ],
+      [
+       72.82530461166075,
+       19.055043269330543
+      ],
+      [
+       72.8243392373818,
+       19.05502913711112
+      ],
+      [
+       72.82390301514545,
+       19.055214258555598
+      ],
+      [
+       72.82284762394286,
+       19.05798426613445
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:chimbai",
+    "feature_type": "settlement",
+    "canonical_name": "Chimbai (modelled 1954)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1954,
+    "valid_to": 1954,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.84102636726085,
+       19.058441273645848
+      ],
+      [
+       72.84084978211666,
+       19.058021353683742
+      ],
+      [
+       72.84041265130017,
+       19.0578431557767
+      ],
+      [
+       72.83997103876128,
+       19.05801106494606
+      ],
+      [
+       72.83978363338245,
+       19.058426722830582
+      ],
+      [
+       72.83996021604679,
+       19.058846643574668
+      ],
+      [
+       72.84039734877798,
+       19.059024842748638
+      ],
+      [
+       72.84083896379673,
+       19.058856932797283
+      ],
+      [
+       72.84102636726085,
+       19.058441273645848
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:naupada-bandra",
+    "feature_type": "settlement",
+    "canonical_name": "Naupada (modelled 1739)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1739,
+    "valid_to": 1739,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.84110956424517,
+       19.05844224747653
+      ],
+      [
+       72.84090933532404,
+       19.057966103054337
+      ],
+      [
+       72.84041367571331,
+       19.05776404571642
+      ],
+      [
+       72.83991293434994,
+       19.057954436759204
+      ],
+      [
+       72.83970043647886,
+       19.05842574840285
+      ],
+      [
+       72.83990066221162,
+       19.05890189383044
+      ],
+      [
+       72.84039632428411,
+       19.05910395279727
+      ],
+      [
+       72.84089706883586,
+       19.05891356074907
+      ],
+      [
+       72.84110956424517,
+       19.05844224747653
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:naupada-bandra",
+    "feature_type": "settlement",
+    "canonical_name": "Naupada (modelled 1816)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1816,
+    "valid_to": 1816,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.8411839250828,
+       19.058443117847293
+      ],
+      [
+       72.8409625634956,
+       19.057916720441153
+      ],
+      [
+       72.8404145913217,
+       19.057693337744173
+      ],
+      [
+       72.83986100110128,
+       19.057903822902972
+      ],
+      [
+       72.83962607572198,
+       19.058424877435037
+      ],
+      [
+       72.83984743341226,
+       19.058951276070008
+      ],
+      [
+       72.84039540859497,
+       19.059174660757872
+      ],
+      [
+       72.8409490027123,
+       19.058964174370235
+      ],
+      [
+       72.8411839250828,
+       19.058443117847293
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:naupada-bandra",
+    "feature_type": "settlement",
+    "canonical_name": "Naupada (modelled 1845)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1845,
+    "valid_to": 1845,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.84128374601555,
+       19.05844428617353
+      ],
+      [
+       72.84103401618341,
+       19.057850429897066
+      ],
+      [
+       72.84041582041499,
+       19.057598420371185
+      ],
+      [
+       72.83979128669948,
+       19.057835879566728
+      ],
+      [
+       72.83952625491034,
+       19.058423708213233
+      ],
+      [
+       72.83977597978276,
+       19.059017566053665
+      ],
+      [
+       72.84039417938058,
+       19.059269578113394
+      ],
+      [
+       72.84101871805579,
+       19.059032117353873
+      ],
+      [
+       72.84128374601555,
+       19.05844428617353
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:naupada-bandra",
+    "feature_type": "settlement",
+    "canonical_name": "Naupada (modelled 1865)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1865,
+    "valid_to": 1865,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.84134441901416,
+       19.058444996277306
+      ],
+      [
+       72.84107744641082,
+       19.05781013727117
+      ],
+      [
+       72.84041656747688,
+       19.057540727849247
+      ],
+      [
+       72.83974891303424,
+       19.057794582349537
+      ],
+      [
+       72.83946558199246,
+       19.05842299751241
+      ],
+      [
+       72.83973254892756,
+       19.05905785830594
+      ],
+      [
+       72.84039343223796,
+       19.059327270623697
+      ],
+      [
+       72.84106109234884,
+       19.059073414335995
+      ],
+      [
+       72.84134441901416,
+       19.058444996277306
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:naupada-bandra",
+    "feature_type": "settlement",
+    "canonical_name": "Naupada (modelled 1885)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1885,
+    "valid_to": 1885,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.84140140434276,
+       19.058445663203212
+      ],
+      [
+       72.8411182369531,
+       19.057772293598216
+      ],
+      [
+       72.8404172691303,
+       19.057486541847627
+      ],
+      [
+       72.83970911483682,
+       19.057755795148022
+      ],
+      [
+       72.83940859674459,
+       19.058422329989455
+      ],
+      [
+       72.83969175775748,
+       19.059095701605276
+      ],
+      [
+       72.84039273050381,
+       19.059381456613668
+      ],
+      [
+       72.84110089117405,
+       19.059112201302447
+      ],
+      [
+       72.84140140434276,
+       19.058445663203212
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:naupada-bandra",
+    "feature_type": "settlement",
+    "canonical_name": "Naupada (modelled 1915)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1915,
+    "valid_to": 1915,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.83906113249841,
+       19.05950234416481
+      ],
+      [
+       72.83918601795015,
+       19.059847581241282
+      ],
+      [
+       72.83951287329829,
+       19.06003914275158
+      ],
+      [
+       72.8411998022958,
+       19.060066921263893
+      ],
+      [
+       72.84154897538728,
+       19.059914897830133
+      ],
+      [
+       72.84172086831302,
+       19.059533654082447
+      ],
+      [
+       72.84174680312864,
+       19.057312514283645
+      ],
+      [
+       72.84158693347348,
+       19.056980576826195
+      ],
+      [
+       72.84124190999653,
+       19.056820399890135
+      ],
+      [
+       72.8396660992565,
+       19.056799130622316
+      ],
+      [
+       72.83926103345878,
+       19.056953100412265
+      ],
+      [
+       72.83909257071242,
+       19.057281258451134
+      ],
+      [
+       72.83906113249841,
+       19.05950234416481
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:naupada-bandra",
+    "feature_type": "settlement",
+    "canonical_name": "Naupada (modelled 1954)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1954,
+    "valid_to": 1954,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.82584994112972,
+       19.076566845712573
+      ],
+      [
+       72.82550947313023,
+       19.075757069597856
+      ],
+      [
+       72.8246664859652,
+       19.075413365311537
+      ],
+      [
+       72.82381478504804,
+       19.07573706682484
+      ],
+      [
+       72.82345327869264,
+       19.076538556235192
+      ],
+      [
+       72.8237937374537,
+       19.07734833525478
+      ],
+      [
+       72.82463673173947,
+       19.077692044262538
+      ],
+      [
+       72.82548844189505,
+       19.077368339844362
+      ],
+      [
+       72.82584994112972,
+       19.076566845712573
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:danda",
+    "feature_type": "settlement",
+    "canonical_name": "Danda (modelled 1739)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1739,
+    "valid_to": 1739,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.82601038994493,
+       19.07656873848883
+      ],
+      [
+       72.82591341057751,
+       19.076073133205494
+      ],
+      [
+       72.82562433481968,
+       19.07565053890201
+      ],
+      [
+       72.82518717271131,
+       19.07536529105296
+      ],
+      [
+       72.82466847776145,
+       19.075260815232046
+      ],
+      [
+       72.82414721504878,
+       19.07535301644572
+      ],
+      [
+       72.82370274039776,
+       19.07562785802722
+      ],
+      [
+       72.82340272016846,
+       19.076043498514448
+      ],
+      [
+       72.82329283017995,
+       19.076536661236606
+      ],
+      [
+       72.82338980171228,
+       19.077032267130146
+      ],
+      [
+       72.82367887342724,
+       19.077454864558263
+      ],
+      [
+       72.8241160376532,
+       19.077740116216038
+      ],
+      [
+       72.8246347396407,
+       19.077844594298654
+      ],
+      [
+       72.82515601018845,
+       19.077752392474785
+      ],
+      [
+       72.82560048888234,
+       19.077477547768638
+      ],
+      [
+       72.82590050699403,
+       19.077061903472696
+      ],
+      [
+       72.82601038994493,
+       19.07656873848883
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:danda",
+    "feature_type": "settlement",
+    "canonical_name": "Danda (modelled 1816)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1816,
+    "valid_to": 1816,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.82615379789463,
+       19.076570430119883
+      ],
+      [
+       72.82604658271283,
+       19.07602251789919
+      ],
+      [
+       72.8257269972021,
+       19.075555322500435
+      ],
+      [
+       72.82524369643033,
+       19.075239969360084
+      ],
+      [
+       72.82467025799775,
+       19.075124467126148
+      ],
+      [
+       72.82409398084312,
+       19.075226399367548
+      ],
+      [
+       72.82360259586358,
+       19.075530247986155
+      ],
+      [
+       72.8232709108967,
+       19.075989755611882
+      ],
+      [
+       72.82314942253277,
+       19.076534967383235
+      ],
+      [
+       72.82325662813834,
+       19.07708288034972
+      ],
+      [
+       72.82357620870778,
+       19.07755007956749
+      ],
+      [
+       72.82405951206776,
+       19.077865437362938
+      ],
+      [
+       72.82463295910186,
+       19.07798094236118
+      ],
+      [
+       72.82520924583272,
+       19.077879009373987
+      ],
+      [
+       72.82570063575355,
+       19.077575156936366
+      ],
+      [
+       72.82603231813225,
+       19.07711564465553
+      ],
+      [
+       72.82615379789463,
+       19.076570430119883
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:danda",
+    "feature_type": "settlement",
+    "canonical_name": "Danda (modelled 1845)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1845,
+    "valid_to": 1845,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.82634630670194,
+       19.076572700766103
+      ],
+      [
+       72.8262253509719,
+       19.075954572470472
+      ],
+      [
+       72.82586480953385,
+       19.07542750525314
+      ],
+      [
+       72.82531957291636,
+       19.075071739266445
+      ],
+      [
+       72.8246726477377,
+       19.074941435372732
+      ],
+      [
+       72.8240225201191,
+       19.075056430396096
+      ],
+      [
+       72.82346816345535,
+       19.075399217592313
+      ],
+      [
+       72.82309397215991,
+       19.07591761177154
+      ],
+      [
+       72.82295691417924,
+       19.076532693403525
+      ],
+      [
+       72.82307785772136,
+       19.077150822648342
+      ],
+      [
+       72.82343839287049,
+       19.07767789472624
+      ],
+      [
+       72.82398363278205,
+       19.07803366663762
+      ],
+      [
+       72.82463056890813,
+       19.07816397404952
+      ],
+      [
+       72.82528070871466,
+       19.078048978076964
+      ],
+      [
+       72.82583507166733,
+       19.077706186020194
+      ],
+      [
+       72.82620925966869,
+       19.077187785916287
+      ],
+      [
+       72.82634630670194,
+       19.076572700766103
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:danda",
+    "feature_type": "settlement",
+    "canonical_name": "Danda (modelled 1865)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1865,
+    "valid_to": 1865,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.8264633171017,
+       19.076574080808463
+      ],
+      [
+       72.8263340095374,
+       19.075913273899737
+      ],
+      [
+       72.82594857429538,
+       19.07534981552281
+      ],
+      [
+       72.82536569195486,
+       19.074969485903708
+      ],
+      [
+       72.82467410025215,
+       19.074830185311708
+      ],
+      [
+       72.82397908504292,
+       19.07495312012772
+      ],
+      [
+       72.82338645307335,
+       19.07531957487544
+      ],
+      [
+       72.82298642563052,
+       19.075873761345353
+      ],
+      [
+       72.82283990408202,
+       19.076531311138837
+      ],
+      [
+       72.82296919771724,
+       19.077192119132356
+      ],
+      [
+       72.82335462577194,
+       19.07775558306421
+      ],
+      [
+       72.82393751187712,
+       19.078135919454372
+      ],
+      [
+       72.82462911609115,
+       19.07827522406718
+      ],
+      [
+       72.82532414522943,
+       19.078152288166375
+      ],
+      [
+       72.82591678438634,
+       19.07778582786373
+      ],
+      [
+       72.82631680806452,
+       19.07723163462275
+      ],
+      [
+       72.8264633171017,
+       19.076574080808463
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:danda",
+    "feature_type": "settlement",
+    "canonical_name": "Danda (modelled 1885)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1885,
+    "valid_to": 1885,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.82657321568102,
+       19.07657537690505
+      ],
+      [
+       72.8264360638496,
+       19.07587448537066
+      ],
+      [
+       72.82602724780841,
+       19.075276847690514
+      ],
+      [
+       72.8254090078461,
+       19.07487344742918
+      ],
+      [
+       72.82467546447437,
+       19.07472569696867
+      ],
+      [
+       72.82393828997121,
+       19.07485608899686
+      ],
+      [
+       72.82330970907577,
+       19.075244772773846
+      ],
+      [
+       72.82288541577849,
+       19.075832576072397
+      ],
+      [
+       72.82273000580521,
+       19.076530012819926
+      ],
+      [
+       72.82286714196646,
+       19.07723090557471
+      ],
+      [
+       72.8232759499219,
+       19.077828549504147
+      ],
+      [
+       72.82389419411942,
+       19.078231957382926
+      ],
+      [
+       72.82462775156642,
+       19.07837971236684
+      ],
+      [
+       72.82536494173976,
+       19.078249319118257
+      ],
+      [
+       72.82599353072092,
+       19.077860629091973
+      ],
+      [
+       72.826417819783,
+       19.077272818175985
+      ],
+      [
+       72.82657321568102,
+       19.07657537690505
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:danda",
+    "feature_type": "settlement",
+    "canonical_name": "Danda (modelled 1915)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1915,
+    "valid_to": 1915,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.8217600730123,
+       19.078635333911308
+      ],
+      [
+       72.82196341817226,
+       19.07905695410313
+      ],
+      [
+       72.82248978205683,
+       19.07916217573595
+      ],
+      [
+       72.82809242636182,
+       19.077019555453536
+      ],
+      [
+       72.8283954992136,
+       19.076598670591352
+      ],
+      [
+       72.82834994782624,
+       19.075133482704178
+      ],
+      [
+       72.82785111260068,
+       19.07484113555225
+      ],
+      [
+       72.82211059978565,
+       19.0748369406405
+      ],
+      [
+       72.8218065166742,
+       19.07525824816068
+      ],
+      [
+       72.8217600730123,
+       19.078635333911308
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:danda",
+    "feature_type": "settlement",
+    "canonical_name": "Danda (modelled 1954)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1954,
+    "valid_to": 1954,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.82622941137076,
+       19.073918222525755
+      ],
+      [
+       72.82606748722816,
+       19.07353309776935
+      ],
+      [
+       72.82566657098626,
+       19.073369635938242
+      ],
+      [
+       72.82526151280341,
+       19.073523590001216
+      ],
+      [
+       72.82508958879234,
+       19.073904776220715
+      ],
+      [
+       72.8252515108457,
+       19.074289901634142
+      ],
+      [
+       72.82565242869808,
+       19.074453364532964
+      ],
+      [
+       72.82605748897014,
+       19.07429940981297
+      ],
+      [
+       72.82622941137076,
+       19.073918222525755
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:chuim",
+    "feature_type": "settlement",
+    "canonical_name": "Chuim (modelled 1739)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1739,
+    "valid_to": 1739,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.82622941137076,
+       19.073918222525755
+      ],
+      [
+       72.82606748722816,
+       19.07353309776935
+      ],
+      [
+       72.82566657098626,
+       19.073369635938242
+      ],
+      [
+       72.82526151280341,
+       19.073523590001216
+      ],
+      [
+       72.82508958879234,
+       19.073904776220715
+      ],
+      [
+       72.8252515108457,
+       19.074289901634142
+      ],
+      [
+       72.82565242869808,
+       19.074453364532964
+      ],
+      [
+       72.82605748897014,
+       19.07429940981297
+      ],
+      [
+       72.82622941137076,
+       19.073918222525755
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:chuim",
+    "feature_type": "settlement",
+    "canonical_name": "Chuim (modelled 1816)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1816,
+    "valid_to": 1816,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.8262628110353,
+       19.07391861642998
+      ],
+      [
+       72.82609139726381,
+       19.07351092145829
+      ],
+      [
+       72.82566698537619,
+       19.073337879979977
+      ],
+      [
+       72.82523818882407,
+       19.07350085650016
+      ],
+      [
+       72.82505618915667,
+       19.07390438210426
+      ],
+      [
+       72.8252276005869,
+       19.074312077812245
+      ],
+      [
+       72.82565201427926,
+       19.07448512048709
+      ],
+      [
+       72.82608081317265,
+       19.07432214323061
+      ],
+      [
+       72.8262628110353,
+       19.07391861642998
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:chuim",
+    "feature_type": "settlement",
+    "canonical_name": "Chuim (modelled 1845)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1845,
+    "valid_to": 1845,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.82634012666564,
+       19.073919528240893
+      ],
+      [
+       72.82614674568161,
+       19.073459586335403
+      ],
+      [
+       72.82566794462875,
+       19.07326436930617
+      ],
+      [
+       72.82518419704594,
+       19.073448231564527
+      ],
+      [
+       72.82497887359948,
+       19.073903469755727
+      ],
+      [
+       72.82517225160372,
+       19.07436341259831
+      ],
+      [
+       72.82565105495355,
+       19.074558631150406
+      ],
+      [
+       72.82613480551613,
+       19.07437476795495
+      ],
+      [
+       72.82634012666564,
+       19.073919528240893
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:chuim",
+    "feature_type": "settlement",
+    "canonical_name": "Chuim (modelled 1865)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1865,
+    "valid_to": 1865,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.82638712052699,
+       19.07392008244047
+      ],
+      [
+       72.82618038744921,
+       19.07342838389559
+      ],
+      [
+       72.82566852767789,
+       19.07321968816908
+      ],
+      [
+       72.82515137986887,
+       19.073416245156547
+      ],
+      [
+       72.82493187978692,
+       19.07390291519772
+      ],
+      [
+       72.8251386094592,
+       19.074394614813574
+      ],
+      [
+       72.82565047185561,
+       19.074603312280495
+      ],
+      [
+       72.82616762307013,
+       19.07440675422206
+      ],
+      [
+       72.82638712052699,
+       19.07392008244047
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:chuim",
+    "feature_type": "settlement",
+    "canonical_name": "Chuim (modelled 1885)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1885,
+    "valid_to": 1885,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.82643125812801,
+       19.07392060294521
+      ],
+      [
+       72.82621198447667,
+       19.073399077916587
+      ],
+      [
+       72.82566907528816,
+       19.07317772272745
+      ],
+      [
+       72.82512055731374,
+       19.073386202861084
+      ],
+      [
+       72.82488774223465,
+       19.073902394334567
+      ],
+      [
+       72.82510701205484,
+       19.07442392056803
+      ],
+      [
+       72.8256499241966,
+       19.074645277715135
+      ],
+      [
+       72.82619844600218,
+       19.074436796376656
+      ],
+      [
+       72.82643125812801,
+       19.07392060294521
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:chuim",
+    "feature_type": "settlement",
+    "canonical_name": "Chuim (modelled 1915)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1915,
+    "valid_to": 1915,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.82439608729258,
+       19.0746192246325
+      ],
+      [
+       72.8245209610618,
+       19.07496455357306
+      ],
+      [
+       72.82484792287852,
+       19.07515614926862
+      ],
+      [
+       72.8263828794697,
+       19.07518190971418
+      ],
+      [
+       72.8266900935025,
+       19.075065124851143
+      ],
+      [
+       72.82690391346611,
+       19.074648773613074
+      ],
+      [
+       72.82692086179078,
+       19.073150621604363
+      ],
+      [
+       72.82679803228254,
+       19.072858443126396
+      ],
+      [
+       72.82636000825156,
+       19.072655134685984
+      ],
+      [
+       72.82493612518509,
+       19.07264109029709
+      ],
+      [
+       72.82462891340502,
+       19.072757873584113
+      ],
+      [
+       72.82441853422054,
+       19.073121152516638
+      ],
+      [
+       72.82439608729258,
+       19.0746192246325
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:chuim",
+    "feature_type": "settlement",
+    "canonical_name": "Chuim (modelled 1954)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1954,
+    "valid_to": 1954,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.82440864227324,
+       19.067827093301645
+      ],
+      [
+       72.82424672689523,
+       19.0674419677139
+      ],
+      [
+       72.8238458268846,
+       19.067278503451465
+      ],
+      [
+       72.82344078289229,
+       19.067432454907447
+      ],
+      [
+       72.82326886271878,
+       19.06781363987111
+      ],
+      [
+       72.82343077600814,
+       19.068198766115422
+      ],
+      [
+       72.82383167762835,
+       19.068362231445438
+      ],
+      [
+       72.82423672370932,
+       19.068208279332897
+      ],
+      [
+       72.82440864227324,
+       19.067827093301645
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:sherly-rajan",
+    "feature_type": "settlement",
+    "canonical_name": "Ranjan (Rajan) (modelled 1739)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1739,
+    "valid_to": 1739,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.82440864227324,
+       19.067827093301645
+      ],
+      [
+       72.82424672689523,
+       19.0674419677139
+      ],
+      [
+       72.8238458268846,
+       19.067278503451465
+      ],
+      [
+       72.82344078289229,
+       19.067432454907447
+      ],
+      [
+       72.82326886271878,
+       19.06781363987111
+      ],
+      [
+       72.82343077600814,
+       19.068198766115422
+      ],
+      [
+       72.82383167762835,
+       19.068362231445438
+      ],
+      [
+       72.82423672370932,
+       19.068208279332897
+      ],
+      [
+       72.82440864227324,
+       19.067827093301645
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:sherly-rajan",
+    "feature_type": "settlement",
+    "canonical_name": "Ranjan (Rajan) (modelled 1816)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1816,
+    "valid_to": 1816,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.82440864227324,
+       19.067827093301645
+      ],
+      [
+       72.82424672689523,
+       19.0674419677139
+      ],
+      [
+       72.8238458268846,
+       19.067278503451465
+      ],
+      [
+       72.82344078289229,
+       19.067432454907447
+      ],
+      [
+       72.82326886271878,
+       19.06781363987111
+      ],
+      [
+       72.82343077600814,
+       19.068198766115422
+      ],
+      [
+       72.82383167762835,
+       19.068362231445438
+      ],
+      [
+       72.82423672370932,
+       19.068208279332897
+      ],
+      [
+       72.82440864227324,
+       19.067827093301645
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:sherly-rajan",
+    "feature_type": "settlement",
+    "canonical_name": "Ranjan (Rajan) (modelled 1845)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1845,
+    "valid_to": 1845,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.82440864227324,
+       19.067827093301645
+      ],
+      [
+       72.82424672689523,
+       19.0674419677139
+      ],
+      [
+       72.8238458268846,
+       19.067278503451465
+      ],
+      [
+       72.82344078289229,
+       19.067432454907447
+      ],
+      [
+       72.82326886271878,
+       19.06781363987111
+      ],
+      [
+       72.82343077600814,
+       19.068198766115422
+      ],
+      [
+       72.82383167762835,
+       19.068362231445438
+      ],
+      [
+       72.82423672370932,
+       19.068208279332897
+      ],
+      [
+       72.82440864227324,
+       19.067827093301645
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:sherly-rajan",
+    "feature_type": "settlement",
+    "canonical_name": "Ranjan (Rajan) (modelled 1865)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1865,
+    "valid_to": 1865,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.82443267412135,
+       19.067827376886626
+      ],
+      [
+       72.8242639308436,
+       19.067426010847125
+      ],
+      [
+       72.8238461252062,
+       19.067255653438973
+      ],
+      [
+       72.82342400084897,
+       19.06741609690156
+      ],
+      [
+       72.8232448308913,
+       19.0678133561347
+      ],
+      [
+       72.82341357190052,
+       19.06821472288731
+      ],
+      [
+       72.82383137928612,
+       19.068385081454966
+      ],
+      [
+       72.82425350591188,
+       19.06822463727929
+      ],
+      [
+       72.82443267412135,
+       19.067827376886626
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:sherly-rajan",
+    "feature_type": "settlement",
+    "canonical_name": "Ranjan (Rajan) (modelled 1885)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1885,
+    "valid_to": 1885,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.82446870152481,
+       19.06782780201787
+      ],
+      [
+       72.82428972217785,
+       19.067402089068406
+      ],
+      [
+       72.82384657243496,
+       19.067221397787918
+      ],
+      [
+       72.8233988420147,
+       19.067391573755568
+      ],
+      [
+       72.82320880352037,
+       19.067812930764724
+      ],
+      [
+       72.82338778031522,
+       19.068238644516427
+      ],
+      [
+       72.82383093202483,
+       19.06841933710137
+      ],
+      [
+       72.82427866499721,
+       19.06824916033148
+      ],
+      [
+       72.82446870152481,
+       19.06782780201787
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:sherly-rajan",
+    "feature_type": "settlement",
+    "canonical_name": "Ranjan (Rajan) (modelled 1915)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1915,
+    "valid_to": 1915,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.82280410410847,
+       19.06853158088381
+      ],
+      [
+       72.82292922759298,
+       19.068876850142896
+      ],
+      [
+       72.82325634287558,
+       19.069068232609524
+      ],
+      [
+       72.8243342796179,
+       19.069087876349
+      ],
+      [
+       72.82468313289799,
+       19.068935763743116
+      ],
+      [
+       72.82485145329146,
+       19.068607820849973
+      ],
+      [
+       72.8248738869784,
+       19.06710977331326
+      ],
+      [
+       72.82471181426962,
+       19.066724445580874
+      ],
+      [
+       72.82431057039952,
+       19.0665611300588
+      ],
+      [
+       72.8233426935597,
+       19.066553126111074
+      ],
+      [
+       72.82299373676199,
+       19.066705361885077
+      ],
+      [
+       72.82282551376674,
+       19.06703351044732
+      ],
+      [
+       72.82280410410847,
+       19.06853158088381
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:sherly-rajan",
+    "feature_type": "settlement",
+    "canonical_name": "Ranjan (Rajan) (modelled 1954)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1954,
+    "valid_to": 1954,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.82481138412516,
+       19.066097724123175
+      ],
+      [
+       72.82464946901936,
+       19.065712598896923
+      ],
+      [
+       72.8242485724936,
+       19.065549135856376
+      ],
+      [
+       72.82384353315751,
+       19.06570308867896
+      ],
+      [
+       72.82367161608418,
+       19.066084274353372
+      ],
+      [
+       72.82383352910158,
+       19.06646940023614
+      ],
+      [
+       72.82423442723677,
+       19.066632864344154
+      ],
+      [
+       72.82463946866127,
+       19.06647891086505
+      ],
+      [
+       72.82481138412516,
+       19.066097724123175
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:sherly-rajan",
+    "feature_type": "settlement",
+    "canonical_name": "Sherli (Sherly) (modelled 1739)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1739,
+    "valid_to": 1739,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.82481138412516,
+       19.066097724123175
+      ],
+      [
+       72.82464946901936,
+       19.065712598896923
+      ],
+      [
+       72.8242485724936,
+       19.065549135856376
+      ],
+      [
+       72.82384353315751,
+       19.06570308867896
+      ],
+      [
+       72.82367161608418,
+       19.066084274353372
+      ],
+      [
+       72.82383352910158,
+       19.06646940023614
+      ],
+      [
+       72.82423442723677,
+       19.066632864344154
+      ],
+      [
+       72.82463946866127,
+       19.06647891086505
+      ],
+      [
+       72.82481138412516,
+       19.066097724123175
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:sherly-rajan",
+    "feature_type": "settlement",
+    "canonical_name": "Sherli (Sherly) (modelled 1816)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1816,
+    "valid_to": 1816,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.82481138412516,
+       19.066097724123175
+      ],
+      [
+       72.82464946901936,
+       19.065712598896923
+      ],
+      [
+       72.8242485724936,
+       19.065549135856376
+      ],
+      [
+       72.82384353315751,
+       19.06570308867896
+      ],
+      [
+       72.82367161608418,
+       19.066084274353372
+      ],
+      [
+       72.82383352910158,
+       19.06646940023614
+      ],
+      [
+       72.82423442723677,
+       19.066632864344154
+      ],
+      [
+       72.82463946866127,
+       19.06647891086505
+      ],
+      [
+       72.82481138412516,
+       19.066097724123175
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:sherly-rajan",
+    "feature_type": "settlement",
+    "canonical_name": "Sherli (Sherly) (modelled 1845)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1845,
+    "valid_to": 1845,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.82481138412516,
+       19.066097724123175
+      ],
+      [
+       72.82464946901936,
+       19.065712598896923
+      ],
+      [
+       72.8242485724936,
+       19.065549135856376
+      ],
+      [
+       72.82384353315751,
+       19.06570308867896
+      ],
+      [
+       72.82367161608418,
+       19.066084274353372
+      ],
+      [
+       72.82383352910158,
+       19.06646940023614
+      ],
+      [
+       72.82423442723677,
+       19.066632864344154
+      ],
+      [
+       72.82463946866127,
+       19.06647891086505
+      ],
+      [
+       72.82481138412516,
+       19.066097724123175
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:sherly-rajan",
+    "feature_type": "settlement",
+    "canonical_name": "Sherli (Sherly) (modelled 1865)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1865,
+    "valid_to": 1865,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.82481543893303,
+       19.06609777195914
+      ],
+      [
+       72.82465237177065,
+       19.06570990651428
+      ],
+      [
+       72.82424862281464,
+       19.065545280414685
+      ],
+      [
+       72.82384070157336,
+       19.065700328631227
+      ],
+      [
+       72.82366756127975,
+       19.0660842264923
+      ],
+      [
+       72.82383062632388,
+       19.066472092603053
+      ],
+      [
+       72.8242343769123,
+       19.06663671978535
+      ],
+      [
+       72.82464230027183,
+       19.066481670902917
+      ],
+      [
+       72.82481543893303,
+       19.06609777195914
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:sherly-rajan",
+    "feature_type": "settlement",
+    "canonical_name": "Sherli (Sherly) (modelled 1885)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1885,
+    "valid_to": 1885,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.82485025417601,
+       19.06609818268285
+      ],
+      [
+       72.82467729526343,
+       19.065686789274896
+      ],
+      [
+       72.8242490548789,
+       19.065512176962656
+      ],
+      [
+       72.8238163891332,
+       19.065676630409225
+      ],
+      [
+       72.82363274606712,
+       19.066083815545667
+      ],
+      [
+       72.82380570259669,
+       19.06649520970275
+      ],
+      [
+       72.82423394481768,
+       19.06666982323303
+      ],
+      [
+       72.82466661294643,
+       19.06650536903733
+      ],
+      [
+       72.82485025417601,
+       19.06609818268285
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:sherly-rajan",
+    "feature_type": "settlement",
+    "canonical_name": "Sherli (Sherly) (modelled 1915)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1915,
+    "valid_to": 1915,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.82313211381437,
+       19.0666563134893
+      ],
+      [
+       72.82325708419393,
+       19.067001674191488
+      ],
+      [
+       72.82358415506457,
+       19.067193194843444
+      ],
+      [
+       72.82481511658753,
+       19.067214889992027
+      ],
+      [
+       72.82512221792385,
+       19.067098016882895
+      ],
+      [
+       72.8253358868272,
+       19.066681684755952
+      ],
+      [
+       72.82534882624081,
+       19.06547252389972
+      ],
+      [
+       72.82522591014829,
+       19.065180322955072
+      ],
+      [
+       72.82478775776978,
+       19.064977131902594
+      ],
+      [
+       72.82366788707145,
+       19.064967110011732
+      ],
+      [
+       72.82336078790362,
+       19.06508398178474
+      ],
+      [
+       72.8231505493633,
+       19.065447250048816
+      ],
+      [
+       72.82313211381437,
+       19.0666563134893
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:sherly-rajan",
+    "feature_type": "settlement",
+    "canonical_name": "Sherli (Sherly) (modelled 1954)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1954,
+    "valid_to": 1954,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.82575437639795,
+       19.063724220329593
+      ],
+      [
+       72.82559246072597,
+       19.06333909585286
+      ],
+      [
+       72.8251915685064,
+       19.063175635300176
+      ],
+      [
+       72.8247865358265,
+       19.063329590891765
+      ],
+      [
+       72.8246146238605,
+       19.063710777994253
+      ],
+      [
+       72.82477653744445,
+       19.064095903127477
+      ],
+      [
+       72.8251774312733,
+       19.064259364747414
+      ],
+      [
+       72.82558246604124,
+       19.064105408499334
+      ],
+      [
+       72.82575437639795,
+       19.063724220329593
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:mala",
+    "feature_type": "settlement",
+    "canonical_name": "Mala (modelled 1739)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1739,
+    "valid_to": 1739,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.8257567435569,
+       19.063724248240728
+      ],
+      [
+       72.82559415531357,
+       19.06333752403133
+      ],
+      [
+       72.8251915978671,
+       19.063173384496736
+      ],
+      [
+       72.8247848827626,
+       19.063327979589282
+      ],
+      [
+       72.82461225670355,
+       19.063710750068477
+      ],
+      [
+       72.82477484284146,
+       19.064097474939842
+      ],
+      [
+       72.82517740191061,
+       19.06426161555057
+      ],
+      [
+       72.82558411912052,
+       19.06410701979606
+      ],
+      [
+       72.8257567435569,
+       19.063724248240728
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:mala",
+    "feature_type": "settlement",
+    "canonical_name": "Mala (modelled 1816)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1816,
+    "valid_to": 1816,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.8258171390687,
+       19.06372496035309
+      ],
+      [
+       72.82563739087972,
+       19.063297420691732
+      ],
+      [
+       72.82519234697224,
+       19.06311595767135
+      ],
+      [
+       72.82474270662901,
+       19.0632868689382
+      ],
+      [
+       72.82455186124537,
+       19.06371003756219
+      ],
+      [
+       72.82473160686106,
+       19.064137578032604
+      ],
+      [
+       72.82517665275184,
+       19.064319042368265
+      ],
+      [
+       72.82562629566834,
+       19.064148130292356
+      ],
+      [
+       72.8258171390687,
+       19.06372496035309
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:mala",
+    "feature_type": "settlement",
+    "canonical_name": "Mala (modelled 1845)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1845,
+    "valid_to": 1845,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.8258982131454,
+       19.063725916251503
+      ],
+      [
+       72.8256954296536,
+       19.063243586521978
+      ],
+      [
+       72.82519335255606,
+       19.063038868720525
+      ],
+      [
+       72.8246860900223,
+       19.063231682575143
+      ],
+      [
+       72.82447078724913,
+       19.063709081072872
+      ],
+      [
+       72.82467356746584,
+       19.06419141183211
+      ],
+      [
+       72.82517564708756,
+       19.064396131307554
+      ],
+      [
+       72.82568291289641,
+       19.06420331642322
+      ],
+      [
+       72.8258982131454,
+       19.063725916251503
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:mala",
+    "feature_type": "settlement",
+    "canonical_name": "Mala (modelled 1865)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1865,
+    "valid_to": 1865,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.82594749145963,
+       19.06372649724672
+      ],
+      [
+       72.82573070666734,
+       19.063210865114634
+      ],
+      [
+       72.82519396376598,
+       19.062992012640976
+      ],
+      [
+       72.82465167742787,
+       19.06319813928394
+      ],
+      [
+       72.82442150898854,
+       19.06370849968372
+      ],
+      [
+       72.82463829003787,
+       19.06422413299262
+      ],
+      [
+       72.82517503582399,
+       19.06444298737941
+      ],
+      [
+       72.82571732590509,
+       19.064236859559625
+      ],
+      [
+       72.82594749145963,
+       19.06372649724672
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:mala",
+    "feature_type": "settlement",
+    "canonical_name": "Mala (modelled 1885)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1885,
+    "valid_to": 1885,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.82599377466586,
+       19.063727042917385
+      ],
+      [
+       72.82576383955042,
+       19.06318013248945
+      ],
+      [
+       72.82519453782525,
+       19.062948004448685
+      ],
+      [
+       72.82461935642513,
+       19.06316663473138
+      ],
+      [
+       72.82437522583594,
+       19.063707953619122
+      ],
+      [
+       72.82460515674055,
+       19.064254865370973
+      ],
+      [
+       72.82517446171107,
+       19.064486995564007
+      ],
+      [
+       72.82574964732204,
+       19.064268363957403
+      ],
+      [
+       72.82599377466586,
+       19.063727042917385
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:mala",
+    "feature_type": "settlement",
+    "canonical_name": "Mala (modelled 1915)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1915,
+    "valid_to": 1915,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.82392012255615,
+       19.064497189627858
+      ],
+      [
+       72.8240449754212,
+       19.06484253858858
+      ],
+      [
+       72.82437192595918,
+       19.06503414882573
+      ],
+      [
+       72.82590687459599,
+       19.065059910264768
+      ],
+      [
+       72.82621405937128,
+       19.064943134584787
+      ],
+      [
+       72.82642787820286,
+       19.064526808618766
+      ],
+      [
+       72.82644682957253,
+       19.062884654187624
+      ],
+      [
+       72.82632401752133,
+       19.062592458080506
+      ],
+      [
+       72.82588600737945,
+       19.06238913427499
+      ],
+      [
+       72.82446213008873,
+       19.06237508973921
+      ],
+      [
+       72.82415494781678,
+       19.062491863862434
+      ],
+      [
+       72.82394457310158,
+       19.062855119935378
+      ],
+      [
+       72.82392012255615,
+       19.064497189627858
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:mala",
+    "feature_type": "settlement",
+    "canonical_name": "Mala (modelled 1954)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1954,
+    "valid_to": 1954,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.83080339475596,
+       19.064145018761096
+      ],
+      [
+       72.83063045256401,
+       19.063733702232497
+      ],
+      [
+       72.83020228482165,
+       19.063559134426388
+      ],
+      [
+       72.82976970508695,
+       19.063723573935615
+      ],
+      [
+       72.8295861110179,
+       19.06413069485573
+      ],
+      [
+       72.82975905082866,
+       19.064542012133757
+      ],
+      [
+       72.83018722040738,
+       19.064716581156752
+      ],
+      [
+       72.8306198025233,
+       19.06455214089811
+      ],
+      [
+       72.83080339475596,
+       19.064145018761096
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:pali",
+    "feature_type": "settlement",
+    "canonical_name": "Pali (modelled 1739)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1739,
+    "valid_to": 1739,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.83088488793568,
+       19.064145977412934
+      ],
+      [
+       72.83068878974161,
+       19.063679588364916
+      ],
+      [
+       72.83020329329571,
+       19.06348164717076
+      ],
+      [
+       72.82971279416206,
+       19.063668103991212
+      ],
+      [
+       72.82950461791603,
+       19.06412973563091
+      ],
+      [
+       72.82970071304857,
+       19.06459612564248
+      ],
+      [
+       72.83018621185549,
+       19.06479406840119
+      ],
+      [
+       72.83067671405068,
+       19.06460761061721
+      ],
+      [
+       72.83088488793568,
+       19.064145977412934
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:pali",
+    "feature_type": "settlement",
+    "canonical_name": "Pali (modelled 1816)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1816,
+    "valid_to": 1816,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.83095772592554,
+       19.064146834218253
+      ],
+      [
+       72.83074093103632,
+       19.06363122178159
+      ],
+      [
+       72.83020419465802,
+       19.063412389649013
+      ],
+      [
+       72.82966192764121,
+       19.06361852536382
+      ],
+      [
+       72.829431780004,
+       19.064128878252614
+      ],
+      [
+       72.82964857115134,
+       19.064644491866943
+      ],
+      [
+       72.83018531041533,
+       19.064863325911766
+      ],
+      [
+       72.83072758117406,
+       19.064657189019297
+      ],
+      [
+       72.83095772592554,
+       19.064146834218253
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:pali",
+    "feature_type": "settlement",
+    "canonical_name": "Pali (modelled 1845)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1845,
+    "valid_to": 1845,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.83105550260895,
+       19.06414798433631
+      ],
+      [
+       72.83081092471815,
+       19.063566295142653
+      ],
+      [
+       72.8302054046278,
+       19.0633194193401
+      ],
+      [
+       72.82959364519758,
+       19.063551971704747
+      ],
+      [
+       72.82933400343735,
+       19.064127727275086
+      ],
+      [
+       72.82957857656574,
+       19.064709417967588
+      ],
+      [
+       72.83018410032881,
+       19.064956296203906
+      ],
+      [
+       72.83079586452143,
+       19.064723742340412
+      ],
+      [
+       72.83105550260895,
+       19.06414798433631
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:pali",
+    "feature_type": "settlement",
+    "canonical_name": "Pali (modelled 1865)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1865,
+    "valid_to": 1865,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.83111493307516,
+       19.06414868337389
+      ],
+      [
+       72.83085346813606,
+       19.063526831523994
+      ],
+      [
+       72.83020614006621,
+       19.063262910279455
+      ],
+      [
+       72.82955214190167,
+       19.06351151915929
+      ],
+      [
+       72.82927457304898,
+       19.064127027664522
+      ],
+      [
+       72.82953603254532,
+       19.064748881227384
+      ],
+      [
+       72.83018336481257,
+       19.065012805253364
+      ],
+      [
+       72.83083736841986,
+       19.064764194660576
+      ],
+      [
+       72.83111493307516,
+       19.06414868337389
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:pali",
+    "feature_type": "settlement",
+    "canonical_name": "Pali (modelled 1885)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1885,
+    "valid_to": 1885,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.83117075139174,
+       19.064149339906923
+      ],
+      [
+       72.83089342576943,
+       19.063489766472106
+      ],
+      [
+       72.83020683080268,
+       19.063209835809012
+      ],
+      [
+       72.82951316117223,
+       19.063473525291094
+      ],
+      [
+       72.82921875481023,
+       19.064126370558512
+      ],
+      [
+       72.82949607430943,
+       19.064785945920416
+      ],
+      [
+       72.83018267399825,
+       19.06506587971263
+      ],
+      [
+       72.83087634975179,
+       19.06480218830346
+      ],
+      [
+       72.83117075139174,
+       19.064149339906923
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:pali",
+    "feature_type": "settlement",
+    "canonical_name": "Pali (modelled 1915)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1915,
+    "valid_to": 1915,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.82892611656423,
+       19.065279313167157
+      ],
+      [
+       72.8290510162671,
+       19.06562459216701
+      ],
+      [
+       72.82937793652904,
+       19.065816152674056
+      ],
+      [
+       72.83091186364817,
+       19.06584191275591
+      ],
+      [
+       72.83129898684857,
+       19.06565101451815
+      ],
+      [
+       72.83143288125325,
+       19.065308907895776
+      ],
+      [
+       72.8314638733659,
+       19.062996907019098
+      ],
+      [
+       72.83126102794483,
+       19.062575426430335
+      ],
+      [
+       72.83095684713957,
+       19.062451396659032
+      ],
+      [
+       72.8295330118432,
+       19.06243213315373
+      ],
+      [
+       72.82908993600792,
+       19.0626250813359
+      ],
+      [
+       72.82895612445235,
+       19.062967314041533
+      ],
+      [
+       72.82892611656423,
+       19.065279313167157
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:pali",
+    "feature_type": "settlement",
+    "canonical_name": "Pali (modelled 1954)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1954,
+    "valid_to": 1954,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.82487427994317,
+       19.06125697039281
+      ],
+      [
+       72.82471236816266,
+       19.060871845487085
+      ],
+      [
+       72.82431148268819,
+       19.06070838365398
+      ],
+      [
+       72.82390645565606,
+       19.060862337863792
+      ],
+      [
+       72.8237345449323,
+       19.06124352429245
+      ],
+      [
+       72.82389645462497,
+       19.061628649854462
+      ],
+      [
+       72.82429734170837,
+       19.061792112754784
+      ],
+      [
+       72.82470237082832,
+       19.06163815788867
+      ],
+      [
+       72.82487427994317,
+       19.06125697039281
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:kantwadi-bandra",
+    "feature_type": "settlement",
+    "canonical_name": "Kantwadi (modelled 1739)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1739,
+    "valid_to": 1739,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.82487427994317,
+       19.06125697039281
+      ],
+      [
+       72.82471236816266,
+       19.060871845487085
+      ],
+      [
+       72.82431148268819,
+       19.06070838365398
+      ],
+      [
+       72.82390645565606,
+       19.060862337863792
+      ],
+      [
+       72.8237345449323,
+       19.06124352429245
+      ],
+      [
+       72.82389645462497,
+       19.061628649854462
+      ],
+      [
+       72.82429734170837,
+       19.061792112754784
+      ],
+      [
+       72.82470237082832,
+       19.06163815788867
+      ],
+      [
+       72.82487427994317,
+       19.06125697039281
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:kantwadi-bandra",
+    "feature_type": "settlement",
+    "canonical_name": "Kantwadi (modelled 1816)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1816,
+    "valid_to": 1816,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.82487427994317,
+       19.06125697039281
+      ],
+      [
+       72.82471236816266,
+       19.060871845487085
+      ],
+      [
+       72.82431148268819,
+       19.06070838365398
+      ],
+      [
+       72.82390645565606,
+       19.060862337863792
+      ],
+      [
+       72.8237345449323,
+       19.06124352429245
+      ],
+      [
+       72.82389645462497,
+       19.061628649854462
+      ],
+      [
+       72.82429734170837,
+       19.061792112754784
+      ],
+      [
+       72.82470237082832,
+       19.06163815788867
+      ],
+      [
+       72.82487427994317,
+       19.06125697039281
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:kantwadi-bandra",
+    "feature_type": "settlement",
+    "canonical_name": "Kantwadi (modelled 1845)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1845,
+    "valid_to": 1845,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.82487427994317,
+       19.06125697039281
+      ],
+      [
+       72.82471236816266,
+       19.060871845487085
+      ],
+      [
+       72.82431148268819,
+       19.06070838365398
+      ],
+      [
+       72.82390645565606,
+       19.060862337863792
+      ],
+      [
+       72.8237345449323,
+       19.06124352429245
+      ],
+      [
+       72.82389645462497,
+       19.061628649854462
+      ],
+      [
+       72.82429734170837,
+       19.061792112754784
+      ],
+      [
+       72.82470237082832,
+       19.06163815788867
+      ],
+      [
+       72.82487427994317,
+       19.06125697039281
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:kantwadi-bandra",
+    "feature_type": "settlement",
+    "canonical_name": "Kantwadi (modelled 1865)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1865,
+    "valid_to": 1865,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.82487427994317,
+       19.06125697039281
+      ],
+      [
+       72.82471236816266,
+       19.060871845487085
+      ],
+      [
+       72.82431148268819,
+       19.06070838365398
+      ],
+      [
+       72.82390645565606,
+       19.060862337863792
+      ],
+      [
+       72.8237345449323,
+       19.06124352429245
+      ],
+      [
+       72.82389645462497,
+       19.061628649854462
+      ],
+      [
+       72.82429734170837,
+       19.061792112754784
+      ],
+      [
+       72.82470237082832,
+       19.06163815788867
+      ],
+      [
+       72.82487427994317,
+       19.06125697039281
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:kantwadi-bandra",
+    "feature_type": "settlement",
+    "canonical_name": "Kantwadi (modelled 1885)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1885,
+    "valid_to": 1885,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.82487427994317,
+       19.06125697039281
+      ],
+      [
+       72.82471236816266,
+       19.060871845487085
+      ],
+      [
+       72.82431148268819,
+       19.06070838365398
+      ],
+      [
+       72.82390645565606,
+       19.060862337863792
+      ],
+      [
+       72.8237345449323,
+       19.06124352429245
+      ],
+      [
+       72.82389645462497,
+       19.061628649854462
+      ],
+      [
+       72.82429734170837,
+       19.061792112754784
+      ],
+      [
+       72.82470237082832,
+       19.06163815788867
+      ],
+      [
+       72.82487427994317,
+       19.06125697039281
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:kantwadi-bandra",
+    "feature_type": "settlement",
+    "canonical_name": "Kantwadi (modelled 1915)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1915,
+    "valid_to": 1915,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.82319612973855,
+       19.061743380250196
+      ],
+      [
+       72.8233211220416,
+       19.062088703756213
+      ],
+      [
+       72.82364816729763,
+       19.06228019688586
+      ],
+      [
+       72.82514092060835,
+       19.062216157562176
+      ],
+      [
+       72.82539644539365,
+       19.06182169239153
+      ],
+      [
+       72.82532076961272,
+       19.060455568819485
+      ],
+      [
+       72.82490611950706,
+       19.06021242738752
+      ],
+      [
+       72.82346837768469,
+       19.06028366008875
+      ],
+      [
+       72.82322145070914,
+       19.060625752838455
+      ],
+      [
+       72.82319612973855,
+       19.061743380250196
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:kantwadi-bandra",
+    "feature_type": "settlement",
+    "canonical_name": "Kantwadi (modelled 1954)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1954,
+    "valid_to": 1954,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.83750769894594,
+       19.066174895583387
+      ],
+      [
+       72.83732252362967,
+       19.065734537100504
+      ],
+      [
+       72.83686410451344,
+       19.065547656840153
+      ],
+      [
+       72.83640097580904,
+       19.065723725738533
+      ],
+      [
+       72.83620443010084,
+       19.066159605630936
+      ],
+      [
+       72.83638960268831,
+       19.0665999649738
+      ],
+      [
+       72.83684802391072,
+       19.066786846628318
+      ],
+      [
+       72.83731115534393,
+       19.066610776869954
+      ],
+      [
+       72.83750769894594,
+       19.066174895583387
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:khar",
+    "feature_type": "settlement",
+    "canonical_name": "Khar village (modelled 1739)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1739,
+    "valid_to": 1739,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.8375949485512,
+       19.066175918866968
+      ],
+      [
+       72.83738497927156,
+       19.065676599346492
+      ],
+      [
+       72.83686518101241,
+       19.065464697154958
+      ],
+      [
+       72.83634004262946,
+       19.065664340454852
+      ],
+      [
+       72.83611718058452,
+       19.066158581690505
+      ],
+      [
+       72.8363271463557,
+       19.066657902316667
+      ],
+      [
+       72.8368469473228,
+       19.06686980630069
+      ],
+      [
+       72.83737208921421,
+       19.066670161895107
+      ],
+      [
+       72.8375949485512,
+       19.066175918866968
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:khar",
+    "feature_type": "settlement",
+    "canonical_name": "Khar village (modelled 1816)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1816,
+    "valid_to": 1816,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.8376729315911,
+       19.066176833435183
+      ],
+      [
+       72.83744080161375,
+       19.065624814999726
+      ],
+      [
+       72.83686614317428,
+       19.06539054841711
+      ],
+      [
+       72.83628558105255,
+       19.065611262325156
+      ],
+      [
+       72.83603919763357,
+       19.066157666465436
+      ],
+      [
+       72.8362713233228,
+       19.066709686252292
+      ],
+      [
+       72.83684598507197,
+       19.066943955025742
+      ],
+      [
+       72.83742655148183,
+       19.06672323976629
+      ],
+      [
+       72.8376729315911,
+       19.066176833435183
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:khar",
+    "feature_type": "settlement",
+    "canonical_name": "Khar village (modelled 1845)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1845,
+    "valid_to": 1845,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.83777761491709,
+       19.066178061086735
+      ],
+      [
+       72.83751573667419,
+       19.065555300399833
+      ],
+      [
+       72.83686743475965,
+       19.065291012209425
+      ],
+      [
+       72.83621247266399,
+       19.06554001098156
+      ],
+      [
+       72.83593451444099,
+       19.06615643782861
+      ],
+      [
+       72.8361963872263,
+       19.06677920023547
+      ],
+      [
+       72.8368446933532,
+       19.0670434912142
+      ],
+      [
+       72.83749966090646,
+       19.066794490722106
+      ],
+      [
+       72.83777761491709,
+       19.066178061086735
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:khar",
+    "feature_type": "settlement",
+    "canonical_name": "Khar village (modelled 1865)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1865,
+    "valid_to": 1865,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.83784124336793,
+       19.066178807246885
+      ],
+      [
+       72.83756128354881,
+       19.06551304813199
+      ],
+      [
+       72.83686821980501,
+       19.06523051227492
+      ],
+      [
+       72.83616803607406,
+       19.065496703095757
+      ],
+      [
+       72.8358708860791,
+       19.066155691011605
+      ],
+      [
+       72.83615083966096,
+       19.066821452092174
+      ],
+      [
+       72.83684390821888,
+       19.067103991135895
+      ],
+      [
+       72.8375440981871,
+       19.06683779834939
+      ],
+      [
+       72.83784124336793,
+       19.066178807246885
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:khar",
+    "feature_type": "settlement",
+    "canonical_name": "Khar village (modelled 1885)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1885,
+    "valid_to": 1885,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.83790100451822,
+       19.066179508035862
+      ],
+      [
+       72.83760406208772,
+       19.065473363921928
+      ],
+      [
+       72.83686895713303,
+       19.065173689493744
+      ],
+      [
+       72.83612630033734,
+       19.06545602743227
+      ],
+      [
+       72.83581112501778,
+       19.066154989565778
+      ],
+      [
+       72.83610806043134,
+       19.066861135891084
+      ],
+      [
+       72.83684317080191,
+       19.067160813904255
+      ],
+      [
+       72.83758583461453,
+       19.066878473754354
+      ],
+      [
+       72.83790100451822,
+       19.066179508035862
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:khar",
+    "feature_type": "settlement",
+    "canonical_name": "Khar village (modelled 1915)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1915,
+    "valid_to": 1915,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.83543610730659,
+       19.067234341427188
+      ],
+      [
+       72.83556097747737,
+       19.067579555565914
+      ],
+      [
+       72.83588780585026,
+       19.06777112866401
+      ],
+      [
+       72.83772673743852,
+       19.067800925208015
+      ],
+      [
+       72.83807596747572,
+       19.067648920449795
+      ],
+      [
+       72.83824446243062,
+       19.067320744139764
+      ],
+      [
+       72.83827588620592,
+       19.065099652933217
+      ],
+      [
+       72.8381138513535,
+       19.064714480245055
+      ],
+      [
+       72.83771280800147,
+       19.06455112828799
+      ],
+      [
+       72.83598493371517,
+       19.064534102182957
+      ],
+      [
+       72.83563591447239,
+       19.0646861955998
+      ],
+      [
+       72.83546754396514,
+       19.06501427295991
+      ],
+      [
+       72.83543610730659,
+       19.067234341427188
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "settlement:khar",
+    "feature_type": "settlement",
+    "canonical_name": "Khar village (modelled 1954)",
+    "source_id": "SEN-S003",
+    "claim_id": "SEN-D002",
+    "geometry_role": "modelled_reconstruction_envelope",
+    "valid_from": 1954,
+    "valid_to": 1954,
+    "horizontal_uncertainty_m": 150,
+    "uncertainty_basis": "modelled from the 1932 built-up block by a stated area factor; not observed",
+    "confidence": "low",
+    "geometry_kind": "modelled",
+    "preferred_for_model": false,
+    "model_use": "modelled envelope; draw only as diffuse density"
+   }
+  }
+ ]
+}

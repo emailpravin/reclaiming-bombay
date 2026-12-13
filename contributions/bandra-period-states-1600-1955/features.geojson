@@ -1,0 +1,97 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      72.824944,
+      19.055217
+     ],
+     [
+      72.829348,
+      19.055486
+     ],
+     [
+      72.832688,
+      19.055742
+     ],
+     [
+      72.835419,
+      19.056135
+     ],
+     [
+      72.837556,
+      19.055438
+     ],
+     [
+      72.840145,
+      19.055035
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "route:hill-road-bandra",
+    "feature_type": "road",
+    "canonical_name": "Hill Road",
+    "source_id": "BPS-S001",
+    "claim_id": "BPS-C001",
+    "geometry_role": "map_derived_1932_centreline",
+    "valid_from": 1932,
+    "valid_to": 1932,
+    "horizontal_uncertainty_m": 60,
+    "uncertainty_basis": "digitised from the 1932 map",
+    "confidence": "medium",
+    "geometry_kind": "map-derived",
+    "preferred_for_model": false,
+    "model_use": "candidate only; not drawn until reviewed"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      72.822753,
+      19.060105
+     ],
+     [
+      72.825641,
+      19.060067
+     ],
+     [
+      72.829748,
+      19.059826
+     ],
+     [
+      72.833702,
+      19.059584
+     ],
+     [
+      72.83735,
+      19.059627
+     ]
+    ]
+   },
+   "properties": {
+    "feature_id": "route:turner-road-bandra",
+    "feature_type": "road",
+    "canonical_name": "Perry Road and Turner Road",
+    "source_id": "BPS-S001",
+    "claim_id": "BPS-C002",
+    "geometry_role": "map_derived_1932_centreline",
+    "valid_from": 1932,
+    "valid_to": 1932,
+    "horizontal_uncertainty_m": 60,
+    "uncertainty_basis": "digitised from the 1932 map",
+    "confidence": "medium",
+    "geometry_kind": "map-derived",
+    "preferred_for_model": false,
+    "model_use": "candidate only; not drawn until reviewed"
+   }
+  }
+ ]
+}

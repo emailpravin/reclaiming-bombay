@@ -1,0 +1,7 @@
+feature_id,modern_name,area,historical_area,part_of,point_records,notes
+surface-change:bandra-land-gain-1640-1850,Bandra land gained between 1640 and 1850 (map-derived),Bandra,,,,Envelope of the difference between two dated coastlines; not a single intervention.
+surface-change:bandra-land-gain-1850-1879,Bandra land gained between 1850 and 1879 (map-derived),Bandra,,,,Envelope of the difference between two dated coastlines; not a single intervention.
+surface-change:bandra-land-gain-1879-1932,Bandra land gained between 1879 and 1932 (map-derived),Bandra,,,,Envelope of the difference between two dated coastlines; not a single intervention.
+surface-change:bandra-land-gain-1932-1954,Bandra land gained between 1932 and 1954 (map-derived),Bandra,,,,Envelope of the difference between two dated coastlines; not a single intervention.
+landcover:bandra-south-tidal-flat-1932,Tidal flat and marsh south of Bandra town (1932),Bandra,,,,New. 1932 condition area.
+landcover:bandra-east-marsh-1932,Marsh east of the railway near Bandra station (1932),Bandra,,,,New. 1932 condition area.

@@ -1,0 +1,551 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.830477,
+     19.056366
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:st-josephs-convent-bandra",
+    "feature_type": "landmark",
+    "canonical_name": "St Joseph's Convent",
+    "source_id": "GEO-S001",
+    "claim_id": "GEO-C001",
+    "geometry_role": "map_derived_1932_symbol",
+    "valid_from": 1932,
+    "valid_to": 1932,
+    "horizontal_uncertainty_m": 60,
+    "uncertainty_basis": "map georeference about 44 m RMS plus about 30 m digitising",
+    "confidence": "medium",
+    "geometry_kind": "map-derived",
+    "preferred_for_model": false,
+    "model_use": "candidate only; not drawn until reviewed"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.824715,
+     19.055316
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:st-andrews-church-bandra",
+    "feature_type": "landmark",
+    "canonical_name": "St Andrew's Church",
+    "source_id": "GEO-S001",
+    "claim_id": "GEO-C002",
+    "geometry_role": "map_derived_1932_symbol",
+    "valid_from": 1932,
+    "valid_to": 1932,
+    "horizontal_uncertainty_m": 60,
+    "uncertainty_basis": "map georeference about 44 m RMS plus about 30 m digitising",
+    "confidence": "medium",
+    "geometry_kind": "map-derived",
+    "preferred_for_model": false,
+    "model_use": "candidate only; not drawn until reviewed"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.839257,
+     19.053145
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:bandra-slaughter-houses",
+    "feature_type": "landmark",
+    "canonical_name": "Bombay Municipal slaughter-houses, Bandra",
+    "source_id": "GEO-S001",
+    "claim_id": "GEO-C003",
+    "geometry_role": "map_derived_1932_symbol",
+    "valid_from": 1932,
+    "valid_to": 1932,
+    "horizontal_uncertainty_m": 60,
+    "uncertainty_basis": "map georeference about 44 m RMS plus about 30 m digitising",
+    "confidence": "medium",
+    "geometry_kind": "map-derived",
+    "preferred_for_model": false,
+    "model_use": "candidate only; not drawn until reviewed"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.840296,
+     19.055109
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:bandra-railway-station-building",
+    "feature_type": "landmark",
+    "canonical_name": "Bandra railway station",
+    "source_id": "GEO-S001",
+    "claim_id": "GEO-C004",
+    "geometry_role": "map_derived_1932_symbol",
+    "valid_from": 1932,
+    "valid_to": 1932,
+    "horizontal_uncertainty_m": 60,
+    "uncertainty_basis": "map georeference about 44 m RMS plus about 30 m digitising",
+    "confidence": "medium",
+    "geometry_kind": "map-derived",
+    "preferred_for_model": false,
+    "model_use": "candidate only; not drawn until reviewed"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.837456,
+     19.057315
+    ]
+   },
+   "properties": {
+    "feature_id": "water:naupada-reservoir-bandra-candidate",
+    "feature_type": "water",
+    "canonical_name": "Tank between Bandra village and the station",
+    "source_id": "GEO-S001",
+    "claim_id": "GEO-C005",
+    "geometry_role": "map_derived_1932_symbol",
+    "valid_from": 1932,
+    "valid_to": 1932,
+    "horizontal_uncertainty_m": 60,
+    "uncertainty_basis": "map georeference about 44 m RMS plus about 30 m digitising",
+    "confidence": "medium",
+    "geometry_kind": "map-derived",
+    "preferred_for_model": false,
+    "model_use": "candidate only; not drawn until reviewed"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.833652,
+     19.057632
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:bandra-hospital-1932",
+    "feature_type": "landmark",
+    "canonical_name": "Hospital, Bandra (1932 map; identity unresolved)",
+    "source_id": "GEO-S001",
+    "claim_id": "GEO-C006",
+    "geometry_role": "map_derived_1932_symbol",
+    "valid_from": 1932,
+    "valid_to": 1932,
+    "horizontal_uncertainty_m": 60,
+    "uncertainty_basis": "map georeference about 44 m RMS plus about 30 m digitising",
+    "confidence": "medium",
+    "geometry_kind": "map-derived",
+    "preferred_for_model": false,
+    "model_use": "candidate only; not drawn until reviewed"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.825631,
+     19.070298
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:parsi-orphanage-chuim",
+    "feature_type": "landmark",
+    "canonical_name": "Parsi Orphanage, Chuim",
+    "source_id": "GEO-S001",
+    "claim_id": "GEO-C007",
+    "geometry_role": "map_derived_1932_symbol",
+    "valid_from": 1932,
+    "valid_to": 1932,
+    "horizontal_uncertainty_m": 60,
+    "uncertainty_basis": "map georeference about 44 m RMS plus about 30 m digitising",
+    "confidence": "medium",
+    "geometry_kind": "map-derived",
+    "preferred_for_model": false,
+    "model_use": "candidate only; not drawn until reviewed"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.842614,
+     19.073388
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:khar-dargah-1932",
+    "feature_type": "landmark",
+    "canonical_name": "Dargah east of the railway, Khar (1932 map; unnamed)",
+    "source_id": "GEO-S001",
+    "claim_id": "GEO-C008",
+    "geometry_role": "map_derived_1932_symbol",
+    "valid_from": 1932,
+    "valid_to": 1932,
+    "horizontal_uncertainty_m": 60,
+    "uncertainty_basis": "map georeference about 44 m RMS plus about 30 m digitising",
+    "confidence": "medium",
+    "geometry_kind": "map-derived",
+    "preferred_for_model": false,
+    "model_use": "candidate only; not drawn until reviewed"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.837632,
+     19.070801
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:khar-market",
+    "feature_type": "landmark",
+    "canonical_name": "Khar Market",
+    "source_id": "GEO-S001",
+    "claim_id": "GEO-C009",
+    "geometry_role": "map_derived_1932_symbol",
+    "valid_from": 1932,
+    "valid_to": 1932,
+    "horizontal_uncertainty_m": 60,
+    "uncertainty_basis": "map georeference about 44 m RMS plus about 30 m digitising",
+    "confidence": "medium",
+    "geometry_kind": "map-derived",
+    "preferred_for_model": false,
+    "model_use": "candidate only; not drawn until reviewed"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.829519,
+     19.054728
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:st-peters-church-bandra",
+    "feature_type": "landmark",
+    "canonical_name": "St Peter's Church",
+    "source_id": "GEO-S002",
+    "claim_id": "GEO-C013",
+    "geometry_role": "modern_site_point",
+    "valid_from": 2026,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 30,
+    "uncertainty_basis": "OSM centroid of a modern building or compound",
+    "confidence": "high",
+    "geometry_kind": "modern-site",
+    "preferred_for_model": false,
+    "model_use": "candidate only; not drawn until reviewed"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.829558,
+     19.054398
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:st-stanislaus-orphanage-bandra",
+    "feature_type": "landmark",
+    "canonical_name": "St Stanislaus High School",
+    "source_id": "GEO-S002",
+    "claim_id": "GEO-C014",
+    "geometry_role": "modern_site_point",
+    "valid_from": 2026,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 30,
+    "uncertainty_basis": "OSM centroid of a modern building or compound",
+    "confidence": "high",
+    "geometry_kind": "modern-site",
+    "preferred_for_model": false,
+    "model_use": "candidate only; not drawn until reviewed"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.830313,
+     19.056331
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:st-josephs-convent-bandra",
+    "feature_type": "landmark",
+    "canonical_name": "St Joseph's Convent (Girls School)",
+    "source_id": "GEO-S002",
+    "claim_id": "GEO-C015",
+    "geometry_role": "modern_site_point",
+    "valid_from": 2026,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 30,
+    "uncertainty_basis": "OSM centroid of a modern building or compound",
+    "confidence": "high",
+    "geometry_kind": "modern-site",
+    "preferred_for_model": false,
+    "model_use": "candidate only; not drawn until reviewed"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.826418,
+     19.064305
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:st-annes-church-pali-hill",
+    "feature_type": "landmark",
+    "canonical_name": "St. Anne Church",
+    "source_id": "GEO-S002",
+    "claim_id": "GEO-C016",
+    "geometry_role": "modern_site_point",
+    "valid_from": 2026,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 30,
+    "uncertainty_basis": "OSM centroid of a modern building or compound",
+    "confidence": "high",
+    "geometry_kind": "modern-site",
+    "preferred_for_model": false,
+    "model_use": "candidate only; not drawn until reviewed"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.82253,
+     19.049234
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:st-stephens-church-bandra",
+    "feature_type": "landmark",
+    "canonical_name": "St. Stephen's Church",
+    "source_id": "GEO-S002",
+    "claim_id": "GEO-C017",
+    "geometry_role": "modern_site_point",
+    "valid_from": 2026,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 30,
+    "uncertainty_basis": "OSM centroid of a modern building or compound",
+    "confidence": "high",
+    "geometry_kind": "modern-site",
+    "preferred_for_model": false,
+    "model_use": "candidate only; not drawn until reviewed"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.82714,
+     19.055501
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:holy-family-hospital-bandra",
+    "feature_type": "landmark",
+    "canonical_name": "Holy Family Hospital",
+    "source_id": "GEO-S002",
+    "claim_id": "GEO-C018",
+    "geometry_role": "modern_site_point",
+    "valid_from": 2026,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 30,
+    "uncertainty_basis": "OSM centroid of a modern building or compound",
+    "confidence": "high",
+    "geometry_kind": "modern-site",
+    "preferred_for_model": false,
+    "model_use": "candidate only; not drawn until reviewed"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.838585,
+     19.051778
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:bandra-jama-masjid",
+    "feature_type": "landmark",
+    "canonical_name": "Jama Masjid",
+    "source_id": "GEO-S002",
+    "claim_id": "GEO-C019",
+    "geometry_role": "modern_site_point",
+    "valid_from": 2026,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 30,
+    "uncertainty_basis": "OSM centroid of a modern building or compound",
+    "confidence": "high",
+    "geometry_kind": "modern-site",
+    "preferred_for_model": false,
+    "model_use": "candidate only; not drawn until reviewed"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.839207,
+     19.058034
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:naupada-masjid-and-kabrastan",
+    "feature_type": "landmark",
+    "canonical_name": "Navpada Jama Masjid",
+    "source_id": "GEO-S002",
+    "claim_id": "GEO-C020",
+    "geometry_role": "modern_site_point",
+    "valid_from": 2026,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 30,
+    "uncertainty_basis": "OSM centroid of a modern building or compound",
+    "confidence": "high",
+    "geometry_kind": "modern-site",
+    "preferred_for_model": false,
+    "model_use": "candidate only; not drawn until reviewed"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.832916,
+     19.053719
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:bandra-markets",
+    "feature_type": "landmark",
+    "canonical_name": "Bandra Market",
+    "source_id": "GEO-S002",
+    "claim_id": "GEO-C021",
+    "geometry_role": "modern_site_point",
+    "valid_from": 2026,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 30,
+    "uncertainty_basis": "OSM centroid of a modern building or compound",
+    "confidence": "high",
+    "geometry_kind": "modern-site",
+    "preferred_for_model": false,
+    "model_use": "candidate only; not drawn until reviewed"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.828264,
+     19.051002
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:mount-carmel-church-bandra",
+    "feature_type": "landmark",
+    "canonical_name": "Mount Carmels Church",
+    "source_id": "GEO-S002",
+    "claim_id": "GEO-C022",
+    "geometry_role": "modern_site_point",
+    "valid_from": 2026,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 30,
+    "uncertainty_basis": "OSM centroid of a modern building or compound",
+    "confidence": "high",
+    "geometry_kind": "modern-site",
+    "preferred_for_model": false,
+    "model_use": "candidate only; not drawn until reviewed"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.837752,
+     19.056697
+    ]
+   },
+   "properties": {
+    "feature_id": "water:naupada-reservoir-bandra-candidate",
+    "feature_type": "landmark",
+    "canonical_name": "Bandra Talao",
+    "source_id": "GEO-S002",
+    "claim_id": "GEO-C023",
+    "geometry_role": "modern_site_point",
+    "valid_from": 2026,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 30,
+    "uncertainty_basis": "OSM centroid of a modern building or compound",
+    "confidence": "high",
+    "geometry_kind": "modern-site",
+    "preferred_for_model": false,
+    "model_use": "candidate only; not drawn until reviewed"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.84022,
+     19.054979
+    ]
+   },
+   "properties": {
+    "feature_id": "landmark:bandra-railway-station-building",
+    "feature_type": "landmark",
+    "canonical_name": "Bandra station",
+    "source_id": "GEO-S002",
+    "claim_id": "GEO-C024",
+    "geometry_role": "modern_site_point",
+    "valid_from": 2026,
+    "valid_to": 2026,
+    "horizontal_uncertainty_m": 30,
+    "uncertainty_basis": "OSM centroid of a modern building or compound",
+    "confidence": "high",
+    "geometry_kind": "modern-site",
+    "preferred_for_model": false,
+    "model_use": "candidate only; not drawn until reviewed"
+   }
+  }
+ ]
+}

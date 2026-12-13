@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0",
+  "contribution_id": "bandra-dated-states-1600-1955",
+  "title": "Bandra dated states, 1600-1955 (proposed compilation)",
+  "description": "Structured per-date summary of Bandra's reconstructable state, citing claims and features in other packages.",
+  "status": "draft",
+  "contributors": [
+    {
+      "name": "project creator",
+      "role": "project owner and historical reviewer"
+    },
+    {
+      "name": "Claude (Anthropic)",
+      "role": "AI-assisted compilation; requires owner review"
+    }
+  ],
+  "created_at": "2026-12-13",
+  "updated_at": "2026-12-13",
+  "represented_period": {
+    "valid_from": 1600,
+    "valid_to": 1955,
+    "label": "1600-1955",
+    "precision": "range"
+  },
+  "geographic_scope": {
+    "description": "Bandra",
+    "bbox_wgs84": [
+      72.81,
+      19.035,
+      72.852,
+      19.082
+    ]
+  },
+  "licence": {
+    "status": "Original structured interpretation released under CC BY 4.0",
+    "uri": "https://creativecommons.org/licenses/by/4.0/",
+    "redistribution_allowed": true
+  },
+  "files": [
+    {
+      "path": "sources.csv",
+      "role": "sources",
+      "format": "text/csv"
+    },
+    {
+      "path": "claims.csv",
+      "role": "claims",
+      "format": "text/csv"
+    },
+    {
+      "path": "bandra_dated_states.csv",
+      "role": "other",
+      "format": "text/csv"
+    },
+    {
+      "path": "README.md",
+      "role": "document",
+      "format": "text/markdown"
+    },
+    {
+      "path": "derivation_script.py",
+      "role": "other",
+      "format": "text/x-python",
+      "description": "Script that generated the five Bandra 1600-1955 spatial/state packages (1932 digitising coordinates included)."
+    }
+  ],
+  "limitations": "Compilation only; confidence follows the weakest component.",
+  "review_notes": "Draft for owner review."
+}

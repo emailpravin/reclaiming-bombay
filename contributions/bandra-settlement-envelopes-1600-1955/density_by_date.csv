@@ -1,0 +1,12 @@
+date,population_low,population_high,basis,households_low,households_high,compounds_low,compounds_high,status
+1600,,,unknown; 1640 prior 350-600 compounds whole area (BM017),,,,,gap
+1640,,,BM017 prior 350-600 compounds (not a census),,,,,gap
+1739,,,abandoned 1737 (MCE-C007); research gap,,,,,gap
+1816,,,research gap,,,,,gap
+1845,8000,12000,MCE-C020 model for c.1850,1333,2667,933,2667,modelled
+1865,,,railway growth 1860-64 (MCE-C019); figure not found,,,,,gap
+1881,14996,14996,MCE-C018 census 1881,2499,3332,1750,3332,documented
+1890,,,1891 census not read,,,,,gap
+1915,,,1911 census not read verbatim,,,,,gap
+1933,,,1931 census not read,,,,,gap
+1955,,,1951 census not read,,,,,gap

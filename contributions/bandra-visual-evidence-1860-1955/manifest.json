@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "contribution_id": "bandra-visual-evidence-1860-1955",
+  "title": "Bandra visual evidence register, 1860-1955 (gap research)",
+  "description": "Metadata-only register of dated visual sources for Bandra, and a log of archives searched.",
+  "status": "draft",
+  "contributors": [
+    {
+      "name": "project creator",
+      "role": "project owner and historical reviewer"
+    },
+    {
+      "name": "Claude (Anthropic)",
+      "role": "AI-assisted GIS digitising, research and modelling; requires owner review"
+    }
+  ],
+  "created_at": "2026-12-13",
+  "updated_at": "2026-12-13",
+  "represented_period": {
+    "valid_from": 1860,
+    "valid_to": 1955,
+    "label": "1860-1955",
+    "precision": "range"
+  },
+  "geographic_scope": {
+    "description": "Bandra, Khar and the Bandra side of Mahim Creek",
+    "bbox_wgs84": [
+      72.81,
+      19.035,
+      72.852,
+      19.082
+    ]
+  },
+  "licence": {
+    "status": "Original structured interpretation released under CC BY 4.0",
+    "uri": "https://creativecommons.org/licenses/by/4.0/",
+    "redistribution_allowed": true
+  },
+  "files": [
+    {
+      "path": "sources.csv",
+      "role": "sources",
+      "format": "text/csv"
+    },
+    {
+      "path": "claims.csv",
+      "role": "claims",
+      "format": "text/csv"
+    },
+    {
+      "path": "visual_register.csv",
+      "role": "other",
+      "format": "text/csv"
+    },
+    {
+      "path": "searched_archives.csv",
+      "role": "other",
+      "format": "text/csv"
+    },
+    {
+      "path": "README.md",
+      "role": "document",
+      "format": "text/markdown"
+    }
+  ],
+  "limitations": "Two dealer-site items only; major archives blocked or empty.",
+  "review_notes": "Draft for owner review. No generated image was used as evidence."
+}

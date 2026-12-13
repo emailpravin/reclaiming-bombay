@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0",
+  "contribution_id": "bandra-reclamation-growth-1840-1955",
+  "title": "Bandra reclamation and changing land/water, 1840-1955 (gap research)",
+  "description": "Map-derived land-change envelopes between dated snapshots, 1932 conditions read from the guide map, and explicit gaps for undated interventions.",
+  "status": "draft",
+  "contributors": [
+    {
+      "name": "project creator",
+      "role": "project owner and historical reviewer"
+    },
+    {
+      "name": "Claude (Anthropic)",
+      "role": "AI-assisted GIS digitising, research and modelling; requires owner review"
+    }
+  ],
+  "created_at": "2026-12-13",
+  "updated_at": "2026-12-13",
+  "represented_period": {
+    "valid_from": 1840,
+    "valid_to": 1955,
+    "label": "1840-1955",
+    "precision": "range"
+  },
+  "geographic_scope": {
+    "description": "Bandra, Khar and the Bandra side of Mahim Creek",
+    "bbox_wgs84": [
+      72.81,
+      19.035,
+      72.852,
+      19.082
+    ]
+  },
+  "licence": {
+    "status": "Original structured interpretation released under CC BY 4.0",
+    "uri": "https://creativecommons.org/licenses/by/4.0/",
+    "redistribution_allowed": true
+  },
+  "files": [
+    {
+      "path": "sources.csv",
+      "role": "sources",
+      "format": "text/csv"
+    },
+    {
+      "path": "claims.csv",
+      "role": "claims",
+      "format": "text/csv"
+    },
+    {
+      "path": "feature_identities.csv",
+      "role": "other",
+      "format": "text/csv"
+    },
+    {
+      "path": "research_gaps.csv",
+      "role": "other",
+      "format": "text/csv"
+    },
+    {
+      "path": "features.geojson",
+      "role": "features",
+      "format": "application/geo+json",
+      "crs": "EPSG:4326"
+    },
+    {
+      "path": "README.md",
+      "role": "document",
+      "format": "text/markdown"
+    }
+  ],
+  "limitations": "No written reclamation date for Bandra was found; all change before 1955 is bounded only by map dates.",
+  "review_notes": "Draft for owner review. No generated image was used as evidence."
+}

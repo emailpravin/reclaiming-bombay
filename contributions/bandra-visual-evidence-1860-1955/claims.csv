@@ -1,0 +1,3 @@
+claim_id,source_id,feature_id,property_name,claimed_value,source_locator,valid_from,valid_to,temporal_precision,evidence_class,confidence,interpretation_notes
+VIS-C001,VIS-S001,settlement:bandra,visual_attestation,"A print titled 'View of Bandora, near Bombay, from a photograph' shows Bandra as a heavily wooded place.",dealer page text,1870,1882,approximate,lead,low,"Establishes only a wooded appearance in a period print; does not establish positions, buildings or direction. The print may be idealised."
+VIS-C002,VIS-S002,route:bbci-line,visual_attestation,"A photograph dated 1870 is said to show the first Mahim station, near the Mahim causeway.",dealer page text,1869,1870,approximate,lead,low,Mahim side only. Dating and line attribution uncertain.

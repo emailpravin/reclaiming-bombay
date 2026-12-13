@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0",
+  "contribution_id": "bandra-period-states-1600-1955",
+  "title": "Bandra landmark and transport period states, 1853-1955 (proposed)",
+  "description": "Dated visual states for Bandra landmarks and routes, each citing its claims; Hill Road and Turner Road from the 1932 map.",
+  "status": "draft",
+  "contributors": [
+    {
+      "name": "project creator",
+      "role": "project owner and historical reviewer"
+    },
+    {
+      "name": "Claude (Anthropic)",
+      "role": "AI-assisted GIS digitising, research and modelling; requires owner review"
+    }
+  ],
+  "created_at": "2026-12-13",
+  "updated_at": "2026-12-13",
+  "represented_period": {
+    "valid_from": 1853,
+    "valid_to": 1955,
+    "label": "1853-1955",
+    "precision": "range"
+  },
+  "geographic_scope": {
+    "description": "Bandra, Khar and the Bandra side of Mahim Creek",
+    "bbox_wgs84": [
+      72.81,
+      19.035,
+      72.852,
+      19.082
+    ]
+  },
+  "licence": {
+    "status": "Original structured interpretation released under CC BY 4.0",
+    "uri": "https://creativecommons.org/licenses/by/4.0/",
+    "redistribution_allowed": true
+  },
+  "files": [
+    {
+      "path": "sources.csv",
+      "role": "sources",
+      "format": "text/csv"
+    },
+    {
+      "path": "claims.csv",
+      "role": "claims",
+      "format": "text/csv"
+    },
+    {
+      "path": "feature_identities.csv",
+      "role": "other",
+      "format": "text/csv"
+    },
+    {
+      "path": "states.csv",
+      "role": "other",
+      "format": "text/csv"
+    },
+    {
+      "path": "features.geojson",
+      "role": "features",
+      "format": "application/geo+json",
+      "crs": "EPSG:4326"
+    },
+    {
+      "path": "README.md",
+      "role": "document",
+      "format": "text/markdown"
+    }
+  ],
+  "limitations": "Forms are described only as far as sources go; heights are given only where documented.",
+  "review_notes": "Draft for owner review. No generated image was used as evidence."
+}

@@ -1,0 +1,8 @@
+feature_id,modern_name,area,historical_area,part_of,point_records,notes
+settlement-zone:khar-planned-grid-1932,Khar planned street grid,Bandra/Khar,,settlement:khar,,New zone from the 1932 map.
+settlement-zone:pali-hill-villas-1932,Pali Hill villas,Bandra/Khar,,settlement:bandra,,New zone from the 1932 map.
+settlement-zone:bandra-hill-villas-1932,Bandra Hill (Mount Mary hill) houses,Bandra/Khar,,settlement:bandra,,New zone from the 1932 map.
+settlement-zone:hill-road-corridor-1932,Hill Road corridor,Bandra/Khar,,settlement:bandra,,New zone from the 1932 map.
+settlement-zone:turner-road-corridor-1932,Perry Road and Turner Road corridor,Bandra/Khar,,settlement:bandra,,New zone from the 1932 map.
+settlement-zone:bandra-station-precinct-1932,Bandra station precinct,Bandra/Khar,,settlement:bandra,,New zone from the 1932 map.
+settlement:kantwadi-bandra,Kantwadi (Bandra),Bandra West,Katvadi (1882); Kantwady,settlement:bandra,,New. Named 'Katvadi' in the 1882 Gazetteer village list and 'Kantwadi' on the 1932 map; quarter of Bandra.
