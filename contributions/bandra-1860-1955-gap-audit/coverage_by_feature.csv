@@ -1,0 +1,57 @@
+feature_id,feature_type,canonical_name,modern_area,claims_total,pre_1860,1860_1879,1880_1900,1901_1920,1921_1933,1934_1955,post_1955,undated,source_ids,contribution_ids
+architecture:bandra-domestic-roofs,architecture,Bandra houses and roofs,"Bandra West, Bandra East",3,3,0,0,0,0,0,0,0,BANDRA-S006;LEGACY-36FC7EACF423;LEGACY-9DBA2279C732,bandra-1640-1700-deep-research;initial-bombay-1640-pilot
+hill:pali-hill,hill,Pali Hill,Bandra West,1,0,0,0,0,1,0,0,0,HMAP-S003,dated-map-reading-1933
+landcover:bandra-agriculture,landcover,Bandra agriculture,"Bandra West, Bandra East",5,5,0,0,0,0,0,0,0,BANDRA-S001;BANDRA-S003;BV-S001;LEGACY-B52F2EE49A6F,bandra-1640-1700-deep-research;bandra-evidence-1640;initial-bombay-1640-pilot
+landcover:bandra-khar-palm-groves,palm_grove,"Gardens and palm groves of Pali, Khar and Santacruz",Bandra and Khar,3,1,0,1,0,1,0,0,0,BV-S001;HMAP-S003;PS-S003,bandra-evidence-1640;dated-map-reading-1933;period-sources-1640
+landcover:bandra-lowlands,concept,Bandra Lowlands,,1,1,1,1,0,0,0,0,0,MCE-S001,mahim-causeway-era-c1850
+landcover:mahim-creek-marshes,marsh,Marshes along the Mahim creek,Bandra East and Dharavi,1,0,0,0,0,1,0,0,0,HMAP-S003,dated-map-reading-1933
+landcover:mahim-tidal-margin,concept,Mahim Tidal Margin,,1,1,1,0,0,0,0,0,0,MCE-S007,mahim-causeway-era-c1850
+landmark:bandra-railway-station-building,landmark,Bandra railway station building,Bandra West,2,0,0,0,0,0,0,2,0,HCS-S002,heritage-candidate-sites
+landmark:bandra-upper-lookout-tower,watch_tower_component,Bandra upper lookout tower,,0,0,0,0,0,0,0,0,0,,
+landmark:castella-de-aguada,coastal_battery_and_watch_tower,Bandra Fort (Castella de Aguada),Bandra West,14,7,1,0,0,1,1,3,1,BANDRA-S011;BV-S001;HCS-S002;HMAP-S002;HMAP-S003;HMAP-S004;LEGACY-06EF41716117;LEGACY-3524DD313821;LEGACY-596BB24B4EBC;PS-S003;S08;S13,bandra-1640-1700-deep-research;bandra-evidence-1640;dated-map-reading-1879;dated-map-reading-1933;dated-map-reading-1954;heritage-candidate-sites;initial-bombay-1640-pilot;period-sources-1640
+landmark:mahim-earlier-fortified-site,fort,Mahim Fort,Mahim,11,6,1,0,0,1,0,2,1,BANDRA-S008;HCS-S002;HMAP-S001;HMAP-S002;HMAP-S003;LEGACY-242D8C594D09;LEGACY-74B0B7A0B256;MCE-S005;S08;S13;SAL-S001,bandra-1675-gap-research;dated-map-reading-1812-16;dated-map-reading-1879;dated-map-reading-1933;dated-map-reading-salsette-c1810;heritage-candidate-sites;initial-bombay-1640-pilot;mahim-causeway-era-c1850
+landmark:mount-carmel-church-bandra,church,"Mount Carmel Church, Bandra",Bandra West,1,0,0,0,0,1,0,0,0,HMAP-S003,dated-map-reading-1933
+landmark:mount-mary-chapel,church,Mount Mary church,,9,5,2,1,0,1,0,0,1,BV-S001;HMAP-S002;HMAP-S003;LEGACY-34BEF29B9097;LEGACY-529B57026741;MCE-S004;S08;S13;SAL-S001,bandra-evidence-1640;dated-map-reading-1879;dated-map-reading-1933;dated-map-reading-salsette-c1810;initial-bombay-1640-pilot;mahim-causeway-era-c1850
+landmark:santa-ana-fortified-residence,fortified_church_residence,Santa Ana (Jesuit college and church),Bandra West,23,22,0,1,0,0,0,0,0,BANDRA-S001;BANDRA-S002;BANDRA-S008;BANDRA-S013;BV-S001;LEGACY-2E119937D22E;LEGACY-5230C73DEB8C;LEGACY-6749BE055A28;LEGACY-7B531F9EA023;LEGACY-DE2C0E96C07D;MCE-S001;PS-S003;SAF-S001;TX-S001,bandra-1640-1700-deep-research;bandra-1675-gap-research;bandra-evidence-1640;heritage-candidate-sites;initial-bombay-1640-pilot;mahim-causeway-era-c1850;period-sources-1640;santa-ana-form-1675;teixeira-bacaim-1600-1665
+landmark:st-andrews-church-bandra,parish_church,St Andrew's Church,Bandra West,8,3,1,0,0,0,0,2,2,BV-S001;HCS-S002;HMAP-S002;LEGACY-23EF74BFB5F5;LEGACY-4BC05B48FE61;LEGACY-B993590CE06B;S08;S13,bandra-evidence-1640;dated-map-reading-1879;heritage-candidate-sites;initial-bombay-1640-pilot
+landscape:mahim-river-c1850,concept,Mahim River C1850,,4,2,0,0,0,1,1,0,0,HMAP-S003;HMAP-S004;MCE-S008;SAL-S001,dated-map-reading-1933;dated-map-reading-1954;dated-map-reading-salsette-c1810;mahim-causeway-era-c1850
+route:bandra-mahim-crossing,route,Bandra-Mahim crossing,,1,1,0,0,0,0,0,0,0,LEGACY-6ACF6E37BABF,initial-bombay-1640-pilot
+route:bandra-mahim-ferry,water_route,Bandra–Mahim ferry,,3,3,0,0,0,0,0,0,0,BANDRA-S005;BANDRA-S010;TML-S001,bandra-1640-1700-deep-research;dated-map-transport-links
+route:bbci-line,railway,"Western Railway line (Bombay, Baroda and Central India Railway)",,4,1,1,0,0,1,1,0,0,TML-S001;TML-S002;TML-S003;TML-S004,dated-map-transport-links
+route:lands-end-mount-mary-connection,route,Land's End-Mount Mary connection,,1,0,0,0,0,0,0,0,1,LEGACY-B993590CE06B,initial-bombay-1640-pilot
+route:lands-end-mount-mary-garrison-path,land_path,Land's End–Mount Mary garrison path,,0,0,0,0,0,0,0,0,0,,
+route:mahim-causeway,causeway,Lady Jamsetji Mahim Causeway,,7,5,1,0,0,0,1,0,0,MCE-S001;MCE-S002;MCE-S003;TML-S001;TML-S002;TML-S004,dated-map-transport-links;mahim-causeway-era-c1850
+route:mahim-causeway-mount-mary-road,road,Causeway to Mount Mary road,,1,1,0,0,0,0,0,0,0,MCE-S004,mahim-causeway-era-c1850
+route:mount-mary-st-andrew-path,land_path,Mount Mary–St Andrew path,,0,0,0,0,0,0,0,0,0,,
+route:pali-ranwar-st-andrew-field-path,field_path,Pali–Ranwar–St Andrew field path,,0,0,0,0,0,0,0,0,0,,
+route:santa-ana-pali-agricultural-route,village_path,Santa Ana–Pali agricultural route,,0,0,0,0,0,0,0,0,0,,
+route:st-andrew-chimbai-chuim-shore-path,shore_path,St Andrew–Chimbai–Chuim shore path,,0,0,0,0,0,0,0,0,0,,
+route:st-andrew-santa-ana-route,village_path,St Andrew–Santa Ana route,,0,0,0,0,0,0,0,0,0,,
+settlement-zone:bandra-east-central-c1850,settlement_zone,"East and central Bandra villages, c.1850 (model envelope)",Bandra West,0,0,0,0,0,0,0,0,0,,
+settlement-zone:lands-end-garrison-cluster,settlement_zone,Land's End (Bandra Fort) garrison cluster,Bandra West,0,0,0,0,0,0,0,0,0,,
+settlement-zone:mount-mary-chapel-cluster,settlement_zone,Mount Mary chapel cluster,Bandra West,0,0,0,0,0,0,0,0,0,,
+settlement-zone:santa-ana-bandra-landing,settlement_zone,Santa Ana / Bandra landing,Bandra West,4,4,0,0,0,0,0,0,0,BANDRA-S002;BANDRA-S004;BANDRA-S010,bandra-1640-1700-deep-research
+settlement-zone:st-andrew-chimbai,settlement_zone,St Andrew–Chimbai shore cluster,Bandra West,0,0,0,0,0,0,0,0,0,,
+settlement:bandra,settlement,Bandra,Bandra West,33,27,3,2,0,1,1,0,1,BANDRA-S001;BANDRA-S002;BANDRA-S005;BANDRA-S006;BANDRA-S007;BANDRA-S008;BANDRA-S009;BANDRA-S012;BV-S001;BV-S002;HMAP-S002;HMAP-S003;HMAP-S004;LEGACY-3300EC1E98EB;LEGACY-C227A5529CB0;LEGACY-F22C31437AB8;MCE-S001;PS-S001;PS-S003;RSG-S004;RSG-S005;SAL-S001;TX-S001,bandra-1640-1700-deep-research;bandra-evidence-1640;dated-map-reading-1879;dated-map-reading-1933;dated-map-reading-1954;dated-map-reading-salsette-c1810;initial-bombay-1640-pilot;mahim-causeway-era-c1850;period-sources-1640;regional-settlement-gazetteer;teixeira-bacaim-1600-1665
+settlement:chimbai,settlement,Chimbai,Bandra West,10,6,1,1,0,0,0,1,1,BANDRA-S001;BV-S001;BV-S002;HMAP-S002;LEGACY-FCD827B7F7B6;RSG-S002;RSG-S004;S04,bandra-1640-1700-deep-research;bandra-evidence-1640;dated-map-reading-1879;initial-bombay-1640-pilot;regional-settlement-gazetteer
+settlement:chuim,settlement,Chuim,Khar West,6,1,1,1,0,1,0,1,1,BV-S001;HMAP-S002;HMAP-S003;LEGACY-5964CFC1476A;RSG-S002;S04,bandra-evidence-1640;dated-map-reading-1879;dated-map-reading-1933;initial-bombay-1640-pilot;regional-settlement-gazetteer
+settlement:danda,settlement,Danda,Khar West,7,3,1,1,0,1,0,1,0,BV-S001;BV-S002;HMAP-S002;HMAP-S003;RSG-S004;RSG-S006;SAL-S001,bandra-evidence-1640;dated-map-reading-1879;dated-map-reading-1933;dated-map-reading-salsette-c1810;regional-settlement-gazetteer
+settlement:khar,locality,Khar,Khar,2,0,0,1,0,1,0,0,0,BV-S001;HMAP-S003,bandra-evidence-1640;dated-map-reading-1933
+settlement:khar-danda-koliwada,settlement,Khar Danda Koliwada,Khar West,3,0,1,0,0,0,0,1,1,HMAP-S002;RSG-S002;S04,dated-map-reading-1879;initial-bombay-1640-pilot;regional-settlement-gazetteer
+settlement:mala,settlement,Mala,Bandra West,5,0,1,1,0,1,0,1,1,BV-S001;HMAP-S002;HMAP-S003;RSG-S005;RSG-S006,bandra-evidence-1640;dated-map-reading-1879;dated-map-reading-1933;regional-settlement-gazetteer
+settlement:naupada-bandra,hamlet,Naupada (Bandra),Bandra East,3,0,1,1,0,1,0,0,0,BV-S001;HMAP-S002;HMAP-S003,bandra-evidence-1640;dated-map-reading-1879;dated-map-reading-1933
+settlement:pali,settlement,Pali,Bandra West,9,5,0,1,0,1,0,1,1,BANDRA-S001;BV-S001;BV-S002;HMAP-S003;LEGACY-B6F0E0F22B2B;RSG-S002;RSG-S004;S04,bandra-1640-1700-deep-research;bandra-evidence-1640;dated-map-reading-1933;initial-bombay-1640-pilot;regional-settlement-gazetteer
+settlement:pali-mount-mary-chimbai-sector,settlement,Pali-Mount Mary-Chimbai sector,,1,1,0,0,0,0,0,0,0,LEGACY-1F3A2EE8081D,initial-bombay-1640-pilot
+settlement:ranwar,settlement,Ranwar,Bandra West,6,4,0,0,0,0,0,1,1,BANDRA-S001;BV-S002;LEGACY-4CF59BACF762;RSG-S002;RSG-S004;S04,bandra-1640-1700-deep-research;bandra-evidence-1640;initial-bombay-1640-pilot;regional-settlement-gazetteer
+settlement:sherly-rajan,settlement,Sherly Rajan,Bandra West,4,0,0,1,0,1,0,1,1,BV-S001;HMAP-S003;RSG-S005;RSG-S006,bandra-evidence-1640;dated-map-reading-1933;regional-settlement-gazetteer
+settlement:waroda-bandra,hamlet,"Waroda (Waroda Road, Bandra West)",Bandra West,2,0,0,1,0,1,0,0,0,BV-S001;HMAP-S003,bandra-evidence-1640;dated-map-reading-1933
+shore:bandra-creek-landing,shore,Bandra creek bank at the Santa Ana landing,Bandra West,1,1,0,0,0,0,0,0,0,BANDRA-S008,bandra-1675-gap-research
+surface-correction:bandra-hill-crest,surface_correction,Bandra hill raised to its recorded height,,2,0,0,1,0,0,0,1,0,BH-S002;BH-S003,bandra-hill-terrain
+surface-correction:bandra-lookout-rock,surface_correction,Dry rock under the Bandra upper lookout tower,,0,0,0,0,0,0,0,0,0,,
+surface-correction:bandra-rock-shore,surface_correction,Bandra rocky shore above high water,,4,3,1,1,0,1,0,0,0,BS-S001;BS-S002;BV-S001;BV-S003,bandra-evidence-1640;bandra-shore-1640
+surface-correction:castella-de-aguada-rock,surface_correction,Dry rock under the Castella de Aguada,,0,0,0,0,0,0,0,0,0,,
+surface-correction:santa-ana-platform,surface_correction,Dry platform of Santa Ana at the Bandra landing,,1,1,0,0,0,0,0,0,0,BS-S001,bandra-shore-1640
+surface-exception:santa-ana-documented-dry-site-exception,documented_land_overrides_stage1_tidal_surface,Santa Ana documented dry-site exception,,0,0,0,0,0,0,0,0,0,,
+surface-zone:bandra-historic-core,historical_surface_zone,"Bandra historic dry-land core, c.1850",,3,2,1,1,0,0,1,0,0,MCE-S001;MCE-S013;MCE-S014,mahim-causeway-era-c1850
+water:bandra-mahim-creek-mouth,water,Bandra–Mahim creek mouth,"Bandra West, Mahim",1,1,0,0,0,0,0,0,0,BANDRA-S008,bandra-1675-gap-research
+water:mahim-bay,bay,Mahim Bay,Mahim,1,0,0,0,0,0,1,0,0,HMAP-S004,dated-map-reading-1954

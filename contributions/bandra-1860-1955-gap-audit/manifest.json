@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "contribution_id": "bandra-1860-1955-gap-audit",
+  "title": "Bandra 1860-1955: gap audit",
+  "description": "Audit of existing evidence for Bandra between 1860 and 1955: coverage by feature and period, registered sources, duplicate risks and proposed research. No historical claims.",
+  "status": "draft",
+  "contributors": [
+    {
+      "name": "project creator",
+      "role": "project owner and historical reviewer"
+    },
+    {
+      "name": "Claude (Anthropic)",
+      "role": "AI-assisted audit; requires owner review"
+    }
+  ],
+  "created_at": "2026-12-13",
+  "updated_at": "2026-12-13",
+  "represented_period": {
+    "valid_from": 1860,
+    "valid_to": 1955,
+    "label": "1860-1955",
+    "precision": "range"
+  },
+  "geographic_scope": {
+    "description": "Bandra: Land's End and the western shore, Danda, Chuim and Khar, Bandra station and the eastern lowlands, Mahim Creek and Causeway",
+    "bbox_wgs84": [
+      72.81,
+      19.03,
+      72.85,
+      19.08
+    ]
+  },
+  "licence": {
+    "status": "Original structured interpretation released under CC BY 4.0",
+    "uri": "https://creativecommons.org/licenses/by/4.0/",
+    "redistribution_allowed": true
+  },
+  "files": [
+    {
+      "path": "coverage_by_feature.csv",
+      "role": "other",
+      "format": "text/csv"
+    },
+    {
+      "path": "existing_sources_bandra.csv",
+      "role": "other",
+      "format": "text/csv"
+    },
+    {
+      "path": "duplicate_risks.csv",
+      "role": "other",
+      "format": "text/csv"
+    },
+    {
+      "path": "proposed_additions.csv",
+      "role": "other",
+      "format": "text/csv"
+    },
+    {
+      "path": "README.md",
+      "role": "document",
+      "format": "text/markdown"
+    }
+  ],
+  "limitations": "Computed from data/build/historical_model.gpkg as built on 2026-12-12 (before bombay-fort-defences-1665-1889 entered a build). Feature selection by ID, name and modern area; a Bandra feature recorded under another area may be missed.",
+  "review_notes": "Draft. Audit only; adds no claims, states or geometry."
+}

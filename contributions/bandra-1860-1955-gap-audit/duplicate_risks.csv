@@ -1,0 +1,15 @@
+existing_id_or_ids,proposed_or_related_entity,risk,rule
+settlement:bandra-settlement-system / settlement:bandra-villages,settlement:bandra,alias (RSG-D006): one Bandra area identity,reuse settlement:bandra; never recreate the retired IDs
+landmark:st-andrews-church,landmark:st-andrews-church-bandra,alias: pilot duplicate,reuse landmark:st-andrews-church-bandra
+landmark:mount-mary-chapel,Basilica of Our Lady of the Mount (1904 building),"same site, later building",add later phases as claims on landmark:mount-mary-chapel; no new feature for the basilica
+landmark:santa-ana-fortified-residence,slaughter-houses / St Anne's site,"same site, later use",record later site use as claims on the Santa Ana feature only if needed; a slaughter-house feature would be a separate entity
+landmark:bandra-railway-station-building,Bandra station (1867/1888 phases),existing feature with modern claims only,add dated phases to the existing feature
+route:bbci-line,Bandra railway alignment,existing feature,add Bandra-specific dates as claims on route:bbci-line
+route:mahim-causeway,Lady Jamsetji causeway,existing feature,add later widening/rebuilding as claims
+settlement:khar / settlement:khar-danda-koliwada / settlement:danda,"Khar, Khar Danda, Danda",three existing identities; Danda and Khar Danda may overlap,do not merge; attach claims to the identity the source names; flag 'Danda' vs 'Khar Danda' as unresolved where a source is ambiguous
+settlement:sherly-rajan,"Sherli Rajan, Sherly, Rajan",one existing identity,reuse
+settlement:waroda-bandra,Varoda / Waroda,one existing identity,reuse
+landmark:dongri-fort,Dongri,Uttan fort; not relevant to Bandra,do not use
+BV-S001 / BH-S001 / LF-S001 / MCE-S001,1882 Thana Gazetteer (Bandra entry),same work registered four times already,"cross-reference, do not present as a new source"
+MCE-S004 / BH-S002,Mount Mary basilica history; Wikipedia page,registered,cross-reference only; Wikipedia only as lead
+MCE-S010 / MCE-S011,1826 and 1864 Bombay censuses,Bombay island only,do not apply to Bandra villages

@@ -1,0 +1,8 @@
+theme,period,gap,existing_coverage,target_package
+landmarks,1860-1955,"Bandra churches and institutions besides St Andrew, Mount Mary, Mount Carmel: e.g. St Peter's, schools, convents, hospitals/dispensaries, market, municipal office, mosques, temples, tanks, cemeteries",none for most; Mount Carmel has one 1932 map claim,bandra-landmark-gaps-1860-1955
+landmarks,1860-1955,"dated building phases of Mount Mary (1869 embellishment, 1904 new church), St Andrew, Mount Carmel, Bandra station",MCE-C006 stops at 1868,bandra-landmark-gaps-1860-1955
+settlement growth,1881,village-by-village 1881 population and houses inside the Bandra municipal district,MCE-C018 gives the total only,bandra-settlement-growth-gaps-1860-1955
+settlement growth,1901-1951,census populations of Bandra and Khar; municipality and suburban schemes,no claims 1901-1920; few 1921-1955,bandra-settlement-growth-gaps-1860-1955
+reclamation,1860-1955,"dated embankments, filling, seawalls and promenades (Bandstand, Carter Road, station lowlands, Mahim creek)",only map-derived 1932/1954 land; no written dates,bandra-reclamation-gaps-1860-1955
+transport and markets,1860-1955,"station opening and rebuilding, Hill Road/Turner Road, ferry end, market",route:bbci-line map spans only,bandra-transport-market-gaps-1860-1955
+visual evidence,1860-1955,"dated photographs, postcards, lithographs and maps of Bandra with metadata only",none registered for Bandra after 1850,bandra-visual-evidence-gaps-1860-1955
