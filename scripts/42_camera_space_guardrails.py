@@ -184,6 +184,17 @@ def optional_text(value, fallback: str = "") -> str:
     return fallback if not compact or compact.lower() in {"nan", "none", "null"} else compact
 
 
+def optional_float(value, fallback: float | None = None) -> float | None:
+    """Return a finite number without treating an absent measurement as evidence."""
+    if value is None:
+        return fallback
+    try:
+        numeric = float(value)
+    except (TypeError, ValueError):
+        return fallback
+    return numeric if math.isfinite(numeric) else fallback
+
+
 def aspect_ratio_numbers(value: str) -> tuple[float, float]:
     match = re.search(r"(\d+(?:\.\d+)?)\s*:\s*(\d+(?:\.\d+)?)", str(value))
     if not match:
@@ -1076,15 +1087,30 @@ def target_records(
                 continue
 
             if kind == "landmark":
-                height_low = float(row.height_low_m)
-                height_best = float(row.height_best_m)
-                height_high = float(row.height_high_m)
+                supplied_dimensions = all(optional_float(row.get(key)) is not None for key in (
+                    "height_low_m", "height_best_m", "height_high_m",
+                    "footprint_length_m", "footprint_width_m",
+                ))
+                # Zero is a neutral projection trace, not an invented building
+                # dimension. The landmark remains in the inventory while its
+                # form is explicitly withheld pending research.
+                height_low = optional_float(row.get("height_low_m"), 0.0)
+                height_best = optional_float(row.get("height_best_m"), height_low)
+                height_high = optional_float(row.get("height_high_m"), height_best)
             else:
-                height_low = float(row.typical_height_m)
-                height_best = float(row.maximum_height_m)
-                height_high = float(row.maximum_height_m)
-            width = float(max(row.footprint_length_m, row.footprint_width_m)) if kind == "landmark" else 2.0 * math.sqrt(float(row.geometry.area) / math.pi)
-            base_override = float(row.base_elevation_model_m) if kind == "landmark" else None
+                supplied_dimensions = all(optional_float(row.get(key)) is not None for key in (
+                    "typical_height_m", "maximum_height_m",
+                ))
+                height_low = optional_float(row.get("typical_height_m"), 0.0)
+                height_best = optional_float(row.get("maximum_height_m"), height_low)
+                height_high = height_best
+            if kind == "landmark":
+                footprint_length = optional_float(row.get("footprint_length_m"), 0.0)
+                footprint_width = optional_float(row.get("footprint_width_m"), 0.0)
+                width = max(footprint_length, footprint_width)
+            else:
+                width = 2.0 * math.sqrt(float(row.geometry.area) / math.pi)
+            base_override = optional_float(row.get("base_elevation_model_m")) if kind == "landmark" else None
             vis = terrain_visibility(
                 ds, terrain, surface_grid, cover_grid, origin, observer_z, point,
                 height_low, height_best, height_high, base_override,
@@ -1110,6 +1136,7 @@ def target_records(
             rec = {
                 "target_type": kind,
                 "target_id": target_id,
+                "dimension_status": "supplied" if supplied_dimensions else "unknown_retained_as_zero_scale_trace",
                 "legacy_target_id": row.get("legacy_target_id") or (
                     row.get("landmark_id", target_id) if kind == "landmark" else row.get("settlement_id", target_id)
                 ),
