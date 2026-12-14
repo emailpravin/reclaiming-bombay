@@ -62,15 +62,17 @@
         "missing_ids": [],
         "extra_ids": [],
         "source_count": 2672,
-        "snapshot_count": 2668,
+        "snapshot_count": 2605,
         "same_crs": true,
         "passed": true
       },
       "landcover_1640": {
+        "override_rows": 7,
+        "changed_ids": [],
+        "missing_ids": [],
+        "extra_ids": [],
         "source_count": 2591,
-        "snapshot_count": 2591,
-        "same_columns": true,
-        "same_rows_and_geometry": true,
+        "snapshot_count": 2365,
         "same_crs": true,
         "passed": true
       },
@@ -141,17 +143,17 @@
     },
     "canonical_catalog": {
       "counts": {
-        "source": 135,
-        "feature": 392,
-        "feature_external_id": 494,
-        "feature_state": 593,
-        "claim": 1109,
-        "claim_source": 1129,
-        "model_decision": 275,
-        "geometry_registry": 494
+        "source": 140,
+        "feature": 395,
+        "feature_external_id": 496,
+        "feature_state": 600,
+        "claim": 1135,
+        "claim_source": 1155,
+        "model_decision": 279,
+        "geometry_registry": 496
       },
-      "expected_external_id_count": 494,
-      "expected_claim_count": 1109,
+      "expected_external_id_count": 496,
+      "expected_claim_count": 1135,
       "additional_contributions": {
         "bandra-1640-1700-deep-research": {
           "features": 0,
@@ -159,7 +161,7 @@
         },
         "bandra-1675-gap-research": {
           "features": 0,
-          "claims": 4
+          "claims": 5
         },
         "bandra-evidence-1640": {
           "features": 0,
@@ -169,9 +171,17 @@
           "features": 1,
           "claims": 2
         },
+        "bandra-landmark-continuity": {
+          "features": 2,
+          "claims": 3
+        },
         "bandra-shore-1640": {
           "features": 5,
           "claims": 3
+        },
+        "bombay-fort-defences-1665-1889": {
+          "features": 0,
+          "claims": 22
         },
         "bridged-settlement-envelopes": {
           "features": 15,
@@ -301,9 +311,9 @@
     },
     "snapshot_temporal_filter": {
       "layer_counts": {
-        "historical_feature_points": 59,
-        "historical_feature_lines": 7,
-        "historical_feature_polygons": 44
+        "historical_feature_points": 54,
+        "historical_feature_lines": 4,
+        "historical_feature_polygons": 10
       },
       "excluded_absent_feature_count": 8,
       "absent_features_in_snapshot": [],

@@ -22,9 +22,12 @@ WATER = {
     "dry_land": "#b8aa72",
 }
 ROUTES = {
-    "causeway": ("#654530", 2.4),
-    "railway": ("#3b3530", 2.0),
-    "road": ("#8b6b48", 1.25),
+    # These are locator lines, not painted road widths.  Keeping them thin
+    # avoids teaching the image model to turn footpaths and early roads into
+    # modern boulevards.
+    "causeway": ("#654530", 1.15),
+    "railway": ("#3b3530", 1.0),
+    "road": ("#8b6b48", 0.55),
 }
 
 
@@ -69,6 +72,7 @@ def main() -> int:
         surface = clip(gpd.read_file(snapshot, layer="surface_1640"), boundary)
         landcover = clip(gpd.read_file(snapshot, layer="landcover_1640"), boundary)
         routes = clip(gpd.read_file(snapshot, layer="render_linear_features"), boundary)
+        landmarks = clip(gpd.read_file(snapshot, layer="render_landmarks"), boundary)
 
         fig, ax = plt.subplots(figsize=(8, 10), dpi=135)
         ax.set_facecolor(WATER["permanent_water"])
@@ -83,6 +87,31 @@ def main() -> int:
             route_type = str(getattr(row, "route_type", "road") or "road").lower()
             style = ROUTES["railway" if "rail" in route_type else "causeway" if "cause" in route_type else "road"]
             gpd.GeoSeries([row.geometry], crs=surface.crs).plot(ax=ax, color=style[0], linewidth=style[1], zorder=4)
+        # Dated landmark states are part of the normative geometry control.
+        # Labels are instructions for the renderer and are explicitly excluded
+        # from the finished historical image.
+        if not landmarks.empty:
+            landmarks.plot(
+                ax=ax,
+                marker="o",
+                color="#f7f1dc",
+                edgecolor="#2d2924",
+                linewidth=0.7,
+                markersize=23,
+                zorder=6,
+            )
+            for row in landmarks.itertuples():
+                point = row.geometry.representative_point()
+                ax.annotate(
+                    str(row.name),
+                    (point.x, point.y),
+                    xytext=(4, 4),
+                    textcoords="offset points",
+                    fontsize=4.7,
+                    color="#201d19",
+                    bbox={"facecolor": "#f7f1dc", "edgecolor": "none", "alpha": 0.86, "pad": 0.7},
+                    zorder=7,
+                )
 
         ax.set_xlim(xmin, xmax)
         ax.set_ylim(ymin, ymax)
@@ -101,6 +130,7 @@ def main() -> int:
             "snapshot": str(snapshot.relative_to(ROOT)),
             "image": str(image.relative_to(ROOT)),
             "rule": "This is normative plan geometry and surface context, not an artistic palette.",
+            "landmark_rule": "Only labelled landmark points are present in this dated snapshot; labels are control metadata and must not appear in the final image.",
         }
         (output / f"bandra-topdown-control-{year}.json").write_text(json.dumps(metadata, indent=2) + "\n")
         print(json.dumps(metadata))

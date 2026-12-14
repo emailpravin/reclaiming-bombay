@@ -1,0 +1,15 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {"type": "Point", "coordinates": [72.82467, 19.05507]},
+      "properties": {"feature_id":"landmark:st-andrews-church-bandra","feature_type":"church","canonical_name":"St Andrew's Church, Bandra","external_id":"BLC-G001","source_id":"BLC-S001","claim_id":"BLC-C001","geometry_role":"persistent_historical_site","valid_from":1701,"valid_to":1955,"horizontal_uncertainty_m":25,"confidence":"high","preferred_for_model":true}
+    },
+    {
+      "type": "Feature",
+      "geometry": {"type": "Point", "coordinates": [72.8226, 19.0466]},
+      "properties": {"feature_id":"landmark:mount-mary-chapel","feature_type":"church","canonical_name":"Mount Mary chapel and church site","external_id":"BLC-G002","source_id":"BLC-S003","claim_id":"BLC-C002","geometry_role":"persistent_historical_site","valid_from":1701,"valid_to":1955,"horizontal_uncertainty_m":30,"confidence":"high","preferred_for_model":true}
+    }
+  ]
+}

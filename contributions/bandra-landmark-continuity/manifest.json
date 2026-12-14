@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "contribution_id": "bandra-landmark-continuity",
+  "title": "Bandra essential landmark continuity, 1701-1955",
+  "description": "Accepted persistent-site geometry and dated rendering states for St Andrew's, Mount Mary and the destroyed Santa Ana complex.",
+  "status": "accepted",
+  "contributors": [
+    {"name": "project creator", "role": "project owner and historical reviewer"},
+    {"name": "OpenAI Codex", "role": "structured the reviewed evidence and rendering constraints"}
+  ],
+  "created_at": "2026-12-13",
+  "updated_at": "2026-12-13",
+  "represented_period": {"valid_from": 1701, "valid_to": 1955, "label": "1701-1955", "precision": "range"},
+  "geographic_scope": {"description": "Bandra West and the former Santa Ana landing", "bbox_wgs84": [72.82, 19.045, 72.84, 19.057]},
+  "licence": {"status": "Original structured interpretation released under CC BY 4.0; linked source rights vary", "uri": "https://creativecommons.org/licenses/by/4.0/", "redistribution_allowed": true},
+  "files": [
+    {"path": "sources.csv", "role": "sources", "format": "text/csv"},
+    {"path": "claims.csv", "role": "claims", "format": "text/csv"},
+    {"path": "states.csv", "role": "other", "format": "text/csv"},
+    {"path": "features.geojson", "role": "features", "format": "application/geo+json", "crs": "EPSG:4326"},
+    {"path": "README.md", "role": "document", "format": "text/markdown"}
+  ],
+  "limitations": "Coordinates are persistent historical-site anchors with 25-30 m uncertainty, not period building footprints. Architectural states follow cited later syntheses and institutional histories.",
+  "review_notes": "Accepted after owner identified landmark drift in the fixed-camera Bandra keyframes. No generated image is used as evidence."
+}
