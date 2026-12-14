@@ -143,17 +143,17 @@
     },
     "canonical_catalog": {
       "counts": {
-        "source": 140,
+        "source": 142,
         "feature": 395,
-        "feature_external_id": 496,
-        "feature_state": 600,
-        "claim": 1135,
-        "claim_source": 1155,
+        "feature_external_id": 499,
+        "feature_state": 603,
+        "claim": 1138,
+        "claim_source": 1158,
         "model_decision": 279,
-        "geometry_registry": 496
+        "geometry_registry": 499
       },
-      "expected_external_id_count": 496,
-      "expected_claim_count": 1135,
+      "expected_external_id_count": 499,
+      "expected_claim_count": 1138,
       "additional_contributions": {
         "bandra-1640-1700-deep-research": {
           "features": 0,
@@ -251,6 +251,10 @@
           "features": 11,
           "claims": 27
         },
+        "mahim-landmark-continuity": {
+          "features": 3,
+          "claims": 3
+        },
         "manor-constraints-1640": {
           "features": 0,
           "claims": 0
@@ -311,7 +315,7 @@
     },
     "snapshot_temporal_filter": {
       "layer_counts": {
-        "historical_feature_points": 54,
+        "historical_feature_points": 57,
         "historical_feature_lines": 4,
         "historical_feature_polygons": 10
       },

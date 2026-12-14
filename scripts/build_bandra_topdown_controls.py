@@ -85,7 +85,16 @@ def main() -> int:
             subset.plot(ax=ax, color=colours.get(cover_class, "#aaa37c"), edgecolor="none", zorder=2)
         for row in routes.itertuples():
             route_type = str(getattr(row, "route_type", "road") or "road").lower()
-            style = ROUTES["railway" if "rail" in route_type else "causeway" if "cause" in route_type else "road"]
+            # Ordinary paths and roads are schematic connections, not surveyed
+            # lines.  Putting them on the natural control taught the image
+            # model to paint ruler-straight tracks over the landscape.  Only
+            # engineered linear works belong on this normative control.
+            if "rail" in route_type:
+                style = ROUTES["railway"]
+            elif "cause" in route_type:
+                style = ROUTES["causeway"]
+            else:
+                continue
             gpd.GeoSeries([row.geometry], crs=surface.crs).plot(ax=ax, color=style[0], linewidth=style[1], zorder=4)
         # Dated landmark states are part of the normative geometry control.
         # Labels are instructions for the renderer and are explicitly excluded
@@ -131,6 +140,7 @@ def main() -> int:
             "image": str(image.relative_to(ROOT)),
             "rule": "This is normative plan geometry and surface context, not an artistic palette.",
             "landmark_rule": "Only labelled landmark points are present in this dated snapshot; labels are control metadata and must not appear in the final image.",
+            "route_rule": "Only engineered causeways and railways are drawn. Ordinary roads and schematic paths must be rendered organically from dated settlement and route context, not copied as ruler-straight lines.",
         }
         (output / f"bandra-topdown-control-{year}.json").write_text(json.dumps(metadata, indent=2) + "\n")
         print(json.dumps(metadata))

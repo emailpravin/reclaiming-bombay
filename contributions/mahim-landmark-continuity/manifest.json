@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "contribution_id": "mahim-landmark-continuity",
+  "title": "Mahim essential landmark continuity, 1861-1955",
+  "description": "Persistent-site anchors and dated rendering states for Mahim Fort, St Michael's Church and the Makhdoom Ali Mahimi shrine after the causeway-era package ends.",
+  "status": "accepted",
+  "contributors": [
+    {"name": "project creator", "role": "project owner and historical reviewer"},
+    {"name": "OpenAI Codex", "role": "structured continuity states and rendering constraints"}
+  ],
+  "created_at": "2026-12-13",
+  "updated_at": "2026-12-13",
+  "represented_period": {"valid_from": 1861, "valid_to": 1955, "label": "1861-1955", "precision": "range"},
+  "geographic_scope": {"description": "Mahim causeway landing and historic Mahim core", "bbox_wgs84": [72.836, 19.038, 72.842, 19.044]},
+  "licence": {"status": "Original structured interpretation released under CC BY 4.0; linked source rights vary", "uri": "https://creativecommons.org/licenses/by/4.0/", "redistribution_allowed": true},
+  "files": [
+    {"path": "sources.csv", "role": "sources", "format": "text/csv"},
+    {"path": "claims.csv", "role": "claims", "format": "text/csv"},
+    {"path": "states.csv", "role": "other", "format": "text/csv"},
+    {"path": "features.geojson", "role": "features", "format": "application/geo+json", "crs": "EPSG:4326"},
+    {"path": "README.md", "role": "document", "format": "text/markdown"}
+  ],
+  "limitations": "The shrine and church are persistent-site proxies; exact 1950 footprints and architectural phases remain approximate. The fort coordinate follows the present coastal ruin rather than the former causeway endpoint proxy.",
+  "review_notes": "Accepted to prevent persistent Mahim landmarks disappearing from twentieth-century frames. Generated images are not evidence."
+}

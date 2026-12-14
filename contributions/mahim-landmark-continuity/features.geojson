@@ -1,0 +1,8 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[72.83885,19.04026]},"properties":{"feature_id":"landmark:makhdoom-ali-mahimi-shrine","feature_type":"mosque_and_shrine","canonical_name":"Makhdoom Ali Mahimi mosque and shrine","external_id":"MLC-G001","source_id":"MLC-S001","claim_id":"MLC-C001","geometry_role":"persistent_historical_site","valid_from":1861,"valid_to":1955,"horizontal_uncertainty_m":65,"confidence":"medium","preferred_for_model":true}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[72.84079,19.04277]},"properties":{"feature_id":"landmark:st-michaels-church-mahim","feature_type":"church","canonical_name":"St Michael's Church, Mahim","external_id":"MLC-G002","source_id":"MLC-S001","claim_id":"MLC-C002","geometry_role":"persistent_historical_site","valid_from":1861,"valid_to":1955,"horizontal_uncertainty_m":85,"confidence":"medium","preferred_for_model":true}},
+    {"type":"Feature","geometry":{"type":"Point","coordinates":[72.83777,19.03985]},"properties":{"feature_id":"landmark:mahim-earlier-fortified-site","feature_type":"fort","canonical_name":"Mahim Fort","external_id":"MLC-G003","source_id":"MLC-S002","claim_id":"MLC-C003","geometry_role":"coastal_fort_site_offset_from_causeway","valid_from":1901,"valid_to":1955,"horizontal_uncertainty_m":80,"confidence":"medium","preferred_for_model":true}}
+  ]
+}
